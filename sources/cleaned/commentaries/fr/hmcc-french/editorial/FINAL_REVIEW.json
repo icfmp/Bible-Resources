@@ -5,8 +5,8 @@
   "source_cache_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
   "source_master_commit": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
   "total_chapters": 1189,
-  "cumulative_reviewed": 700,
-  "next": "Isa.22",
+  "cumulative_reviewed": 710,
+  "next": "Isa.32",
   "cohorts": [
     {
       "id": 1,
@@ -5021,5 +5021,136 @@
     "Normalize inconsistent candidate language/status in introduction titles (e.g. Exod.1, Lev.1), as part of global metadata inventory.",
     "Resolve earlier discrepancy queues and review English QA issue #596 separately.",
     "Independent editorial validation, full OSIS/reference/typography validation, native SWORD compilation and readback, rights, release authorization."
-  ]
+  ],
+  "active_cohort": {
+    "id": 8,
+    "planned_range": "Isa.22–Lam.3",
+    "target_chapters": 100,
+    "completed_chapters": 10,
+    "range_reviewed": "Isa.22–Isa.31",
+    "next": "Isa.32",
+    "status": "partial checkpoint; continue same cohort, do not count as complete",
+    "technical_screening": {
+      "chapters": 10,
+      "source_text_segments": 767,
+      "paragraphs": 338,
+      "reference_elements": 31,
+      "source_projection_words": 6303,
+      "structural_failures": 0,
+      "method": "Exact ordered tag/attribute and nonempty text-segment count comparison with pinned modern packets; not OSIS schema validation."
+    },
+    "editorial_review": {
+      "chapters_read": 10,
+      "method": "AI comparison of French manuscripts against classic reading projection, with modern packet structure checks and modern prose where retrieved in full; not independent audit",
+      "corrected_manuscripts": [
+        "Isa.22",
+        "Isa.23",
+        "Isa.24",
+        "Isa.25",
+        "Isa.26",
+        "Isa.27",
+        "Isa.28",
+        "Isa.29",
+        "Isa.30",
+        "Isa.31"
+      ],
+      "correction_issue": 596,
+      "decisions": [
+        "Restore classic meaning and explicit theological formulations in French, including repentance, spiritual idolatry, judgment and hell, Christ's strength and salvation, divine agency, prayer, and the historical qualification of the Jewish dispersion at Isaiah 27. Preserve inherited attribution and structure. English masters remain unchanged.",
+        "Further independent review of all editorial additions and source differences remains necessary."
+      ]
+    },
+    "chapters": [
+      {
+        "chapter": "Isa.22",
+        "segments": 75,
+        "paragraphs": 35,
+        "reference_elements": 3,
+        "source_projection_words": 627,
+        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+      },
+      {
+        "chapter": "Isa.23",
+        "segments": 41,
+        "paragraphs": 14,
+        "reference_elements": 2,
+        "source_projection_words": 276,
+        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+      },
+      {
+        "chapter": "Isa.24",
+        "segments": 72,
+        "paragraphs": 32,
+        "reference_elements": 3,
+        "source_projection_words": 711,
+        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+      },
+      {
+        "chapter": "Isa.25",
+        "segments": 71,
+        "paragraphs": 26,
+        "reference_elements": 3,
+        "source_projection_words": 578,
+        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+      },
+      {
+        "chapter": "Isa.26",
+        "segments": 96,
+        "paragraphs": 42,
+        "reference_elements": 5,
+        "source_projection_words": 779,
+        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+      },
+      {
+        "chapter": "Isa.27",
+        "segments": 82,
+        "paragraphs": 33,
+        "reference_elements": 2,
+        "source_projection_words": 693,
+        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+      },
+      {
+        "chapter": "Isa.28",
+        "segments": 111,
+        "paragraphs": 46,
+        "reference_elements": 4,
+        "source_projection_words": 879,
+        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+      },
+      {
+        "chapter": "Isa.29",
+        "segments": 80,
+        "paragraphs": 40,
+        "reference_elements": 3,
+        "source_projection_words": 681,
+        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+      },
+      {
+        "chapter": "Isa.30",
+        "segments": 95,
+        "paragraphs": 52,
+        "reference_elements": 4,
+        "source_projection_words": 822,
+        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+      },
+      {
+        "chapter": "Isa.31",
+        "segments": 44,
+        "paragraphs": 18,
+        "reference_elements": 2,
+        "source_projection_words": 257,
+        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+      }
+    ]
+  }
 }
