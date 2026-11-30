@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Obtain and verify actual concise historical witness for the 24 scoped cases in HISTORICAL_WITNESS_WORKLIST.json. Existing Rom.13 link correction is supported by explicit label; no further French markup change. Resolve 10 reference/outline dossiers, exhaustiveness, generic receipt-aware checker, independent and technical validation.",
+  "next": "Technical continuation: prepare reviewed French header/template and non-chapter inventory, execute regression and complete receipt-aware structural checks, assemble and validate OSIS then SWORD/native readback. Generic revision checker implemented and all 54 exact receipts connector-screened (52 chapters). Obtain exact historical witness for 24 dossiers; resolve 10 reference/outline dossiers, exhaustiveness, independent validation and rights/release gates in parallel. No publication.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2417,5 +2417,34 @@
     "added_active_links": 8,
     "historical_blocks_unchanged": 24,
     "status": "candidate_markup_corrected_pending_validation"
+  },
+  "structural_revision_validation": {
+    "status": "implemented_and_connector_screened_runtime_pending",
+    "implementation_commit": "2553c69ee1a0163af20da07538030b3c14e0705a",
+    "manifest": "STRUCTURAL_REVISIONS.json",
+    "scope": "All exact annotation and visible-citation link receipts, no new manuscript edits.",
+    "checks": {
+      "annotation_receipts": 46,
+      "annotation_chapters": 44,
+      "link_receipts": 8,
+      "link_chapters": 8,
+      "distinct_chapters": 52,
+      "verified_current_and_reversed_git_blob_hashes": 52,
+      "verified_exact_receipts": 54,
+      "ordered_literal_source_tag_parity_after_projection": 52,
+      "combined_additive_restorations_checked": 2,
+      "source_chapters": 1189,
+      "manuscript_chapters": 1189,
+      "missing_chapters": [],
+      "extra_chapters": []
+    },
+    "method": "Connector-side exact UTF-8 reversal in reverse record order; compute Git SHA-1 over blob header and bytes, compare current and prior blob identity, remove exact existing additive restoration where applicable, compare literal ordered tags to pinned Modern source chapter. All five receipt groups passed. Source master Git blob identity confirmed; repository tree not truncated.",
+    "limitations": [
+      "This is a connector-side lexical and byte-level screening, not execution of the newly committed Python code, XML parser, official OSIS schema, or full manuscript structural check.",
+      "New regression tests committed but not executed; local environment cannot resolve GitHub or run SWORD binaries. No full candidate assembled.",
+      "Source-bound tool registry regeneration remains pending; commentary_translation_packets.py was not present in the existing generated registry at this branch head.",
+      "Historical witness, unresolved outline/reference decisions, exhaustive source/target occurrence audit, independent editorial audit, rights and release gates unchanged."
+    ],
+    "next": "Prepare explicitly reviewed French candidate metadata/header and non-chapter inventory; run Python regression and full check with both --restorations FINAL_REVIEW.json and --revisions STRUCTURAL_REVISIONS.json; assemble candidate, validate OSIS/XSD, compile and read back SWORD; regenerate tool registry. Keep unresolved editorial cases open."
   }
 }
