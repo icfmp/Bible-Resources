@@ -174,5 +174,362 @@
     "The seven native module members were compiled and hashed in a disposable runner. No binary archive retained or uploaded and no rights or release approval inferred.",
     "Independent semantic editorial audit, ten reference/outline dossiers, 24 historical witness dossiers, occurrence and formatting completeness, registry regeneration, real reader QA and publication authorization remain pending."
   ],
-  "publication": false
+  "publication": false,
+  "followup_exact_markup_screen": {
+    "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46538963229",
+    "tested_commit": "0bc54b8411e65ccc2eaddc85ff5e5aac35737d36",
+    "job_id": 142272317723,
+    "workflow_conclusion": "failure",
+    "native_screen": {
+      "source_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+      "native_sha256": "bcdba7dacf96b412317658ad6ebd84cf544015b9f5a91b1f1073e61c6dad8f15",
+      "counts": {
+        "intro_units": 1250,
+        "intro_exact_text_containment_pass": 797,
+        "intro_exact_inner_markup_order_pass": 678,
+        "intro_same_body_text_no_prefix_suffix_pass": 682,
+        "section_units": 4049,
+        "section_exact_text_containment_pass": 2790,
+        "section_exact_inner_markup_order_pass": 0,
+        "section_same_body_text_no_prefix_suffix_pass": 2779
+      },
+      "failed_screen_counts": {
+        "intro_exact_text_containment": 453,
+        "intro_exact_inner_markup_order": 572,
+        "intro_same_body_text_no_prefix_suffix": 568,
+        "section_exact_text_containment": 1259,
+        "section_exact_inner_markup_order": 4049,
+        "section_same_body_text_no_prefix_suffix": 1270
+      },
+      "source_descendant_occurrences_by_tag": {
+        "title": 5302,
+        "p": 40443,
+        "hi": 15599,
+        "table": 1035,
+        "row": 4373,
+        "cell": 8746,
+        "reference": 1217,
+        "seg": 11,
+        "note": 73
+      },
+      "units_with_exact_tag_subsequence_difference": {
+        "p": 4252,
+        "table": 369,
+        "row": 1
+      },
+      "samples": [
+        {
+          "chapter": "Gen.1",
+          "source_child": 0,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 0,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 0,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 1,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 1,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 1,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 2,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 2,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 2,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 3,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 3,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 3,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 4,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 4,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 4,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 5,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 5,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 5,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 6,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 6,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 6,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 7,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 7,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 7,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 8,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 8,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 8,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 9,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 9,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 9,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 0,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 0,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 0,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 1,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 1,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 1,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 2,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 2,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 2,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 3,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 3,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 3,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 4,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 4,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 4,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 5,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 5,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 5,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 6,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 6,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 6,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 0,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 0,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 0,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 1,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 1,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 1,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 2,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 2,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 2,
+          "check": "same_body_text_no_prefix_suffix"
+        }
+      ],
+      "publication": false,
+      "limitations": "Strict interior text and ordered descendant containment; strips only outer text whitespace. Native serialization differences and milestone conversion can cause mismatches. Does not prove exact introduction ownership, absence of extra markup, HTML or GUI appearance. Diagnostic, not release approval."
+    },
+    "xiphos": {
+      "dependencies_installed": true,
+      "main_window_detected": false,
+      "passages_verified": 0,
+      "failure": "Xiphos main window not visible",
+      "classification": "reader harness startup failure, no CCMH rendering result"
+    },
+    "next_implementation_commit": "a8f766a113868659566601af1849418ca4ec4be4",
+    "next": "Boundary position diagnostic and exact Bible source-build GTK candidate test. Preserve existing source and remaining editorial and rights gates."
+  }
 }
