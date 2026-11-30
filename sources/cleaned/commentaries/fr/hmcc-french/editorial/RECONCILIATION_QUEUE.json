@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "R-John.10",
+  "next": "R-1Cor.15",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -318,7 +318,10 @@
       "chapter": "John.10",
       "locator": "our",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "John.10.39-John.10.42",
+      "review_note": "Two classic 'our of' apparent typos are correctly rendered 'out of' in modern and by French délivrer de/chasser de. Retain.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-John.12",
@@ -335,7 +338,10 @@
       "chapter": "John.20",
       "locator": "malformed clauses",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "John.20.1-John.20.10; John.20.11-John.20.18",
+      "review_note": "Classic broken 'they Christ must rise' and 'his bodily presence look further' clauses. French conveys resurrection necessity and looking beyond present bodily presence. Exact historical wording not established; retain provisionally.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Acts.4",
@@ -382,7 +388,10 @@
       "chapter": "Rom.2",
       "locator": "duplicated fragment",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "conscience paragraph",
+      "review_note": "Classic repeats the fragment on conscience bearing witness. Modern and French retain the complete sense without repetition.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Rom.5",
@@ -419,21 +428,30 @@
       "chapter": "1Cor.12",
       "locator": "displaced cross-reference",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "1Cor.12.12-1Cor.12.26",
+      "review_note": "Modern/French linked destinations agree (1Cor.12.12-26 and Titus.3.5), both present in classic projection. Exact displaced occurrence anchor still requires inventory.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-1Cor.15",
       "chapter": "1Cor.15",
       "locator": "malformed sentence and duplicated resurrection clause",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "pending_exact_locator",
+      "anchor": "resurrection bodies passage; other malformed sentence not pinpointed",
+      "review_note": "Classic repeats the clause about bodies fitted for heavenly state; modern/French convey it once. Remaining malformed sentence not yet precisely identified, so this dossier is not closed.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-2Cor.10",
       "chapter": "2Cor.10",
       "locator": "malformed appearance sentence",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "2Cor.10.7-2Cor.10.11",
+      "review_note": "Classic malformed 'We must not think that none outward appearance'; French preserves intelligible warning against judging Christian faith or ministry by worldly appearance. Exact missing wording awaits historical witness.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-2Cor.12",
@@ -450,35 +468,50 @@
       "chapter": "Col.2",
       "locator": "final wording about satisfying the flesh",
       "origin": "FINAL_REVIEW.json/cohort 12",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "Col.2.18-Col.2.23",
+      "review_note": "Classic 'provide not for the satisfying of the flesh'; French retains this exact sense, rather than modern interpretive 'overcome sinful desires'. No new change.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Heb.10",
       "chapter": "Heb.10",
       "locator": "apparent transcription error",
       "origin": "FINAL_REVIEW.json/cohort 12",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "Heb.10.32-Heb.10.39",
+      "review_note": "Classic 'great trails' apparent typo; French grandes épreuves correctly preserves contextual meaning and following conclusion.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-1John.2",
       "chapter": "1John.2",
       "locator": "apparent transcription error",
       "origin": "FINAL_REVIEW.json/cohort 12",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "1John.2.1-1John.2.2",
+      "review_note": "Classic 'When have an Advocate'; French Nous avons un avocat preserves contextual meaning. No conjectural historical English correction claimed.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-2John.1",
       "chapter": "2John.1",
       "locator": "apparent transcription error",
       "origin": "FINAL_REVIEW.json/cohort 12",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "2John.1.1-2John.1.3",
+      "review_note": "Classic 'And old disciple' apparent typo; modern and French render an older disciple/un disciple âgé, preserving sense.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Rev.11",
       "chapter": "Rev.11",
       "locator": "transcription",
       "origin": "FINAL_REVIEW.json/cohort 12",
-      "status": "pending_triage"
+      "status": "pending_exact_locator",
+      "anchor": "chapter outline and Rev.11.3-Rev.11.13",
+      "review_note": "Classic 'prophesy is sackcloth' is correctly conveyed as vêtus de sacs in French body. Other classic 'not a present' clause located but exact three-way correspondence and outline not fully verified; retain as pending.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Rev.12",
@@ -495,7 +528,10 @@
       "chapter": "Jude.1",
       "locator": "annotated reference discrepancy",
       "origin": "FINAL_REVIEW.json/cohort 12",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "Jude.1.17-Jude.1.23",
+      "review_note": "Classic projection has Judg.1.17-23 alongside Jude.1.17-23; modern and French linked occurrence inventories agree (five each, including Jude not Judges). Exact inherited annotation/provenance needs occurrence-level check.",
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "Q-Gen.5",
@@ -786,6 +822,28 @@
         "R-Luke.17",
         "R-John.15",
         "R-Rom.11"
+      ]
+    },
+    {
+      "id": 3,
+      "chapter_cases": 12,
+      "scope": "targeted residual review; two cases only partially examined",
+      "corrected_manuscripts": 0,
+      "source_cache": "354b145094512d69ec5649a39338a9989cd5fe0e",
+      "limitations": "Ten dossiers classified; two remain pending exact locator/comparison. No new manuscript change, full parser/XSD or independent audit.",
+      "records": [
+        "R-John.10",
+        "R-John.20",
+        "R-Rom.2",
+        "R-1Cor.12",
+        "R-1Cor.15",
+        "R-2Cor.10",
+        "R-Col.2",
+        "R-Heb.10",
+        "R-1John.2",
+        "R-2John.1",
+        "R-Rev.11",
+        "R-Jude.1"
       ]
     }
   ]
