@@ -5,8 +5,8 @@
   "source_cache_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
   "source_master_commit": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
   "total_chapters": 1189,
-  "cumulative_reviewed": 1100,
-  "next": "Eph.4",
+  "cumulative_reviewed": 1103,
+  "next": "Phil.1",
   "cohorts": [
     {
       "id": 1,
@@ -9137,6 +9137,44 @@
           "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
           "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
         }
+      ]
+    },
+    {
+      "id": 12,
+      "range": "Eph.4–Rev.22",
+      "status": "partial",
+      "chapters": [
+        {
+          "chapter": "Eph.4",
+          "segments": 151,
+          "paragraphs": 61,
+          "reference_elements": 1,
+          "source_projection_words": 1113,
+          "technical_screening": "Ordered tags/attributes and nonempty text counts match pinned modern packet",
+          "editorial_review": "French, modern packet and classic reading projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Eph.5",
+          "segments": 142,
+          "paragraphs": 62,
+          "reference_elements": 0,
+          "source_projection_words": 1008,
+          "technical_screening": "Ordered tags/attributes and nonempty text counts match pinned modern packet",
+          "editorial_review": "French, modern packet and classic reading projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Eph.6",
+          "segments": 174,
+          "paragraphs": 82,
+          "reference_elements": 1,
+          "source_projection_words": 1347,
+          "technical_screening": "Ordered tags/attributes and nonempty text counts match pinned modern packet",
+          "editorial_review": "French, modern packet and classic reading projection compared; targeted corrections applied; independent validation pending"
+        }
+      ],
+      "notes": [
+        "Partial checkpoint: Ephesians 4–6 only; 86 chapters remain in cohort 12.",
+        "Restored classic exhortations, Christ's love, divine grace and the scope of spiritual duties; inherited source divergences tracked under #596. No source masters changed."
       ]
     }
   ],
