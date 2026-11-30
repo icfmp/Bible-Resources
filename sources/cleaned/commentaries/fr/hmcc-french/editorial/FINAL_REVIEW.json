@@ -10613,10 +10613,253 @@
             "à partir de leurs différentes dispersions"
           ]
         ]
+      },
+      {
+        "book": "Dan",
+        "chapter": "Dan.1",
+        "source_words": 189,
+        "paragraphs": 10,
+        "references": 0,
+        "changes": [
+          [
+            "Daniel — Introduction au livre (version anglaise moderne candidate)",
+            "Daniel — Introduction au livre"
+          ],
+          [
+            "Henry estime que Daniel avait",
+            "Daniel vécut jusqu'à un âge avancé : selon Henry, il avait"
+          ],
+          [
+            "au moment de ses dernières visions",
+            "au moment de sa dernière vision"
+          ],
+          [
+            "concernent les quatre grands empires",
+            "annoncent de nombreux événements importants concernant les quatre grands empires"
+          ]
+        ],
+        "note": "Classic chronology retained as Henry's historical claim, not silently corrected."
+      },
+      {
+        "book": "Hos",
+        "chapter": "Hos.1",
+        "source_words": 88,
+        "paragraphs": 6,
+        "references": 0,
+        "changes": [
+          [
+            "Osée — Introduction au livre (version anglaise moderne candidate)",
+            "Osée — Introduction au livre"
+          ],
+          [
+            "Ses prophéties visaient à",
+            "Ses prophéties semblent avoir visé à"
+          ],
+          [
+            "annonçant les bénédictions futures de l'Évangile",
+            "formulant des prophéties de l'Évangile"
+          ],
+          [
+            "d'Israël et de Juda",
+            "des Israélites et des Juifs"
+          ],
+          [
+            "leur future <hi type=\"bold\">conversion",
+            "leur ultime <hi type=\"bold\">conversion"
+          ]
+        ]
+      },
+      {
+        "book": "Joel",
+        "chapter": "Joel.1",
+        "source_words": 45,
+        "paragraphs": 3,
+        "references": 0,
+        "changes": [
+          [
+            "Joël — Introduction au livre (version anglaise moderne candidate)",
+            "Joël — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "Amos",
+        "chapter": "Amos.1",
+        "source_words": 82,
+        "paragraphs": 4,
+        "references": 0,
+        "changes": [
+          [
+            "Amos — Introduction au livre (version anglaise moderne candidate)",
+            "Amos — Introduction au livre"
+          ],
+          [
+            "Amos avertit",
+            "Amos assura"
+          ],
+          [
+            "il reprit sévèrement le peuple",
+            "il reprit sévèrement la nation juive"
+          ]
+        ]
+      },
+      {
+        "book": "Obad",
+        "chapter": "Obad.1",
+        "source_words": 32,
+        "paragraphs": 2,
+        "references": 0,
+        "changes": [
+          [
+            "Abdias — Introduction au livre (version anglaise moderne candidate)",
+            "Abdias — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "Jonah",
+        "chapter": "Jonah.1",
+        "source_words": 113,
+        "paragraphs": 6,
+        "references": 1,
+        "changes": [
+          [
+            "Jonas — Introduction au livre (version anglaise moderne candidate)",
+            "Jonas — Introduction au livre"
+          ],
+          [
+            "la vérité du récit",
+            "la véracité certaine du récit"
+          ],
+          [
+            "la désobéissance, l'impatience",
+            "la rébellion, l'impatience"
+          ]
+        ]
+      },
+      {
+        "book": "Mic",
+        "chapter": "Mic.1",
+        "source_words": 38,
+        "paragraphs": 3,
+        "references": 0,
+        "changes": [
+          [
+            "Michée — Introduction au livre (version anglaise moderne candidate)",
+            "Michée — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "Mark",
+        "chapter": "Mark.1",
+        "source_words": 225,
+        "paragraphs": 9,
+        "references": 3,
+        "changes": [
+          [
+            "Marc — Introduction au livre (version anglaise moderne candidate)",
+            "Marc — Introduction au livre"
+          ],
+          [
+            "le neveu de Barnabas",
+            "le fils de la sœur de Barnabas"
+          ],
+          [
+            "Marie de Jérusalem</hi>, dont",
+            "Marie de Jérusalem</hi>, une femme pieuse, dont"
+          ],
+          [
+            "même s'il n'avait pas personnellement été l'un d'eux",
+            "si même il n'avait pas été lui-même du nombre de ses disciples"
+          ],
+          [
+            "les détails suggèrent le témoignage d'un témoin oculaire",
+            "la précision du récit montre que les faits furent rapportés par un témoin oculaire"
+          ]
+        ]
+      },
+      {
+        "book": "Luke",
+        "chapter": "Luke.1",
+        "source_words": 128,
+        "paragraphs": 6,
+        "references": 2,
+        "changes": [
+          [
+            "Luc — Introduction au livre (candidat anglais moderne)",
+            "Luc — Introduction au livre"
+          ],
+          [
+            "son nom grec et sa connaissance",
+            "son nom et sa connaissance"
+          ],
+          [
+            "lors de ses voyages",
+            "lors de son voyage"
+          ],
+          [
+            "qui avaient elles-mêmes entendu et vu ces événements",
+            "qui avaient entendu ses discours et été témoins de ses miracles"
+          ]
+        ],
+        "note": "Inherited modern editorial note distinguishing Henry's conflicting observations retained; no harmonization."
+      },
+      {
+        "book": "John",
+        "chapter": "John.1",
+        "source_words": 267,
+        "paragraphs": 7,
+        "references": 0,
+        "changes": [
+          [
+            "Jean — Introduction au livre (manuscrit français en cours de préparation)",
+            "Jean — Introduction au livre"
+          ],
+          [
+            "Cet Évangile a pour but",
+            "Cet Évangile semble avoir pour but"
+          ],
+          [
+            "sa nature divine et <hi",
+            "sa propre nature et <hi"
+          ]
+        ],
+        "note": "Inherited historical qualification retained as editorial framing."
+      },
+      {
+        "book": "Acts",
+        "chapter": "Acts.1",
+        "source_words": 243,
+        "paragraphs": 11,
+        "references": 0,
+        "changes": [
+          [
+            "Actes — Introduction au livre (manuscrit français en cours de préparation)",
+            "Actes — Introduction au livre"
+          ],
+          [
+            "Ces dons montraient que les promesses de Jésus s'étaient réellement accomplies.",
+            "Ces dons et ces miracles montraient que les déclarations de Christ s'étaient réellement accomplies."
+          ]
+        ]
+      },
+      {
+        "book": "Rom",
+        "chapter": "Rom.1",
+        "source_words": 174,
+        "paragraphs": 6,
+        "references": 0,
+        "changes": [
+          [
+            "Romains — Introduction au livre (édition française en cours de préparation)",
+            "Romains — Introduction au livre"
+          ]
+        ]
       }
     ],
     "status": "partial cohort; direct AI editorial comparison, ordered tags equal; not independent or schema validation",
     "cache_commit": "2558295b5c0a166ee7c6352dcb9ba03121e04fac",
-    "next": "Dan"
+    "next": "1Cor"
   }
 }
