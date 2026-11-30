@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Continue broad editorial-language inventory: 128 candidates remain; next Esth.4:p12. Retained editorial safeguards and provenance remain pending owner policy; unmatched proposals and other blocked cases unchanged.",
+  "next": "All 202 detected editorial-language candidates reviewed. Owner decision required for treatment of editorial context, provenance and mixed paragraphs, including exact clause-level boundaries; recover unmatched proposals if available. Other blocked source/outline and historical-witness cases unchanged; final independent and technical validation remain pending.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2129,7 +2129,7 @@
   "editorial_additions_inventory": {
     "path": "EDITORIAL_ADDITIONS_INVENTORY.json",
     "baseline": "388d5602e3195365bd0117cb0e7129f87d3ce97c",
-    "status": "broad_candidate_review_partial",
+    "status": "all_detected_candidates_reviewed_editorial_policy_pending",
     "summary": {
       "chapters_scanned": 1189,
       "paragraphs_scanned": 40435,
@@ -2141,16 +2141,15 @@
         "attribution": 90
       },
       "explicit_priority": 44,
-      "reviewed": 74,
+      "reviewed": 202,
       "status_counts": {
-        "source_supported": 34,
+        "source_supported": 149,
         "already_restored": 7,
-        "retained_editorial_context": 20,
-        "mixed_authorial_and_editorial": 6,
-        "candidate_not_reviewed": 128,
-        "retained_source_provenance": 7
+        "retained_editorial_context": 29,
+        "mixed_authorial_and_editorial": 9,
+        "retained_source_provenance": 8
       },
-      "remaining": 128
+      "remaining": 0
     },
     "unmatched_proposals": "exact_original_proposals_not_recovered"
   }

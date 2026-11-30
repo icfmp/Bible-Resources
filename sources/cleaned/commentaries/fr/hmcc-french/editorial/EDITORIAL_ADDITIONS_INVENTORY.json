@@ -22,16 +22,15 @@
       "attribution": 90
     },
     "explicit_priority": 44,
-    "reviewed": 74,
+    "reviewed": 202,
     "status_counts": {
-      "source_supported": 34,
+      "source_supported": 149,
       "already_restored": 7,
-      "retained_editorial_context": 20,
-      "mixed_authorial_and_editorial": 6,
-      "candidate_not_reviewed": 128,
-      "retained_source_provenance": 7
+      "retained_editorial_context": 29,
+      "mixed_authorial_and_editorial": 9,
+      "retained_source_provenance": 8
     },
-    "remaining": 128
+    "remaining": 0
   },
   "records": [
     {
@@ -749,7 +748,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "God's Providence had arranged for the king's affection toward Esther to cool by this time, according to Henry's interpretation.",
       "modern_inner_xml": "God's Providence had arranged for the king's affection toward Esther to cool by this time, according to Henry's interpretation.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "66ec5daa334eb9fc2191be870baa6ffd46d0f7e1",
+      "evidence": "Classic explicitly says Providence ordered the cooling of the king's affections; French retains the claim with attribution.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Esth.7:p17",
@@ -762,7 +764,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Few would pity Haman for dying on the gallows he had constructed for another; Henry calls readers to recognize God's justice in the outcome.",
       "modern_inner_xml": "Few would pity Haman for dying on the gallows he had constructed for another; Henry calls readers to recognize God's justice in the outcome.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "1ea3ccf2d9bfe8f754a9c89927c09b6ec44bd14f",
+      "evidence": "Classic asks who pities Haman and who does not rejoice in divine righteousness; Modern/French retain the point but soften rejoicing to recognition. Flag rhetorical nuance.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Job.1:p4",
@@ -775,7 +780,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "These are the commentator's historical judgments; the text does not establish them as independently verified conclusions.",
       "modern_inner_xml": "These are the commentator's historical judgments; the text does not establish them as independently verified conclusions.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_editorial_context",
+      "reviewed_french_blob": "7995dad98ec28563f95afdad9f3013dc694c354c",
+      "evidence": "Classic introduction states its dating/authorship judgments directly; the separate independently-verified-conclusions disclaimer is absent, retained in French.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Job.15:p15",
@@ -788,7 +796,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "The fact that some of God's people prosper in the world does not mean those who experience poverty or loss cannot also belong to him.",
       "modern_inner_xml": "The fact that some of God's people prosper in the world does not mean those who experience poverty or loss cannot also belong to him.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "634a38f79a35d69f092ade886825f8c9bc885b7b",
+      "evidence": "Classic explicitly denies that poverty or adversity excludes people from God's people; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Job.31:p39",
@@ -801,7 +812,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Another person's hatred does not justify our hatred.",
       "modern_inner_xml": "Another person's hatred does not justify our hatred.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "efb3b06a2155d3c0c8c631026c8b158994bb407a",
+      "evidence": "Classic says others' malice does not justify our malice; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Job.33:p27",
@@ -814,7 +828,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies Jesus Christ as both the Messenger and the Ransom of which Elihu speaks, just as Job had called him his Redeemer.",
       "modern_inner_xml": "Henry identifies <hi type=\"bold\">Jesus Christ</hi> as both <hi type=\"bold\">the Messenger and the Ransom</hi> of which Elihu speaks, just as Job had called him his Redeemer.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "8f94d468bbf296fa0a1aab1e952b3c1244f7db9e",
+      "evidence": "Classic identifies Christ as Messenger and Ransom, previously Redeemer; French retains all three.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Job.35:p17",
@@ -843,7 +860,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "That identification is reported as his interpretation, not treated as a zoological certainty established by the original text.",
       "modern_inner_xml": "That identification is reported as his interpretation, not treated as a zoological certainty established by the original text.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_editorial_context",
+      "reviewed_french_blob": "ab0c45e57d950e5c1395df7958440ae4098f7ad8",
+      "evidence": "Classic says most understand Behemoth as hippopotamus. Separate disclaimer of zoological certainty absent from classic; French retains it. Do not equate reported common view with certainty.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Ps.60:p7",
@@ -856,7 +876,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes human misery, private and public, as the consequence of sin and God's righteous displeasure against it.",
       "modern_inner_xml": "Henry describes human misery, private and public, as the consequence of <hi type=\"bold\">sin and God's righteous displeasure against it</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "6b74d9f24f6c2bd75cb1184596e99bad195d8394",
+      "evidence": "Classic calls God's anger against sin the only cause of all public/private misery; French retains causal claim but does not explicitly retain 'only'. Flag nuance.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Ps.70:p4",
@@ -869,7 +892,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "At the same time the words announce righteous and fearsome judgment on his enemies—Jewish, pagan and antichristian opponents in Henry's historical and theological language.",
       "modern_inner_xml": "At the same time the words announce righteous and fearsome judgment on his enemies—<hi type=\"bold\">Jewish, pagan and antichristian opponents</hi> in Henry's historical and theological language.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "b01595c62b63e0154aa65379568b5dd238e72b6b",
+      "evidence": "Classic explicitly names Jewish, heathen and antichristian enemies and fearful punishment; French retains the claim with historical-language attribution.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Ps.106:p33",
@@ -882,7 +908,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry explains that when Scripture speaks of God's repenting, it does not mean a change in his merciful nature, but a change in how he deals with the people.",
       "modern_inner_xml": "Henry explains that when Scripture speaks of God's <hi type=\"bold\">repenting</hi>, it does not mean a change in his merciful nature, but a change in how he deals with the people.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "e295425332549ff608e89fc67dbc29db97083841",
+      "evidence": "Classic explains unchanging mercy and repentance as change of course from justice to mercy; French retains distinction.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Ps.108:p1",
@@ -911,7 +940,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies ten terms used here for divine revelation, each teaching us something about what the Lord expects of us and what we may expect from him.",
       "modern_inner_xml": "Henry identifies <hi type=\"bold\">ten terms</hi> used here for divine revelation, each teaching us something about what the Lord expects of us and what we may expect from him.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "26ab749cbab1539a98537baee4f7e99c32f712d4",
+      "evidence": "Classic explicitly lists ten names of divine revelation and their twofold purpose; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Ps.119:p4",
@@ -940,7 +972,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "We can apply this psalm to the deliverances he gave in ancient times or to rescues experienced in our own day.",
       "modern_inner_xml": "We can apply this psalm to the deliverances he gave in ancient times or to rescues experienced in our own day.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "f0a6d89b54f79fdb070fa23c595a06a856d76a34",
+      "evidence": "Classic applies psalm to deliverance in ancient and contemporary times; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Ps.127:p4",
@@ -953,7 +988,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes three areas.",
       "modern_inner_xml": "Henry describes <hi type=\"bold\">three areas</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "8e90ea3e99306af1e1e5d424525de66d74299dd4",
+      "evidence": "Classic enumerates three household matters, raising, safety, enrichment; French count supported.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Ps.143:p18",
@@ -966,7 +1004,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry calls this the first work of the Spirit.",
       "modern_inner_xml": "Henry calls this <hi type=\"bold\">the first work of the Spirit</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "926519f79259804fa0fa17f5703b964be76cc648",
+      "evidence": "Classic calls enlightenment in God's will the first work of the Spirit; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Prov.28:p17",
@@ -979,7 +1020,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "People guilty of murder may be pursued by overwhelming terror. Henry speaks of their deserved punishment and the reluctance of others to protect them from it.",
       "modern_inner_xml": "People guilty of murder may be pursued by overwhelming terror. Henry speaks of their deserved punishment and the reluctance of others to protect them from it.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "4b840f1834fcd70356c289606ddaaaab1ec870ad",
+      "evidence": "Classic states murderer haunted by terrors and no desire to save him from deserved punishment; French restores categorical future rather than Modern 'may'.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Prov.29:p21",
@@ -992,7 +1036,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Good treatment of a servant does not mean indulgence that ultimately ruins the servant, just as it could ruin a child. The body serves the soul: pampering its every demand encourages it to forget that proper relationship.",
       "modern_inner_xml": "Good treatment of a servant does not mean indulgence that ultimately ruins the servant, just as it could ruin a child. <hi type=\"bold\">The body serves the soul</hi>: pampering its every demand encourages it to forget that proper relationship.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "2709f33325ea9777d25cfa7b23f18c794cd70178",
+      "evidence": "Classic contrasts good treatment with ruinous indulgence and compares body serving soul; French retains both.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Prov.30:p26",
@@ -1005,7 +1052,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "But Henry describes the fourth example as a mystery of iniquity: the tactics through which a corrupt seducer wins a woman's affection and those through which an immoral woman conceals her misconduct.",
       "modern_inner_xml": "But Henry describes the fourth example as <hi type=\"bold\">a mystery of iniquity</hi>: the tactics through which a corrupt seducer wins a woman's affection and those through which an immoral woman conceals her misconduct.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ea03a722c6360fd6830c23c0f8edb1c701bda325",
+      "evidence": "Classic explicitly calls fourth mystery one of iniquity and describes seduction and concealment; French retains. Adjacent disclaimer is separate.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Prov.30:p28",
@@ -1018,7 +1068,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes four types of people whose behavior causes considerable disturbance.",
       "modern_inner_xml": "Henry describes four types of people whose behavior causes considerable disturbance.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ea03a722c6360fd6830c23c0f8edb1c701bda325",
+      "evidence": "Classic enumerates four troublesome sorts; French count supported.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Prov.31:p11",
@@ -1031,7 +1084,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This passage describes a virtuous woman living in its own historical setting. Henry says that its broad principles are appropriate for every age and nation.",
       "modern_inner_xml": "This passage describes <hi type=\"bold\">a virtuous woman living in its own historical setting</hi>. Henry says that its broad principles are appropriate for <hi type=\"bold\">every age and nation</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "d904e4d786b6cc3d9c81d872e379e184c8bca914",
+      "evidence": "Classic describes virtuous woman of those days and general outlines suitable for every age and nation; French retains both.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Prov.31:p12",
@@ -1060,7 +1116,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Here God's wisdom preaches to us through Solomon, whom Henry identifies as the author.",
       "modern_inner_xml": "Here God's wisdom preaches to us through <hi type=\"bold\">Solomon</hi>, whom Henry identifies as the author.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "34aa2533f468bd7e087c833d5df173edb42f529d",
+      "evidence": "Classic introduction says Solomon evidently was author and divine wisdom speaks by him; French retains certainty with attribution.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Eccl.1:p4",
@@ -1073,7 +1132,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Solomon described his experience for the benefit of others; Henry calls the book the record of his repentance.",
       "modern_inner_xml": "Solomon described his experience for the benefit of others; Henry calls the book <hi type=\"bold\">the record of his repentance</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "34aa2533f468bd7e087c833d5df173edb42f529d",
+      "evidence": "Classic introduction says Solomon recorded experience for others as book of his repentance; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Eccl.5:p9",
@@ -1086,7 +1148,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes a person coming before the priest and trying to excuse a vow by claiming it was rash or wrong to fulfill.",
       "modern_inner_xml": "Henry describes a person coming before the priest and trying to excuse a vow by claiming it was rash or wrong to fulfill.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "07e4d1973190f36794c2fa4c8c971250958a223d",
+      "evidence": "Classic supposes a man before priest pretending vow rash and fulfillment wrong; French retains. Modern/French use 'or' rather than classic 'and'; flag nuance.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Eccl.9:p13",
@@ -1099,7 +1164,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not mean setting our hearts on sensual enjoyment.",
       "modern_inner_xml": "This does not mean setting our hearts on sensual enjoyment.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "90f5b5bc57e906c595aae62457065c21d943ab60",
+      "evidence": "Classic explicitly warns against setting heart on delights of sense; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Eccl.10:p11",
@@ -1112,7 +1180,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry refers to an eastern practice of charming serpents through music.",
       "modern_inner_xml": "Henry refers to an eastern practice of charming serpents through music.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "64e60687ac8edf4f4b56696c4ccafee5b9db3036",
+      "evidence": "Classic describes Eastern practice of charming serpents by music; French retains as attributed historical observation.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Eccl.10:p19",
@@ -1125,7 +1196,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "By contrast, Henry speaks of the road to the heavenly city as a clearly marked highway on which even inexperienced travelers need not lose their way.",
       "modern_inner_xml": "By contrast, Henry speaks of the <hi type=\"bold\">road to the heavenly city</hi> as a clearly marked highway on which even inexperienced travelers need not lose their way.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "64e60687ac8edf4f4b56696c4ccafee5b9db3036",
+      "evidence": "Classic contrasts heavenly highway where simplest wayfarers do not err; French retains. Adjacent reference-provenance paragraph is separate.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Eccl.10:p20",
@@ -1170,7 +1244,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes repulsive illness as one form such judgment could take.",
       "modern_inner_xml": "Henry describes repulsive illness as one form such judgment could take.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ac2c5c0e80f20ead8a167a3011c21667772f9123",
+      "evidence": "Classic says loathsome diseases often just punishment of pride; French restores stronger classic claim than Modern.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Isa.7:p23",
@@ -1183,7 +1260,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This is presented as Henry's interpretation, not an identification of Shear-jashub with the promised Messiah.",
       "modern_inner_xml": "This is presented as <hi type=\"bold\">Henry's interpretation</hi>, not an identification of Shear-jashub with the promised Messiah.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_editorial_context",
+      "reviewed_french_blob": "e40fb966260c40a6d2f31e1391ce8ee17518c1cb",
+      "evidence": "Classic distinguishes promised Messiah and the possible reading of the second sign involving Shear-jashub; explicit disclaimer is additional editorial clarification retained in French.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Isa.13:p17",
@@ -1212,7 +1292,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes this chapter as one of the most difficult passages in Scripture.",
       "modern_inner_xml": "Henry describes this chapter as <hi type=\"bold\">one of the most difficult passages in Scripture</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "17fc7b83a0e0e2db9c7314b813e929abeaa02cf4",
+      "evidence": "Classic calls chapter one of most obscure in Scripture; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Isa.29:p26",
@@ -1225,7 +1308,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "The extraordinary change promised here may concern Judah's historical circumstances, but it also looks further ahead.",
       "modern_inner_xml": "The extraordinary change promised here may concern Judah's historical circumstances, but it also <hi type=\"bold\">looks further ahead</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ec81f12f770e655af7937b399cc58df5138678a2",
+      "evidence": "Classic says wonderful change may refer to affairs of Judah though it looks further; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Isa.30:p48",
@@ -1238,7 +1324,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes fires burning there to destroy offensive or dangerous things, and the hideous practice in which idolatrous Israelites made their children pass through the fire to Molech.",
       "modern_inner_xml": "Henry describes fires burning there to destroy offensive or dangerous things, and the hideous practice in which idolatrous Israelites <hi type=\"bold\">made their children pass through the fire to Molech</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "d68f010558d89a542ae04cbc06ad88d5a9fcbcf0",
+      "evidence": "Classic describes Tophet fires destroying hurtful/offensive things and children passing through fire to Moloch; French retains attributed claims.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Isa.37:p2",
@@ -1251,7 +1340,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry writes no additional exposition under Isaiah 37.",
       "modern_inner_xml": "Henry writes no additional exposition under Isaiah 37.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_source_provenance",
+      "reviewed_french_blob": "8edb9107c2f416ffd5cbfc32826e6f1e5eb406b6",
+      "evidence": "Classic chapter consists only of a cross-reference to 2 Kings 19. Explicit statement of absence of further exposition is editorial source-navigation information retained in French.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Isa.38:p18",
@@ -1264,7 +1356,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Forgiveness does not mean that wrongdoing becomes innocent. It means that sin is not punished as it deserves, because the Lord has provided mercy.",
       "modern_inner_xml": "Forgiveness does not mean that wrongdoing becomes innocent. It means that sin is <hi type=\"bold\">not punished as it deserves</hi>, because the Lord has provided mercy.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "c95b0d32fd39daec323ad03199bb20d7dbfba46c",
+      "evidence": "Classic says pardon does not undo sin but means it is not punished as deserved; French retains; mercy clause contextualizes the source's preceding statement.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Isa.41:p4",
@@ -1277,7 +1372,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "God's people are descendants of Abraham, his friend. Henry calls this the highest title ever given to a human being. Through divine grace Abraham became like God in character and was admitted to fellowship with him.",
       "modern_inner_xml": "God's people are descendants of <hi type=\"bold\">Abraham, his friend</hi>. Henry calls this the highest title ever given to a human being. Through divine grace Abraham became like God in character and was admitted to fellowship with him.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "f7b87ac659534e6ca6ea78b73f8cdd59570c8303",
+      "evidence": "Classic calls Abraham God's friend the highest title given a mortal, likeness by grace and communion; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Isa.56:p15",
@@ -1290,7 +1388,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies three blessings promised.",
       "modern_inner_xml": "Henry identifies <hi type=\"bold\">three blessings promised</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "37dd209b7225ccd9a7ef19ccc74dc0a2c278c09c",
+      "evidence": "Classic explicitly says three things promised; French count supported.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Isa.58:p26",
@@ -1303,7 +1404,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry calls believers to turn from unnecessary travel and from pursuing their own pleasures on the holy day without the control of conscience.",
       "modern_inner_xml": "Henry calls believers to turn from unnecessary travel and from pursuing their own pleasures on the holy day without the control of conscience.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "34ffe614de8025374f1f5f0734e9e02902139115",
+      "evidence": "Classic says turn from travelling and pleasure without conscience's restraint. Modern adds 'unnecessary'; French restores unrestricted 'déplacements'. No new claim in French.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Jer.8:p6",
@@ -1316,7 +1420,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies four causes.",
       "modern_inner_xml": "Henry identifies <hi type=\"bold\">four causes</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "3729daf1805bc81e6a3cd0b60e0eca3883401bca",
+      "evidence": "Classic enumerates four causes of ruin; French count supported.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Jer.13:p20",
@@ -1329,7 +1436,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry uses that biblical image to express how morally impossible it is for unrenewed sinners to reform themselves by their own strength.",
       "modern_inner_xml": "Henry uses that biblical image to express how <hi type=\"bold\">morally impossible it is for unrenewed sinners to reform themselves by their own strength</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "5cf30bbf20d8759d74b1b591aa01430ba4942e2b",
+      "evidence": "Classic explicitly argues moral impossibility of self-reform and need of divine grace using image; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Jer.16:p16",
@@ -1342,7 +1452,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "It would also picture spiritual redemption and what Henry describes as a later deliverance of the church from antichristian oppression.",
       "modern_inner_xml": "It would also picture <hi type=\"bold\">spiritual redemption</hi> and what Henry describes as a later deliverance of the church from <hi type=\"bold\">antichristian oppression</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ada5051c692178ccfd799a197b59271c3ddbcb9d",
+      "evidence": "Classic says restoration typified spiritual redemption and future deliverance from antichristian oppression; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Jer.31:p36",
@@ -1355,7 +1468,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies it with the human nature of Jesus Christ, formed and prepared by the Holy Spirit's power.",
       "modern_inner_xml": "Henry identifies it with <hi type=\"bold\">the human nature of Jesus Christ, formed and prepared by the Holy Spirit's power</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "d55c9fa2073028b79358950c69b8648f0827b4d8",
+      "evidence": "Classic identifies new creation as human nature of Christ prepared by Holy Spirit; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Jer.35:p17",
@@ -1384,7 +1500,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies the Elamites with the Persians; that is his historical identification in this commentary.",
       "modern_inner_xml": "Henry identifies the <hi type=\"bold\">Elamites with the Persians</hi>; that is his historical identification in this commentary.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "639d77879dd0e774f8d2de4e2796c3f9c89273b2",
+      "evidence": "Classic explicitly identifies Elamites as Persians; French repeats attribution, no independent historical verification claimed.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Jer.51:p9",
@@ -1413,7 +1532,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "It does not mean that she will suffer the complete punishment she deserved, but that she will experience everything God has determined to inflict.",
       "modern_inner_xml": "It does not mean that she will suffer the complete punishment she deserved, but that she will experience <hi type=\"bold\">everything God has determined to inflict</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "b5c30dfea568440ae2c79b1746cb8a75ac6ede47",
+      "evidence": "Classic distinguishes deserved fullness of punishment from what God determined to inflict; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Lam.4:p22",
@@ -1426,7 +1548,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "In Henry's interpretation, Edom here represents all the church's enemies.",
       "modern_inner_xml": "In Henry's interpretation, <hi type=\"bold\">Edom here represents all the church's enemies</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "b5c30dfea568440ae2c79b1746cb8a75ac6ede47",
+      "evidence": "Classic explicitly makes Edom representative of all church enemies; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Ezek.13:p14",
@@ -1439,7 +1564,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Hopes of peace and happiness that God's word does not authorize are deceptive.",
       "modern_inner_xml": "Hopes of peace and happiness that <hi type=\"bold\">God's word does not authorize</hi> are deceptive.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "c59f3a2542f4ffe0d5283eeb750d7befae25e07e",
+      "evidence": "Classic calls hopes not warranted by God's word deceptive; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Ezek.28:p1",
@@ -1452,7 +1580,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies the prince or king of Tyre as Ethbaal, or Ithobal.",
       "modern_inner_xml": "Henry identifies the prince or king of Tyre as <hi type=\"bold\">Ethbaal, or Ithobal</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "8e5f07a80cf89baad7aecfee9b0b2174319acc3e",
+      "evidence": "Classic gives Ethbaal or Ithobal as prince/king of Tyre; French retains attributed identification.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Ezek.37:p4",
@@ -1465,7 +1596,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This vision encouraged the discouraged Jews. It foretold both their restoration after the captivity and their recovery from the long dispersion that continued in Henry's day.",
       "modern_inner_xml": "This vision encouraged the discouraged Jews. It foretold both their <hi type=\"bold\">restoration after the captivity</hi> and their <hi type=\"bold\">recovery from the long dispersion that continued in Henry's day</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "a2a95a584c781b9ea01fdc05ecfcd67463366016",
+      "evidence": "Classic says vision encouraged desponding Jews and predicted restoration from captivity and long contemporary dispersion; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Dan.2:p35",
@@ -1494,7 +1628,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "They walked in the midst of the flames, sustained and encouraged by the presence of the Son of God, as Henry identifies their companion.",
       "modern_inner_xml": "They walked in the midst of the flames, sustained and encouraged by <hi type=\"bold\">the presence of the Son of God</hi>, as Henry identifies their companion.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "b2ec3fbd55080e34f1e5f9df24cdfba42576759b",
+      "evidence": "Classic identifies companion as Son of God sustaining and encouraging them in furnace; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Dan.4:p11",
@@ -1507,7 +1644,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not mean that God requires the angels' counsel or agreement. The language expresses the solemnity of the sentence.",
       "modern_inner_xml": "This does <hi type=\"bold\">not</hi> mean that God requires the angels' counsel or agreement. The language expresses <hi type=\"bold\">the solemnity of the sentence</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "7613eede57a359c12b0fd9c9f999e8e4b4bac887",
+      "evidence": "Classic denies need of angels' counsel or concurrence, explains solemn sentence; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Dan.7:p21",
@@ -1520,7 +1660,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "These are Henry's historical-prophetic identifications, not details the biblical symbols themselves explicitly name.",
       "modern_inner_xml": "These are <hi type=\"bold\">Henry's historical-prophetic identifications</hi>, not details the biblical symbols themselves explicitly name.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_editorial_context",
+      "reviewed_french_blob": "0842286595a7f55d55210b9edaa2b51fa40e3b63",
+      "evidence": "Classic directly identifies papal Rome and relates John's visions; the separate disclaimer about explicit biblical naming is editorial and retained in French.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Dan.8:p3",
@@ -1533,7 +1676,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies the ram with two horns as the empire of the Medes and Persians, the second empire.",
       "modern_inner_xml": "Henry identifies the <hi type=\"bold\">ram with two horns</hi> as <hi type=\"bold\">the empire of the Medes and Persians</hi>, the second empire.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "7480da5fa5655a4a01cbb578da4a6e20d87ceb0a",
+      "evidence": "Classic identifies ram as second empire, Media and Persia; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Dan.8:p23",
@@ -1546,7 +1692,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Daniel's distress and astonishment at the suffering shown to him strengthen Henry's interpretation that a long period of calamity lay ahead for his people and the church.",
       "modern_inner_xml": "Daniel's distress and astonishment at the suffering shown to him strengthen Henry's interpretation that <hi type=\"bold\">a long period of calamity</hi> lay ahead for his people and the church.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "7480da5fa5655a4a01cbb578da4a6e20d87ceb0a",
+      "evidence": "Classic says fainting and astonishment confirm long-continued calamities for people and church; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Dan.9:p34",
@@ -1559,7 +1708,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry calls verses 24–27 one of the most remarkable prophecies of Christ, his coming and his salvation.",
       "modern_inner_xml": "Henry calls <hi type=\"bold\">verses 24–27 one of the most remarkable prophecies of Christ, his coming and his salvation</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "4b6460281a7b63d44f10eed93ea78d3861d70c91",
+      "evidence": "Classic expressly calls verses 24–27 one of most remarkable prophecies of Christ's coming and salvation; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Dan.9:p39",
@@ -1589,7 +1741,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies the glorious figure appearing to Daniel as Christ.",
       "modern_inner_xml": "Henry identifies the glorious figure appearing to Daniel as <hi type=\"bold\">Christ</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "33edd0e17af92e42dc4d5bd71e3fe6d77bef9109",
+      "evidence": "Classic explicitly states Christ appeared in glorious form; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Dan.11:p16",
@@ -1602,7 +1757,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry calls this remaining part of the prophecy very difficult.",
       "modern_inner_xml": "Henry calls this remaining part of the prophecy <hi type=\"bold\">very difficult</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ca41678bab315c733f846846d0953d798c29e80f",
+      "evidence": "Classic calls remaining prophecy very difficult; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Dan.12:p9",
@@ -1615,7 +1773,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry speaks of this awakening among Jews and Gentiles.",
       "modern_inner_xml": "Henry speaks of this awakening among <hi type=\"bold\">Jews and Gentiles</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "mixed_authorial_and_editorial",
+      "reviewed_french_blob": "f26c996a4466659432d658f576e2af87630286f5",
+      "evidence": "Classic mentions awakening both Jews and Gentiles, with defective phrase 'heathenism of Judaism'. Modern sentence source-supported; current French paragraph adds conjectural reading and explicit witness note. Keep the note distinct; historical witness uncertainty remains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Amos.4:p3",
@@ -1628,7 +1789,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "How miserable are people who seek security in religious practices that Scripture does not authorize!",
       "modern_inner_xml": "How miserable are people who seek security in <hi type=\"bold\">religious practices that Scripture does not authorize</hi>!",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "d39e5d6cd4798316731ff26e073489b54ae950c7",
+      "evidence": "Classic condemns confidence in unscriptural observances; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Jonah.4:p6",
@@ -1641,7 +1805,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry calls that wish foolish, passionate and deeply corrupted.",
       "modern_inner_xml": "Henry calls that wish <hi type=\"bold\">foolish, passionate and deeply corrupted</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "29b02b21d2985ba2ee2897ca6b0ab59afa5f84a4",
+      "evidence": "Classic calls wish for death language of folly, passion and strong corruption; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Mic.3:p20",
@@ -1670,7 +1837,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "In Henry's interpretation, the same act of mercy would gather scattered Israel and lead its people back to their land.",
       "modern_inner_xml": "In Henry's interpretation, the same act of mercy would gather scattered Israel and lead its people back to their land.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "c2e0d250ef33442bc29663d12c8b988b9732661c",
+      "evidence": "Classic says one act of mercy and grace gathers Israel and leads them to their land; French retains attributed prophecy.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Zech.1:p37",
@@ -1699,7 +1869,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies them with Zerubbabel and Joshua, the prince and the priest.",
       "modern_inner_xml": "Henry identifies them with <hi type=\"bold\">Zerubbabel and Joshua</hi>, the prince and the priest.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "5d728dd997be53aeca15e7c8697acea1a8b644df",
+      "evidence": "Classic identifies two olive trees with Zerubbabel and Joshua, prince and priest; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Zech.5:p14",
@@ -1712,7 +1885,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "The woman seated inside represents, in Henry's interpretation, the Jewish church and nation in a later corrupt period.",
       "modern_inner_xml": "The woman seated inside represents, <hi type=\"bold\">in Henry's interpretation</hi>, the Jewish church and nation in a later corrupt period.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "4bb224d557a280ce1b31a309032a1f15cce71209",
+      "evidence": "Classic identifies woman with sinful Jewish church and nation in latter corrupt age; French retains with attribution.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Zech.5:p19",
@@ -1741,7 +1917,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "These are alternative possibilities in Henry's interpretation, not one verified sequence.",
       "modern_inner_xml": "These are <hi type=\"bold\">alternative possibilities in Henry's interpretation</hi>, not one verified sequence.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_editorial_context",
+      "reviewed_french_blob": "90c54e437c584a0ad3fa9712dc07b761def54e34",
+      "evidence": "Classic gives alternative future fulfillment in Christian church or restoration of Jews; extra statement denying verified sequence is editorial, retained in French.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Zech.9:p27",
@@ -1754,7 +1933,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "The passage also refers, in Henry's interpretation, to the apostles and early preachers of the gospel.",
       "modern_inner_xml": "The passage also refers, in Henry's interpretation, to <hi type=\"bold\">the apostles and early preachers of the gospel</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "aba65cf606f324027e55c4c2ead8bf212ead4973",
+      "evidence": "Classic expressly applies passage to apostles and early gospel preachers; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Zech.13:p2",
@@ -1767,7 +1949,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies it as Christ's atoning blood united with his sanctifying grace.",
       "modern_inner_xml": "Henry identifies it as <hi type=\"bold\">Christ's atoning blood united with his sanctifying grace</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "52f9d911649d9833d7973cba6398252f7dbf946f",
+      "evidence": "Classic identifies fountain with atoning blood and sanctifying grace; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Zech.13:p31",
@@ -1796,7 +1981,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry writes that God was not unjust in permitting these events, because fallen human beings' lives are subject to divine judgment from the beginning.",
       "modern_inner_xml": "Henry writes that God was not unjust in permitting these events, because fallen human beings' lives are subject to divine judgment from the beginning.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "1f6e49ae27a9b58271d6526e0a0c3ccf0614419a",
+      "evidence": "Classic says God not unrighteous in permitting events, life forfeited to justice from beginning; French retains core, softens 'forfeited' to subject to judgment. Flag nuance.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Matt.2:p40",
@@ -1809,7 +1997,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry calls the children's deaths their martyrdom.",
       "modern_inner_xml": "Henry calls the children's deaths <hi type=\"bold\">their martyrdom</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "1f6e49ae27a9b58271d6526e0a0c3ccf0614419a",
+      "evidence": "Classic calls infants' murder their martyrdom; French retains judgment, renders murder as deaths. Flag specificity.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Matt.3:p18",
@@ -1870,7 +2061,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Lunacy, as Henry's historical term, described severe disorder of the mind.",
       "modern_inner_xml": "<hi type=\"bold\">Lunacy</hi>, as Henry's historical term, described severe disorder of the mind.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "526244150614330ff145238a553861a6ac59d200",
+      "evidence": "Classic defines lunacy as greatest malady of mind; French explains historical term as grave disorder. Source-supported, but superlative softened; flag nuance.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Matt.7:p6",
@@ -1883,7 +2077,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not mean any sin is harmless. Even a tiny splinter in an eye or a gnat in a throat causes pain and danger and must be removed.",
       "modern_inner_xml": "This does not mean any sin is harmless. Even a tiny splinter in an eye or a gnat in a throat causes pain and danger and must be removed.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "8171cb78a495be7c6846f1aa736498a2473a0bc5",
+      "evidence": "Classic says no sin little, splinter or gnat painful and dangerous; French restores 'no small sin' and retains images.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Matt.7:p31",
@@ -1896,7 +2093,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Passing through the narrow gate does not mean our journey is finished. Self must be denied, the body disciplined and corrupt desires put to death.",
       "modern_inner_xml": "Passing through the narrow gate does not mean our journey is finished. Self must be denied, the body disciplined and corrupt desires put to death.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "8171cb78a495be7c6846f1aa736498a2473a0bc5",
+      "evidence": "Classic says not in heaven immediately upon entering gate, self denied, body kept under, corruptions mortified; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Matt.12:p12",
@@ -1925,7 +2125,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not authorize disrespect toward parents or unkindness to relatives under the pretext of religion.",
       "modern_inner_xml": "This does <hi type=\"bold\">not</hi> authorize disrespect toward parents or unkindness to relatives under the pretext of religion.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "7208ec5741a637346afe121769169cadff617666",
+      "evidence": "Classic expressly forbids disrespect to parents and unkindness to relations under religion's pretext; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Matt.18:p44",
@@ -1938,7 +2141,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not mean wrongdoing against a neighbor is insignificant.",
       "modern_inner_xml": "This does not mean wrongdoing against a neighbor is insignificant.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "2d4a13b7eec177d288abb1b4c35dda5e3a7ab56d",
+      "evidence": "Classic forbids making light of wronging neighbor; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Matt.20:p14",
@@ -1951,7 +2157,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This reward does not mean obedience creates a debt God must pay.",
       "modern_inner_xml": "This reward does not mean obedience creates a debt God must pay.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "d69389717d61619e20a170ecc862f9c1c8ca89de",
+      "evidence": "Classic denies reward of obedience is of works or debt; French retains no-debt claim.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Matt.23:p5",
@@ -1964,7 +2173,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies the passages as Exodus 13:2–10; 13:11–16; Deuteronomy 6:4–9; 11:13–21.",
       "modern_inner_xml": "Henry identifies the passages as <hi type=\"bold\">Exodus 13:2–10; 13:11–16; Deuteronomy 6:4–9; 11:13–21</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "d2c97e5fe4a4f6c4ce2f01418b4c1c193781beda",
+      "evidence": "Classic visible prose lists all four passages. French retains them; existing link-destination issue remains separate, no independent verification of links.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Matt.25:p42",
@@ -1977,7 +2189,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not mean that improving natural abilities earns divine grace.",
       "modern_inner_xml": "This does <hi type=\"bold\">not</hi> mean that improving natural abilities <hi type=\"bold\">earns divine grace</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "31073ad671af41d6eedabc16d72b2bbfd8d2a992",
+      "evidence": "Classic denies improvement of natural powers entitles to divine grace; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Matt.27:p13",
@@ -1990,7 +2205,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry mentions this as an interpretation, not an established fact about the land's original purpose.",
       "modern_inner_xml": "Henry mentions this as <hi type=\"bold\">an interpretation</hi>, not an established fact about the land's original purpose.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_editorial_context",
+      "reviewed_french_blob": "6b75e9d33aedecb1f42e6d906ba125b05a61814a",
+      "evidence": "Classic reports many applying purchase typologically to Gentiles. Separate disclaimer about original purpose of land is editorial clarification retained in French.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Mark.1:p46",
@@ -2003,7 +2221,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not mean everyone must literally withdraw from society.",
       "modern_inner_xml": "This does not mean everyone must literally withdraw from society.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ca01f2fa2d77126662755af418d6f687e29c7d9b",
+      "evidence": "Classic explicitly denies necessity of going out of world; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Mark.9:p32",
@@ -2048,7 +2269,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry applies it again to people who reject Christ and to his historical reading of the Jewish church's condition.",
       "modern_inner_xml": "Henry applies it again to people who reject Christ and to his historical reading of the Jewish church's condition.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "aeba1a43543e0f15ade36c649dc1a55a74f6a3e8",
+      "evidence": "Classic says all who reject Christ wither and fig tree represents state of Jewish church; French retains both with attribution. Flag duplicate 'et' for later proofreading.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Luke.1:p3",
@@ -2078,7 +2302,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes Heli as Mary's father rather than Joseph's, presenting this as an explanation of the apparent differences between the two Gospel genealogies.",
       "modern_inner_xml": "Henry describes <hi type=\"bold\">Heli as Mary's father rather than Joseph's</hi>, presenting this as an explanation of the apparent differences between the two Gospel genealogies.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ed83d78ffbf4a1bc191afaecd9a3de06ea481913",
+      "evidence": "Classic identifies Heli as Mary's father, not Joseph's, and discusses apparent genealogical differences; French retains attribution.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Luke.12:p36",
@@ -2091,7 +2318,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "That does not mean Christianity itself is violent or hostile; it is pure, peaceful and loving.",
       "modern_inner_xml": "That does not mean Christianity itself is violent or hostile; it is <hi type=\"bold\">pure, peaceful and loving</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ec3d04bcb5b03a60fa789dfa02bc09a2ccb1105e",
+      "evidence": "Classic says desolation not tendency of Christ's pure, peaceable, loving religion; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Luke.18:p30",
@@ -2104,7 +2334,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry speaks of the divine promise given to believers and their descendants, encouraging families to welcome children into the Savior's presence.",
       "modern_inner_xml": "Henry speaks of the divine promise given to believers and their descendants, encouraging families to welcome children into the Savior's presence.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "556e89b5f0dab215596fb8164033309e8bc90193",
+      "evidence": "Classic says promise to us and seed, Christ welcomes them with us; French restores direct classic promise rather than Modern's more general encouragement.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Luke.21:p19",
@@ -2149,7 +2382,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies six meanings in that look.",
       "modern_inner_xml": "Henry identifies <hi type=\"bold\">six meanings</hi> in that look.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "6d83e439ed219c7f339370c805f13253b71930e7",
+      "evidence": "Classic lists six aspects of Christ's look; French count supported.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "John.1:p4",
@@ -2178,7 +2414,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "But this does not mean everyone baptized is saved, or that only baptized people can be saved.",
       "modern_inner_xml": "But <hi type=\"bold\">this does not mean everyone baptized is saved, or that only baptized people can be saved</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "c92046052d544376c5f79c81112675d1577e2375",
+      "evidence": "Classic expressly denies that all and only baptized are saved; French retains compact formulation. Check whether 'et eux seuls' could be read ambiguously in final proofreading.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "John.5:p3",
@@ -2191,7 +2430,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes an angel entering the pool and stirring its water, so that the first person to step in would be healed of whatever disease afflicted them.",
       "modern_inner_xml": "Henry describes an angel entering the pool and stirring its water, so that the first person to step in would be healed of whatever disease afflicted them.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "1634e2b9c4d5cf83000dadc27f6c8a7b25fa475e",
+      "evidence": "Classic describes angel stirring pool and first entrant healed; French retains attributed reading, not a decision on biblical textual variant.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "John.5:p13",
@@ -2204,7 +2446,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "A command from God to repent and live does not mean fallen sinners can make themselves spiritually alive without divine grace.",
       "modern_inner_xml": "A command from God to repent and live does not mean fallen sinners can make themselves spiritually alive without divine grace.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "1634e2b9c4d5cf83000dadc27f6c8a7b25fa475e",
+      "evidence": "Classic says divine command does not suppose power without distinguishing grace; French restores explicit new-heart command and grace wording.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "John.8:p80",
@@ -2217,7 +2462,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Yet they are going to a place where death will exist no more (Exodus 14:13, the source's associated citation).",
       "modern_inner_xml": "Yet they are going to a place where death will exist no more (<hi type=\"bold\"><reference osisRef=\"Exod.14.13\">Exodus 14:13</reference></hi>, the source's associated citation).",
-      "status": "candidate_not_reviewed"
+      "status": "mixed_authorial_and_editorial",
+      "reviewed_french_blob": "de635ccc3f56b4c4c197388463ca83bdca4bede1",
+      "evidence": "Classic asserts believers will be where death is no more and cites Ex 14:13. Modern/French add source-provenance label to the attested prose/citation; preserve both pending reference and note policy.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Acts.1:p5",
@@ -2230,7 +2478,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies two major purposes in its narrative.",
       "modern_inner_xml": "Henry identifies <hi type=\"bold\">two major purposes</hi> in its narrative.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "32ee06c44e0c2b56991fd5e4072d366532d4e489",
+      "evidence": "Classic introduction enumerates two objects of narrative; French count supported.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Acts.4:p36",
@@ -2259,7 +2510,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "The apostles preached Christ's resurrection, a historical event which, properly explained, summarizes believers' privileges, duties and consolation.",
       "modern_inner_xml": "The apostles preached <hi type=\"bold\">Christ's resurrection</hi>, a historical event which, properly explained, summarizes believers' privileges, duties and consolation.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "d2b0ee6abef9d003125efe981687196bce877cc4",
+      "evidence": "Classic calls resurrection matter of fact and summary of duties, privileges, comforts when explained; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Acts.13:p66",
@@ -2272,7 +2526,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes those who were disposed toward eternal life—concerned for their eternal condition and intent on gaining that life—as believers in Christ, in whom God has stored everlasting life.",
       "modern_inner_xml": "Henry describes those who were <hi type=\"bold\">disposed toward eternal life</hi>—concerned for their eternal condition and intent on gaining that life—as believers in Christ, in whom God has stored everlasting life.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "f366da0a73ca95d3f0354e945b6d28dd0e763872",
+      "evidence": "Classic describes disposed to eternal life, concern and intent, believers in Christ where life treasured; French retains and restores only Way phrase.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Acts.14:p38",
@@ -2285,7 +2542,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "We should expect considerable suffering, yet take courage: it does not mean we will be destroyed or lost.",
       "modern_inner_xml": "We should expect considerable suffering, yet take courage: it does not mean we will be destroyed or lost.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "bb61c83d3c3ae08e24625f0ddeced26e975e64f2",
+      "evidence": "Classic expects much tribulation but not being lost or perishing in it; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Acts.28:p59",
@@ -2314,7 +2574,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "When Scripture says faith is counted as righteousness, it does not mean that faith justifies us as a small or large piece of our personal righteousness.",
       "modern_inner_xml": "When Scripture says faith is counted as righteousness, it does not mean that faith justifies us <hi type=\"bold\">as a small or large piece of our personal righteousness</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "3bca291aaffdb915cfd85bf9919ea1f1e69e918f",
+      "evidence": "Classic denies faith justifies as small or great part of our righteousness; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rom.5:p24",
@@ -2327,7 +2590,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "While people remain in sinful rebellion, Henry describes mutual loathing between them and God (Zechariah 11:8).",
       "modern_inner_xml": "While people remain in sinful rebellion, Henry describes mutual loathing between them and God (<hi type=\"bold\"><reference osisRef=\"Zech.11.8\">Zechariah 11:8</reference></hi>).",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "db270abf375bc0d7447821333b33d7818f2ae399",
+      "evidence": "Classic says God loathes sinner and sinner loathes God while sinful state continues, citing Zech 11:8; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rom.15:p3",
@@ -2340,7 +2606,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not mean indulging their sinful wishes or participating in wrongdoing to gain their favor.",
       "modern_inner_xml": "This does not mean indulging their sinful wishes or participating in wrongdoing to gain their favor.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "879a9e2a8c5d121d068886ab53206c0a7e9987d9",
+      "evidence": "Classic denies pleasing neighbor through serving wicked will or sinful indulgence; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Cor.1:p50",
@@ -2353,7 +2622,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not mean preaching that deserves to be called foolish.",
       "modern_inner_xml": "This does <hi type=\"bold\">not</hi> mean preaching that deserves to be called foolish.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "e34e71dab18e8d73a1e85b6f0f42fb5fa071f767",
+      "evidence": "Classic distinguishes foolishness of preaching from genuinely foolish preaching; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Cor.2:p3",
@@ -2366,7 +2638,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not mean leaving out other parts of God's revealed truth and will.",
       "modern_inner_xml": "This does <hi type=\"bold\">not</hi> mean leaving out other parts of God's revealed truth and will.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "eb7a9e49c4f5c34b11d8ef029faf3b34e857fe7f",
+      "evidence": "Classic explicitly forbids leaving out other parts of revealed truth and will; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Cor.3:p26",
@@ -2379,7 +2654,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Among those who profess to build on Christ, Henry describes two kinds of workers.",
       "modern_inner_xml": "Among those who profess to build on Christ, Henry describes <hi type=\"bold\">two kinds of workers</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "02d2939b9d0ea9f0fd987a8b2277d98fff1ae16c",
+      "evidence": "Classic distinguishes two sorts of those on foundation; French count supported.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Cor.7:p21",
@@ -2392,7 +2670,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Faith must not be used as an excuse to abandon natural or civil responsibilities.",
       "modern_inner_xml": "Faith must not be used as an excuse to abandon <hi type=\"bold\">natural or civil responsibilities</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "b293adfc7e0e77e14d68f74734233db8695bc337",
+      "evidence": "Classic forbids making faith excuse for breaking natural or civil obligations; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Cor.12:p40",
@@ -2405,7 +2686,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes leading ministers, teachers able to interpret Scripture, others laboring in word and doctrine, workers able to heal sickness, those helping people in weakness, people managing the church's charitable funds and practical administration, and those able to speak different languages.",
       "modern_inner_xml": "Henry describes <hi type=\"bold\">leading ministers</hi>, teachers able to interpret Scripture, others laboring in word and doctrine, workers able to heal sickness, those helping people in weakness, people managing the church's charitable funds and practical administration, and those able to speak different languages.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "656f4fa4fe409d8fd3505273273fed5f3f1f0ff1",
+      "evidence": "Classic enumerates these ministries, healing, help, charity administration and languages; French retains list.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Cor.13:p16",
@@ -2418,7 +2702,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "But this does not mean love destroys every proper concern for our own well-being.",
       "modern_inner_xml": "But this does <hi type=\"bold\">not</hi> mean love destroys every proper concern for our own well-being.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "53f8ab68c23cc7350b82e2a4afba09329b12c6d0",
+      "evidence": "Classic denies love destroys all regard for self and interests; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "2Cor.4:p10",
@@ -2431,7 +2718,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Ministers are servants for people's spiritual good, but that does not mean becoming servants of their passing moods or sinful desires.",
       "modern_inner_xml": "Ministers are <hi type=\"bold\">servants for people's spiritual good</hi>, but that does not mean becoming servants of their passing moods or sinful desires.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "0ff442e08fad9ea7e1d7e170a0825ad78210386a",
+      "evidence": "Classic says ministers serve souls, not humours or lusts; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "2Cor.9:p8",
@@ -2444,7 +2734,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "That does not mean we should give thoughtlessly.",
       "modern_inner_xml": "That does not mean we should give thoughtlessly.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "c9b83b2ce4d5652220561e05eeec7d1a2a4443a0",
+      "evidence": "Classic says charity should be given carefully, with thought and design; French retains equivalent negative.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "2Cor.13:p2",
@@ -2457,7 +2750,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "But his patience does not mean that he will never judge.",
       "modern_inner_xml": "But <hi type=\"bold\">his patience does not mean that he will never judge</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "5fb171dc12391cc136ddb2ce23900599cd37c40b",
+      "evidence": "Classic says God bears long but not always, will come and not spare obstinate; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Eph.6:p15",
@@ -2470,7 +2766,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry notes explicitly that in the ancient setting these servants were generally enslaved people.",
       "modern_inner_xml": "Henry notes explicitly that in the ancient setting these servants were <hi type=\"bold\">generally enslaved people</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "19cfd9bf0daa45bc5ec167aeec121783758137b5",
+      "evidence": "Classic explicitly states servants of old generally slaves; French retains attributed historical observation.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Phil.1:p3",
@@ -2483,7 +2782,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes this as the only one of Paul's letters containing no explicit or implied rebuke.",
       "modern_inner_xml": "Henry describes this as <hi type=\"bold\">the only one of Paul's letters containing no explicit or implied rebuke</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "9ea19082179ba2296dbd61c23412437d56ccfcbf",
+      "evidence": "Classic introduction explicitly claims only Pauline letter without implied or expressed censure; French retains attribution.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Phil.2:p9",
@@ -2496,7 +2798,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Caring about other people does not mean becoming busybodies who interfere in every private matter.",
       "modern_inner_xml": "Caring about other people does not mean becoming busybodies who interfere in every private matter.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "2113cebfd17dd4d1437978b8379c39627d0fecd1",
+      "evidence": "Classic says kindly care for others but not busybodies in their affairs; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Col.3:p44",
@@ -2509,7 +2814,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes wives' duty as submission to their own husbands, not to cruel rulers or harsh tyrants.",
       "modern_inner_xml": "Henry describes wives' duty as submission <hi type=\"bold\">to their own husbands</hi>, not to cruel rulers or harsh tyrants.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ad56528553cbf14ad24b088d630326dd3c5084d9",
+      "evidence": "Classic distinguishes submission to own husband from severe lord or stern tyrant; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "2Thess.2:p35",
@@ -2538,7 +2846,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry calls Christian women to modesty in clothing, avoiding pride in splendid, expensive or conspicuous appearance.",
       "modern_inner_xml": "Henry calls Christian women to <hi type=\"bold\">modesty in clothing</hi>, avoiding pride in splendid, expensive or conspicuous appearance.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ec49658c0f814187bc4683c11c6e7b1b211604fb",
+      "evidence": "Classic calls for modest apparel, not gaudiness, gaiety or costliness; French retains core but has repeated 'éclat' formulation; flag proofreading.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Tim.2:p30",
@@ -2551,7 +2862,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry follows Paul's restriction on women acting as public teachers in church, understanding that role as exercising authority.",
       "modern_inner_xml": "Henry follows Paul's restriction on women acting as <hi type=\"bold\">public teachers in church</hi>, understanding that role as exercising authority.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ec49658c0f814187bc4683c11c6e7b1b211604fb",
+      "evidence": "Classic says women not allowed public teachers in church, teaching office of authority; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "2Tim.4:p19",
@@ -2564,7 +2878,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "He was delivered from the lion's mouth, which Henry identifies as possibly Nero or one of his judges.",
       "modern_inner_xml": "He was delivered from the lion's mouth, which Henry identifies as possibly <hi type=\"bold\">Nero or one of his judges</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "e0d70955f9555610ffc5364f1770d68e8b1194e9",
+      "evidence": "Classic interprets lion as Nero or some judges; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Phlm.1:p1",
@@ -2577,7 +2894,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Philemon lived in Colossae. Henry describes him as a man of some wealth and standing who had come to faith through Paul's ministry.",
       "modern_inner_xml": "Philemon lived in <hi type=\"bold\">Colossae</hi>. Henry describes him as a man of some wealth and standing who had come to faith through Paul's ministry.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "a5a27a58b011801a93ac8213ef9e4c32157dc53f",
+      "evidence": "Classic introduction states Philemon of Colosse, note and wealth, converted under Paul; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Phlm.1:p16",
@@ -2590,7 +2910,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes religious servants as a treasure to a household because they conscientiously use their time and fulfill their trusts.",
       "modern_inner_xml": "Henry describes religious servants as a treasure to a household because they conscientiously use their time and fulfill their trusts.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "a5a27a58b011801a93ac8213ef9e4c32157dc53f",
+      "evidence": "Classic calls religious servants family treasures, conscientious of time and trusts; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Heb.2:p21",
@@ -2603,7 +2926,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "The writer illustrates this relationship from Psalm 22:22, Psalm 18:2 and Isaiah 8:18, as cited in the source commentary.",
       "modern_inner_xml": "The writer illustrates this relationship from <hi type=\"bold\"><reference osisRef=\"Ps.22.22\">Psalm 22:22</reference>, <reference osisRef=\"Ps.18.2\">Psalm 18:2</reference> and <reference osisRef=\"Isa.8.18\">Isaiah 8:18</reference></hi>, as cited in the source commentary.",
-      "status": "candidate_not_reviewed"
+      "status": "mixed_authorial_and_editorial",
+      "reviewed_french_blob": "1b2e42c6e5fd35711a7d5c62b57ce8a2eb600ba5",
+      "evidence": "Classic gives the three visible references exactly as stated. Modern/French append source-attribution wording to authorial passage; preserve distinction and do not infer correct biblical destinations from visible labels.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Heb.4:p8",
@@ -2616,7 +2942,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies the rest chiefly in view as the heavenly rest promised to God's people after the labor and distress of earthly life, when Christ appears.",
       "modern_inner_xml": "Henry identifies the rest chiefly in view as <hi type=\"bold\">the heavenly rest</hi> promised to God's people after the labor and distress of earthly life, when Christ appears.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "b3f69fc303dffbdd33904a2f0f13e651f644a434",
+      "evidence": "Classic says heavenly rest undoubtedly is subject of apostolic reasoning, after labor and trouble when Christ appears; French restores certainty.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Heb.10:p28",
@@ -2629,7 +2958,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes people who knowingly and decisively despise Christ, the only Savior; resist the Spirit, the only Sanctifier; and renounce the gospel, the only saving way.",
       "modern_inner_xml": "Henry describes people who <hi type=\"bold\">knowingly and decisively despise Christ</hi>, the only Savior; <hi type=\"bold\">resist the Spirit</hi>, the only Sanctifier; and <hi type=\"bold\">renounce the gospel</hi>, the only saving way.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "adab0e3426695f1ad9c82318e6ca42674a3811cc",
+      "evidence": "Classic describes full and fixed will, despising/rejecting Christ, resisting Spirit, renouncing gospel; French restores emphatic repetitions.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Jas.2:p2",
@@ -2642,7 +2974,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This instruction does not justify rude or disorderly behavior. Ordinary civil respect remains appropriate.",
       "modern_inner_xml": "This instruction does not justify rude or disorderly behavior. Ordinary civil respect remains appropriate.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "fdf6f52879a358228e6cd52673732491f4946713",
+      "evidence": "Classic explicitly denies encouraging rudeness/disorder and requires civil respect; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Jas.5:p8",
@@ -2655,7 +2990,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Above all, Henry writes in the collective language of his period that “the Jews” had condemned and crucified Jesus Christ, the righteous One.",
       "modern_inner_xml": "Above all, <hi type=\"bold\">Henry writes in the collective language of his period that “the Jews” had condemned and crucified Jesus Christ, the righteous One</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "5fc6e99e6b4284c7b3f907dc62fc7f72aec15583",
+      "evidence": "Classic explicitly uses collective wording about Jews condemning/crucifying Just One; French retains quoted collective term with historical attribution, not an independent generalization.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Pet.4:p30",
@@ -2668,7 +3006,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This does not mean God's purpose or promise of salvation is uncertain.",
       "modern_inner_xml": "This does <hi type=\"bold\">not</hi> mean God's purpose or promise of salvation is uncertain.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "78713a2161723db67e1ea67a3955f0b8ebda17fd",
+      "evidence": "Classic expressly denies uncertainty of God's purpose and performance; French restores performance wording.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "2Pet.1:p22",
@@ -2681,7 +3022,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Pay special attention to those aspects of Christian truth most needed in our own day and to errors currently opposed to it.",
       "modern_inner_xml": "Pay special attention to those aspects of Christian truth most needed in <hi type=\"bold\">our own day</hi> and to errors currently opposed to it.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "25c2bd4c7ea73892fa8be13ed67dfc88515bac82",
+      "evidence": "Classic urges attention to truth needed in our day, peace and what is opposed in our time; French restores peace clause.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1John.2:p36",
@@ -2694,7 +3038,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry calls anyone antichristian who rejects Christ's true person or any essential aspect of his work.",
       "modern_inner_xml": "Henry calls anyone <hi type=\"bold\">antichristian</hi> who rejects Christ's true person or any essential aspect of his work.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "b219b782ae2432025cf4dcd38cd9e1946a2a0a98",
+      "evidence": "Classic says every man denying Person or any office of Christ is an antichrist; French restores office/person wording.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.1:p39",
@@ -2707,7 +3054,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "He received his vision on the Lord's Day, the first day of the week, which Henry identifies as the Christian Sabbath in remembrance of Christ's resurrection.",
       "modern_inner_xml": "He received his vision on <hi type=\"bold\">the Lord's Day</hi>, the first day of the week, which Henry identifies as <hi type=\"bold\">the Christian Sabbath</hi> in remembrance of Christ's resurrection.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "cb3c9b617390825b308bf2ec66b89a5526ecc0fa",
+      "evidence": "Classic identifies Lord's day as first day, Christian sabbath, remembering resurrection; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.2:p27",
@@ -2720,7 +3070,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "The second death is immeasurably more terrible than bodily death because it is everlasting. Henry describes its terror as dying and always dying.",
       "modern_inner_xml": "The <hi type=\"bold\">second death</hi> is immeasurably more terrible than bodily death because it is everlasting. Henry describes its terror as <hi type=\"bold\">dying and always dying</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "bc30db3fe5119837b245b34de5453db6915c5789",
+      "evidence": "Classic says second death unspeakably worse in agony and eternity, die and always dying; French restores agony clause.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.6:p17",
@@ -2733,7 +3086,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Hades, the state of eternal misery of those who die in sin in Henry's interpretation, followed him.",
       "modern_inner_xml": "<hi type=\"bold\">Hades</hi>, the state of eternal misery of those who die in sin in Henry's interpretation, followed him.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "becdfc460cc1163705698d4419775b8df589b574",
+      "evidence": "Classic describes hell following Death as state of eternal misery to those dying in sins; French retains interpretation using séjour des morts.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.6:p44",
@@ -2778,7 +3134,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies this particular historical embodiment with the pagan Roman Empire, the city of seven hills.",
       "modern_inner_xml": "Henry identifies this particular historical embodiment with <hi type=\"bold\">the pagan Roman Empire</hi>, the city of seven hills.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ef5ea36cac9e6de2a08b84c58e90924afa2cb20c",
+      "evidence": "Classic identifies dragon's chief earthly agents at that time as pagan empire of Rome, city on seven hills; French retains distinction between empire and capital.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.13:p6",
@@ -2791,7 +3150,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "The wounded head may, in Henry's interpretation, signify the overthrow of Roman pagan idolatry.",
       "modern_inner_xml": "The <hi type=\"bold\">wounded head</hi> may, in Henry's interpretation, signify the overthrow of Roman pagan idolatry.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "bc5d8c06f6717e1f7e3dee95669eded217ffd93c",
+      "evidence": "Classic says wounding head may be abolishing pagan idolatry; French retains tentative interpretation.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.13:p8",
@@ -2804,7 +3166,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This reflects Henry's historical Protestant interpretation, not a fact or identity demonstrated beyond dispute by Revelation 13.",
       "modern_inner_xml": "This reflects <hi type=\"bold\">Henry's historical Protestant interpretation</hi>, not a fact or identity demonstrated beyond dispute by Revelation 13.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_editorial_context",
+      "reviewed_french_blob": "bc5d8c06f6717e1f7e3dee95669eded217ffd93c",
+      "evidence": "Classic interprets wound/healing in terms of pagan and papal idolatry with initial 'may'. Separate disclaimer of disputability is editorial and retained in French.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.13:p21",
@@ -2817,7 +3182,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes deceptive signs and supposed miracles as instruments used to persuade people to worship the image of the earlier persecuting power.",
       "modern_inner_xml": "Henry describes <hi type=\"bold\">deceptive signs and supposed miracles</hi> as instruments used to persuade people to worship the image of the earlier persecuting power.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "bc5d8c06f6717e1f7e3dee95669eded217ffd93c",
+      "evidence": "Classic describes lying wonders and pretended miracles to induce worship of former beast in new shape; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.14:p7",
@@ -2830,7 +3198,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "They kept themselves from the wicked practices of those Henry identifies with Antichrist.",
       "modern_inner_xml": "They kept themselves from the wicked practices of those Henry identifies with Antichrist.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "4b846560e42c5ab2424f62ffdee7c8fac115acae",
+      "evidence": "Classic says kept clean from wicked abominations of followers of antichrist; French retains stronger original wording.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.14:p15",
@@ -2843,7 +3214,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This is his historical reading, not a prophetic date or identification independently established here.",
       "modern_inner_xml": "This is his historical reading, not a prophetic date or identification independently established here.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_editorial_context",
+      "reviewed_french_blob": "4b846560e42c5ab2424f62ffdee7c8fac115acae",
+      "evidence": "Classic says progress of Reformation appears set forth; separate disclaimer about independent date/identification is editorial, retained in French.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.17:p1",
@@ -2856,7 +3230,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies the woman with Rome, and more particularly interprets the symbols as pointing from pagan Rome toward what he calls papal Rome.",
       "modern_inner_xml": "<hi type=\"bold\">Henry identifies the woman with Rome</hi>, and more particularly interprets the symbols as pointing from pagan Rome toward what he calls <hi type=\"bold\">papal Rome</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ce04e7628c027020e6acb95419fd0ad55c2e6337",
+      "evidence": "Classic says Rome clearly meant and contrasts pagan with papal rule; French retains identification and certainty.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.17:p4",
@@ -2869,7 +3246,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This is Henry's historical Protestant polemical interpretation, not an identity conclusively settled by the text of Revelation or a statement about every Roman Catholic believer.",
       "modern_inner_xml": "This is <hi type=\"bold\">Henry's historical Protestant polemical interpretation</hi>, not an identity conclusively settled by the text of Revelation or a statement about every Roman Catholic believer.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_editorial_context",
+      "reviewed_french_blob": "ce04e7628c027020e6acb95419fd0ad55c2e6337",
+      "evidence": "Classic directly contrasts pagan and papal Rome; separate qualification on inconclusive identification and individual Catholic believers is editorial, retained in French.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Rev.20:p9",
@@ -2882,7 +3262,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies this with the first resurrection, a blessing reserved for those who truly serve Christ and suffer for his sake.",
       "modern_inner_xml": "Henry identifies this with <hi type=\"bold\">the first resurrection</hi>, a blessing reserved for those who truly serve Christ and suffer for his sake.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "d1a1af24e9c396abdaa1b2b09ab7fd77aa44bc1a",
+      "evidence": "Classic expressly names first resurrection, reserved for those who serve Christ and suffer for him; French retains.",
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
     }
   ],
   "review_baseline": "388d5602e3195365bd0117cb0e7129f87d3ce97c",
@@ -2893,11 +3276,13 @@
     "next": "Audit remaining broad candidates and recover any explicit original proposal text from available records; otherwise targeted comparison and independent audit rather than inventing the lost list."
   },
   "broad_review_checkpoint": {
-    "status": "partial_cohort",
-    "reviewed_this_checkpoint": 30,
+    "status": "completed",
+    "reviewed_this_checkpoint": 128,
+    "previous_partial_checkpoint": 30,
     "planned_cohort": 158,
-    "remaining": 128,
-    "next": "Esth.4:p12",
-    "baseline": "967307b0775dca54ef28db7277b6e56d23ceaa33"
+    "remaining": 0,
+    "next": null,
+    "baseline": "2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf",
+    "review_scope": "All 202 regex-detected candidates now classified. This is not exhaustive detection or independent editorial audit; author-attribution paraphrases distinguished from substantive additions."
   }
 }
