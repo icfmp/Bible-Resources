@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Review remaining 158 broad editorial-language candidates in EDITORIAL_ADDITIONS_INVENTORY.json; decide consistently how to mark retained editorial contextual notes, recover exact unmatched proposals if available; 18 flagged source/outline and 24 historical-witness blocks remain unchanged.",
+  "next": "Continue broad editorial-language inventory: 128 candidates remain; next Esth.4:p12. Retained editorial safeguards and provenance remain pending owner policy; unmatched proposals and other blocked cases unchanged.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2129,7 +2129,7 @@
   "editorial_additions_inventory": {
     "path": "EDITORIAL_ADDITIONS_INVENTORY.json",
     "baseline": "388d5602e3195365bd0117cb0e7129f87d3ce97c",
-    "status": "priority_cohort_examined_broad_candidates_pending",
+    "status": "broad_candidate_review_partial",
     "summary": {
       "chapters_scanned": 1189,
       "paragraphs_scanned": 40435,
@@ -2141,16 +2141,16 @@
         "attribution": 90
       },
       "explicit_priority": 44,
-      "reviewed": 44,
+      "reviewed": 74,
       "status_counts": {
-        "candidate_not_reviewed": 158,
+        "source_supported": 34,
         "already_restored": 7,
-        "source_supported": 7,
-        "retained_editorial_context": 19,
-        "retained_source_provenance": 7,
-        "mixed_authorial_and_editorial": 4
+        "retained_editorial_context": 20,
+        "mixed_authorial_and_editorial": 6,
+        "candidate_not_reviewed": 128,
+        "retained_source_provenance": 7
       },
-      "remaining": 158
+      "remaining": 128
     },
     "unmatched_proposals": "exact_original_proposals_not_recovered"
   }

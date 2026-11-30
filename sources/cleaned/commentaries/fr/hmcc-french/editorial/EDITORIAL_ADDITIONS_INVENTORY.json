@@ -22,16 +22,16 @@
       "attribution": 90
     },
     "explicit_priority": 44,
-    "reviewed": 44,
+    "reviewed": 74,
     "status_counts": {
-      "candidate_not_reviewed": 158,
+      "source_supported": 34,
       "already_restored": 7,
-      "source_supported": 7,
-      "retained_editorial_context": 19,
-      "retained_source_provenance": 7,
-      "mixed_authorial_and_editorial": 4
+      "retained_editorial_context": 20,
+      "mixed_authorial_and_editorial": 6,
+      "candidate_not_reviewed": 128,
+      "retained_source_provenance": 7
     },
-    "remaining": 158
+    "remaining": 128
   },
   "records": [
     {
@@ -45,7 +45,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "It does not mean that God can change or become unhappy.",
       "modern_inner_xml": "It does not mean that God can change or become unhappy.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "822f74697f80288b231cb1c2b0968ddb5f6e07ab",
+      "evidence": "Classic expressly denies that anthropomorphic words mean God can change or be unhappy; French retains.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Gen.9:p5",
@@ -58,7 +61,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "God's permission to eat animals fully justifies their proper use. But it does not justify gluttony, and still less does it justify cruelty.",
       "modern_inner_xml": "God's permission to eat animals fully justifies their proper use. But it does not justify gluttony, and still less does it justify cruelty.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "401bafeafbd6a36201914e15b1b4d5fece2d01cf",
+      "evidence": "Classic warrants animal food but excludes gluttony and cruelty; French retains both.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Gen.23:p10",
@@ -71,7 +77,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "But this does not mean flattering those who hold office or excusing their wrongdoing when their character is unworthy.",
       "modern_inner_xml": "But this does not mean flattering those who hold office or excusing their wrongdoing when their character is unworthy.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "cececa3c3ebb42a70f7793f0e16d36747f8ec9c0",
+      "evidence": "Classic requires respect without flattery or countenancing crimes; French retains.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Gen.31:p24",
@@ -84,7 +93,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "They were also like people in our own day who want to serve both God and wealth.",
       "modern_inner_xml": "They were also like people in our own day who want to serve both God and wealth.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "582fe6106f94c25bc23432d19e7db29e12a08185",
+      "evidence": "Classic compares people in his own times serving God and mammon; French retains.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Gen.32:p46",
@@ -97,7 +109,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Matthew Henry identifies the Angel who wrestled with Jacob as the second Person of the Holy Trinity.",
       "modern_inner_xml": "Matthew Henry identifies the Angel who wrestled with Jacob as the second Person of the Holy Trinity.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "8ee2454ad09d4950f94040413c99a9a0323a8d7c",
+      "evidence": "Classic identifies Angel as second Person of sacred Trinity; French retains with author attribution.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Gen.34:p5",
@@ -110,7 +125,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Children who have been allowed to do whatever they please, as Henry describes Dinah, often bring grief and shame to their families.",
       "modern_inner_xml": "Children who have been allowed to do whatever they please, as Henry describes Dinah, often bring grief and shame to their families.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "40f95ee7e764d48acd09ea733633c3a53616c797",
+      "evidence": "Classic says indulged children like Dinah bring family grief and shame; French retains with author attribution.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Exod.7:p15",
@@ -123,7 +141,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes Pharaoh's magicians as deceivers.",
       "modern_inner_xml": "Henry describes Pharaoh's magicians as deceivers.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "f96567b815831a4de9ef96ddc3c11baef6f1f52c",
+      "evidence": "Classic calls magicians cheats; French imposteurs retains claim.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Exod.27:p11",
@@ -136,7 +157,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes it as about sixty yards long and thirty yards wide.",
       "modern_inner_xml": "Henry describes it as about sixty yards long and thirty yards wide.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "75fc9c9814a314c8a2a7c2665160f7ba09837f89",
+      "evidence": "Classic gives court dimensions sixty by thirty yards; French retains as attributed, not independently verified.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Lev.25:p44",
@@ -149,7 +173,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "An Israelite sold into service because of debt or wrongdoing was, in the situation Henry describes, to serve six years and be released in the seventh.",
       "modern_inner_xml": "An Israelite sold into service because of debt or wrongdoing was, in the situation Henry describes, to serve six years and be released in the seventh.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "57ea639fbe99b61d26f476401b75440f8bca5e7b",
+      "evidence": "Classic gives debt or crime and six years service, release seventh; French retains with contextual attribution.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Lev.26:p6",
@@ -162,7 +189,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies seven blessings.",
       "modern_inner_xml": "Henry identifies seven blessings.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "9aeb7d5826ded424a0563a228e14f9200c60a4b3",
+      "evidence": "Classic enumerates seven blessings; French count supported.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Lev.26:p19",
@@ -175,7 +205,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies two leading paths to ruin.",
       "modern_inner_xml": "Henry identifies two leading paths to ruin.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "9aeb7d5826ded424a0563a228e14f9200c60a4b3",
+      "evidence": "Classic Verses 14–39 explicitly says two things bring ruin; French retains. Section heading disambiguates repeated reference anchor.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Lev.27:p28",
@@ -188,7 +221,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Nevertheless, freedom from ceremonial offerings does not mean that honoring God calls for only a little thought, time or expense.",
       "modern_inner_xml": "Nevertheless, freedom from ceremonial offerings does not mean that honoring God calls for only a little thought, time or expense.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "6058b6fca82f95ea6ad8303632b353a56e609726",
+      "evidence": "Classic warns ceremonial freedom does not mean little care, time or expense suffice; French retains.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Num.6:p26",
@@ -217,7 +253,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Bishop Hall, whom Henry quotes, observed that her offensive tongue was punished by an afflicted appearance.",
       "modern_inner_xml": "Bishop Hall, whom Henry quotes, observed that her offensive tongue was punished by an afflicted appearance.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "160dcc86469e69783824b5f41f979dbee9ed9040",
+      "evidence": "Classic quotes Bishop Hall on foul tongue and foul face; French retains. Classic 'justly' not explicit in Modern or French; flag nuance.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Num.16:p6",
@@ -230,7 +269,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies their attitude as the spirit of people who refuse to accept the authority God has established over them.",
       "modern_inner_xml": "Henry identifies their attitude as the spirit of people who refuse to accept the authority God has established over them.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "fec9a05921244cc73e83238aca3c0efa48e546a0",
+      "evidence": "Classic describes levellers resisting powers God set over them; French retains explanation but generalizes historical label; flag terminology.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Num.24:p46",
@@ -323,7 +365,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies five qualities of this love.",
       "modern_inner_xml": "Henry identifies <hi type=\"bold\">five qualities</hi> of this love.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "5c18b24470a806e4f194b9a89f159e88d31a940d",
+      "evidence": "Classic lists five qualities of love; French count supported.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Deut.11:p17",
@@ -336,7 +381,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies three rules for living under God's word.",
       "modern_inner_xml": "Henry identifies <hi type=\"bold\">three rules</hi> for living under God's word.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "119ca3ed92fa24c8f16430132874cb22364cdb3a",
+      "evidence": "Classic explicitly introduces three rules; French retains.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Deut.18:p15",
@@ -349,7 +397,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies this Prophet as Jesus Christ.",
       "modern_inner_xml": "Henry identifies this Prophet as <hi type=\"bold\">Jesus Christ</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "91422097f0e9633c164b905145df9b717d95beec",
+      "evidence": "Classic opens with Christ as promised Prophet and later names Jesus; French attributed transition supported.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Deut.22:p13",
@@ -362,7 +413,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "These and related regulations may have been necessary for Israel's historical circumstances.",
       "modern_inner_xml": "These and related regulations may have been necessary for Israel's historical circumstances.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "a910d2bc4c181c2f770d025d35cebb5a6fff2cbb",
+      "evidence": "Classic says regulations might be needful then; French historical qualification supported.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Deut.28:p28",
@@ -407,7 +461,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes them as roots growing poisonous plants.",
       "modern_inner_xml": "Henry describes them as roots growing poisonous plants.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "ffb107551d17203c9bafcff08dbb393d00ab2d72",
+      "evidence": "Classic roots bear gall and wormwood; French retains exact imagery more specifically than Modern.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Deut.30:p6",
@@ -420,7 +477,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "This is Henry's interpretation of prophecy, faithfully reported rather than newly asserted as an established prediction by the editor.",
       "modern_inner_xml": "This is <hi type=\"bold\">Henry's interpretation of prophecy</hi>, faithfully reported rather than newly asserted as an established prediction by the editor.",
-      "status": "candidate_not_reviewed"
+      "status": "retained_editorial_context",
+      "reviewed_french_blob": "25bcfb9ffc0ec8bdd01caed51024909eec46a641",
+      "evidence": "Classic directly asserts prophetic promise, attributing possible return to many interpreters. Editor disclaimer absent from classic; retained pending policy.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Josh.5:p21",
@@ -433,7 +493,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies him as the Son of God, the eternal Word.",
       "modern_inner_xml": "Henry identifies him as <hi type=\"bold\">the Son of God, the eternal Word</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "3e61b04e57606cd65a1b03ff846c4cd58f10bcd1",
+      "evidence": "Classic identifies man as Son of God, eternal Word; French retains with author attribution.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Josh.12:p8",
@@ -446,7 +509,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes Canaan as exceptionally fruitful and pleasant at the time Israel entered it, so that many petty rulers could live there in relative prosperity.",
       "modern_inner_xml": "Henry describes Canaan as exceptionally fruitful and pleasant at the time Israel entered it, so that many petty rulers could live there in relative prosperity.",
-      "status": "candidate_not_reviewed"
+      "status": "mixed_authorial_and_editorial",
+      "reviewed_french_blob": "9d6aef5c70e58becddf764f3e554f076ecf39c2b",
+      "evidence": "Classic infers Canaan fruitfulness from many thronging there; Modern/French add pleasantness and relative prosperity of petty rulers. Preserve attested core, flag extrapolation.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Josh.12:p11",
@@ -491,7 +557,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Naomi's advice may seem strange to modern readers, but it reflected the laws and customs of Israel.",
       "modern_inner_xml": "Naomi's advice may seem strange to modern readers, but it reflected the laws and customs of Israel.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "b277893c8461daf3a3c0db088cf0a1c67cdad47f",
+      "evidence": "Classic says Naomi's course appears strange to us but accords with Israel's laws and usages; French retains.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Sam.2:p11",
@@ -504,7 +573,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Here Henry identifies the first appearance of the title “Messiah,” or “Anointed.”",
       "modern_inner_xml": "Here Henry identifies the <hi type=\"bold\">first appearance of the title “Messiah,” or “Anointed.”</hi>",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "75fbb719f72ff1dfdd3e4531ddf59c2c2dcde21a",
+      "evidence": "Classic explicitly calls this first occurrence of Messiah or Anointed; French retains as attributed observation.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Sam.6:p26",
@@ -517,7 +589,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry notes that the number of people killed is expressed unusually in the original text, and he considers 1,170 a probable interpretation.",
       "modern_inner_xml": "Henry notes that <hi type=\"bold\">the number of people killed is expressed unusually in the original text</hi>, and he considers <hi type=\"bold\">1,170</hi> a probable interpretation.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "f9e4e86048129f2f615dc24654710649288d7491",
+      "evidence": "Classic states unusual expression and probable number 1170; French retains exact estimate. Adjacent disclaimer is separate occurrence.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Sam.15:p6",
@@ -562,7 +637,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "When Scripture speaks of God repenting, Henry explains that this does not mean God changes his mind as people do.",
       "modern_inner_xml": "When Scripture speaks of <hi type=\"bold\">God repenting</hi>, Henry explains that this does not mean God changes his mind as people do.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "dfd8fa94f1fd3601e4123e830e1dd8aae4615da0",
+      "evidence": "Classic contrasts divine repentance with human change of mind; French retains.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Sam.15:p34",
@@ -575,7 +653,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies three signs of hypocrisy in Saul's repentance.",
       "modern_inner_xml": "Henry identifies <hi type=\"bold\">three signs of hypocrisy</hi> in Saul's repentance.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "dfd8fa94f1fd3601e4123e830e1dd8aae4615da0",
+      "evidence": "Classic enumerates three signs of hypocrisy; French count supported.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "1Sam.21:p11",
@@ -604,7 +685,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes this as a self-inflicted judgment driven by injured pride and fear, not as an example for others to follow.",
       "modern_inner_xml": "Henry describes this as a self-inflicted judgment driven by injured pride and fear, not as an example for others to follow.",
-      "status": "candidate_not_reviewed"
+      "status": "mixed_authorial_and_editorial",
+      "reviewed_french_blob": "7f09d38bcef04af133ad15caa666bb49580a7abf",
+      "evidence": "Classic describes injured pride, perceived danger and self-inflicted judgment; explicit not-an-example safeguard absent from classic. French contains both; no wholesale deletion.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "2Sam.21:p16",
@@ -633,7 +717,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry identifies four realities pictured by this temple.",
       "modern_inner_xml": "Henry identifies <hi type=\"bold\">four realities pictured by this temple</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "d3f8c5f665b4b4ec237f00afb06d84266cdf4275",
+      "evidence": "Classic lists four temple typologies; French count supported.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "2Kgs.2:p54",
@@ -646,7 +733,10 @@
       "priority": "broad_language_candidate",
       "modern_text": "Henry describes Elisha's curse as acting under an exceptional divine prompting.",
       "modern_inner_xml": "Henry describes Elisha's curse as acting under an <hi type=\"bold\">exceptional divine prompting</hi>.",
-      "status": "candidate_not_reviewed"
+      "status": "source_supported",
+      "reviewed_french_blob": "2d3f240f00f26f913bae98d7215bada18521136f",
+      "evidence": "Classic says prophet acted by divine impulse, Spirit directed curse; French 'exceptional' contextual qualifier not literal, flag for style review.",
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
     },
     {
       "id": "Esth.4:p12",
@@ -2801,5 +2891,13 @@
     "status": "exact_original_proposals_not_recovered",
     "basis": "FINAL_REVIEW.json cohort 3, 5, 6, 7, 11, 12 decisions/notes describe unapplied proposals without storing exact strings; current editorial directory and visible recent commit history contain no dedicated original proposal ledger. Applied diffs cannot reconstruct unapplied strings. No exhaustive recovery claim.",
     "next": "Audit remaining broad candidates and recover any explicit original proposal text from available records; otherwise targeted comparison and independent audit rather than inventing the lost list."
+  },
+  "broad_review_checkpoint": {
+    "status": "partial_cohort",
+    "reviewed_this_checkpoint": 30,
+    "planned_cohort": 158,
+    "remaining": 128,
+    "next": "Esth.4:p12",
+    "baseline": "967307b0775dca54ef28db7277b6e56d23ceaa33"
   }
 }
