@@ -10114,5 +10114,238 @@
       ],
       "limitations": "Connector lexical screening only; not XML parser validation. Python regression suite, registry generation and full OSIS/native validation pending."
     }
+  },
+  "book_introduction_review": {
+    "target": 64,
+    "previously_reviewed": [
+      "Nah",
+      "Hab",
+      "Zeph",
+      "Hag",
+      "Zech",
+      "Mal",
+      "Matt",
+      "Gal"
+    ],
+    "records": [
+      {
+        "book": "Gen",
+        "chapter": "Gen.1",
+        "source_words": 79,
+        "paragraphs": 4,
+        "references": 0,
+        "changes": []
+      },
+      {
+        "book": "Exod",
+        "chapter": "Exod.1",
+        "source_words": 101,
+        "paragraphs": 7,
+        "references": 0,
+        "changes": [
+          [
+            "Exode — Introduction du livre (version anglaise moderne candidate à la production)",
+            "Exode — Introduction au livre"
+          ],
+          [
+            "principalement dans la vie familiale",
+            "dans la vie familiale"
+          ],
+          [
+            "le voyage de l'Église à travers le désert de ce monde vers le Canaan céleste, où elle trouvera le repos éternel",
+            "la condition de l'Église dans le désert de ce monde jusqu'à son arrivée au Canaan céleste, le repos éternel"
+          ]
+        ]
+      },
+      {
+        "book": "Lev",
+        "chapter": "Lev.1",
+        "source_words": 84,
+        "paragraphs": 5,
+        "references": 0,
+        "changes": [
+          [
+            "Lévitique — Introduction au livre (version candidate de production en anglais moderne)",
+            "Lévitique — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "Num",
+        "chapter": "Num.1",
+        "source_words": 87,
+        "paragraphs": 5,
+        "references": 0,
+        "changes": [
+          [
+            "Nombres — Introduction au livre (version candidate de production en anglais moderne)",
+            "Nombres — Introduction au livre"
+          ],
+          [
+            "contribuèrent à révéler",
+            "contribuèrent grandement à révéler"
+          ]
+        ]
+      },
+      {
+        "book": "Deut",
+        "chapter": "Deut.1",
+        "source_words": 173,
+        "paragraphs": 9,
+        "references": 0,
+        "changes": [
+          [
+            "Deutéronome — Introduction au livre (version candidate de production en anglais moderne)",
+            "Deutéronome — Introduction au livre"
+          ],
+          [
+            "il préserva continuellement son peuple",
+            "il préserva continuellement son Église"
+          ],
+          [
+            "Le livre tout entier manifeste également",
+            "Telles sont les grandes lignes de ce livre, qui manifeste dans son ensemble"
+          ]
+        ]
+      },
+      {
+        "book": "Josh",
+        "chapter": "Josh.1",
+        "source_words": 77,
+        "paragraphs": 6,
+        "references": 0,
+        "changes": [
+          [
+            "Josué — Introduction au livre (version candidate de production en anglais moderne)",
+            "Josué — Introduction au livre"
+          ],
+          [
+            "des jugements dont Dieu avait justement menacé les Cananéens",
+            "de la vengeance dont Dieu avait justement menacé les Cananéens"
+          ],
+          [
+            "prononce aux pécheurs",
+            "prononce contre les pécheurs"
+          ]
+        ]
+      },
+      {
+        "book": "Judg",
+        "chapter": "Judg.1",
+        "source_words": 101,
+        "paragraphs": 6,
+        "references": 0,
+        "changes": [
+          [
+            "Juges — Introduction au livre (version candidate de production en anglais moderne)",
+            "Juges — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "Ruth",
+        "chapter": "Ruth.1",
+        "source_words": 71,
+        "paragraphs": 4,
+        "references": 0,
+        "changes": [
+          [
+            "Ruth — Introduction au livre (version candidate de production en anglais moderne)",
+            "Ruth — Introduction au livre"
+          ],
+          [
+            "comme un récit détaillé d'événements importants",
+            "comme un récit intéressant et détaillé de faits importants"
+          ]
+        ]
+      },
+      {
+        "book": "1Sam",
+        "chapter": "1Sam.1",
+        "source_words": 105,
+        "paragraphs": 6,
+        "references": 0,
+        "changes": [
+          [
+            "1 Samuel — Introduction au livre (version candidate de production en anglais moderne)",
+            "1 Samuel — Introduction au livre"
+          ],
+          [
+            "jusqu'à sa mort qui prépare l'avènement de David",
+            "jusqu'à sa mort, qui ouvrit à David l'accès au trône"
+          ],
+          [
+            "encouragent les croyants qui souffrent dans leur foi, leur espérance et leur patience",
+            "fortifient la foi, l'espérance et la patience des croyants qui souffrent"
+          ]
+        ]
+      },
+      {
+        "book": "2Sam",
+        "chapter": "2Sam.1",
+        "source_words": 109,
+        "paragraphs": 6,
+        "references": 0,
+        "changes": [
+          [
+            "2 Samuel — Introduction au livre (version candidate de production en anglais moderne)",
+            "2 Samuel — Introduction au livre"
+          ],
+          [
+            "ses efforts pour réformer la vie religieuse de la nation",
+            "la réforme qu'il apporta à la vie religieuse de la nation"
+          ]
+        ]
+      },
+      {
+        "book": "1Kgs",
+        "chapter": "1Kgs.1",
+        "source_words": 50,
+        "paragraphs": 5,
+        "references": 0,
+        "changes": [
+          [
+            "1 Rois — Introduction au livre (version candidate de production en anglais moderne)",
+            "1 Rois — Introduction au livre"
+          ],
+          [
+            "décrit les royaumes de",
+            "relate les affaires des royaumes de"
+          ],
+          [
+            "la manière dont <hi type=\"bold\">le royaume de Dieu</hi> était présent parmi le peuple",
+            "<hi type=\"bold\">le royaume de Dieu</hi> au milieu de ces peuples"
+          ]
+        ]
+      },
+      {
+        "book": "1Chr",
+        "chapter": "1Chr.1",
+        "source_words": 135,
+        "paragraphs": 7,
+        "references": 0,
+        "changes": [
+          [
+            "1 Chroniques — Introduction au livre (version candidate de production en anglais moderne)",
+            "1 Chroniques — Introduction au livre"
+          ],
+          [
+            "de son développement à son déclin",
+            "de son développement à sa fin"
+          ],
+          [
+            "des noms généalogiques",
+            "des noms"
+          ],
+          [
+            "contribuent également à éclairer",
+            "éclairent également"
+          ]
+        ]
+      }
+    ],
+    "status": "partial cohort; direct AI editorial comparison, ordered tags equal; not independent or schema validation",
+    "cache_commit": "2558295b5c0a166ee7c6352dcb9ba03121e04fac",
+    "next": "Ezra"
   }
 }
