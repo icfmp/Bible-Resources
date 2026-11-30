@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Validate eight explicitly documented visible-citation link additions with generic structural transformation support. Resolve remaining historical witness and editorial outline/note-placement decisions, including 24 historical cases (overlap with reference-context queue). Exhaustive detection, independent audit and release validation pending.",
+  "next": "Obtain and verify actual concise historical witness for the 24 scoped cases in HISTORICAL_WITNESS_WORKLIST.json. Existing Rom.13 link correction is supported by explicit label; no further French markup change. Resolve 10 reference/outline dossiers, exhaustiveness, generic receipt-aware checker, independent and technical validation.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -14,7 +14,11 @@
       "status": "blocked_historical_witness",
       "anchor": "1Kgs.6.1-1Kgs.6.10",
       "review_note": "Classic projection and both current editions retain Mark 5:27. Keep linked destination until primary concise witness establishes a correction.",
-      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-2Kgs.5",
@@ -44,7 +48,11 @@
       "status": "blocked_historical_witness",
       "anchor": "1Chr.16.7-1Chr.16.36",
       "review_note": "Classic broken clause 'the great matter of our joy his people of old'; existing French remembers the covenant thankfully as earlier believers did. Plausible but exact missing connective not certified.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-1Chr.22",
@@ -72,6 +80,10 @@
           "https://biblia.com/books/mhenryc/Ps103.1-5"
         ],
         "observation": "Search results reproduce the same defective wording; independence of textual lineage not established. Do not treat repeated digital copies as historical corroboration."
+      },
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
       }
     },
     {
@@ -110,6 +122,10 @@
           "https://m.egwwritings.org/en/book/14168.4704"
         ],
         "observation": "Search results reproduce the same defective wording; independence of textual lineage not established. Do not treat repeated digital copies as historical corroboration."
+      },
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
       }
     },
     {
@@ -208,7 +224,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Eccl.10.11-Eccl.10.15",
       "review_note": "Classic Isa.25.8; both modern/French preserve explicit note about source and linked Isa.35.8. The note says verification required; no destination changed. Historical witness and occurrence reconciliation remain necessary.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Song.1",
@@ -240,7 +260,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Isa.63.7-Isa.63.14",
       "review_note": "Classic conversation versus modern/French conversion. Existing reading plausible but not historically certified; retain provisionally.",
-      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Jer.22",
@@ -302,7 +326,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Dan.12.1-Dan.12.4",
       "review_note": "Classic heathenism of Judaism; French explicitly marks conjectural paganism or Judaism. Preserve note pending witness.",
-      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Matt.10",
@@ -391,7 +419,11 @@
       "status": "blocked_historical_witness",
       "anchor": "chapter outline, 18–25",
       "review_note": "Classic and modern outline contain only 'foretold'; French 'Prédit.' preserves the incomplete source. Historical concise witness required before restoring missing subject.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Rom.11",
@@ -401,7 +433,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Rom.11.22-Rom.11.32",
       "review_note": "Classic incomplete 'Christ, the true become one sheep-fold'; modern/French preserve the intelligible substance of faith in Christ and one flock under the great Shepherd. Missing wording not certified; retain provisionally.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-2Cor.11",
@@ -453,7 +489,11 @@
       "status": "blocked_historical_witness",
       "anchor": "John.20.1-John.20.10; John.20.11-John.20.18",
       "review_note": "Classic broken 'they Christ must rise' and 'his bodily presence look further' clauses. French conveys resurrection necessity and looking beyond present bodily presence. Exact historical wording not established; retain provisionally.",
-      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Acts.4",
@@ -463,7 +503,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Acts.4.23-Acts.4.31",
       "review_note": "Classic Is 17; both editions explicitly flag unresolved abbreviated Isaiah reference. No destination invented.",
-      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Acts.8",
@@ -513,7 +557,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Rom.5.1-Rom.5.5",
       "review_note": "Classic power of the enemy versus modern divine power/French puissance divine; meaningful divergent reading, retain provisionally pending primary witness.",
-      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Rom.13",
@@ -523,7 +571,12 @@
       "status": "blocked_historical_witness",
       "anchor": "Rom.13.1-Rom.13.7",
       "review_note": "Classic linked 2Cor.2.2 while visible sequence 1Ti 2:1, 2 suggests 1 Timothy 2:2. Modern and French linked 1Tim.2.1 and 1Tim.2.2 exactly match each other. Preserve previous correction pending primary witness and occurrence inventory.",
-      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "existing_french_link_correction_verified_from_visible_source_label",
+        "note": "Classic visible 1Ti 2:1, 2 unambiguously denotes 1Tim.2.2, despite malformed active 2Cor.2.2. Existing Modern/French active 1Tim.2.2 confirmed. French markup action not required; printed provenance remains unverified."
+      }
     },
     {
       "id": "R-1Cor.3",
@@ -573,6 +626,10 @@
           "https://www.bibliaplus.org/en/commentaries/2/matthew-henry-commentary-on-the-whole-bible/1-corinthians/15/20-34"
         ],
         "observation": "Search results reproduce the same defective wording; independence of textual lineage not established. Do not treat repeated digital copies as historical corroboration."
+      },
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
       }
     },
     {
@@ -583,7 +640,11 @@
       "status": "blocked_historical_witness",
       "anchor": "2Cor.10.7-2Cor.10.11",
       "review_note": "Classic malformed 'We must not think that none outward appearance'; French preserves intelligible warning against judging Christian faith or ministry by worldly appearance. Exact missing wording awaits historical witness.",
-      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-2Cor.12",
@@ -951,19 +1012,40 @@
       "id": "R-1Kgs.2",
       "chapter": "1Kgs.2",
       "origin": "FINAL_REVIEW.json/residual_reconciliation; #599 where applicable",
-      "status": "blocked_historical_witness"
+      "status": "blocked_historical_witness",
+      "anchor": "1Kgs.2.5-1Kgs.2.11",
+      "locator": "malformed clause about Solomon's throne and Joab's murders",
+      "review_note": "FINAL_REVIEW.json residual_reconciliation record 4: pinned classic and cited Biblia digital witness share incomplete wording. Existing modern/French reconstruction retained provisionally.",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Deut.32",
       "chapter": "Deut.32",
       "origin": "FINAL_REVIEW.json/residual_reconciliation; #599 where applicable",
-      "status": "blocked_historical_witness"
+      "status": "blocked_historical_witness",
+      "anchor": "Deut.32.3-Deut.32.6",
+      "locator": "defective negation of habitual, notorious and unrepented sin",
+      "review_note": "Issue #599 and FINAL_REVIEW.json residual_reconciliation record 5: intact classic clauses restored; the defective negation remains provisional.",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Josh.9",
       "chapter": "Josh.9",
       "origin": "FINAL_REVIEW.json/residual_reconciliation; #599 where applicable",
-      "status": "blocked_historical_witness"
+      "status": "blocked_historical_witness",
+      "anchor": "Josh.9.3-Josh.9.13",
+      "locator": "two lacunae in the warning about lying and the Gibeonites' story",
+      "review_note": "Issue #599 and FINAL_REVIEW.json residual_reconciliation record 6: intact classic clauses restored; the two broken clauses remain provisional.",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Job.2",
@@ -973,7 +1055,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Job.2.11-Job.2.13",
       "review_note": "Classic projection ends the visit exhortation with 'we must look life'. Modern/French convey a duty of genuine compassion; exact missing wording not established.",
-      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification.",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Job.3",
@@ -1003,7 +1089,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Job.32.15-Job.32.22",
       "review_note": "Classic projection 'Could we set the wrath Lord always before us' is malformed. Modern/French refer to the Lord's mercy and terrors of his wrath; retain provisionally, exact wording unresolved.",
-      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification.",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Job.33",
@@ -1013,7 +1103,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Job.33.29-Job.33.33",
       "review_note": "Classic projection 'By whatever means we are kept back from the we shall bless the Lord' lacks text. Modern/French refer to being turned away from ruin and gratitude even for painful means. Exact missing object and transition not attested.",
-      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification.",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Job.34",
@@ -1033,7 +1127,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Job.36.1-Job.36.4; Job.36.24-Job.36.33",
       "review_note": "First section repeats the statement about the true reason for Job's trials; modern/French convey the intelligible statement once. Last section has 'cause the Lord to his face'; French describes sins coming between us and his face, but the missing verb remains unverified.",
-      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification.",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Ps.4",
@@ -1043,7 +1141,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Ps.4.1-Ps.4.5",
       "review_note": "Classic repeats part of the exhortation to await conscience's answer and not excuse sin; the intervening confidence sentence is damaged. Modern/French retain coherent exhortation and confidence in God alone, supported by the closing biblical quotation. Exact missing wording is not attested.",
-      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification.",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     },
     {
       "id": "R-Ps.17",
@@ -1063,7 +1165,11 @@
       "status": "blocked_historical_witness",
       "anchor": "Ps.18.29-Ps.18.50",
       "review_note": "Classic projection interleaves seeking release, prayer without reconciliation, and David as a type of Jesus. Modern/French express these coherent themes; exact ordering and missing wording not established. French retains the later classic reconciliation-or-subjection expression.",
-      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification.",
+      "historical_witness_worklist": {
+        "path": "HISTORICAL_WITNESS_WORKLIST.json",
+        "disposition": "historical_witness_required"
+      }
     }
   ],
   "additional_unscoped_work": [
@@ -1295,7 +1401,25 @@
       }
     ],
     "policy": "Do not import wording from the complete commentary or another abridgment as if attested in this exact concise edition.",
-    "last_result": "Ten formerly unscoped chapter dossiers recovered and classified from issue #596 cohort 5. Priority printed comparator is the already documented Moody Press edition identified by CrossWire, not an arbitrary abridgment. No actual printed pages inspected; 24 blocked chapter dossiers now require witness verification."
+    "last_result": "All 24 blocked chapter dossiers now have explicit bounded source locators, including three previously unscoped cases; 28 unique projected markers located directly in pinned classic XML. Existing Rom.13 markup correction confirmed independently of print provenance from explicit source label. Complete-commentary diagnostics and restricted printed access recorded; no printed witness certified or manuscript change.",
+    "worklist": "HISTORICAL_WITNESS_WORKLIST.json",
+    "summary": {
+      "historical_dossiers": 24,
+      "exact_normalized_classic_loci": 28,
+      "missing_locator_records_completed": 3,
+      "already_corrected_reference_verified": 1,
+      "full_commentary_diagnostic_cases": 4,
+      "digital_duplicate_checked": 1,
+      "printed_witnesses_certified": 0,
+      "historical_certifications_open": 24,
+      "reference_context_overlap_open": [
+        "1Kgs.6"
+      ],
+      "reference_context_overlap_including_corrected": [
+        "1Kgs.6",
+        "John.20"
+      ]
+    }
   },
   "reference_occurrence_inventory": {
     "path": "REFERENCE_OCCURRENCE_INVENTORY.json",
