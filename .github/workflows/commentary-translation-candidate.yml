@@ -1,0 +1,105 @@
+name: Check French commentary OSIS candidate (read-only)
+on:
+  push:
+    branches: [feature/hmcc-french-translation]
+    paths:
+      - '.github/workflows/commentary-translation-candidate.yml'
+      - 'scripts/commentary_translation_packets.py'
+      - 'tests/test_commentary_translation_packets.py'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  osis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      EDITORIAL: sources/cleaned/commentaries/fr/hmcc-french/editorial
+      MODERN: sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml
+      MODERN_SHA: 784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install existing XML and test dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run existing and new translation regression tests
+        run: python -m unittest discover -s tests -p test_commentary_translation_packets.py -v
+      - name: Verify all manuscript structures and exact revision receipts
+        run: |
+          python scripts/commentary_translation_packets.py check \
+            --modern "$MODERN" --modern-sha "$MODERN_SHA" \
+            --manuscripts "$EDITORIAL/manuscripts" \
+            --restorations "$EDITORIAL/FINAL_REVIEW.json" \
+            --revisions "$EDITORIAL/STRUCTURAL_REVISIONS.json"
+      - name: Reconstruct complete French OSIS in disposable runner
+        run: |
+          python scripts/commentary_translation_packets.py assemble \
+            --modern "$MODERN" --modern-sha "$MODERN_SHA" \
+            --manuscripts "$EDITORIAL/manuscripts" \
+            --restorations "$EDITORIAL/FINAL_REVIEW.json" \
+            --revisions "$EDITORIAL/STRUCTURAL_REVISIONS.json" \
+            --header "$EDITORIAL/CCMH_HEADER.xml" --language fr \
+            --output "$RUNNER_TEMP/ccmh-candidate.osis.xml"
+          PYTHONPATH=scripts python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          from lxml import etree
+          from commentary_translation_packets import chapters, read, OSIS, exact_content
+          from source_osis_inventory import _source_tree
+          output = Path(os.environ["RUNNER_TEMP"]) / "ccmh-candidate.osis.xml"
+          raw = output.read_bytes()
+          root = _source_tree(raw)
+          source = read(os.environ["MODERN"], os.environ["MODERN_SHA"])
+          target = chapters(root)
+          assert list(target) == list(chapters(source))
+          editorial = Path(os.environ["EDITORIAL"])
+          for key, node in target.items():
+              expected = etree.parse(str(editorial / "manuscripts" / (key + ".xml"))).getroot()
+              assert exact_content(expected) == exact_content(node), key
+          text = root.find(OSIS + "osisText")
+          assert text.get("osisIDWork") == "CCMH"
+          assert text.get("{http://www.w3.org/XML/1998/namespace}lang") == "fr"
+          result = {
+              "status": "assembled_not_release_approved",
+              "commit": os.environ["GITHUB_SHA"],
+              "chapter_count": len(target),
+              "chapter_content_readback_matches": len(target),
+              "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest(),
+              "osis_work": text.get("osisIDWork"),
+              "commentary_sections": sum(n.get("annotateType") == "commentary" for n in root.iter(OSIS + "div")),
+              "active_reference_elements": sum(1 for _ in root.iter(OSIS + "reference")),
+              "notes": sum(1 for _ in root.iter(OSIS + "note")),
+              "publication": False,
+          }
+          print(json.dumps(result))
+          PY
+      - name: Fetch and verify official pinned OSIS schema
+        run: python scripts/fetch_reviewed_schema.py --directory "$RUNNER_TEMP/reviewed-osis"
+      - name: Check official XSD without transforming the candidate
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json, os
+          from collections import Counter
+          from pathlib import Path
+          from lxml import etree
+          from guard_osis import _schema, POLICY_PATH
+          temp = Path(os.environ["RUNNER_TEMP"])
+          policy = json.loads(POLICY_PATH.read_text())
+          schema, digest = _schema(policy, temp / "reviewed-osis/osisCore.2.1.1-cw-latest.xsd")
+          doc = etree.parse(str(temp / "ccmh-candidate.osis.xml"), etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False))
+          ok = schema.validate(doc)
+          receipt = {
+              "official_xsd_valid": ok, "schema_sha256": digest,
+              "error_count": len(schema.error_log),
+              "error_types": dict(Counter(e.type_name for e in schema.error_log)),
+              "first_error_lines": [e.line for e in list(schema.error_log)[:20]],
+              "publication": False,
+          }
+          print(json.dumps(receipt))
+          raise SystemExit(0 if ok else 1)
+          PY
