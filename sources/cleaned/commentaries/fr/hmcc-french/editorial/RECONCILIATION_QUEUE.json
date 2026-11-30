@@ -313,8 +313,8 @@
       "locator": "range",
       "origin": "FINAL_REVIEW.json/cohort 11",
       "status": "french_contextual_reading_retained",
-      "anchor": "Acts.12.12-Acts.12.19 (exact section anchor to confirm)",
-      "review_note": "Classic range of persecutors; modern rage, French fureur. Context supports existing rendering; section locator not independently verified.",
+      "anchor": "Acts.12.12-Acts.12.19",
+      "review_note": "Classic range of persecutors; modern rage, French fureur. Context supports existing rendering; no historical emendation certified.",
       "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
