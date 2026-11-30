@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "French reference occurrence verification against inventory; untagged editorial additions and remaining historical witnesses",
+  "next": "Review French heading/outline relocation and semantic anchors; inventory untagged additions and unresolved replacement candidates; obtain historical witness.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -1299,7 +1299,7 @@
   },
   "reference_occurrence_inventory": {
     "path": "REFERENCE_OCCURRENCE_INVENTORY.json",
-    "status": "English source occurrence extraction complete; French and semantic reconciliation pending",
+    "status": "English inventory complete; French targeted destination/note/quarantine screening completed on 36 chapters, plus 3 preface chapters; other checks pending",
     "counts": {
       "classic": 1204,
       "modern": 1209,
@@ -1308,6 +1308,22 @@
       "section_difference_chapters": 2,
       "modern_notes": 27,
       "quarantine": 11
+    },
+    "french_screening": {
+      "target_difference_chapters_checked": 28,
+      "distinct_targeted_chapters": 36,
+      "active_reference_occurrences_checked": 125,
+      "explicit_note_identities_checked": 27,
+      "quarantine_elements_count_checked": 11,
+      "ordered_target_mismatches": 0,
+      "note_identity_mismatches": 0,
+      "quarantine_count_mismatches": 0,
+      "additional_preface_chapters_checked": 3
+    },
+    "anchor_classification": {
+      "same_target_to_outline_or_chapter_heading": 466,
+      "range_relocated_to_own_section_heading": 24,
+      "reference_relocated_to_book_preface_paragraph": 6
     }
   }
 }
