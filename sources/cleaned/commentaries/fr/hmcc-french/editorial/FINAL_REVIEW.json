@@ -5,8 +5,8 @@
   "source_cache_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
   "source_master_commit": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
   "total_chapters": 1189,
-  "cumulative_reviewed": 900,
-  "next": "Nah.1",
+  "cumulative_reviewed": 1000,
+  "next": "John.4",
   "cohorts": [
     {
       "id": 1,
@@ -7070,6 +7070,1038 @@
           "paragraphs": 41,
           "reference_elements": 0,
           "source_projection_words": 700,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "range": "Nah.1–John.3",
+      "technical_screening": {
+        "chapters": 100,
+        "source_text_segments": 10569,
+        "source_projection_words": 93535,
+        "paragraphs": 5074,
+        "reference_elements": 98,
+        "structural_failures": 0,
+        "method": "Ordered tag/attribute and nonempty text segment count comparison with pinned modern packets, repeated on final edited manuscripts; not full XML/OSIS schema validation.",
+        "observations": [
+          "100 manuscripts modified; 0 unchanged. No manuscript added or removed. Existing reference and grouping anomalies retained for review."
+        ]
+      },
+      "editorial_review": {
+        "chapters_read": 100,
+        "method": "Second-pass AI comparison against pinned classic reading projections; modern packets used primarily for structural checks; not independent audit",
+        "corrected_manuscripts": [
+          "Nah.1",
+          "Nah.2",
+          "Nah.3",
+          "Hab.1",
+          "Hab.2",
+          "Hab.3",
+          "Zeph.1",
+          "Zeph.2",
+          "Zeph.3",
+          "Hag.1",
+          "Hag.2",
+          "Zech.1",
+          "Zech.2",
+          "Zech.3",
+          "Zech.4",
+          "Zech.5",
+          "Zech.6",
+          "Zech.7",
+          "Zech.8",
+          "Zech.9",
+          "Zech.10",
+          "Zech.11",
+          "Zech.12",
+          "Zech.13",
+          "Zech.14",
+          "Mal.1",
+          "Mal.2",
+          "Mal.3",
+          "Mal.4",
+          "Matt.1",
+          "Matt.2",
+          "Matt.3",
+          "Matt.4",
+          "Matt.5",
+          "Matt.6",
+          "Matt.7",
+          "Matt.8",
+          "Matt.9",
+          "Matt.10",
+          "Matt.11",
+          "Matt.12",
+          "Matt.13",
+          "Matt.14",
+          "Matt.15",
+          "Matt.16",
+          "Matt.17",
+          "Matt.18",
+          "Matt.19",
+          "Matt.20",
+          "Matt.21",
+          "Matt.22",
+          "Matt.23",
+          "Matt.24",
+          "Matt.25",
+          "Matt.26",
+          "Matt.27",
+          "Matt.28",
+          "Mark.1",
+          "Mark.2",
+          "Mark.3",
+          "Mark.4",
+          "Mark.5",
+          "Mark.6",
+          "Mark.7",
+          "Mark.8",
+          "Mark.9",
+          "Mark.10",
+          "Mark.11",
+          "Mark.12",
+          "Mark.13",
+          "Mark.14",
+          "Mark.15",
+          "Mark.16",
+          "Luke.1",
+          "Luke.2",
+          "Luke.3",
+          "Luke.4",
+          "Luke.5",
+          "Luke.6",
+          "Luke.7",
+          "Luke.8",
+          "Luke.9",
+          "Luke.10",
+          "Luke.11",
+          "Luke.12",
+          "Luke.13",
+          "Luke.14",
+          "Luke.15",
+          "Luke.16",
+          "Luke.17",
+          "Luke.18",
+          "Luke.19",
+          "Luke.20",
+          "Luke.21",
+          "Luke.22",
+          "Luke.23",
+          "Luke.24",
+          "John.1",
+          "John.2",
+          "John.3"
+        ],
+        "correction_issue": 596,
+        "decisions": [
+          "Restore classic doctrinal precision, conditional and absolute assertions, divine wrath and judgment, repentance, grace, Christ's deity and salvation; correct visible French spacing and grammar without changing ordered markup.",
+          "Potential substantial omissions in Matthew 3:1–6 and the final section of Zechariah 8 require reconciliation against both English masters; do not silently introduce missing structural blocks. Review inherited introduction omissions and additions against primary witnesses.",
+          "Record suspected classic transcription and reference anomalies: Matthew 10 ('a slave for every sore'), Matthew 12 ('to froward'), Mark 16 ('The men ran' in the account of the women), Luke 1 (Jewish/Gentile origin and 'he believers'), Luke 17 (outline ranges swapped), John 3 ('Something is wrong' in regeneration passage); retain inherited explicit reference corrections and historical attributions pending primary-witness review.",
+          "No English master, reference target, markup structure or publication state modified. Independent editorial review, reconciliation of omissions and inherited additions, and full-corpus technical validation remain necessary."
+        ],
+        "status": "cohort reviewed and corrected; pending independent editorial validation and full-corpus technical validation"
+      },
+      "chapters": [
+        {
+          "chapter": "Nah.1",
+          "segments": 46,
+          "paragraphs": 29,
+          "reference_elements": 1,
+          "source_projection_words": 446,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Nah.2",
+          "segments": 33,
+          "paragraphs": 18,
+          "reference_elements": 0,
+          "source_projection_words": 266,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Nah.3",
+          "segments": 37,
+          "paragraphs": 20,
+          "reference_elements": 0,
+          "source_projection_words": 275,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Hab.1",
+          "segments": 54,
+          "paragraphs": 29,
+          "reference_elements": 0,
+          "source_projection_words": 509,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Hab.2",
+          "segments": 81,
+          "paragraphs": 45,
+          "reference_elements": 0,
+          "source_projection_words": 794,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Hab.3",
+          "segments": 89,
+          "paragraphs": 41,
+          "reference_elements": 0,
+          "source_projection_words": 679,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zeph.1",
+          "segments": 57,
+          "paragraphs": 29,
+          "reference_elements": 0,
+          "source_projection_words": 490,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zeph.2",
+          "segments": 45,
+          "paragraphs": 22,
+          "reference_elements": 0,
+          "source_projection_words": 340,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zeph.3",
+          "segments": 56,
+          "paragraphs": 31,
+          "reference_elements": 0,
+          "source_projection_words": 494,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Hag.1",
+          "segments": 76,
+          "paragraphs": 42,
+          "reference_elements": 1,
+          "source_projection_words": 711,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Hag.2",
+          "segments": 80,
+          "paragraphs": 43,
+          "reference_elements": 0,
+          "source_projection_words": 758,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.1",
+          "segments": 88,
+          "paragraphs": 47,
+          "reference_elements": 0,
+          "source_projection_words": 917,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.2",
+          "segments": 68,
+          "paragraphs": 33,
+          "reference_elements": 1,
+          "source_projection_words": 575,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.3",
+          "segments": 88,
+          "paragraphs": 43,
+          "reference_elements": 1,
+          "source_projection_words": 750,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.4",
+          "segments": 77,
+          "paragraphs": 38,
+          "reference_elements": 1,
+          "source_projection_words": 638,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.5",
+          "segments": 48,
+          "paragraphs": 21,
+          "reference_elements": 1,
+          "source_projection_words": 457,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.6",
+          "segments": 65,
+          "paragraphs": 28,
+          "reference_elements": 0,
+          "source_projection_words": 566,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.7",
+          "segments": 48,
+          "paragraphs": 23,
+          "reference_elements": 0,
+          "source_projection_words": 393,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.8",
+          "segments": 78,
+          "paragraphs": 33,
+          "reference_elements": 0,
+          "source_projection_words": 680,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.9",
+          "segments": 76,
+          "paragraphs": 37,
+          "reference_elements": 0,
+          "source_projection_words": 568,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.10",
+          "segments": 54,
+          "paragraphs": 21,
+          "reference_elements": 0,
+          "source_projection_words": 374,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.11",
+          "segments": 81,
+          "paragraphs": 34,
+          "reference_elements": 0,
+          "source_projection_words": 596,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.12",
+          "segments": 41,
+          "paragraphs": 18,
+          "reference_elements": 0,
+          "source_projection_words": 401,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.13",
+          "segments": 80,
+          "paragraphs": 34,
+          "reference_elements": 1,
+          "source_projection_words": 633,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Zech.14",
+          "segments": 74,
+          "paragraphs": 35,
+          "reference_elements": 0,
+          "source_projection_words": 631,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mal.1",
+          "segments": 76,
+          "paragraphs": 32,
+          "reference_elements": 0,
+          "source_projection_words": 608,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mal.2",
+          "segments": 70,
+          "paragraphs": 32,
+          "reference_elements": 0,
+          "source_projection_words": 522,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mal.3",
+          "segments": 98,
+          "paragraphs": 52,
+          "reference_elements": 0,
+          "source_projection_words": 824,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mal.4",
+          "segments": 78,
+          "paragraphs": 34,
+          "reference_elements": 0,
+          "source_projection_words": 647,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.1",
+          "segments": 82,
+          "paragraphs": 32,
+          "reference_elements": 4,
+          "source_projection_words": 644,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.2",
+          "segments": 112,
+          "paragraphs": 51,
+          "reference_elements": 0,
+          "source_projection_words": 919,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.3",
+          "segments": 153,
+          "paragraphs": 69,
+          "reference_elements": 9,
+          "source_projection_words": 1414,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.4",
+          "segments": 146,
+          "paragraphs": 81,
+          "reference_elements": 3,
+          "source_projection_words": 1305,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.5",
+          "segments": 236,
+          "paragraphs": 115,
+          "reference_elements": 2,
+          "source_projection_words": 1764,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.6",
+          "segments": 144,
+          "paragraphs": 60,
+          "reference_elements": 3,
+          "source_projection_words": 1687,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.7",
+          "segments": 116,
+          "paragraphs": 59,
+          "reference_elements": 0,
+          "source_projection_words": 1357,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.8",
+          "segments": 149,
+          "paragraphs": 70,
+          "reference_elements": 3,
+          "source_projection_words": 1690,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.9",
+          "segments": 192,
+          "paragraphs": 92,
+          "reference_elements": 2,
+          "source_projection_words": 1790,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.10",
+          "segments": 142,
+          "paragraphs": 72,
+          "reference_elements": 1,
+          "source_projection_words": 1154,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.11",
+          "segments": 137,
+          "paragraphs": 71,
+          "reference_elements": 0,
+          "source_projection_words": 1244,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.12",
+          "segments": 146,
+          "paragraphs": 71,
+          "reference_elements": 3,
+          "source_projection_words": 1512,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.13",
+          "segments": 141,
+          "paragraphs": 67,
+          "reference_elements": 4,
+          "source_projection_words": 1487,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.14",
+          "segments": 107,
+          "paragraphs": 58,
+          "reference_elements": 1,
+          "source_projection_words": 967,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.15",
+          "segments": 120,
+          "paragraphs": 61,
+          "reference_elements": 1,
+          "source_projection_words": 1018,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.16",
+          "segments": 128,
+          "paragraphs": 56,
+          "reference_elements": 0,
+          "source_projection_words": 1003,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.17",
+          "segments": 99,
+          "paragraphs": 48,
+          "reference_elements": 0,
+          "source_projection_words": 763,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.18",
+          "segments": 95,
+          "paragraphs": 57,
+          "reference_elements": 0,
+          "source_projection_words": 907,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.19",
+          "segments": 137,
+          "paragraphs": 75,
+          "reference_elements": 0,
+          "source_projection_words": 1230,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.20",
+          "segments": 161,
+          "paragraphs": 75,
+          "reference_elements": 4,
+          "source_projection_words": 1309,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.21",
+          "segments": 117,
+          "paragraphs": 56,
+          "reference_elements": 2,
+          "source_projection_words": 1049,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.22",
+          "segments": 138,
+          "paragraphs": 66,
+          "reference_elements": 3,
+          "source_projection_words": 1307,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.23",
+          "segments": 117,
+          "paragraphs": 48,
+          "reference_elements": 6,
+          "source_projection_words": 790,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.24",
+          "segments": 128,
+          "paragraphs": 69,
+          "reference_elements": 1,
+          "source_projection_words": 1418,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.25",
+          "segments": 152,
+          "paragraphs": 80,
+          "reference_elements": 1,
+          "source_projection_words": 1388,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.26",
+          "segments": 231,
+          "paragraphs": 120,
+          "reference_elements": 0,
+          "source_projection_words": 2052,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.27",
+          "segments": 223,
+          "paragraphs": 115,
+          "reference_elements": 3,
+          "source_projection_words": 2006,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Matt.28",
+          "segments": 166,
+          "paragraphs": 78,
+          "reference_elements": 0,
+          "source_projection_words": 1214,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.1",
+          "segments": 168,
+          "paragraphs": 77,
+          "reference_elements": 4,
+          "source_projection_words": 1521,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.2",
+          "segments": 78,
+          "paragraphs": 39,
+          "reference_elements": 0,
+          "source_projection_words": 662,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.3",
+          "segments": 80,
+          "paragraphs": 34,
+          "reference_elements": 0,
+          "source_projection_words": 621,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.4",
+          "segments": 81,
+          "paragraphs": 38,
+          "reference_elements": 0,
+          "source_projection_words": 657,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.5",
+          "segments": 87,
+          "paragraphs": 42,
+          "reference_elements": 1,
+          "source_projection_words": 687,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.6",
+          "segments": 99,
+          "paragraphs": 45,
+          "reference_elements": 0,
+          "source_projection_words": 724,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.7",
+          "segments": 64,
+          "paragraphs": 27,
+          "reference_elements": 0,
+          "source_projection_words": 490,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.8",
+          "segments": 75,
+          "paragraphs": 35,
+          "reference_elements": 0,
+          "source_projection_words": 582,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.9",
+          "segments": 95,
+          "paragraphs": 42,
+          "reference_elements": 0,
+          "source_projection_words": 727,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.10",
+          "segments": 126,
+          "paragraphs": 57,
+          "reference_elements": 3,
+          "source_projection_words": 1027,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.11",
+          "segments": 84,
+          "paragraphs": 37,
+          "reference_elements": 0,
+          "source_projection_words": 546,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.12",
+          "segments": 104,
+          "paragraphs": 45,
+          "reference_elements": 0,
+          "source_projection_words": 917,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.13",
+          "segments": 91,
+          "paragraphs": 39,
+          "reference_elements": 0,
+          "source_projection_words": 652,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.14",
+          "segments": 91,
+          "paragraphs": 47,
+          "reference_elements": 0,
+          "source_projection_words": 1236,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.15",
+          "segments": 103,
+          "paragraphs": 52,
+          "reference_elements": 2,
+          "source_projection_words": 1098,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Mark.16",
+          "segments": 82,
+          "paragraphs": 34,
+          "reference_elements": 1,
+          "source_projection_words": 829,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.1",
+          "segments": 159,
+          "paragraphs": 76,
+          "reference_elements": 4,
+          "source_projection_words": 1579,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.2",
+          "segments": 139,
+          "paragraphs": 75,
+          "reference_elements": 0,
+          "source_projection_words": 1441,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.3",
+          "segments": 116,
+          "paragraphs": 48,
+          "reference_elements": 3,
+          "source_projection_words": 1038,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.4",
+          "segments": 109,
+          "paragraphs": 51,
+          "reference_elements": 1,
+          "source_projection_words": 996,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.5",
+          "segments": 76,
+          "paragraphs": 37,
+          "reference_elements": 0,
+          "source_projection_words": 682,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.6",
+          "segments": 91,
+          "paragraphs": 46,
+          "reference_elements": 0,
+          "source_projection_words": 795,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.7",
+          "segments": 89,
+          "paragraphs": 41,
+          "reference_elements": 0,
+          "source_projection_words": 758,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.8",
+          "segments": 97,
+          "paragraphs": 42,
+          "reference_elements": 0,
+          "source_projection_words": 742,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.9",
+          "segments": 154,
+          "paragraphs": 79,
+          "reference_elements": 1,
+          "source_projection_words": 1336,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.10",
+          "segments": 106,
+          "paragraphs": 53,
+          "reference_elements": 0,
+          "source_projection_words": 893,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.11",
+          "segments": 95,
+          "paragraphs": 41,
+          "reference_elements": 0,
+          "source_projection_words": 962,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.12",
+          "segments": 95,
+          "paragraphs": 44,
+          "reference_elements": 1,
+          "source_projection_words": 1110,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.13",
+          "segments": 94,
+          "paragraphs": 46,
+          "reference_elements": 0,
+          "source_projection_words": 860,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.14",
+          "segments": 70,
+          "paragraphs": 34,
+          "reference_elements": 0,
+          "source_projection_words": 603,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.15",
+          "segments": 106,
+          "paragraphs": 49,
+          "reference_elements": 0,
+          "source_projection_words": 953,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.16",
+          "segments": 109,
+          "paragraphs": 52,
+          "reference_elements": 3,
+          "source_projection_words": 973,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.17",
+          "segments": 61,
+          "paragraphs": 23,
+          "reference_elements": 0,
+          "source_projection_words": 416,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.18",
+          "segments": 115,
+          "paragraphs": 55,
+          "reference_elements": 1,
+          "source_projection_words": 880,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.19",
+          "segments": 92,
+          "paragraphs": 43,
+          "reference_elements": 2,
+          "source_projection_words": 708,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.20",
+          "segments": 88,
+          "paragraphs": 42,
+          "reference_elements": 3,
+          "source_projection_words": 732,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.21",
+          "segments": 87,
+          "paragraphs": 43,
+          "reference_elements": 0,
+          "source_projection_words": 924,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.22",
+          "segments": 176,
+          "paragraphs": 74,
+          "reference_elements": 0,
+          "source_projection_words": 1357,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.23",
+          "segments": 134,
+          "paragraphs": 65,
+          "reference_elements": 0,
+          "source_projection_words": 1213,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Luke.24",
+          "segments": 149,
+          "paragraphs": 78,
+          "reference_elements": 0,
+          "source_projection_words": 1369,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "John.1",
+          "segments": 236,
+          "paragraphs": 101,
+          "reference_elements": 2,
+          "source_projection_words": 1905,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "John.2",
+          "segments": 90,
+          "paragraphs": 47,
+          "reference_elements": 2,
+          "source_projection_words": 701,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "John.3",
+          "segments": 171,
+          "paragraphs": 83,
+          "reference_elements": 1,
+          "source_projection_words": 1703,
           "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
           "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
         }
