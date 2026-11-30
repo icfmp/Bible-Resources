@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Execute unit regressions, complete receipt-aware check, assemble the CCMH OSIS editorial candidate using the reviewed target header, run official XSD and inventory checks, then native SWORD/reader validation. Keep all unresolved editorial and release gates open.",
+  "next": "Retain the exact already-XSD-validated CCMH working OSIS in the editorial branch; remove temporary write permission from the workflow after successful retention. Then validate compiler projection, SWORD readback, readers, and regenerate the script registry. Editorial and release gates remain open.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2448,7 +2448,7 @@
     "next": "Prepare explicitly reviewed French candidate metadata/header and non-chapter inventory; run Python regression and full check with both --restorations FINAL_REVIEW.json and --revisions STRUCTURAL_REVISIONS.json; assemble candidate, validate OSIS/XSD, compile and read back SWORD; regenerate tool registry. Keep unresolved editorial cases open."
   },
   "osis_candidate_preparation": {
-    "status": "header_and_reproducible_assembly_prepared_runtime_pending",
+    "status": "assembled_and_official_xsd_validated_working_file_retention_pending",
     "header": "CCMH_HEADER.xml",
     "target_identity": {
       "display_title": "Commentaire Concis de Matthew Henry",
@@ -2462,6 +2462,32 @@
       "candidate_header": "CCMH_HEADER.xml",
       "publication_status": "not_authorized"
     },
-    "non_chapter_policy": "Pinned modern source has no non-header text outside chapter containers, as recorded in FINAL_REVIEW.json. Generic header-only assembly fails on any nonblank outside-chapter text; classic-only introductions already restored in chapter manuscripts. Rights, independent audit and historical decisions remain open."
+    "non_chapter_policy": "Pinned modern source has no non-header text outside chapter containers, as recorded in FINAL_REVIEW.json. Generic header-only assembly fails on any nonblank outside-chapter text; classic-only introductions already restored in chapter manuscripts. Rights, independent audit and historical decisions remain open.",
+    "technical_receipt": {
+      "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46537088457",
+      "tested_commit": "bf9eec41125951761c8908678867fbce4cd76118",
+      "job_id": 142265799414,
+      "regression_tests_passed": 7,
+      "checked_fragments": 1189,
+      "checked_restorations": 8,
+      "checked_revision_receipts": 54,
+      "assembled_chapters": 1189,
+      "exact_content_readback_matches": 1189,
+      "bytes": 6451443,
+      "sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+      "commentary_sections": 4049,
+      "active_reference_elements": 1217,
+      "notes": 73,
+      "official_xsd_valid": true,
+      "schema_sha256": "bee01a2e957e9128a60328639761922b7aa701edad5efa5c8e885f762ff1baa2",
+      "xsd_errors": 0,
+      "publication": false
+    },
+    "working_candidate_path": "CCMH_CANDIDATE.osis.xml",
+    "limitations": [
+      "This is an editorial candidate, not an approved release. Native compiler projection, SWORD readback and independent reader/editorial tests remain pending.",
+      "Historical and reference/outline dossiers remain open. No new manuscript edits or rights authorization.",
+      "The first CI job assembled the complete file in a disposable runner. A guarded branch-only regeneration will retain the exact SHA-pinned candidate in the editorial directory, not the catalogue or a module payload."
+    ]
   }
 }
