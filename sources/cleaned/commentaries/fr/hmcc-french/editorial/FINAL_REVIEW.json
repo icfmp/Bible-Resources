@@ -10856,10 +10856,189 @@
             "Romains — Introduction au livre"
           ]
         ]
+      },
+      {
+        "book": "1Cor",
+        "chapter": "1Cor.1",
+        "source_words": 203,
+        "paragraphs": 11,
+        "references": 0,
+        "changes": [
+          [
+            "1 Corinthiens — Introduction au livre (traduction française candidate)",
+            "1 Corinthiens — Introduction au livre"
+          ],
+          [
+            "remédier aux désordres et aux abus qui lui avaient été signalés",
+            "appliquer les remèdes appropriés aux désordres et aux abus qui régnaient parmi eux et dont il avait été informé"
+          ]
+        ]
+      },
+      {
+        "book": "2Cor",
+        "chapter": "2Cor.1",
+        "source_words": 180,
+        "paragraphs": 11,
+        "references": 0,
+        "changes": [
+          [
+            "2 Corinthiens — Introduction au livre (traduction française candidate)",
+            "2 Corinthiens — Introduction au livre"
+          ],
+          [
+            "Cette réaction lui donna des raisons de remercier Dieu",
+            "Cette réaction remplit son cœur de reconnaissance envers Dieu"
+          ]
+        ]
+      },
+      {
+        "book": "Eph",
+        "chapter": "Eph.1",
+        "source_words": 112,
+        "paragraphs": 7,
+        "references": 0,
+        "changes": [
+          [
+            "Éphésiens — Introduction au livre (traduction française candidate)",
+            "Éphésiens — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "Phil",
+        "chapter": "Phil.1",
+        "source_words": 90,
+        "paragraphs": 5,
+        "references": 0,
+        "changes": [
+          [
+            "Philippiens — Introduction au livre (traduction française candidate)",
+            "Philippiens — Introduction au livre"
+          ],
+          [
+            "portaient un profond intérêt à ",
+            "se souciaient profondément de "
+          ]
+        ]
+      },
+      {
+        "book": "Col",
+        "chapter": "Col.1",
+        "source_words": 118,
+        "paragraphs": 4,
+        "references": 0,
+        "changes": [
+          [
+            "Colossiens — Introduction au livre (traduction française candidate)",
+            "Colossiens — Introduction au livre"
+          ],
+          [
+            "contre <hi type=\"bold\">les enseignants judaïsants</hi>",
+            "contre les manœuvres <hi type=\"bold\">des enseignants judaïsants</hi>"
+          ],
+          [
+            "chapitres</hi> ,",
+            "chapitres</hi>,"
+          ],
+          [
+            "derniers</hi> ,",
+            "derniers</hi>,"
+          ],
+          [
+            "salut</hi> .",
+            "salut</hi>."
+          ]
+        ]
+      },
+      {
+        "book": "1Thess",
+        "chapter": "1Thess.1",
+        "source_words": 60,
+        "paragraphs": 4,
+        "references": 0,
+        "changes": [
+          [
+            "1 Thessaloniciens — Introduction au livre (traduction française candidate)",
+            "1 Thessaloniciens — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "2Thess",
+        "chapter": "2Thess.1",
+        "source_words": 151,
+        "paragraphs": 8,
+        "references": 0,
+        "changes": [
+          [
+            "2 Thessaloniciens — Introduction au livre (traduction française candidate)",
+            "2 Thessaloniciens — Introduction au livre"
+          ],
+          [
+            "certains croyants avaient compris",
+            "beaucoup de croyants avaient compris"
+          ],
+          [
+            "le retour de Christ et le jour du jugement surviendraient de leur vivant",
+            "le retour de Christ était imminent et que le jour du jugement surviendrait de leur vivant"
+          ],
+          [
+            "sa certitude</hi> , non parce que sa date avait été révélée.",
+            "sa certitude</hi>."
+          ]
+        ],
+        "note": "Removed the modern witness's explanatory inference about an unrevealed date from Henry's argument; classic explicitly grounds nearness in certainty. Modern English source unchanged."
+      },
+      {
+        "book": "1Tim",
+        "chapter": "1Tim.1",
+        "source_words": 112,
+        "paragraphs": 6,
+        "references": 0,
+        "changes": [
+          [
+            "1 Timothée — Introduction au livre (traduction française candidate)",
+            "1 Timothée — Introduction au livre"
+          ],
+          [
+            "Il l'exhortait à remplir cette responsabilité avec la plus grande",
+            "Il l'exhortait à veiller constamment à remplir cette responsabilité avec la plus grande"
+          ]
+        ]
+      },
+      {
+        "book": "2Tim",
+        "chapter": "2Tim.1",
+        "source_words": 106,
+        "paragraphs": 4,
+        "references": 0,
+        "changes": [
+          [
+            "2 Timothée — Introduction au livre (traduction française candidate)",
+            "2 Timothée — Introduction au livre"
+          ],
+          [
+            "lettre personnelle</hi> ,",
+            "lettre personnelle</hi>,"
+          ]
+        ]
+      },
+      {
+        "book": "Titus",
+        "chapter": "Titus.1",
+        "source_words": 77,
+        "paragraphs": 3,
+        "references": 0,
+        "changes": [
+          [
+            "Tite — Introduction au livre (version française candidate)",
+            "Tite — Introduction au livre"
+          ]
+        ]
       }
     ],
     "status": "partial cohort; direct AI editorial comparison, ordered tags equal; not independent or schema validation",
     "cache_commit": "2558295b5c0a166ee7c6352dcb9ba03121e04fac",
-    "next": "1Cor"
+    "next": "Phlm"
   }
 }
