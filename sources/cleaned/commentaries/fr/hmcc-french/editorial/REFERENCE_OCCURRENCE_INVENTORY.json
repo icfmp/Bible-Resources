@@ -22332,8 +22332,8 @@
       "baseline": "f9c35ececfa3185bb21b1843b3b344c0a18c6401",
       "method": "Balanced literal tag traversal of pinned French chapter manuscripts; compare ordered targets, containing section, immediate parent role and reference resp against the modern occurrence; compare displayed numeric ranges. Does not certify surrounding translated heading meaning or XML schema.",
       "summary": {
-        "chapters": 10,
-        "occurrences": 10,
+        "chapters": 23,
+        "occurrences": 24,
         "ordered_target_mismatches": 0,
         "location_mismatches": 0,
         "visible_range_mismatches": 0,
@@ -22584,6 +22584,350 @@
                 "title:BibleResourcesModernEditorialHeading",
                 "BibleResourcesOriginalSourceRangeInModernSectionHeading",
                 "versets 20–34"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "2Kgs.23": {
+          "manuscript_blob": "571a2a6aba14a9be48fcad8f983af4696d005f01",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                "2Kgs.23.31-2Kgs.23.37",
+                "2Kgs.23.31-2Kgs.23.37",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 31–37"
+              ],
+              "actual": [
+                "2Kgs.23.31-2Kgs.23.37",
+                "2Kgs.23.31-2Kgs.23.37",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 31–37"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "1Chr.22": {
+          "manuscript_blob": "720277d1784c55f6391363a8ae4e69203f4c1eba",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                "1Chr.22.17-1Chr.22.19",
+                "1Chr.22.17-1Chr.22.19",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 17–19"
+              ],
+              "actual": [
+                "1Chr.22.17-1Chr.22.19",
+                "1Chr.22.17-1Chr.22.19",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 17–19"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Job.1": {
+          "manuscript_blob": "7995dad98ec28563f95afdad9f3013dc694c354c",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 3,
+              "expected": [
+                "Job.1.20-Job.1.22",
+                "Job.1.20-Job.1.22",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 20–22"
+              ],
+              "actual": [
+                "Job.1.20-Job.1.22",
+                "Job.1.20-Job.1.22",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 20–22"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Job.12": {
+          "manuscript_blob": "26b5d10972bbb9e289cd21eb798bb972974c1feb",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                "Job.12.12-Job.12.25",
+                "Job.12.12-Job.12.25",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 12–25"
+              ],
+              "actual": [
+                "Job.12.12-Job.12.25",
+                "Job.12.12-Job.12.25",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 12–25"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Job.27": {
+          "manuscript_blob": "0168e3bae6e6e35b5f9ed1251e81931e5eb152f9",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                "Job.27.11-Job.27.23",
+                "Job.27.11-Job.27.23",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 11–23"
+              ],
+              "actual": [
+                "Job.27.11-Job.27.23",
+                "Job.27.11-Job.27.23",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 11–23"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Job.28": {
+          "manuscript_blob": "3f650bfebc76029327410711b88d62d12443043a",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                "Job.28.20-Job.28.28",
+                "Job.28.20-Job.28.28",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 20–28"
+              ],
+              "actual": [
+                "Job.28.20-Job.28.28",
+                "Job.28.20-Job.28.28",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 20–28"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Job.42": {
+          "manuscript_blob": "b10ad0b75d8e664bab2ee049b716304be97da693",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 3,
+              "expected": [
+                "Job.42.10-Job.42.17",
+                "Job.42.10-Job.42.17",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 10–17"
+              ],
+              "actual": [
+                "Job.42.10-Job.42.17",
+                "Job.42.10-Job.42.17",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 10–17"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.3": {
+          "manuscript_blob": "20e221807b2414be27c7a8794b1c2bea687db24b",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 2,
+              "expected": [
+                "Ezek.3.12-Ezek.3.21",
+                "Ezek.3.12-Ezek.3.21",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 12–21"
+              ],
+              "actual": [
+                "Ezek.3.12-Ezek.3.21",
+                "Ezek.3.12-Ezek.3.21",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 12–21"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                "Ezek.3.22-Ezek.3.27",
+                "Ezek.3.22-Ezek.3.27",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 22–27"
+              ],
+              "actual": [
+                "Ezek.3.22-Ezek.3.27",
+                "Ezek.3.22-Ezek.3.27",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 22–27"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Zech.4": {
+          "manuscript_blob": "5d728dd997be53aeca15e7c8697acea1a8b644df",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                "Zech.4.11-Zech.4.14",
+                "Zech.4.11-Zech.4.14",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 11–14"
+              ],
+              "actual": [
+                "Zech.4.11-Zech.4.14",
+                "Zech.4.11-Zech.4.14",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 11–14"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Eph.4": {
+          "manuscript_blob": "085b9eb84bc69cfcb380973c196b3a95aaa69706",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                "Eph.4.17-Eph.4.24",
+                "Eph.4.17-Eph.4.24",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 17–24"
+              ],
+              "actual": [
+                "Eph.4.17-Eph.4.24",
+                "Eph.4.17-Eph.4.24",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 17–24"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Eph.6": {
+          "manuscript_blob": "19cfd9bf0daa45bc5ec167aeec121783758137b5",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                "Eph.6.19-Eph.6.24",
+                "Eph.6.19-Eph.6.24",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 19–24"
+              ],
+              "actual": [
+                "Eph.6.19-Eph.6.24",
+                "Eph.6.19-Eph.6.24",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 19–24"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Phil.2": {
+          "manuscript_blob": "d17ae08ba146e3a17eede7592a148009381ab41e",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 3,
+              "expected": [
+                "Phil.2.19-Phil.2.30",
+                "Phil.2.19-Phil.2.30",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 19–30"
+              ],
+              "actual": [
+                "Phil.2.19-Phil.2.30",
+                "Phil.2.19-Phil.2.30",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 19–30"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "2Tim.1": {
+          "manuscript_blob": "dd8a1a7b71a162579582f7b5282cb86b125655ac",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                "2Tim.1.15-2Tim.1.18",
+                "2Tim.1.15-2Tim.1.18",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "verses 15–18"
+              ],
+              "actual": [
+                "2Tim.1.15-2Tim.1.18",
+                "2Tim.1.15-2Tim.1.18",
+                "title:BibleResourcesModernEditorialHeading",
+                "BibleResourcesOriginalSourceRangeInModernSectionHeading",
+                "versets 15–18"
               ],
               "location_equal": true,
               "visible_range_equal": true
