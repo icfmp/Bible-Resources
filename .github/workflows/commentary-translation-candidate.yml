@@ -1,4 +1,4 @@
-name: Check French commentary OSIS candidate (read-only)
+name: Check French commentary OSIS and SWORD candidate (read-only)
 on:
   push:
     branches: [feature/hmcc-french-translation]
@@ -16,7 +16,7 @@ permissions:
 jobs:
   osis:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 20
     env:
       EDITORIAL: sources/cleaned/commentaries/fr/hmcc-french/editorial
       MODERN: sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml
@@ -104,5 +104,174 @@ jobs:
               "publication": False,
           }
           print(json.dumps(receipt))
+          raise SystemExit(0 if ok else 1)
+          PY
+      - name: Install stock SWORD compiler and native inspectors
+        run: |
+          set -euo pipefail
+          timeout 90s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 update
+          timeout 120s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 install -y libsword-utils libsword-dev diatheke
+          g++ -std=c++17 -O2 -I/usr/include/sword scripts/sword_native_commentary_index.cpp -o "$RUNNER_TEMP/ccmh-index" -lsword
+          g++ -std=c++17 -O2 -I/usr/include/sword scripts/sword_native_commentary_raw_corpus.cpp -o "$RUNNER_TEMP/ccmh-raw" -lsword
+      - name: Compile the unchanged validated candidate into isolated zCom
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/ccmh-sword"
+          mkdir -p "$root/mods.d" "$root/modules/comments/zcom/ccmh"
+          cmp "$RUNNER_TEMP/ccmh-candidate.osis.xml" "$EDITORIAL/CCMH_CANDIDATE.osis.xml"
+          timeout 240s osis2mod "$root/modules/comments/zcom/ccmh" "$RUNNER_TEMP/ccmh-candidate.osis.xml" -z z -b 3 > "$RUNNER_TEMP/ccmh-compiler.log" 2>&1
+          cat > "$root/mods.d/ccmh.conf" <<'EOF'
+          [CCMH]
+          Description=Commentaire Concis de Matthew Henry
+          Abbreviation=CCMH
+          Version=0.0.0
+          DataPath=./modules/comments/zcom/ccmh/
+          ModDrv=zCom
+          CompressType=ZIP
+          BlockType=CHAPTER
+          Lang=fr
+          Versification=KJV
+          SourceType=OSIS
+          Encoding=UTF-8
+          DistributionLicense=Private
+          EOF
+          dpkg-query -W libsword-utils libsword-dev diatheke
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          root = Path(os.environ["RUNNER_TEMP"]) / "ccmh-sword"
+          files = sorted(p for p in root.rglob("*") if p.is_file())
+          assert len(files) == 7
+          print(json.dumps({"compiled": True, "module_id": "CCMH", "members": [
+              {"path": p.relative_to(root).as_posix(), "bytes": p.stat().st_size,
+               "sha256": hashlib.sha256(p.read_bytes()).hexdigest()} for p in files],
+              "publication": False}))
+          PY
+      - name: Compare the full native commentary with its OSIS source
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import collections, hashlib, json, os, re, subprocess
+          from pathlib import Path
+          from lxml import etree
+          from commentary_translation_packets import chapters, OSIS
+          from source_osis_inventory import _source_tree
+          from sword_native_raw_corpus_inventory import parse_native_raw_corpus
+          temp = Path(os.environ["RUNNER_TEMP"])
+          root = _source_tree((temp / "ccmh-candidate.osis.xml").read_bytes())
+          env = dict(os.environ, SWORD_PATH=str(temp / "ccmh-sword"))
+          index = subprocess.check_output([str(temp / "ccmh-index"), "CCMH"], env=env, text=True)
+          native_keys = {line.split("\t")[1] for line in index.splitlines() if line.startswith("K\t")}
+          registry = subprocess.check_output([str(temp / "ccmh-index"), "CCMH", "--chapter-registry"], env=env, text=True)
+          limits = {r.split("\t")[1]: int(r.split("\t")[2]) for r in registry.splitlines() if r.startswith("R\t")}
+          def normalized(node):
+              return re.sub(r"\s+", "", "".join(node.itertext()))
+          def local(n):
+              return etree.QName(n).localname
+          def refs(n):
+              return [(e.get("osisRef"), normalized(e)) for e in n.iter() if local(e) == "reference"]
+          def notes(n):
+              return [(e.get("type"), normalized(e)) for e in n.iter() if local(e) == "note"]
+          def subseq(want, actual):
+              it = iter(actual)
+              return all(any(x == y for y in it) for x in want)
+          wanted, sections, intros = set(), [], []
+          for chapter, element in chapters(root).items():
+              for pos, part in enumerate(element):
+                  if part.get("annotateType") == "commentary":
+                      keys = []
+                      for token in part.get("annotateRef").split():
+                          endpoints = token.split("-")
+                          first, last = endpoints[0], endpoints[-1]
+                          c1, v1 = first.rsplit(".", 1)
+                          c2, v2 = last.rsplit(".", 1)
+                          assert c1 == c2 == chapter and 1 <= int(v1) <= int(v2) <= limits[chapter]
+                          keys.extend(f"{chapter}.{v}" for v in range(int(v1), int(v2) + 1))
+                      wanted.update(keys)
+                      sections.append((chapter, pos, keys, normalized(part), refs(part), notes(part)))
+                  else:
+                      intros.append((chapter, pos, normalized(part), refs(part), notes(part)))
+          records, groups, parsed, failures = {}, collections.defaultdict(set), {}, []
+          def capture(kind, key, raw):
+              sha = hashlib.sha256(raw).hexdigest()
+              if sha not in parsed:
+                  try:
+                      node = etree.fromstring(b"<doc>" + raw + b"</doc>",
+                            etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False))
+                      parsed[sha] = (normalized(node), refs(node), notes(node))
+                  except (etree.XMLSyntaxError, ValueError):
+                      parsed[sha] = None
+              records[(kind, key)] = sha
+              if kind == "K":
+                  groups[key.rsplit(".", 1)[0]].add(sha)
+              elif kind == "I":
+                  chapter = key[:-2] if key.endswith(".0") else key
+                  groups[chapter].add(sha)
+                  if "." not in chapter:
+                      groups[chapter + ".1"].add(sha)
+          with subprocess.Popen([str(temp / "ccmh-raw"), "CCMH"], env=env, stdout=subprocess.PIPE,
+                                stderr=subprocess.DEVNULL) as proc:
+              report, keys, native_intros, top = parse_native_raw_corpus(proc.stdout, on_entry=capture)
+              assert proc.wait(timeout=240) == 0
+          assert set(keys) == native_keys
+          counts = collections.Counter()
+          for chapter, pos, keys, text, links, nn in sections:
+              results = [parsed.get(records.get(("K", k))) for k in keys]
+              checks = [all(x is not None and text in x[0] for x in results),
+                        all(x is not None and subseq(links, x[1]) for x in results),
+                        all(x is not None and subseq(nn, x[2]) for x in results)]
+              for label, good in zip(("section_text", "section_reference", "section_note"), checks):
+                  counts[label + "_pass"] += good
+                  if not good: failures.append((label, chapter, pos))
+          for chapter, pos, text, links, nn in intros:
+              results = [parsed[h] for h in groups[chapter] if parsed[h] is not None]
+              checks = [any(text in x[0] for x in results),
+                        not links or any(text in x[0] and subseq(links, x[1]) for x in results),
+                        not nn or any(text in x[0] and subseq(nn, x[2]) for x in results)]
+              for label, good in zip(("intro_text", "intro_reference", "intro_note"), checks):
+                  counts[label + "_pass"] += good
+                  if not good: failures.append((label, chapter, pos))
+          adjacency = subprocess.check_output([str(temp / "ccmh-index"), "CCMH", "--adjacent-links"], env=env, text=True)
+          adjacent = {tuple(x.split("\t")[1:3]): x.split("\t")[3] == "1"
+                      for x in adjacency.splitlines() if x.startswith("L\t")}
+          expected_pairs = {(a,b) for _,_,kk,_,_,_ in sections for a,b in zip(kk,kk[1:])
+                            if a.rsplit(".",1)[0] == b.rsplit(".",1)[0] and
+                            int(b.rsplit(".",1)[1]) == int(a.rsplit(".",1)[1])+1}
+          missing_aliases = sorted(x for x in expected_pairs if not adjacent.get(x, False))
+          result = {"expected_verse_keys": len(wanted), "actual_verse_keys": len(native_keys),
+                    "missing_keys": len(wanted-native_keys), "extra_keys": len(native_keys-wanted),
+                    "missing_key_samples": sorted(wanted-native_keys)[:20],
+                    "extra_key_samples": sorted(native_keys-wanted)[:20],
+                    "native_intro_keys": len(native_intros), "native_top_keys": len(top),
+                    "native_raw_corpus_sha256": report["all_native_raw_entries_ordered_sha256"],
+                    "unique_raw_bodies": len(parsed),
+                    "unparseable_unique_raw_bodies": sum(x is None for x in parsed.values()),
+                    "sections": len(sections), "intro_and_outline_blocks": len(intros),
+                    "expected_adjacent_range_links": len(expected_pairs),
+                    "native_adjacent_range_links_missing": len(missing_aliases),
+                    "missing_alias_samples": missing_aliases[:10],
+                    "checks": dict(counts), "failure_counts": dict(collections.Counter(x[0] for x in failures)),
+                    "failure_samples": failures[:25], "publication": False,
+                    "whitespace_insensitive_substring_and_ordered_reference_note_containment_only": True}
+          print(json.dumps(result))
+          (temp / "ccmh-native-receipt.json").write_text(json.dumps(result, indent=2) + "\n")
+          PY
+      - name: Independent diatheke reader smoke and gate on native comparison
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json, os, subprocess, hashlib
+          from pathlib import Path
+          temp = Path(os.environ["RUNNER_TEMP"])
+          env = dict(os.environ, SWORD_PATH=str(temp / "ccmh-sword"))
+          from lxml import etree
+          samples = []
+          for key in ["Genesis 1:1", "Genesis 17:27", "Leviticus 19:37", "Psalms 108:13",
+                      "Matthew 13:24", "Matthew 13:36", "John 20:30", "Revelation 22:21"]:
+              raw = subprocess.check_output(["diatheke","-b","CCMH","-f","OSIS","-k",key], env=env, timeout=35)
+              samples.append({"key":key,"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest(),"nontrivial":len(raw)>100})
+          print(json.dumps({"diatheke_samples":samples,"gui_reader_verified":False,"publication":False}))
+          r = json.loads((temp / "ccmh-native-receipt.json").read_text())
+          ok = (all(x["nontrivial"] for x in samples) and not r["missing_keys"] and not r["extra_keys"]
+                and not r["failure_counts"] and not r["native_adjacent_range_links_missing"]
+                and not r["unparseable_unique_raw_bodies"])
           raise SystemExit(0 if ok else 1)
           PY
