@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "R-1Chr.1",
+  "next": "R-John.10",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -31,91 +31,130 @@
       "chapter": "1Chr.1",
       "locator": "duplicate wording",
       "origin": "FINAL_REVIEW.json/cohort 4",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "1Chr.1.1-1Chr.1.27",
+      "review_note": "Classic repeats an incomplete phrase about national descent; modern and French give the complete statement once, without loss of meaning. Retain.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-1Chr.16",
       "chapter": "1Chr.16",
       "locator": "incomplete clause",
       "origin": "FINAL_REVIEW.json/cohort 4",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "1Chr.16.7-1Chr.16.36",
+      "review_note": "Classic broken clause 'the great matter of our joy his people of old'; existing French remembers the covenant thankfully as earlier believers did. Plausible but exact missing connective not certified.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-1Chr.22",
       "chapter": "1Chr.22",
       "locator": "outline typo",
       "origin": "FINAL_REVIEW.json/cohort 4",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "chapter outline, 17–19",
+      "review_note": "Classic and modern 'prices commanded to assist'; French princes correctly conveys the immediate chapter context. Actual section anchors agree. Retain contextual reading.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Ps.104",
       "chapter": "Ps.104",
       "locator": "corrupt isolated phrase",
       "origin": "FINAL_REVIEW.json/cohort 6",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "Ps.104.10-Ps.104.18",
+      "review_note": "Classic isolated 'the earth, varying in different lands' after Creator's kindness is absent from both modern and French. The intact surrounding material is present. Establish the missing clause from historical concise witness before restoring.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Ps.86",
       "chapter": "Ps.86",
       "locator": "repeated sentence",
       "origin": "FINAL_REVIEW.json/cohort 6",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "Ps.86.8-Ps.86.17",
+      "review_note": "Classic repeats the opening of the sentence about being taught God's way and truth; modern and French convey the complete sentence once. Retain.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Ps.119",
       "chapter": "Ps.119",
       "locator": "duplicated text",
       "origin": "FINAL_REVIEW.json/cohort 6",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "opening commentary; tempter paragraph",
+      "review_note": "Classic duplicates the tail of the preceding sentence and beginning of the tempter sentence. Existing modern/French convey the continuous sense without repetition. Retain.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Ps.137",
       "chapter": "Ps.137",
       "locator": "incomplete/corrupt clause",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "Ps.137.5-Ps.137.9",
+      "review_note": "Classic malformed 'If temporal advantages ever render a profession, the worst calamity has befallen him' is omitted from modern and French. Do not invent missing wording; seek historical concise witness. The earlier compiled/complied apparent typo is contextually rendered correctly in French.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Prov.14",
       "chapter": "Prov.14",
       "locator": "section grouping",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "chapter section inventory",
+      "review_note": "Classic projection, modern and French anchors match exactly (33 each); no separate section 13; 26–27 grouped. No French-specific structural difference. Preserve pending occurrence inventory.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Prov.16",
       "chapter": "Prov.16",
       "locator": "section grouping",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "chapter section inventory",
+      "review_note": "Classic projection, modern and French anchors match exactly (28 each); no separate 10 or 20; ranges 14–15, 27–28 and 29–30 grouped. Preserve source grouping pending occurrence inventory.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Prov.22",
       "chapter": "Prov.22",
       "locator": "section grouping",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "chapter section inventory",
+      "review_note": "Classic projection, modern and French anchors match exactly (21 each), ending at 28. No later commentary invented; preserve pending occurrence inventory.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Eccl.5",
       "chapter": "Eccl.5",
       "locator": "previous reference correction",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "chapter outline, 9–17",
+      "review_note": "Classic visible range 9–7; modern/French 9–17 matches actual commentary section. Preserve previous correction and account for it in occurrence inventory.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Eccl.10",
       "chapter": "Eccl.10",
       "locator": "previous reference correction",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "Eccl.10.11-Eccl.10.15",
+      "review_note": "Classic Isa.25.8; both modern/French preserve explicit note about source and linked Isa.35.8. The note says verification required; no destination changed. Historical witness and occurrence reconciliation remain necessary.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Song.1",
       "chapter": "Song.1",
       "locator": "previous reference correction",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "book introduction and chapter 1 reference occurrences",
+      "review_note": "Modern/French linked destinations match exactly (9 each). Classic projection contains 2Cor.3.1, 1Cor.7.8, 1Cor.10.11 where modern/French use Jer.3.1, Song.1.7–8, Song.1.10–11. Preserve existing explicit source correction decisions; verify occurrence-level provenance separately.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Isa.63",
@@ -132,28 +171,40 @@
       "chapter": "Jer.22",
       "locator": "outline identification",
       "origin": "FINAL_REVIEW.json/cohort 8",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "chapter outline, 10–19",
+      "review_note": "Classic and modern identify Jehoiakim and Jeconiah; French Jojakim and Jéconias faithfully preserve that historical identification. No silent harmonization. Historical accuracy is distinct from fidelity.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Jer.50",
       "chapter": "Jer.50",
       "locator": "malformed outline ranges",
       "origin": "FINAL_REVIEW.json/cohort 8",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "chapter outline",
+      "review_note": "Classic malformed linked range endpoints Jer.3.8 and Jer.7.17; modern/French preserve visible composite ranges and identical actual four commentary sections. Reconcile linked occurrence provenance separately.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Dan.1",
       "chapter": "Dan.1",
       "locator": "introduction chronology and Jehoiachin; do not redo completed introduction review",
       "origin": "FINAL_REVIEW.json/cohort 9",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "book introduction",
+      "review_note": "Classic fourth year of Jehoiachin, 606 BC is explicitly attributed to Henry in modern and French. French preserves Jojakin and date; independent historical review remains distinct. No repeat introduction audit claimed.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Ezek.19",
       "chapter": "Ezek.19",
       "locator": "royal identification",
       "origin": "FINAL_REVIEW.json/cohort 9",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "chapter outline, 1–9",
+      "review_note": "Classic and modern identify Jehoahaz and Jehoiakim; French Joachaz and Jojakim faithfully preserve source identification. No historical harmonization; historical review remains distinct.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Dan.12",
@@ -217,7 +268,10 @@
       "chapter": "Luke.17",
       "locator": "swapped outline ranges",
       "origin": "FINAL_REVIEW.json/cohort 10",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "chapter outline, 1–19",
+      "review_note": "Classic visible outline swaps 11–19 and 1–10; modern/French correct the two ranges to match the commentary anchors. Preserve prior correction pending occurrence inventory.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-John.3",
@@ -234,14 +288,20 @@
       "chapter": "John.15",
       "locator": "outline fragment",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "chapter outline, 18–25",
+      "review_note": "Classic and modern outline contain only 'foretold'; French 'Prédit.' preserves the incomplete source. Historical concise witness required before restoring missing subject.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Rom.11",
       "chapter": "Rom.11",
       "locator": "incomplete clause",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "Rom.11.22-Rom.11.32",
+      "review_note": "Classic incomplete 'Christ, the true become one sheep-fold'; modern/French preserve the intelligible substance of faith in Christ and one flock under the great Shepherd. Missing wording not certified; retain provisionally.",
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-2Cor.11",
@@ -696,6 +756,36 @@
         "R-John.12",
         "R-Rev.12",
         "R-2Cor.11"
+      ]
+    },
+    {
+      "id": 2,
+      "chapter_cases": 20,
+      "scope": "targeted residual triage and French reconciliation; non-actionable cases explicitly deferred",
+      "corrected_manuscripts": 0,
+      "source_cache": "354b145094512d69ec5649a39338a9989cd5fe0e",
+      "limitations": "No new manuscript change, direct historical witness research, full parser/XSD or independent audit. Matching chapter section inventories verified where applicable; not occurrence-level certification.",
+      "records": [
+        "R-1Chr.1",
+        "R-1Chr.16",
+        "R-1Chr.22",
+        "R-Ps.104",
+        "R-Ps.86",
+        "R-Ps.119",
+        "R-Ps.137",
+        "R-Prov.14",
+        "R-Prov.16",
+        "R-Prov.22",
+        "R-Eccl.5",
+        "R-Eccl.10",
+        "R-Song.1",
+        "R-Jer.22",
+        "R-Jer.50",
+        "R-Dan.1",
+        "R-Ezek.19",
+        "R-Luke.17",
+        "R-John.15",
+        "R-Rom.11"
       ]
     }
   ]
