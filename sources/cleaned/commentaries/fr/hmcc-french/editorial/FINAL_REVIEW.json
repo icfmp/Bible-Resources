@@ -5,8 +5,8 @@
   "source_cache_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
   "source_master_commit": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
   "total_chapters": 1189,
-  "cumulative_reviewed": 1000,
-  "next": "John.4",
+  "cumulative_reviewed": 1100,
+  "next": "Eph.4",
   "cohorts": [
     {
       "id": 1,
@@ -8104,6 +8104,1038 @@
           "source_projection_words": 1703,
           "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet; targeted edits retain tags and counts",
           "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "range": "John.4–Eph.3",
+      "technical_screening": {
+        "chapters": 100,
+        "source_text_segments": 11298,
+        "source_projection_words": 97035,
+        "paragraphs": 5096,
+        "reference_elements": 58,
+        "structural_failures": 0,
+        "method": "All 100 final manuscripts re-fetched from verification commit 27c1cb8f76d774d07d0f2cd8ef48d35924235707 and compared with pinned modern packets for ordered tags/attributes and nonempty text counts. No full OSIS schema validation.",
+        "observations": [
+          "100 manuscripts changed. No manuscript added or removed. Existing source grouping and reference issues retained for review."
+        ]
+      },
+      "editorial_review": {
+        "chapters_read": 100,
+        "method": "Second-pass AI comparison against pinned classic reading projections, targeted text corrections and typographic repairs; not independent audit",
+        "corrected_manuscripts": [
+          "John.4",
+          "John.5",
+          "John.6",
+          "John.7",
+          "John.8",
+          "John.9",
+          "John.10",
+          "John.11",
+          "John.12",
+          "John.13",
+          "John.14",
+          "John.15",
+          "John.16",
+          "John.17",
+          "John.18",
+          "John.19",
+          "John.20",
+          "John.21",
+          "Acts.1",
+          "Acts.2",
+          "Acts.3",
+          "Acts.4",
+          "Acts.5",
+          "Acts.6",
+          "Acts.7",
+          "Acts.8",
+          "Acts.9",
+          "Acts.10",
+          "Acts.11",
+          "Acts.12",
+          "Acts.13",
+          "Acts.14",
+          "Acts.15",
+          "Acts.16",
+          "Acts.17",
+          "Acts.18",
+          "Acts.19",
+          "Acts.20",
+          "Acts.21",
+          "Acts.22",
+          "Acts.23",
+          "Acts.24",
+          "Acts.25",
+          "Acts.26",
+          "Acts.27",
+          "Acts.28",
+          "Rom.1",
+          "Rom.2",
+          "Rom.3",
+          "Rom.4",
+          "Rom.5",
+          "Rom.6",
+          "Rom.7",
+          "Rom.8",
+          "Rom.9",
+          "Rom.10",
+          "Rom.11",
+          "Rom.12",
+          "Rom.13",
+          "Rom.14",
+          "Rom.15",
+          "Rom.16",
+          "1Cor.1",
+          "1Cor.2",
+          "1Cor.3",
+          "1Cor.4",
+          "1Cor.5",
+          "1Cor.6",
+          "1Cor.7",
+          "1Cor.8",
+          "1Cor.9",
+          "1Cor.10",
+          "1Cor.11",
+          "1Cor.12",
+          "1Cor.13",
+          "1Cor.14",
+          "1Cor.15",
+          "1Cor.16",
+          "2Cor.1",
+          "2Cor.2",
+          "2Cor.3",
+          "2Cor.4",
+          "2Cor.5",
+          "2Cor.6",
+          "2Cor.7",
+          "2Cor.8",
+          "2Cor.9",
+          "2Cor.10",
+          "2Cor.11",
+          "2Cor.12",
+          "2Cor.13",
+          "Gal.1",
+          "Gal.2",
+          "Gal.3",
+          "Gal.4",
+          "Gal.5",
+          "Gal.6",
+          "Eph.1",
+          "Eph.2",
+          "Eph.3"
+        ],
+        "correction_issue": 596,
+        "decisions": [
+          "Restore classic doctrinal precision, especially justification by faith, sanctification, grace and divine agency; correct punctuation and word spacing; retain the inherited markup and attribution of historical readings.",
+          "Galatians 1: the book introduction including the Luther quotation is absent from both pinned modern packet and French manuscript; verify and restore through an explicit structural reconciliation rather than silently inserting a new section. John 15 outline fragment, Romans 11 incomplete clause, and 2 Corinthians 11 outline range 1–14 overlap need source verification.",
+          "Suspected classic transcription issues: John 10 ('our'), John 12 ('the troubled'), John 20 malformed clauses, Acts 4 ('Is 17'), Acts 8/19 ('coverts'), Acts 12 ('range'), Acts 19 ('never design'), Romans 2 duplicated fragment, Romans 5 ('power of the enemy'), Romans 13 inconsistent reference marker (2Cor.2.2 versus 1Tim.2.2), 1 Corinthians 3 ('day of trail'), 1 Corinthians 12 displaced cross-reference, 1 Corinthians 15 malformed sentence and duplicated resurrection clause, 2 Corinthians 10 malformed appearance sentence and 2 Corinthians 12 ('vast verses'). Preserve source files, inherited conjectural readings and reference markup pending primary-witness review.",
+          "Some initial exact-string corrections did not match inline markup; key cases rechecked and corrected, further independent review must cover remaining candidates, inherited additions and omissions. No claim of exhaustive semantic equivalence or final editorial certification. Full-corpus OSIS validation remains pending."
+        ],
+        "status": "cohort reviewed and corrected; pending independent editorial validation and full-corpus technical validation"
+      },
+      "chapters": [
+        {
+          "chapter": "John.4",
+          "segments": 146,
+          "paragraphs": 79,
+          "reference_elements": 1,
+          "source_projection_words": 1354,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.5",
+          "segments": 135,
+          "paragraphs": 64,
+          "reference_elements": 0,
+          "source_projection_words": 1262,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.6",
+          "segments": 182,
+          "paragraphs": 79,
+          "reference_elements": 0,
+          "source_projection_words": 1349,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.7",
+          "segments": 94,
+          "paragraphs": 50,
+          "reference_elements": 0,
+          "source_projection_words": 779,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.8",
+          "segments": 189,
+          "paragraphs": 97,
+          "reference_elements": 7,
+          "source_projection_words": 1547,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.9",
+          "segments": 84,
+          "paragraphs": 30,
+          "reference_elements": 3,
+          "source_projection_words": 1188,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.10",
+          "segments": 104,
+          "paragraphs": 42,
+          "reference_elements": 0,
+          "source_projection_words": 930,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.11",
+          "segments": 125,
+          "paragraphs": 56,
+          "reference_elements": 0,
+          "source_projection_words": 1625,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.12",
+          "segments": 106,
+          "paragraphs": 47,
+          "reference_elements": 0,
+          "source_projection_words": 1150,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.13",
+          "segments": 79,
+          "paragraphs": 34,
+          "reference_elements": 0,
+          "source_projection_words": 1044,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.14",
+          "segments": 116,
+          "paragraphs": 49,
+          "reference_elements": 0,
+          "source_projection_words": 1117,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.15",
+          "segments": 75,
+          "paragraphs": 36,
+          "reference_elements": 0,
+          "source_projection_words": 736,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.16",
+          "segments": 119,
+          "paragraphs": 58,
+          "reference_elements": 0,
+          "source_projection_words": 1254,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.17",
+          "segments": 112,
+          "paragraphs": 46,
+          "reference_elements": 0,
+          "source_projection_words": 1036,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.18",
+          "segments": 101,
+          "paragraphs": 49,
+          "reference_elements": 0,
+          "source_projection_words": 1002,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.19",
+          "segments": 121,
+          "paragraphs": 54,
+          "reference_elements": 3,
+          "source_projection_words": 1030,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.20",
+          "segments": 118,
+          "paragraphs": 54,
+          "reference_elements": 2,
+          "source_projection_words": 1248,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "John.21",
+          "segments": 105,
+          "paragraphs": 53,
+          "reference_elements": 1,
+          "source_projection_words": 1056,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.1",
+          "segments": 102,
+          "paragraphs": 43,
+          "reference_elements": 0,
+          "source_projection_words": 864,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.2",
+          "segments": 141,
+          "paragraphs": 65,
+          "reference_elements": 0,
+          "source_projection_words": 1320,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.3",
+          "segments": 80,
+          "paragraphs": 33,
+          "reference_elements": 0,
+          "source_projection_words": 672,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.4",
+          "segments": 112,
+          "paragraphs": 50,
+          "reference_elements": 0,
+          "source_projection_words": 1075,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.5",
+          "segments": 112,
+          "paragraphs": 54,
+          "reference_elements": 0,
+          "source_projection_words": 1043,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.6",
+          "segments": 44,
+          "paragraphs": 17,
+          "reference_elements": 0,
+          "source_projection_words": 319,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.7",
+          "segments": 146,
+          "paragraphs": 74,
+          "reference_elements": 1,
+          "source_projection_words": 1378,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.8",
+          "segments": 108,
+          "paragraphs": 53,
+          "reference_elements": 0,
+          "source_projection_words": 1083,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.9",
+          "segments": 130,
+          "paragraphs": 61,
+          "reference_elements": 1,
+          "source_projection_words": 1217,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.10",
+          "segments": 125,
+          "paragraphs": 55,
+          "reference_elements": 0,
+          "source_projection_words": 1042,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.11",
+          "segments": 83,
+          "paragraphs": 38,
+          "reference_elements": 0,
+          "source_projection_words": 716,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.12",
+          "segments": 89,
+          "paragraphs": 46,
+          "reference_elements": 1,
+          "source_projection_words": 783,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.13",
+          "segments": 140,
+          "paragraphs": 70,
+          "reference_elements": 1,
+          "source_projection_words": 1362,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.14",
+          "segments": 87,
+          "paragraphs": 44,
+          "reference_elements": 0,
+          "source_projection_words": 868,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.15",
+          "segments": 104,
+          "paragraphs": 48,
+          "reference_elements": 0,
+          "source_projection_words": 907,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.16",
+          "segments": 121,
+          "paragraphs": 62,
+          "reference_elements": 0,
+          "source_projection_words": 1024,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.17",
+          "segments": 111,
+          "paragraphs": 52,
+          "reference_elements": 0,
+          "source_projection_words": 918,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.18",
+          "segments": 113,
+          "paragraphs": 59,
+          "reference_elements": 0,
+          "source_projection_words": 956,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.19",
+          "segments": 106,
+          "paragraphs": 50,
+          "reference_elements": 0,
+          "source_projection_words": 1000,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.20",
+          "segments": 174,
+          "paragraphs": 77,
+          "reference_elements": 0,
+          "source_projection_words": 1323,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.21",
+          "segments": 80,
+          "paragraphs": 42,
+          "reference_elements": 0,
+          "source_projection_words": 972,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.22",
+          "segments": 80,
+          "paragraphs": 34,
+          "reference_elements": 0,
+          "source_projection_words": 722,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.23",
+          "segments": 65,
+          "paragraphs": 35,
+          "reference_elements": 0,
+          "source_projection_words": 641,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.24",
+          "segments": 80,
+          "paragraphs": 44,
+          "reference_elements": 0,
+          "source_projection_words": 820,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.25",
+          "segments": 55,
+          "paragraphs": 28,
+          "reference_elements": 0,
+          "source_projection_words": 520,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.26",
+          "segments": 119,
+          "paragraphs": 57,
+          "reference_elements": 0,
+          "source_projection_words": 1202,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.27",
+          "segments": 124,
+          "paragraphs": 68,
+          "reference_elements": 0,
+          "source_projection_words": 1151,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Acts.28",
+          "segments": 129,
+          "paragraphs": 65,
+          "reference_elements": 2,
+          "source_projection_words": 1299,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.1",
+          "segments": 144,
+          "paragraphs": 57,
+          "reference_elements": 1,
+          "source_projection_words": 1215,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.2",
+          "segments": 95,
+          "paragraphs": 40,
+          "reference_elements": 0,
+          "source_projection_words": 673,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.3",
+          "segments": 131,
+          "paragraphs": 58,
+          "reference_elements": 0,
+          "source_projection_words": 856,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.4",
+          "segments": 118,
+          "paragraphs": 44,
+          "reference_elements": 3,
+          "source_projection_words": 842,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.5",
+          "segments": 174,
+          "paragraphs": 69,
+          "reference_elements": 2,
+          "source_projection_words": 1356,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.6",
+          "segments": 120,
+          "paragraphs": 57,
+          "reference_elements": 0,
+          "source_projection_words": 910,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.7",
+          "segments": 163,
+          "paragraphs": 80,
+          "reference_elements": 0,
+          "source_projection_words": 1805,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.8",
+          "segments": 225,
+          "paragraphs": 116,
+          "reference_elements": 1,
+          "source_projection_words": 2001,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.9",
+          "segments": 137,
+          "paragraphs": 63,
+          "reference_elements": 0,
+          "source_projection_words": 1197,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.10",
+          "segments": 110,
+          "paragraphs": 47,
+          "reference_elements": 0,
+          "source_projection_words": 866,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.11",
+          "segments": 135,
+          "paragraphs": 60,
+          "reference_elements": 1,
+          "source_projection_words": 1122,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.12",
+          "segments": 142,
+          "paragraphs": 73,
+          "reference_elements": 0,
+          "source_projection_words": 1234,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.13",
+          "segments": 118,
+          "paragraphs": 52,
+          "reference_elements": 4,
+          "source_projection_words": 856,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.14",
+          "segments": 120,
+          "paragraphs": 61,
+          "reference_elements": 0,
+          "source_projection_words": 1047,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.15",
+          "segments": 149,
+          "paragraphs": 67,
+          "reference_elements": 0,
+          "source_projection_words": 1116,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Rom.16",
+          "segments": 111,
+          "paragraphs": 48,
+          "reference_elements": 0,
+          "source_projection_words": 754,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.1",
+          "segments": 176,
+          "paragraphs": 74,
+          "reference_elements": 1,
+          "source_projection_words": 1379,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.2",
+          "segments": 87,
+          "paragraphs": 37,
+          "reference_elements": 2,
+          "source_projection_words": 661,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.3",
+          "segments": 129,
+          "paragraphs": 60,
+          "reference_elements": 0,
+          "source_projection_words": 1090,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.4",
+          "segments": 87,
+          "paragraphs": 33,
+          "reference_elements": 0,
+          "source_projection_words": 738,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.5",
+          "segments": 41,
+          "paragraphs": 17,
+          "reference_elements": 0,
+          "source_projection_words": 271,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.6",
+          "segments": 98,
+          "paragraphs": 42,
+          "reference_elements": 0,
+          "source_projection_words": 664,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.7",
+          "segments": 112,
+          "paragraphs": 46,
+          "reference_elements": 1,
+          "source_projection_words": 851,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.8",
+          "segments": 73,
+          "paragraphs": 28,
+          "reference_elements": 0,
+          "source_projection_words": 453,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.9",
+          "segments": 68,
+          "paragraphs": 32,
+          "reference_elements": 0,
+          "source_projection_words": 554,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.10",
+          "segments": 107,
+          "paragraphs": 50,
+          "reference_elements": 0,
+          "source_projection_words": 825,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.11",
+          "segments": 156,
+          "paragraphs": 63,
+          "reference_elements": 1,
+          "source_projection_words": 1195,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.12",
+          "segments": 114,
+          "paragraphs": 50,
+          "reference_elements": 2,
+          "source_projection_words": 918,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.13",
+          "segments": 107,
+          "paragraphs": 44,
+          "reference_elements": 2,
+          "source_projection_words": 720,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.14",
+          "segments": 104,
+          "paragraphs": 39,
+          "reference_elements": 0,
+          "source_projection_words": 742,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.15",
+          "segments": 188,
+          "paragraphs": 88,
+          "reference_elements": 2,
+          "source_projection_words": 1616,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "1Cor.16",
+          "segments": 122,
+          "paragraphs": 51,
+          "reference_elements": 5,
+          "source_projection_words": 836,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.1",
+          "segments": 102,
+          "paragraphs": 41,
+          "reference_elements": 0,
+          "source_projection_words": 787,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.2",
+          "segments": 61,
+          "paragraphs": 27,
+          "reference_elements": 0,
+          "source_projection_words": 475,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.3",
+          "segments": 78,
+          "paragraphs": 33,
+          "reference_elements": 1,
+          "source_projection_words": 612,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.4",
+          "segments": 82,
+          "paragraphs": 39,
+          "reference_elements": 0,
+          "source_projection_words": 719,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.5",
+          "segments": 111,
+          "paragraphs": 45,
+          "reference_elements": 0,
+          "source_projection_words": 847,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.6",
+          "segments": 65,
+          "paragraphs": 28,
+          "reference_elements": 0,
+          "source_projection_words": 525,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.7",
+          "segments": 83,
+          "paragraphs": 33,
+          "reference_elements": 0,
+          "source_projection_words": 548,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.8",
+          "segments": 93,
+          "paragraphs": 42,
+          "reference_elements": 2,
+          "source_projection_words": 769,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.9",
+          "segments": 64,
+          "paragraphs": 27,
+          "reference_elements": 0,
+          "source_projection_words": 462,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.10",
+          "segments": 69,
+          "paragraphs": 30,
+          "reference_elements": 0,
+          "source_projection_words": 442,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.11",
+          "segments": 75,
+          "paragraphs": 31,
+          "reference_elements": 0,
+          "source_projection_words": 637,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.12",
+          "segments": 88,
+          "paragraphs": 42,
+          "reference_elements": 0,
+          "source_projection_words": 707,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "2Cor.13",
+          "segments": 72,
+          "paragraphs": 28,
+          "reference_elements": 0,
+          "source_projection_words": 467,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Gal.1",
+          "segments": 105,
+          "paragraphs": 43,
+          "reference_elements": 0,
+          "source_projection_words": 1018,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Gal.2",
+          "segments": 121,
+          "paragraphs": 57,
+          "reference_elements": 1,
+          "source_projection_words": 1150,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Gal.3",
+          "segments": 192,
+          "paragraphs": 77,
+          "reference_elements": 0,
+          "source_projection_words": 1555,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Gal.4",
+          "segments": 163,
+          "paragraphs": 71,
+          "reference_elements": 0,
+          "source_projection_words": 1305,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Gal.5",
+          "segments": 135,
+          "paragraphs": 57,
+          "reference_elements": 3,
+          "source_projection_words": 1040,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Gal.6",
+          "segments": 139,
+          "paragraphs": 57,
+          "reference_elements": 0,
+          "source_projection_words": 1092,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Eph.1",
+          "segments": 150,
+          "paragraphs": 55,
+          "reference_elements": 0,
+          "source_projection_words": 1068,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Eph.2",
+          "segments": 120,
+          "paragraphs": 47,
+          "reference_elements": 0,
+          "source_projection_words": 927,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
+        },
+        {
+          "chapter": "Eph.3",
+          "segments": 98,
+          "paragraphs": 39,
+          "reference_elements": 0,
+          "source_projection_words": 616,
+          "technical_screening": "Final manuscript ordered tags and nonempty text counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied; independent validation pending"
         }
       ]
     }
