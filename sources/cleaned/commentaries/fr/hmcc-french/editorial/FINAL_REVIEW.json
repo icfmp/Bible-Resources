@@ -11276,5 +11276,94 @@
       "linked_reference_elements": 10,
       "correction_operations": 154
     }
+  },
+  "residual_reconciliation": {
+    "status": "partial; not full reconciliation or independent certification",
+    "source_issue": 596,
+    "pinned_classic_blob": "7ee8dc3fc0bb52dce4853e70170954a4fc4c8354",
+    "pinned_modern_blob": "5a060fe516d9715e868f27e315be3981ac6eb215",
+    "records": [
+      {
+        "chapter": "Matt.3",
+        "scope": "1–6",
+        "classification": "confirmed modern omission and displaced semantic anchor",
+        "witness": "https://biblehub.com/commentaries/mhc/matthew/3.htm",
+        "status": "French restored; modern QA outstanding",
+        "note": "Classic pinned section preserves missing applications from Those whose business through fountain Christ was to open. Existing Zech.13.1 element retained, now attached to restored fountain clause instead of obsolete uncertainty note; Heb.12.13 unchanged. Existing paragraph slot used; no tag addition.",
+        "changes": [
+          [
+            "Le témoin secondaire comporte également à cet endroit une référence à <hi type=\"bold\"><reference osisRef=\"Zech.13.1\">Zacharie 13.1</reference></hi> ; sa position exacte dans la source originale et sa pertinence doivent être vérifiées plutôt que corrigées silencieusement.",
+            "Ceux qui ont pour tâche d'appeler les autres à pleurer leur péché et à le faire mourir doivent eux-mêmes mener une vie sérieuse, faite de renoncement à soi et de mépris du monde. En donnant cet exemple aux autres, Jean préparait la voie à Christ. Beaucoup vinrent recevoir le baptême de Jean, mais peu restèrent fidèles à leur profession de foi. Il peut y avoir beaucoup d'auditeurs empressés là où il y a peu de vrais croyants. La curiosité et le goût de la nouveauté et de la diversité peuvent amener bien des personnes à écouter une bonne prédication et à en être touchées pour un temps, sans jamais se soumettre à sa puissance. Ceux qui reçurent l'enseignement de Jean témoignèrent de leur repentance en confessant leurs péchés. Seuls sont prêts à recevoir Jésus-Christ comme leur justice ceux qui sont amenés à reconnaître leur culpabilité avec tristesse et honte. Les bienfaits du royaume des cieux, désormais proche, leur furent alors scellés par le baptême. Jean les lava avec de l'eau, en signe que Dieu les purifierait de toutes leurs iniquités, indiquant ainsi que tous étaient souillés par nature et par leur conduite, et ne pouvaient être admis parmi le peuple de Dieu sans être lavés de leurs péchés dans la source que Christ allait ouvrir (<hi type=\"bold\"><reference osisRef=\"Zech.13.1\">Zacharie 13.1</reference></hi>)."
+          ]
+        ],
+        "ordered_tags_preserved": true
+      },
+      {
+        "chapter": "Zech.8",
+        "scope": "18–23",
+        "classification": "confirmed modern omission",
+        "witness": "https://m.egwwritings.org/en/book/14168.7393",
+        "status": "French restored; modern QA outstanding",
+        "note": "Classic last applications restored within existing final paragraph; no invented reference links.",
+        "changes": [
+          [
+            "Pourtant, cela avait été annoncé et, selon Henry, s'était déjà merveilleusement accompli en partie.",
+            "Pourtant, cela avait été expressément annoncé, et cela arriva. Jusqu'alors, la prophétie s'était merveilleusement accomplie, selon Henry."
+          ],
+          [
+            "Il attendait des événements futurs qu'ils l'expliquent encore plus pleinement.",
+            "Il ne doutait pas que les événements futurs l'expliqueraient davantage. Il est bon d'être avec ceux qui ont Dieu avec eux. Si nous prenons Dieu pour notre Dieu, nous devons prendre son peuple pour notre peuple et accepter de partager son sort. Mais que personne ne pense qu'un simple zèle, soit pour les Juifs, soit pour les non-Juifs, puisse tenir lieu de piété personnelle. Soyons des lettres vivantes de Christ, connues et lues de tous, afin que d'autres désirent nous accompagner et avoir part avec nous aux régions de la félicité céleste."
+          ]
+        ],
+        "ordered_tags_preserved": true
+      },
+      {
+        "chapter": "1Sam.25",
+        "scope": "39–44",
+        "classification": "classic compiled omission, previously restored in modern and French",
+        "witness": "https://www.christianity.com/bible/commentary/matthew-henry-concise/1-samuel/25",
+        "status": "French secondary-witness comparison complete",
+        "note": "All assertions in secondary witness represented; restored degree and qualification of humility/customs. Provenance note retained.",
+        "changes": [
+          [
+            "Elle accepta humblement, conformément aux coutumes de l'époque, et consentit à partager ses épreuves.",
+            "Elle accepta avec beaucoup d'humilité, sans doute conformément aux coutumes de l'époque, disposée à partager ses épreuves."
+          ]
+        ],
+        "ordered_tags_preserved": true
+      },
+      {
+        "chapter": "Ps.95",
+        "scope": "7–11",
+        "classification": "classic compiled omission, previously restored in modern and French",
+        "witness": "https://www.christianity.com/bible/commentary/matthew-henry-concise/psalm/95",
+        "status": "French secondary-witness comparison complete",
+        "note": "Complete separate exposition compared; source today repetition, doctrine/law/Spirit and intensity restored. Provenance note retained; displayed secondary heading 8–11 differs from outline 7–11; preserve existing anchor.",
+        "changes": [
+          [
+            "Écoutons son enseignement, ses commandements et la voix de son Esprit qui parle par eux.",
+            "Écoutons la voix de son enseignement, celle de sa loi, et, dans l'un et l'autre, celle de son Esprit."
+          ],
+          [
+            "Profitons-en tant qu'elle demeure.",
+            "Profitons-en tant qu'on l'appelle « aujourd'hui »."
+          ],
+          [
+            "<hi type=\"bold\">il est véritablement en colère contre le péché et les pécheurs</hi>",
+            "<hi type=\"bold\">il est très en colère contre le péché et les pécheurs</hi>"
+          ]
+        ],
+        "ordered_tags_preserved": true
+      },
+      {
+        "chapter": "1Kgs.2",
+        "scope": "5–11",
+        "classification": "classic malformed sentence",
+        "status": "blocked on better witness",
+        "witness": "https://biblia.com/books/mhenryc/1Ki2.1",
+        "note": "Pinned classic and external digital witness share incomplete wording around Solomon's throne and Joab's murders. Modern reconstruction and French retained provisionally; not certified; seek historical print witness."
+      }
+    ],
+    "next": "Deut.32 and Josh.9 malformed clauses, then remaining explicit source anomalies and omissions from cohort decisions and #596"
   }
 }
