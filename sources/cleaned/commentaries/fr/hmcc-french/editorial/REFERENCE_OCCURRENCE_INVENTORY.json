@@ -22935,6 +22935,372 @@
           ]
         }
       }
+    },
+    "french_outline_screening": {
+      "baseline": "f9c35ececfa3185bb21b1843b3b344c0a18c6401",
+      "method": "Balanced literal tag traversal of pinned French manuscripts; compare ordered targets, containing section, immediate parent role and reference resp; require editorial grouping table row ancestry and matching displayed numeric range. Does not certify surrounding translated outline wording or XML schema.",
+      "summary": {
+        "chapters": 14,
+        "total_chapters": 176,
+        "occurrences": 14,
+        "total_occurrences": 466,
+        "ordered_target_mismatches": 0,
+        "location_mismatches": 0,
+        "visible_range_mismatches": 0,
+        "errors": []
+      },
+      "chapters": {
+        "Exod.24": {
+          "manuscript_blob": "a7ec3faa8de0a3f7295494c1a60d5ea9a9c81f58",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Exod.24.9-Exod.24.11",
+                "cell",
+                null,
+                "9–11"
+              ],
+              "actual": [
+                null,
+                "Exod.24.9-Exod.24.11",
+                "cell",
+                null,
+                "9–11"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Exod.38": {
+          "manuscript_blob": "dbfe38572356362bd3e4c30f51b26b8cb6b2c9b1",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Exod.38.9-Exod.38.20",
+                "cell",
+                null,
+                "9–20"
+              ],
+              "actual": [
+                null,
+                "Exod.38.9-Exod.38.20",
+                "cell",
+                null,
+                "9–20"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Lev.26": {
+          "manuscript_blob": "9aeb7d5826ded424a0563a228e14f9200c60a4b3",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Lev.26.14-Lev.26.39",
+                "cell",
+                null,
+                "14–39"
+              ],
+              "actual": [
+                null,
+                "Lev.26.14-Lev.26.39",
+                "cell",
+                null,
+                "14–39"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Num.6": {
+          "manuscript_blob": "986de9ed3a876e118b1d41746706331abb49402d",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Num.6.22-Num.6.27",
+                "cell",
+                null,
+                "22–27"
+              ],
+              "actual": [
+                null,
+                "Num.6.22-Num.6.27",
+                "cell",
+                null,
+                "22–27"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Num.10": {
+          "manuscript_blob": "c3c92cd4ccaa2c094f34656aac70ccca35ee132f",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Num.10.11-Num.10.28",
+                "cell",
+                null,
+                "11–28"
+              ],
+              "actual": [
+                null,
+                "Num.10.11-Num.10.28",
+                "cell",
+                null,
+                "11–28"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Num.24": {
+          "manuscript_blob": "d855a8c2bf01244cc2ad10b1d11bc830aeed8d16",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Num.24.10-Num.24.14",
+                "cell",
+                null,
+                "10–14"
+              ],
+              "actual": [
+                null,
+                "Num.24.10-Num.24.14",
+                "cell",
+                null,
+                "10–14"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Num.26": {
+          "manuscript_blob": "3f4f4a7c25697f9556a4b699999ed4d79df91e81",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Num.26.52-Num.26.56",
+                "cell",
+                null,
+                "52–56"
+              ],
+              "actual": [
+                null,
+                "Num.26.52-Num.26.56",
+                "cell",
+                null,
+                "52–56"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Num.34": {
+          "manuscript_blob": "422c3d49f4f1480414ccebe84a2093849f52c72f",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Num.34.16-Num.34.29",
+                "cell",
+                null,
+                "16–29"
+              ],
+              "actual": [
+                null,
+                "Num.34.16-Num.34.29",
+                "cell",
+                null,
+                "16–29"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Num.36": {
+          "manuscript_blob": "190bdbd541736dc71190fb27a219e07dda5681d1",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Num.36.5-Num.36.12",
+                "cell",
+                null,
+                "5–12"
+              ],
+              "actual": [
+                null,
+                "Num.36.5-Num.36.12",
+                "cell",
+                null,
+                "5–12"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Josh.9": {
+          "manuscript_blob": "68536da4be71067b97774445db3f85f42711c0b7",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Josh.9.3-Josh.9.13",
+                "cell",
+                null,
+                "3–13"
+              ],
+              "actual": [
+                null,
+                "Josh.9.3-Josh.9.13",
+                "cell",
+                null,
+                "3–13"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Josh.11": {
+          "manuscript_blob": "ba51c3441fee1e428dedc63d71ceb0f68d108a38",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Josh.11.10-Josh.11.14",
+                "cell",
+                null,
+                "10–14"
+              ],
+              "actual": [
+                null,
+                "Josh.11.10-Josh.11.14",
+                "cell",
+                null,
+                "10–14"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Josh.21": {
+          "manuscript_blob": "0f745906519c0fb53c2b783ffa70b9fcf8959a68",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Josh.21.9-Josh.21.42",
+                "cell",
+                null,
+                "9–42"
+              ],
+              "actual": [
+                null,
+                "Josh.21.9-Josh.21.42",
+                "cell",
+                null,
+                "9–42"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "1Sam.21": {
+          "manuscript_blob": "2a7454956c5a33ad18a3aab791683c9cffe7be85",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "1Sam.21.10-1Sam.21.15",
+                "cell",
+                null,
+                "10–15"
+              ],
+              "actual": [
+                null,
+                "1Sam.21.10-1Sam.21.15",
+                "cell",
+                null,
+                "10–15"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "1Kgs.2": {
+          "manuscript_blob": "1078576b3f0d95ba6678684b4effb200b2994270",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "1Kgs.2.5-1Kgs.2.11",
+                "cell",
+                null,
+                "5–11"
+              ],
+              "actual": [
+                null,
+                "1Kgs.2.5-1Kgs.2.11",
+                "cell",
+                null,
+                "5–11"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        }
+      }
     }
   }
 }
