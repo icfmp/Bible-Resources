@@ -1144,8 +1144,21 @@
       {
         "url": "https://commons.wikimedia.org/wiki/File%3AMatthew_Henry%27s_Concise_Commentary_on_the_Bible_%28IA_MatthewHenrysConciseCommentaryOnTheBible1706%29.pdf",
         "note": "Digital file with 1706 in title; date is not reliable proof of a historical concise edition. No facsimile witness inspected."
+      },
+      {
+        "url": "https://next.egwwritings.org/book/b14168",
+        "note": "Digital EGW edition lists Fessenden and Company, Brattleboro (1834); Daniel 12 reproduces 'heathenism of Judaism' (https://m.egwwritings.org/en/book/14168.6962). Catalog attribution alone does not establish that the text was transcribed from that historical printing; no facsimile checked."
+      },
+      {
+        "url": "https://info2.sermon-online.com/english/MatthewHenry/Matthew_Henrys_Concise_Commentary_On_The_Bible.pdf",
+        "note": "1736-page Bible Truth Forum electronic edition; front matter describes a comparatively recent condensation of six volumes into one, while Daniel 12 on PDF page index 1126 reproduces the same corrupt 'heathenism of Judaism'. No independent printed witness certified; screenshot retrieval failed. The front matter cannot establish the date or lineage of the commentary body."
+      },
+      {
+        "url": "https://biblehub.com/commentaries/mhcw/daniel/12.htm",
+        "note": "Complete commentary reads 'heathenism or Judaism', a useful diagnostic for the Daniel 12 corruption but not an independently attested reading of this exact concise edition. No restoration made."
       }
     ],
-    "policy": "Do not import wording from the complete commentary or another abridgment as if attested in this exact concise edition."
+    "policy": "Do not import wording from the complete commentary or another abridgment as if attested in this exact concise edition.",
+    "last_result": "Additional digital witnesses and a possible historical catalog attribution found, but no independently authenticated facsimile of the matching concise edition. All 18 blocked dossiers remain open. Next: seek a physical/scanned edition and compare diagnostic passages before considering restoration."
   }
 }
