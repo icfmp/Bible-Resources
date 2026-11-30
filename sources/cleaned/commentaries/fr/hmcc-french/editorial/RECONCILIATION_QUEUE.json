@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "historical_witness_queue_and_unscoped_inventory",
+  "next": "remaining_unscoped_editorial_additions_and_reference_occurrence_inventory; obtain Moody Press printed witness",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -964,10 +964,109 @@
       "chapter": "Josh.9",
       "origin": "FINAL_REVIEW.json/residual_reconciliation; #599 where applicable",
       "status": "blocked_historical_witness"
+    },
+    {
+      "id": "R-Job.2",
+      "chapter": "Job.2",
+      "locator": "truncated exhortation",
+      "origin": "Issue #596 cohort 5 comment; French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969; FINAL_REVIEW.json cohort 5",
+      "status": "blocked_historical_witness",
+      "anchor": "Job.2.11-Job.2.13",
+      "review_note": "Classic projection ends the visit exhortation with 'we must look life'. Modern/French convey a duty of genuine compassion; exact missing wording not established.",
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+    },
+    {
+      "id": "R-Job.3",
+      "chapter": "Job.3",
+      "locator": "apparent word substitution",
+      "origin": "Issue #596 cohort 5 comment; French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969; FINAL_REVIEW.json cohort 5",
+      "status": "french_contextual_reading_retained",
+      "anchor": "Job.3.1-Job.3.10",
+      "review_note": "Classic projection reads 'without offering consolidation'; modern comfort and French consolation fit the immediate context of the friends' silence. Retain without certifying the original print spelling.",
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+    },
+    {
+      "id": "R-Job.5",
+      "chapter": "Job.5",
+      "locator": "incomplete outline clause",
+      "origin": "Issue #596 cohort 5 comment; French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969; FINAL_REVIEW.json cohort 5",
+      "status": "french_contextual_reading_retained",
+      "anchor": "chapter outline, 1–5",
+      "review_note": "Classic and modern outline are grammatically incomplete. Intact classic section says sin directly tends to their ruin; French outline expresses this same relationship.",
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+    },
+    {
+      "id": "R-Job.32",
+      "chapter": "Job.32",
+      "locator": "corrupt phrase concerning divine wrath",
+      "origin": "Issue #596 cohort 5 comment; French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969; FINAL_REVIEW.json cohort 5",
+      "status": "blocked_historical_witness",
+      "anchor": "Job.32.15-Job.32.22",
+      "review_note": "Classic projection 'Could we set the wrath Lord always before us' is malformed. Modern/French refer to the Lord's mercy and terrors of his wrath; retain provisionally, exact wording unresolved.",
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+    },
+    {
+      "id": "R-Job.33",
+      "chapter": "Job.33",
+      "locator": "missing object and conditional transition",
+      "origin": "Issue #596 cohort 5 comment; French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969; FINAL_REVIEW.json cohort 5",
+      "status": "blocked_historical_witness",
+      "anchor": "Job.33.29-Job.33.33",
+      "review_note": "Classic projection 'By whatever means we are kept back from the we shall bless the Lord' lacks text. Modern/French refer to being turned away from ruin and gratitude even for painful means. Exact missing object and transition not attested.",
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+    },
+    {
+      "id": "R-Job.34",
+      "chapter": "Job.34",
+      "locator": "corrupt subject",
+      "origin": "Issue #596 cohort 5 comment; French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969; FINAL_REVIEW.json cohort 5",
+      "status": "french_contextual_reading_retained",
+      "anchor": "Job.34.31-Job.34.37",
+      "review_note": "Classic projection 'Let will only oblige him' is malformed; paragraph and section explicitly concern Elihu's correction. Modern/French identify Elihu as subject and retain the contrast with Job's friends. No print reading certified.",
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+    },
+    {
+      "id": "R-Job.36",
+      "chapter": "Job.36",
+      "locator": "duplicated phrase and missing verb",
+      "origin": "Issue #596 cohort 5 comment; French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969; FINAL_REVIEW.json cohort 5",
+      "status": "blocked_historical_witness",
+      "anchor": "Job.36.1-Job.36.4; Job.36.24-Job.36.33",
+      "review_note": "First section repeats the statement about the true reason for Job's trials; modern/French convey the intelligible statement once. Last section has 'cause the Lord to his face'; French describes sins coming between us and his face, but the missing verb remains unverified.",
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+    },
+    {
+      "id": "R-Ps.4",
+      "chapter": "Ps.4",
+      "locator": "overlapping duplicate and incomplete confidence clause",
+      "origin": "Issue #596 cohort 5 comment; French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969; FINAL_REVIEW.json cohort 5",
+      "status": "blocked_historical_witness",
+      "anchor": "Ps.4.1-Ps.4.5",
+      "review_note": "Classic repeats part of the exhortation to await conscience's answer and not excuse sin; the intervening confidence sentence is damaged. Modern/French retain coherent exhortation and confidence in God alone, supported by the closing biblical quotation. Exact missing wording is not attested.",
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+    },
+    {
+      "id": "R-Ps.17",
+      "chapter": "Ps.17",
+      "locator": "overlapping duplicate and missing conjunction",
+      "origin": "Issue #596 cohort 5 comment; French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969; FINAL_REVIEW.json cohort 5",
+      "status": "french_contextual_reading_retained",
+      "anchor": "Ps.17.1-Ps.17.7",
+      "review_note": "Classic repeats the end of the destructive-path sentence and opening of the next sentence; the complete statement about comfort from avoiding sin is preserved in modern/French. 'by faith prayer' rendered as faith and prayer. No printed wording certified.",
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
+    },
+    {
+      "id": "R-Ps.18",
+      "chapter": "Ps.18",
+      "locator": "disordered and incomplete clauses",
+      "origin": "Issue #596 cohort 5 comment; French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969; FINAL_REVIEW.json cohort 5",
+      "status": "blocked_historical_witness",
+      "anchor": "Ps.18.29-Ps.18.50",
+      "review_note": "Classic projection interleaves seeking release, prayer without reconciliation, and David as a type of Jesus. Modern/French express these coherent themes; exact ordering and missing wording not established. French retains the later classic reconciliation-or-subjection expression.",
+      "review_basis": "Targeted comparison of pinned classic reading projections and modern OSIS packets at 354b145094512d69ec5649a39338a9989cd5fe0e with French chapter manuscripts at 309a5b61acfb1c59b28bcee09d52368231786b03; not direct printed witness, full chapter review, or source XML certification."
     }
   ],
   "additional_unscoped_work": [
-    "Job/Psalms unspecified lacunae and duplicated/corrupt wording (cohort 5); recover exact IDs from earlier evidence, do not invent",
     "Inherited editorial additions/disclaimers and unmatched prior replacement candidates; identify occurrences and reconcile separately",
     "Non-chapter source inventory and metadata, reference occurrences, source integrity, technical and independent validation"
   ],
@@ -1132,6 +1231,31 @@
         "manuscript_edits": 0
       },
       "limitations": "Targeted selected passages only. No new SHA-256 calculation, full occurrence-level inventory, OSIS/XSD validation, historical witness certification or independent audit. Issue #596 remains open for English-side QA."
+    },
+    {
+      "id": 6,
+      "chapter_cases": 10,
+      "scope": "Recover cohort 5 chapter IDs from issue #596 and classify targeted passage-level source anomalies",
+      "source_cache": "354b145094512d69ec5649a39338a9989cd5fe0e",
+      "manuscript_commit": "309a5b61acfb1c59b28bcee09d52368231786b03",
+      "records": [
+        "R-Job.2",
+        "R-Job.3",
+        "R-Job.5",
+        "R-Job.32",
+        "R-Job.33",
+        "R-Job.34",
+        "R-Job.36",
+        "R-Ps.4",
+        "R-Ps.17",
+        "R-Ps.18"
+      ],
+      "metrics": {
+        "retained_contextual_readings": 4,
+        "historical_witness_blocks": 6,
+        "manuscript_edits": 0
+      },
+      "limitations": "Classic projection screening and targeted modern/French comparison only; direct classic XML and independent printed witness needed before any new textual restoration. No full chapter audit or technical validation."
     }
   ],
   "historical_witness_research": {
@@ -1156,9 +1280,21 @@
       {
         "url": "https://biblehub.com/commentaries/mhcw/daniel/12.htm",
         "note": "Complete commentary reads 'heathenism or Judaism', a useful diagnostic for the Daniel 12 corruption but not an independently attested reading of this exact concise edition. No restoration made."
+      },
+      {
+        "url": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC",
+        "note": "Existing project provenance (config/commentary-intake/mhcc-crosswire.json and classic module editorial profile) specifies CrossWire's claimed Moody Press 28th printing, ISBN 0-8024-5190-X. Priority printed comparator, not an independently verified facsimile."
+      },
+      {
+        "url": "https://www.abebooks.com/9780802451903/Matthew-Henry-Concise-Commentary-Whole-080245190X/plp",
+        "note": "Bookseller listing corroborates ISBN and Moody publisher; 1982 listing, not verified 28th printing or accessible page images. ISBN-13 9780802451903."
+      },
+      {
+        "url": "https://openlibrary.org/books/OL678768M/Matthew_Henry%27s_concise_commentary_on_the_whole_Bible.",
+        "note": "Thomas Nelson 1997 edition, 1331 pages, ISBN 0785212477. Possible printed comparator; edition lineage and actual relevant pages not verified."
       }
     ],
     "policy": "Do not import wording from the complete commentary or another abridgment as if attested in this exact concise edition.",
-    "last_result": "Additional digital witnesses and a possible historical catalog attribution found, but no independently authenticated facsimile of the matching concise edition. All 18 blocked dossiers remain open. Next: seek a physical/scanned edition and compare diagnostic passages before considering restoration."
+    "last_result": "Ten formerly unscoped chapter dossiers recovered and classified from issue #596 cohort 5. Priority printed comparator is the already documented Moody Press edition identified by CrossWire, not an arbitrary abridgment. No actual printed pages inspected; 24 blocked chapter dossiers now require witness verification."
   }
 }
