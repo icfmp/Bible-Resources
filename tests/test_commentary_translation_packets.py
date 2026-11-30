@@ -113,3 +113,79 @@ class TranslationPacketsTest(unittest.TestCase):
             save()
             with self.assertRaises(ValueError):
                 check(args)
+
+    def test_exact_revisions_are_reversed_only_for_structural_validation(self):
+        from commentary_translation_packets import git_blob_sha
+        ns = "http://www.bibletechnologies.net/2003/OSIS/namespace"
+        source = (f'<osis xmlns="{ns}"><osisText xml:lang="en">'
+                  '<chapter osisID="Gen.1"><p>Text A. Text B.</p></chapter></osisText></osis>').encode()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            modern = root / "source.xml"
+            modern.write_bytes(source)
+            template = root / "template.xml"
+            template.write_bytes(source.replace(b'xml:lang="en"', b'xml:lang="fr"'))
+            fragments = root / "fragments"
+            fragments.mkdir()
+            fragment = fragments / "Gen.1.xml"
+            first, second = root / "first.json", root / "second.json"
+            ledger = root / "revisions.json"
+            output = root / "candidate.xml"
+            original = (f'<chapter xmlns="{ns}" osisID="Gen.1">'
+                        '<p>Texte A. Texte B.</p></chapter>').encode()
+            a = '<note type="x-editorial">Texte A.</note>'
+            b = '<reference osisRef="Gen.1.1">Texte B.</reference>'
+            intermediate = original.replace(b'Texte A.', a.encode())
+            final = intermediate.replace(b'Texte B.', b.encode())
+            def receipt(before, after, prior):
+                return {"chapter": "Gen.1", "original_blob": git_blob_sha(prior),
+                        "before": before, "after": after}
+            r1 = receipt("Texte A.", a, original)
+            r2 = receipt("Texte B.", b, intermediate)
+            first.write_text(json.dumps({"changes": [r1]}))
+            second.write_text(json.dumps({"receipts": [r2]}))
+            manifest = {
+                "schema_version": 1, "modern_sha256": sha256(source).hexdigest(),
+                "stages": [
+                    {"evidence_files": [{"path": "first.json", "records_key": "changes"}]},
+                    {"evidence_files": [{"path": "second.json", "records_key": "receipts"}]},
+                ],
+            }
+            def save_manifest():
+                ledger.write_text(json.dumps(manifest))
+            save_manifest()
+            args = SimpleNamespace(modern=modern, modern_sha=sha256(source).hexdigest(),
+                                   template=template, language="fr", manuscripts=fragments,
+                                   output=output, revisions=ledger)
+            fragment.write_bytes(final)
+            check(args)
+            assemble(args)
+            self.assertIn(a.encode(), output.read_bytes())
+            self.assertIn(b.encode(), output.read_bytes())
+            args.revisions = None
+            with self.assertRaises(ValueError):
+                check(args)
+            args.revisions = ledger
+            for bad in (original, intermediate, final.replace(b'Texte B.', b'Changed.'),
+                        final.replace(b'<p>', b'<p type="changed">'),
+                        final.replace(a.encode(), a.encode() + a.encode())):
+                fragment.write_bytes(bad)
+                with self.assertRaises(ValueError):
+                    check(args)
+            fragment.write_bytes(final)
+            for records in ([r1, r1], [{**r1, "original_blob": "0" * 40}],
+                            [{**r1, "chapter": "Gen.2"}]):
+                first.write_text(json.dumps({"changes": records}))
+                with self.assertRaises(ValueError):
+                    check(args)
+            first.write_text(json.dumps({"changes": [r1]}))
+            manifest["stages"].reverse()
+            save_manifest()
+            with self.assertRaises(ValueError):
+                check(args)
+            manifest["stages"].reverse()
+            manifest["modern_sha256"] = "0" * 64
+            save_manifest()
+            with self.assertRaises(ValueError):
+                check(args)
+

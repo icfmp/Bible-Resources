@@ -6,7 +6,8 @@ No editorial decisions or publication; source OSIS remains authoritative.
 from __future__ import annotations
 
 import argparse
-from hashlib import sha256
+from hashlib import sha1, sha256
+from io import BytesIO
 import json
 from pathlib import Path
 import re
@@ -160,6 +161,87 @@ def restoration_plan(args, source):
     return result
 
 
+def revision_plan(args, source):
+    """Read ordered, source-pinned stages of exact reversible editorial receipts.
+
+    Each stage may span several evidence files. All records for one chapter
+    in one stage must identify the same pre-stage Git blob. No edition-specific
+    exceptions or structural bypasses are allowed.
+    """
+    path = getattr(args, "revisions", None)
+    if path is None:
+        return {}
+    path = Path(path)
+    ledger = json.loads(path.read_text(encoding="utf-8"))
+    if ledger["schema_version"] != 1 or ledger["modern_sha256"] != args.modern_sha:
+        raise ValueError("Revision plan version/source pin mismatch")
+    result = {}
+    seen_files = set()
+    for stage in ledger["stages"]:
+        if not stage["evidence_files"]:
+            raise ValueError("Empty revision stage")
+        grouped = {}
+        for entry in stage["evidence_files"]:
+            relative = Path(entry["path"])
+            evidence = path.parent / relative
+            if (relative.is_absolute() or ".." in relative.parts
+                    or not evidence.resolve().is_relative_to(path.parent.resolve())
+                    or evidence in seen_files or evidence.is_symlink()):
+                raise ValueError("Invalid or duplicate revision evidence path")
+            seen_files.add(evidence)
+            records = json.loads(evidence.read_text(encoding="utf-8"))[entry["records_key"]]
+            if not isinstance(records, list) or not records:
+                raise ValueError("Empty or invalid revision evidence")
+            for record in records:
+                key, blob = record["chapter"], record["original_blob"]
+                before, after = record["before"], record["after"]
+                if (key not in source or not isinstance(blob, str)
+                        or not re.fullmatch(r"[0-9a-f]{40}", blob)
+                        or not isinstance(before, str) or not isinstance(after, str)
+                        or not before or not after or before == after):
+                    raise ValueError(f"Invalid revision receipt: {key}")
+                prior, edits = grouped.setdefault(key, (blob, []))
+                pair = (before.encode("utf-8"), after.encode("utf-8"))
+                if prior != blob or pair in edits:
+                    raise ValueError(f"Inconsistent or duplicate revision receipt: {key}")
+                edits.append(pair)
+        for key, stage_data in grouped.items():
+            result.setdefault(key, []).append(stage_data)
+    if not result:
+        raise ValueError("Empty revision plan")
+    return result
+
+
+def git_blob_sha(data):
+    return sha1(b"blob " + str(len(data)).encode("ascii") + b"\0" + data).hexdigest()
+
+
+def project_revisions(data, stages):
+    """Reverse exact edits on a private copy and verify each whole prior blob."""
+    for expected, edits in reversed(stages):
+        for before, after in reversed(edits):
+            if data.count(after) != 1:
+                raise ValueError("Missing or nonunique exact revision anchor")
+            data = data.replace(after, before, 1)
+        if git_blob_sha(data) != expected:
+            raise ValueError("Reversed manuscript does not match recorded prior Git blob")
+    return data
+
+
+def parse_manuscript(file, parser, stages):
+    """Parse both the actual manuscript and its strictly checked projection."""
+    raw = _read_source(file)
+    actual = etree.parse(BytesIO(raw), parser)
+    if actual.docinfo.doctype or actual.docinfo.internalDTD or actual.docinfo.externalDTD:
+        raise ValueError("DOCTYPE in manuscript")
+    if any(isinstance(node, etree._Entity) for node in actual.getroot().iter()):
+        raise ValueError("Unresolved entity in manuscript")
+    if not stages:
+        return actual, actual
+    projected = etree.parse(BytesIO(project_revisions(raw, stages)), parser)
+    return actual, projected
+
+
 def exact_content(node):
     """Compare restored markup and text, ignoring only outer formatting tail."""
     return (node.tag, tuple(sorted(node.attrib.items())), node.text,
@@ -188,22 +270,24 @@ def check(args):
     root = read(args.modern, args.modern_sha)
     source = chapters(root)
     plan = restoration_plan(args, source)
+    revisions = revision_plan(args, source)
     parser = etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False)
     files = sorted(Path(args.manuscripts).glob("*.xml"))
     if not files:
         raise ValueError("No manuscript fragments found")
-    if set(plan) - {file.stem for file in files}:
-        raise ValueError("Declared restorations missing from manuscript inventory")
+    if (set(plan) | set(revisions)) - {file.stem for file in files}:
+        raise ValueError("Declared restorations or revisions missing from manuscript inventory")
     for file in files:
         if file.stem not in source:
             raise ValueError(f"Unexpected manuscript: {file.name}")
-        target = etree.parse(str(file), parser)
         try:
-            check_fragment(target, source[file.stem], plan.get(file.stem, {}))
+            _, projected = parse_manuscript(file, parser, revisions.get(file.stem, []))
+            check_fragment(projected, source[file.stem], plan.get(file.stem, {}))
         except ValueError as exc:
             raise ValueError(f"{file.name}: {exc}") from exc
     print(json.dumps({"checked_fragments": len(files),
                       "checked_restorations": sum(map(len, plan.values())),
+                      "checked_revision_receipts": sum(len(edits) for stages in revisions.values() for _, edits in stages),
                       "semantic_review": False}))
 
 
@@ -211,6 +295,7 @@ def assemble(args):
     """Assemble a complete editorial candidate, never an approved module."""
     source = chapters(read(args.modern, args.modern_sha))
     plan = restoration_plan(args, source)
+    revisions = revision_plan(args, source)
     template = _source_tree(_read_source(Path(args.template)))
     target = chapters(template)
     if list(source) != list(target):
@@ -225,10 +310,10 @@ def assemble(args):
         raise ValueError("Incomplete or unexpected chapter manuscript inventory")
     parser = etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False)
     for key, old in target.items():
-        fragment = etree.parse(str(files[key]), parser)
-        replacement = fragment.getroot()
         try:
-            check_fragment(fragment, source[key], plan.get(key, {}))
+            fragment, projected = parse_manuscript(files[key], parser, revisions.get(key, []))
+            replacement = fragment.getroot()
+            check_fragment(projected, source[key], plan.get(key, {}))
         except ValueError as exc:
             raise ValueError(f"{key}: {exc}") from exc
         if signature(old) != signature(source[key]):
@@ -316,11 +401,13 @@ def main():
     for name in ("modern", "modern-sha", "manuscripts"):
         c.add_argument("--" + name, required=True)
     c.add_argument("--restorations", help="Source-pinned editorial ledger of exact additive exceptions")
+    c.add_argument("--revisions", help="Source-pinned manifest of ordered exact revision receipts")
     c.set_defaults(run=check)
     a = subs.add_parser("assemble")
     for name in ("modern", "modern-sha", "manuscripts", "template", "language", "output"):
         a.add_argument("--" + name, required=True)
     a.add_argument("--restorations", help="Source-pinned editorial ledger of exact additive exceptions")
+    a.add_argument("--revisions", help="Source-pinned manifest of ordered exact revision receipts")
     a.set_defaults(run=assemble)
     s = subs.add_parser("sync")
     s.add_argument("--progress", required=True)
