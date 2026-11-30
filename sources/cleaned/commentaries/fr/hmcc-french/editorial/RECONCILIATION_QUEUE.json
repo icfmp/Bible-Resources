@@ -64,7 +64,15 @@
       "status": "blocked_historical_witness",
       "anchor": "Ps.104.10-Ps.104.18",
       "review_note": "Classic isolated 'the earth, varying in different lands' after Creator's kindness is absent from both modern and French. The intact surrounding material is present. Establish the missing clause from historical concise witness before restoring.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "historical_search": {
+        "status": "no better witness found",
+        "sources": [
+          "https://psalms.org/study/matthew-henry-concise-commentary-psalm-104",
+          "https://biblia.com/books/mhenryc/Ps103.1-5"
+        ],
+        "observation": "Search results reproduce the same defective wording; independence of textual lineage not established. Do not treat repeated digital copies as historical corroboration."
+      }
     },
     {
       "id": "R-Ps.86",
@@ -94,7 +102,15 @@
       "status": "blocked_historical_witness",
       "anchor": "Ps.137.5-Ps.137.9",
       "review_note": "Classic malformed 'If temporal advantages ever render a profession, the worst calamity has befallen him' is omitted from modern and French. Do not invent missing wording; seek historical concise witness. The earlier compiled/complied apparent typo is contextually rendered correctly in French.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "historical_search": {
+        "status": "no better witness found",
+        "sources": [
+          "https://www.biblestudytools.com/commentaries/matthew-henry-concise/psalms/137.html",
+          "https://m.egwwritings.org/en/book/14168.4704"
+        ],
+        "observation": "Search results reproduce the same defective wording; independence of textual lineage not established. Do not treat repeated digital copies as historical corroboration."
+      }
     },
     {
       "id": "R-Prov.14",
@@ -549,7 +565,15 @@
       "status": "blocked_historical_witness",
       "anchor": "1Cor.15.20-1Cor.15.34; 1Cor.15.35-1Cor.15.50",
       "review_note": "Classic broken sentence 'if it proposed advantage to themselves by their faithfulness to God; and to have our fruit to holiness' has no complete grammatical sense. Modern/French preserve the contextual reward argument, but missing clause requires historical concise witness. Duplicated resurrection-body phrase is represented once, as previously checked.",
-      "review_basis": "pinned paired cache and French manuscript at 18293e17b6ba26aa55dbbe5d7505fde5b2ca6dd8; targeted comparison"
+      "review_basis": "pinned paired cache and French manuscript at 18293e17b6ba26aa55dbbe5d7505fde5b2ca6dd8; targeted comparison",
+      "historical_search": {
+        "status": "no better witness found",
+        "sources": [
+          "https://www.thywordistrue.com/commentary/matthew-henry/1-corinthians/15",
+          "https://www.bibliaplus.org/en/commentaries/2/matthew-henry-commentary-on-the-whole-bible/1-corinthians/15/20-34"
+        ],
+        "observation": "Search results reproduce the same defective wording; independence of textual lineage not established. Do not treat repeated digital copies as historical corroboration."
+      }
     },
     {
       "id": "R-2Cor.10",
@@ -1013,5 +1037,19 @@
         "R-Rev.11"
       ]
     }
-  ]
+  ],
+  "historical_witness_research": {
+    "status": "open",
+    "bibliographic_leads": [
+      {
+        "url": "https://openlibrary.org/works/OL2134578W/The_comprehensive_commentary_on_the_Holy_Bible?edition=comprehensivecom01jenk",
+        "note": "1834 Jenks compilation contains a condensed Henry commentary but identity with the pinned concise text is not established."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File%3AMatthew_Henry%27s_Concise_Commentary_on_the_Bible_%28IA_MatthewHenrysConciseCommentaryOnTheBible1706%29.pdf",
+        "note": "Digital file with 1706 in title; date is not reliable proof of a historical concise edition. No facsimile witness inspected."
+      }
+    ],
+    "policy": "Do not import wording from the complete commentary or another abridgment as if attested in this exact concise edition."
+  }
 }
