@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "historical_witness_queue",
+  "next": "historical_witness_queue_and_unscoped_inventory",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -694,182 +694,234 @@
       "chapter": "Gen.5",
       "locator": "Christ as ours and heaven as our inheritance",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Classic asks 'Is Christ ours? Is heaven ours?'; French restores Christ as ours and expresses the second question idiomatically as heavenly inheritance. This is a semantic rendering, not an explicit inheritance noun in classic.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Gen.6",
       "chapter": "Gen.6",
       "locator": "particular curse; desire and endeavor to be accepted",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Particular curse and chief desire plus endeavor to be accepted are present.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Gen.9",
       "chapter": "Gen.9",
       "locator": "curse/blessing/prayer outline",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Cursing Canaan, blessing Shem and praying for Japheth retained in both outline and heading.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Gen.10",
       "chapter": "Gen.10",
       "locator": "arts or arms",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Alternative 'par des manœuvres ou par les armes' retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Gen.12",
       "chapter": "Gen.12",
       "locator": "Abram among idolaters",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Abram chosen among fellow idolaters retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Gen.18",
       "chapter": "Gen.18",
       "locator": "Sabbath observation; fervent prayer",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Sabbath-to-Sabbath observation and effective fervent prayer retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Gen.22",
       "chapter": "Gen.22",
       "locator": "resurrection",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Expected resurrection of Isaac rather than merely a conditional possibility retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Gen.25",
       "chapter": "Gen.25",
       "locator": "inheritance",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Actual non-descent of father's material goods to Jacob retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Gen.31",
       "chapter": "Gen.31",
       "locator": "peace offering; recorded French-only correction",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Sacrifice de communion is an appropriate French equivalent of peace offering; French-only correction.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Gen.33",
       "chapter": "Gen.33",
       "locator": "sheep with young",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "French 'les brebis qui portent leurs petits' follows classic 'those that are with young' rather than modern nursing wording.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Gen.48",
       "chapter": "Gen.48",
       "locator": "inheritance contrast",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Contrast without modern chiefly qualifier retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Exod.3",
       "chapter": "Exod.3",
       "locator": "divine nature/image; grace",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Divine nature and image and grace disposing hearts and opening ears retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Exod.6",
       "chapter": "Exod.6",
       "locator": "peculiar people; obedience and faith",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "People set apart and obedience always proportional to faith retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Exod.9",
       "chapter": "Exod.9",
       "locator": "divine agency",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "God explicitly sends greater judgments if lesser ones fail.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Exod.10",
       "chapter": "Exod.10",
       "locator": "Satan and divided allegiance",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Causal relation preserved by 'Car le Sauveur n’acceptera pas un service ainsi partagé'.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Exod.12",
       "chapter": "Exod.12",
       "locator": "safety, deliverance, merits",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Safety and deliverance and application of merits of Christ's death to souls retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Exod.19",
       "chapter": "Exod.19",
       "locator": "new covenant",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "New covenant explicitly with Israel retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Exod.20",
       "chapter": "Exod.20",
       "locator": "fighting; coveting",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Fighting as breach and bloodshed as murder retained; all wrong desire to possess for self-gratification retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Exod.21",
       "chapter": "Exod.21",
       "locator": "sale of persons",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Sale of persons (self and children), not merely labor, retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Exod.28",
       "chapter": "Exod.28",
       "locator": "adornment",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Adornment contrast without chiefly qualifier retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Exod.30",
       "chapter": "Exod.30",
       "locator": "bruising of Redeemer",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Lord explicitly willing to bruise the Redeemer in his self-offering retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Lev.1",
       "chapter": "Lev.1",
       "locator": "misery borne by Christ",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Christ bore the misery deserved by us in body and soul retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Lev.2",
       "chapter": "Lev.2",
       "locator": "young people",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Young people, not restricted to young believers, retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Lev.4",
       "chapter": "Lev.4",
       "locator": "personal interest in Christ's death",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Personal participation in the great plea Christ has died retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Lev.7",
       "chapter": "Lev.7",
       "locator": "hell warnings",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Both explicit hell warnings retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "Q-Lev.10",
       "chapter": "Lev.10",
       "locator": "wages of sin and vengeance",
       "origin": "#596; cohort 1",
-      "status": "prior_french_correction_verify_if_needed"
+      "status": "prior_french_correction_targeted_verified",
+      "review_note": "Wages of sin as death and divine vengeance retained.",
+      "review_basis": "French manuscript at d667593; pinned paired chapter cache (354b145); classic target phrases located in corresponding chapter of complete frozen classic blob; corresponding modern master chapters located; exact ordered markup equality between French and modern packet. Targeted review only, not a full chapter or independent audit."
     },
     {
       "id": "R-Matt.3",
@@ -1036,6 +1088,50 @@
         "R-1Cor.15",
         "R-Rev.11"
       ]
+    },
+    {
+      "id": 5,
+      "chapter_cases": 26,
+      "scope": "Targeted verification of all previously corrected French chapter dossiers from issue #596; no manuscript edits.",
+      "records": [
+        "Q-Gen.5",
+        "Q-Gen.6",
+        "Q-Gen.9",
+        "Q-Gen.10",
+        "Q-Gen.12",
+        "Q-Gen.18",
+        "Q-Gen.22",
+        "Q-Gen.25",
+        "Q-Gen.31",
+        "Q-Gen.33",
+        "Q-Gen.48",
+        "Q-Exod.3",
+        "Q-Exod.6",
+        "Q-Exod.9",
+        "Q-Exod.10",
+        "Q-Exod.12",
+        "Q-Exod.19",
+        "Q-Exod.20",
+        "Q-Exod.21",
+        "Q-Exod.28",
+        "Q-Exod.30",
+        "Q-Lev.1",
+        "Q-Lev.2",
+        "Q-Lev.4",
+        "Q-Lev.7",
+        "Q-Lev.10"
+      ],
+      "source_cache": "354b145094512d69ec5649a39338a9989cd5fe0e",
+      "manuscript_commit": "d66759388adeb50312ce56c9065880a064e109ee",
+      "classic_blob": "7ee8dc3fc0bb52dce4853e70170954a4fc4c8354",
+      "modern_blob": "5a060fe516d9715e868f27e315be3981ac6eb215",
+      "verification": {
+        "french_modern_ordered_markup_equal": 26,
+        "classic_target_phrase_located": 26,
+        "modern_master_chapter_located": 26,
+        "manuscript_edits": 0
+      },
+      "limitations": "Targeted selected passages only. No new SHA-256 calculation, full occurrence-level inventory, OSIS/XSD validation, historical witness certification or independent audit. Issue #596 remains open for English-side QA."
     }
   ],
   "historical_witness_research": {
