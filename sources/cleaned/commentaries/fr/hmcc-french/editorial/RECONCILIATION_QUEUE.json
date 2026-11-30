@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Native SWORD technical candidate compilation, key parity and source text/reference/note containment passed. Next: exact native source occurrence and formatting audit, real reader QA, independent editorial review, registry regeneration and unresolved historical/outline/reference and rights/release gates.",
+  "next": "Read complete occurrence audit receipt, resolve explicit editorial decisions and historical witness blocks, independent editorial audit, source-bound registry regeneration and French rights/approval. Native technical and Bible GTK sample results retained in CCMH_NATIVE_VALIDATION.json. No publication.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2513,5 +2513,127 @@
     "source_changed": false,
     "publication": false,
     "next": "Run exact ordered native source-markup/whitespace and reference/notes occurrence audit; real reader QA in Xiphos and Bible or JSword, resolve editorial and rights gates. Regenerate tool registry. No binary retention or publication authorized."
+  },
+  "editorial_followup_after_native_validation": {
+    "status": "targeted source/target review complete for four disputed note/outline cases; explicit editorial approval and historical evidence remain open",
+    "source_packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+    "source_manuscript_baseline": "8c58a5cb016e27643bc1d918aeb3430d34c6a7bc",
+    "retained_source_associations": [
+      {
+        "chapter": "Matt.12",
+        "manuscript_blob": "83ac226d11ffa47f40e2db691a2da8629b82a93a",
+        "target": "Gen.4.7",
+        "disposition": "Retain inherited association and separate provenance note; no alternative target inferred."
+      },
+      {
+        "chapter": "John.8",
+        "manuscript_blob": "d641f4c3fca0fb44de7a6de3ba53842c0246e389",
+        "target": "Exod.14.13",
+        "disposition": "Retain inherited association and separate provenance note; no alternative target inferred."
+      },
+      {
+        "chapter": "Ezek.19",
+        "manuscript_blob": "0f55f2d4c5b90688d1be18a3d0b7c2cf32d1bfd7",
+        "disposition": "Retain source historical identification; no proof of typo."
+      }
+    ],
+    "proposed_editorial_decisions": [
+      {
+        "chapter": "Jer.22",
+        "manuscript_blob": "6ed91e4589d353ef01b6038398352afdeae43a8c",
+        "scope": "Jer.22.10-Jer.22.19",
+        "original_outline": "La captivité de Jojakim et la fin de Jéconias.",
+        "proposed_outline": "La captivité de Schallum et la fin de Jojakim.",
+        "evidence": "Pinned classic outline names Jehoiakim and Jeconiah, but its exposition of vv10–19 explicitly names captive Shallum and doomed Jehoiakim; French follows this exposition. Keep exact original reading in attributed editorial note if approved, preserve link and scope.",
+        "status": "owner approval pending; no edit"
+      },
+      {
+        "chapter": "Song.1",
+        "manuscript_blob": "30ee630e29522af0d4832fab739016cbe171e4b3b",
+        "note": "n=6",
+        "current_scope": "Song.1.1",
+        "targets": [
+          "Song.1.7",
+          "Song.1.8"
+        ],
+        "evidence": "Pinned modern and French note identity/scope agree. Correction relates to original section reference, not a quotation from verse 1. Moving it to matching outline row would improve context but changes approved inherited placement.",
+        "recommendation": "Preserve current note and quarantined original target unless explicit approval to reanchor to chapter outline; retain note identity and provenance.",
+        "status": "owner decision pending; no edit"
+      },
+      {
+        "chapter": "Jer.50",
+        "manuscript_blob": "85c1e82446360c4affcb7b4f92a5bd9d34f27c28",
+        "notes": [
+          "n=1",
+          "n=2"
+        ],
+        "current_scope": "Jer.50.1-Jer.50.7",
+        "evidence": "Two original composite outline rows have malformed active endpoints, while printed ranges and both existing corrected notes agree. Notes are currently appended to first commentary section in Modern and French.",
+        "recommendation": "Reanchor each note to corresponding outline row only if explicitly approved; keep all eight targets and separate identities.",
+        "status": "owner decision pending; no edit"
+      },
+      {
+        "chapter": "Matt.23",
+        "manuscript_blob": "d2c97e5fe4a4f6c4ce2f01418b4c1c193781beda",
+        "notes": [
+          "n=2",
+          "n=1"
+        ],
+        "current_scope": "Matt.23.1-Matt.23.12",
+        "evidence": "Both notes refer to phylacteries exposition within existing section. Repeated Deut.11.13-Deut.11.21 belongs to two distinct approved corrections of malformed source links; quarantine retained.",
+        "recommendation": "Keep current section scope and both note identities; no deduplication or movement required to preserve approved source.",
+        "status": "recommended retention; no edit"
+      }
+    ],
+    "historical_research": {
+      "status": "24 historical dossiers still open; no new printed pages certified",
+      "findings": [
+        {
+          "url": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC",
+          "result": "Official provider repeats Public Domain, Moody Press 28th printing ISBN 0-8024-5190-X and electronic correction lineage."
+        },
+        {
+          "url": "https://www.stepbible.org/version.jsp?version=MHCC",
+          "result": "STEP explicitly imports CrossWire MHCC, so is not independent historical corroboration."
+        },
+        {
+          "url": "https://books.google.com/books?id=QlZVqNZVr7UC",
+          "result": "1834 Fessenden volume belongs to William Jenks comprehensive compilation; catalogue title proves condensed Henry material, not exact equivalence with Moody concise text. No relevant printed passage inspected."
+        }
+      ]
+    },
+    "rights_review": {
+      "status": "source permissions documented; French edition license and release permission pending",
+      "classic": {
+        "edition": "MHCC 1.0.0",
+        "metadata": "modules/mhcc-crosswire/metadata.json",
+        "official_evidence": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC",
+        "license": "Public Domain",
+        "derivatives_allowed": true,
+        "redistribution_allowed": true
+      },
+      "modern": {
+        "edition": "HMCC Modern 1.0.0",
+        "metadata": "modules/hmcc-modern/metadata.json",
+        "license": "Copyrighted; Permission to distribute granted by copyright holder",
+        "derivatives_allowed": true,
+        "redistribution_allowed": true,
+        "evidence": "https://github.com/icfmp/Bible-Resources/pull/272"
+      },
+      "french": {
+        "title": "Commentaire Concis de Matthew Henry",
+        "attribution_proposal": "Matthew Henry; French translation and editorial work by Bible Resources, based on HMCC Modern 1.0.0 and compared against MHCC classic 1.0.0 (CrossWire, derived from the Bible Foundation digital text).",
+        "license_decision": "not selected",
+        "redistribution_approved": false,
+        "publication_approved": false
+      },
+      "limitations": "Source metadata and provider declaration are evidence of source permissions, not proof of an independent historical edition or automatic license for the French translation. No CCEL digitization rights inferred; separately attest any incorporated secondary witness material."
+    },
+    "occurrence_audit": {
+      "implementation_commit": "06e84bedf01a87786444ad6044127b847d478d3e",
+      "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46541001744",
+      "status": "started; results not yet certified"
+    },
+    "publication": false
   }
 }
