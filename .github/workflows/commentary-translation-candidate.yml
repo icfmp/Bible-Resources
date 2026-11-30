@@ -466,7 +466,6 @@ jobs:
           print("CCMH_BOUNDARY_SCREEN",json.dumps(report))
           PY
       - name: Real Bible source-build GTK candidate check in a disposable profile
-        continue-on-error: true
         run: |
           set -euo pipefail
           git clone --quiet --no-checkout https://github.com/icfmp/Bible.git "$RUNNER_TEMP/bible-app"
@@ -524,74 +523,4 @@ jobs:
                       results.append({"reference":ref,"sha256":hashlib.sha256(expected.encode()).hexdigest(),"gtk_buffer_nonempty":True})
               finally:w.close()
           print("CCMH_BIBLE_READER",json.dumps({"app_commit":"fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a","samples":results,"source_build_real_gtk":True,"packaged_flatpak_verified":False,"actual_link_clicks_verified":False,"publication":False}))
-          PY
-      - name: Install real Xiphos and reuse historical commentary reader harness
-        run: |
-          set -euo pipefail
-          git fetch --no-tags --depth=1 origin 30d6cd7a26de8cf8982877eee06a19b8b163d937
-          test "$(git rev-parse FETCH_HEAD)" = 30d6cd7a26de8cf8982877eee06a19b8b163d937
-          git worktree add --detach "$RUNNER_TEMP/historical-reader" FETCH_HEAD
-          if test -f /etc/apt/apt-mirrors.txt; then
-            sudo sed -i -E 's#https?://[A-Za-z0-9.-]*ec2.archive.ubuntu.com/ubuntu#http://archive.ubuntu.com/ubuntu#g' /etc/apt/apt-mirrors.txt
-          fi
-          timeout 90s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 update -qq
-          timeout 180s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 install -y xiphos xvfb dbus-x11 xdotool xclip openbox
-      - name: Actual Xiphos and Diatheke passage comparisons
-        run: |
-          set -euo pipefail
-          export PYTHONPATH="$RUNNER_TEMP/historical-reader/scripts"
-          python - <<'PY'
-          import hashlib,io,json,os,re,shutil,signal,subprocess,time
-          from pathlib import Path
-          from sword_native_raw_corpus_inventory import parse_native_raw_corpus
-          from commentary_xiphos_dual_reader import verify_and_install_reviewed_bible,attempt_real_xiphos_passage_copy
-          import commentary_xiphos_dual_reader as reader
-          from pilot_subprocess import query
-          from reader_xiphos_headless_smoke import _dismiss_transient_xiphos_notice
-          t=Path(os.environ["RUNNER_TEMP"]);root=t/"ccmh-sword"
-          raw=subprocess.check_output([str(t/"ccmh-raw"),"CCMH"],env=dict(os.environ,SWORD_PATH=str(root)),timeout=90)
-          entries={};report,*_=parse_native_raw_corpus(io.BytesIO(raw),on_entry=lambda k,r,b:entries.__setitem__((k,r),b))
-          assert report["all_native_raw_entries_ordered_sha256"]==json.loads((t/"ccmh-native-receipt.json").read_text())["native_raw_corpus_sha256"]
-          verify_and_install_reviewed_bible(root)
-          keys=["Gen.1.1","Gen.17.27","Lev.19.37","Ps.108.13","Matt.13.24","Matt.13.36","John.20.30","Rev.22.21"]
-          comparisons={}
-          for key in keys:
-              book,ch,v=key.split(".");ref=f"{book} {ch}:{v}";c,body=query("CCMH",ref,fmt="plain",root=root);bc,bible=query("BRLSG1910",ref,fmt="plain",root=root)
-              assert c==bc==0 and len(body)>64 and len(bible)>16,key
-              comparisons[ref]={"commentary":body,"bible":bible,"commentary_internal":entries["K",key]}
-          home=t/"qa-home";home.mkdir()
-          for d in ("config","cache","data"):(home/d).mkdir()
-          env=dict(os.environ,HOME=str(home),XDG_CONFIG_HOME=str(home/"config"),XDG_CACHE_HOME=str(home/"cache"),XDG_DATA_HOME=str(home/"data"),SWORD_PATH=str(root),DISPLAY=":91",GDK_BACKEND="x11",LC_ALL="C.UTF-8",NO_AT_BRIDGE="1",WEBKIT_DISABLE_COMPOSITING_MODE="1")
-          procs=[];log=t/"xiphos-startup.log"
-          def launch(args,output):
-              p=subprocess.Popen(args,env=env,stdout=output,stderr=output,start_new_session=True);procs.append(p);return p
-          try:
-              with log.open("wb") as stream:
-                  launch(["Xvfb",":91","-screen","0","1280x800x24","-nolisten","tcp"],stream);time.sleep(1.5)
-                  launch(["openbox"],stream);time.sleep(1)
-                  app=launch(["dbus-run-session","--","xiphos"],stream);win=None
-                  for _ in range(160):
-                      if app.poll() is not None:raise RuntimeError("Xiphos exited")
-                      win=reader._main_xiphos_window(env)
-                      if win:break
-                      _dismiss_transient_xiphos_notice(env)
-                      ids=subprocess.run(["xdotool","search","--onlyvisible","--class","[Xx]iphos"],env=env,capture_output=True).stdout.decode().split()
-                      for wid in ids:
-                          g=subprocess.run(["xdotool","getwindowgeometry","--shell",wid],env=env,capture_output=True).stdout.decode()
-                          dims=dict(re.findall(r"^(WIDTH|HEIGHT)=(\d+)$",g,re.M))
-                          if int(dims.get("WIDTH",0))>=420 and int(dims.get("HEIGHT",0))>=300:subprocess.run(["xdotool","windowsize",wid,"1216","736"],env=env,capture_output=True)
-                      time.sleep(.5)
-                  assert win,"Xiphos main window not visible"
-                  subprocess.run(["xdotool","windowsize",win,"1216","736"],env=env,check=True);subprocess.run(["xdotool","windowmove",win,"16","16"],env=env,check=True);time.sleep(2);_dismiss_transient_xiphos_notice(env)
-                  result=attempt_real_xiphos_passage_copy(env,comparisons)
-                  receipt={"schema_version":1,"native_sha256":report["all_native_raw_entries_ordered_sha256"],"keys":keys,"xiphos":result,"actual_note_click_verified":False,"android_gui_verified":False}
-                  (t/"ccmh-reader.json").write_text(json.dumps(receipt,sort_keys=True,indent=2)+"\n");print("CCMH_READER",json.dumps(receipt,sort_keys=True),flush=True)
-                  assert result["actual_passage_commands_accepted"] and result["independent_gui_commentary_excerpt_match_count"]==len(keys)
-          finally:
-              for p in reversed(procs):
-                  if p.poll() is None:
-                      os.killpg(p.pid,signal.SIGTERM)
-                      try:p.wait(timeout=5)
-                      except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);p.wait()
-              if not (t/"ccmh-reader.json").exists():print("XIPHOS_STARTUP: no reader receipt generated; startup diagnostic counters",json.dumps({word:log.read_text(errors="replace").lower().count(word) for word in ("error","warning","critical","display","webkit","module","failed")}))
           PY
