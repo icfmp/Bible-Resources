@@ -383,7 +383,7 @@ jobs:
           t=Path(os.environ["RUNNER_TEMP"])
           env=dict(os.environ,SWORD_PATH=str(t/"ccmh-sword"))
           def scan(n):
-              pieces=[]; marks=[]; offset=0
+              pieces=[]; marks=[]; inline=set(); layout=set(); offset=0
               def append(s):
                   nonlocal offset
                   if s:
@@ -391,6 +391,8 @@ jobs:
               def walk(e):
                   if not isinstance(e.tag,str): return
                   tag=etree.QName(e).localname
+                  if tag in {"hi","reference","note","seg"}: inline.add(offset)
+                  if tag in {"title","lb","l","lg","list","item"}: layout.add(offset)
                   if tag=="p": marks.append(("p_start",offset))
                   if tag in {"div","milestone"} and e.get("type")=="x-p":
                       if e.get("sID"): marks.append(("p_start",offset))
@@ -400,11 +402,13 @@ jobs:
                   append(e.text)
                   for child in e:
                       walk(child); append(child.tail)
+                  if tag in {"hi","reference","note","seg"}: inline.add(offset)
+                  if tag in {"title","lb","l","lg","list","item"}: layout.add(offset)
                   if tag=="p": marks.append(("p_end",offset))
                   if tag in {"table","row","cell"}: marks.append((tag+"_end",offset))
               walk(n)
               s="".join(pieces)
-              return s,re.sub(r"\s","",s),marks
+              return s,re.sub(r"\s","",s),marks,inline,layout
           assert scan(etree.XML(b"<p>A <hi>B</hi>.</p>"))[1:]==scan(etree.XML(b'<x><div type="x-p" sID="a"/>A<hi>B</hi>.<div type="x-p" eID="a"/></x>'))[1:]
           cache={};records={};groups=collections.defaultdict(set)
           def capture(k,key,raw):
@@ -423,12 +427,12 @@ jobs:
           prev=json.loads((t/"ccmh-native-receipt.json").read_text())
           assert stats["all_native_raw_entries_ordered_sha256"]==prev["native_raw_corpus_sha256"]
           def assess(source,actual):
-              st,sc,sm=source; at,ac,am=actual
+              st,sc,sm,si,sl=source; at,ac,am,ai,al=actual
               # Match only uniquely located non-whitespace content, then compare
               # structural positions in that precise occurrence. Whitespace-only
               # differences remain separately counted, not accepted as fidelity.
               start=ac.find(sc)
-              if not sc or start<0 or ac.find(sc,start+1)>=0: return (False,False,False,False)
+              if not sc or start<0 or ac.find(sc,start+1)>=0: return (False,False,False,False,False),{},{}
               expected=collections.Counter((kind,pos+start) for kind,pos in sm)
               found=collections.Counter(am)
               para=all(found[k]>=v for k,v in expected.items() if k[0].startswith("p_"))
@@ -438,8 +442,23 @@ jobs:
               def gaps(s):
                   return re.split(r"\S",s)
               sg=gaps(st);ag=gaps(at)
-              return True,para,table,sg[1:-1]==ag[start+1:start+len(sc)]
-          counts=collections.Counter();samples=[]
+              layout=sl|{pos for _,pos in sm}
+              differences=collections.Counter();changes=collections.Counter()
+              for pos,(a,b) in enumerate(zip(sg[1:-1],ag[start+1:start+len(sc)]),1):
+                  if a==b: continue
+                  kind="structural" if pos in layout else "inline" if pos in si else "ordinary_text"
+                  differences[kind]+=1
+                  def ws(x):
+                      if not x:return "empty"
+                      if x==" ":return "space"
+                      if "\n" in x or "\r" in x or "\t" in x:return "line_or_tab"
+                      if any(ch not in " " for ch in x):return "unicode_space"
+                      return "multiple_spaces"
+                  changes[kind+":"+ws(a)+"->"+ws(b)]+=1
+              # Strictly interior boundaries only: adjacent units may share endpoint offsets.
+              interior=lambda c:collections.Counter({k:v for k,v in c.items() if start<k[1]<start+len(sc)})
+              return (True,para,table,not differences,interior(expected)==interior(found)),differences,changes
+          counts=collections.Counter();samples=[];gap_counts=collections.Counter();gap_changes=collections.Counter();gap_units=collections.Counter();gap_samples=[]
           for chapter,element in chapters(_source_tree((t/"ccmh-candidate.osis.xml").read_bytes())).items():
               for pos,part in enumerate(element):
                   section=part.get("annotateType")=="commentary"
@@ -454,15 +473,22 @@ jobs:
                   else: hh=groups[chapter]
                   assert hh
                   source=scan(part)
-                  comparisons=[assess(source,cache[h]) for h in hh]
+                  comparisons=[assess(source,cache[h]) for h in sorted(hh)]
+                  # Count each distinct native body comparison once, including all candidates for numbered sections.
+                  matched=[x for x in comparisons if x[0][0]]
+                  for result,diff,changes in matched:
+                      gap_counts.update(diff);gap_changes.update(changes)
+                  for kind in {k for _,diff,_ in matched for k in diff}:
+                      gap_units[scope+":"+kind]+=1
+                      if kind!="structural" and len(gap_samples)<40:gap_samples.append([chapter,pos,kind])
                   counts[scope+"_units"]+=1
-                  for i,name in enumerate(("unique_compact_text","paragraph_boundary_containment","table_boundary_containment","exact_internal_whitespace")):
-                      ok=(all if section else any)(x[0] and x[i] for x in comparisons)
+                  for i,name in enumerate(("unique_compact_text","paragraph_boundary_containment","table_boundary_containment","exact_internal_whitespace","exact_interior_boundaries")):
+                      ok=(all if section else any)(x[0][0] and x[0][i] for x in comparisons)
                       counts[scope+"_"+name+"_pass"]+=int(ok)
                       if not ok and len(samples)<30:samples.append([chapter,pos,name])
           assert counts["section_units"]==4049 and counts["intro_units"]==1250
-          report={"native_sha256":stats["all_native_raw_entries_ordered_sha256"],"counts":dict(counts),"samples":samples,
-                  "limitation":"Matched unique compact text and source boundary occurrence containment only; no extra marker exclusion or ownership guarantee. Exact interior whitespace is a separate check. No source modification or publication."}
+          report={"native_sha256":stats["all_native_raw_entries_ordered_sha256"],"counts":dict(counts),"samples":samples,"whitespace_gaps_by_source_location":dict(gap_counts),"whitespace_transitions":dict(gap_changes),"units_with_whitespace_differences_by_location":dict(gap_units),"nonstructural_gap_samples":gap_samples,
+                  "limitation":"Matched unique compact text and source boundary occurrence containment only; interior boundary equality excludes shared endpoint positions. Gap counts are over distinct matched native bodies per unit, not verse aliases. No ownership guarantee. Exact interior whitespace is a separate check. No source modification or publication."}
           print("CCMH_BOUNDARY_SCREEN",json.dumps(report))
           PY
       - name: Real Bible source-build GTK candidate check in a disposable profile
@@ -487,6 +513,7 @@ jobs:
           from bible.ui import Application,Window
           from bible.session import Session,SessionStore,TabState
           from tests.test_ui import spin
+          from bible.paged_sources import CommentaryPages
           t=Path(os.environ["RUNNER_TEMP"])
           profile=t/"ccmh-bible-profile";profile.mkdir()
           lib=Library(profile/"translations")
@@ -520,7 +547,20 @@ jobs:
                       buffer=w.study.text.get_buffer()
                       assert buffer.get_char_count()>0,ref
                       assert w.study.reader.module.getName()=="CCMH"
-                      results.append({"reference":ref,"sha256":hashlib.sha256(expected.encode()).hexdigest(),"gtk_buffer_nonempty":True})
+                      pos=w.study.current_position
+                      doc=CommentaryPages(w.study.reader,lib.resource(module)).document(pos,w.preferences.value)
+                      start,body,end=w.study.ranges[pos]
+                      actual=buffer.get_text(buffer.get_iter_at_offset(start),buffer.get_iter_at_offset(end),True)
+                      assert actual==doc.text,ref
+                      checked={}
+                      for style in doc.styles:
+                          if style.kind not in {"bold","italic","heading","hidden","native-decoration","paragraph-space"}:continue
+                          tag=buffer.get_tag_table().lookup("source-"+style.kind)
+                          assert tag is not None, (ref,style.kind)
+                          assert all(buffer.get_iter_at_offset(start+k).has_tag(tag) for k in range(style.start,style.end)),(ref,style.kind)
+                          checked[style.kind]=checked.get(style.kind,0)+1
+                      results.append({"reference":ref,"sha256":hashlib.sha256(expected.encode()).hexdigest(),"gtk_buffer_nonempty":True,"gtk_section_matches_document":True,"gtk_style_spans_verified":checked})
+                  assert any(x["gtk_style_spans_verified"].get("bold") or x["gtk_style_spans_verified"].get("italic") for x in results)
               finally:w.close()
           print("CCMH_BIBLE_READER",json.dumps({"app_commit":"fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a","samples":results,"source_build_real_gtk":True,"packaged_flatpak_verified":False,"actual_link_clicks_verified":False,"publication":False}))
           PY
