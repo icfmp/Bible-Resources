@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Read complete occurrence audit receipt, resolve explicit editorial decisions and historical witness blocks, independent editorial audit, source-bound registry regeneration and French rights/approval. Native technical and Bible GTK sample results retained in CCMH_NATIVE_VALIDATION.json. No publication.",
+  "next": "Complete source-bound registry regeneration and independent editorial audit handoff; historical witness research, owner decisions and French rights/approval remain open. No publication.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2632,7 +2632,45 @@
     "occurrence_audit": {
       "implementation_commit": "06e84bedf01a87786444ad6044127b847d478d3e",
       "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46541001744",
-      "status": "started; results not yet certified"
+      "job_id": 142279327241,
+      "status": "completed_success",
+      "receipt": {
+        "source_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+        "french_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+        "chapters_checked": 1189,
+        "counts": {
+          "modern_refs": 1209,
+          "french_refs": 1217,
+          "inherited_reference_occurrences_matched": 1209,
+          "modern_notes": 27,
+          "french_notes": 73,
+          "inherited_note_occurrences_matched": 27,
+          "modern_quarantine": 11,
+          "french_quarantine": 11,
+          "quarantine_occurrences_matched": 11
+        },
+        "approved_added_link_receipts": 8,
+        "actual_added_links": 8,
+        "added_link_receipt_parity": true,
+        "editorial_annotation_receipts": 46,
+        "actual_editorial_annotations": 46,
+        "annotation_chapter_count_parity": true,
+        "scope_attribute_order_mismatches": [],
+        "mismatch_count": 0,
+        "reference_parent_or_note_role_changes": [
+          {
+            "chapter": "Matt.4",
+            "ordinal": 2,
+            "target": "Deut.8.3",
+            "source_note_role": null,
+            "french_note_role": "BibleResourcesEditorialAnnotation"
+          }
+        ],
+        "role_change_count": 1,
+        "publication": false,
+        "limitation": "Mechanical occurrence transfer against frozen Modern, not verification of historic citation accuracy, translated labels, all semantic paragraph anchors, note scope editorial correctness or independent translation audit."
+      },
+      "role_change_disposition": "Matt.4 ordinal 2 Deut.8.3 is the documented annotation relocation in editorial-annotation-cohort; historical/source association uncertainty remains open."
     },
     "publication": false
   }
