@@ -11362,8 +11362,114 @@
         "status": "blocked on better witness",
         "witness": "https://biblia.com/books/mhenryc/1Ki2.1",
         "note": "Pinned classic and external digital witness share incomplete wording around Solomon's throne and Joab's murders. Modern reconstruction and French retained provisionally; not certified; seek historical print witness."
+      },
+      {
+        "chapter": "Deut.32",
+        "scope": "chapter-wide targeted reconciliation",
+        "classification": "confirmed meaning losses; classic malformed negation at 3–6",
+        "status": "French attested clauses restored; malformed classic passage remains provisional pending better concise witness",
+        "witness": "https://www.christianity.com/bible/commentary/matthew-henry-concise/deuteronomy/32",
+        "note": "Compared directly with both pinned masters. Exact corrupted passage not reconstructed; cited digital witness repeats defect. All replacements rely on intact classic wording; no changes to tags or reference destinations. English QA remains outstanding.",
+        "changes": [
+          [
+            "Son enseignement était l'Évangile : le message de Dieu concernant Jésus-Christ, la grâce et la miséricorde par lui, ainsi que le salut et la vie reçus par lui.",
+            "Son enseignement était l'Évangile : la parole de Dieu, l'enseignement concernant Christ, la grâce et la miséricorde par lui, ainsi que la vie et le salut par lui."
+          ],
+          [
+            "Israël agit follement en abandonnant la miséricorde divine pour des idoles sans valeur.",
+            "Israël agit follement en abandonnant les bienfaits de Dieu pour des idoles mensongères. Tous ceux qui pèchent volontairement, particulièrement les pécheurs en Israël, manquent de sagesse et de reconnaissance."
+          ],
+          [
+            "Les orgueilleux et ceux qui se livrent à leurs passions font en réalité d'eux-mêmes et de leurs appétits des dieux.",
+            "Les orgueilleux et ceux qui se livrent à leurs passions font d'eux-mêmes et de leur ventre des dieux et ne supportent pas qu'on le leur dise."
+          ],
+          [
+            "Nous nous trompons nous-mêmes si nous pensons que les hommes peuvent rejeter Dieu sans qu'il s'en soucie.",
+            "Nous nous trompons nous-mêmes si nous pensons qu'un peuple infidèle peut se moquer de Dieu."
+          ],
+          [
+            "L'idolâtrie et la rébellion d'Israël méritaient la destruction.",
+            "L'idolâtrie et les rébellions d'Israël méritaient sa destruction, et la justice de Dieu semblait exiger que ce peuple soit extirpé."
+          ],
+          [
+            "Il est sage de considérer la fin de sa vie.",
+            "Il est très sage de considérer sérieusement sa fin dernière, ou son état futur."
+          ],
+          [
+            "Dieu abattra les ennemis de son Église au moment qu'il choisira.",
+            "Le Seigneur abattra en temps voulu les ennemis de l'Église, dans son indignation contre leur méchanceté."
+          ],
+          [
+            "Et le moment de la plus grande détresse du peuple de Dieu peut être celui où il apparaît pour le délivrer.",
+            "Et le moment où Dieu intervient pour délivrer son peuple est celui où sa situation est la plus désespérée."
+          ],
+          [
+            "suivies de la foi dans le Médiateur qu'ils ont rejeté",
+            "suivies de la foi, pour leur salut, dans le Médiateur qu'ils ont si longtemps rejeté"
+          ],
+          [
+            "La colère de Dieu est ici révélée du ciel contre ceux qui le haïssent.",
+            "Quelle terreur, en effet, pour ceux qui le haïssent ! La colère de Dieu est ici révélée du ciel contre eux."
+          ]
+        ],
+        "ordered_tags_preserved": true
+      },
+      {
+        "chapter": "Josh.9",
+        "scope": "chapter-wide targeted reconciliation",
+        "classification": "confirmed meaning losses; classic lacunae at 3–13",
+        "status": "French attested clauses restored; malformed classic passage remains provisional pending better concise witness",
+        "witness": "https://ccel.org/ccel/henry/mhcc.vii.ix.html",
+        "note": "Compared directly with both pinned masters. Exact corrupted passage not reconstructed; cited digital witness repeats defect. All replacements rely on intact classic wording; no changes to tags or reference destinations. English QA remains outstanding.",
+        "changes": [
+          [
+            "Leurs dirigeants projetaient maintenant d'attaquer Israël ensemble.",
+            "Leurs dirigeants projetaient maintenant d'attaquer Israël ensemble. Leur esprit était aveuglé et leur cœur endurci, pour leur propre destruction."
+          ],
+          [
+            "De même, l'Évangile produit des effets différents selon les personnes.",
+            "De même, la révélation de la gloire et de la grâce de Dieu dans l'Évangile produit des effets différents selon les personnes."
+          ],
+          [
+            "Pour les uns, il est une odeur de vie ; pour les autres, une odeur de mort",
+            "Pour les uns, elle est une odeur de vie qui conduit à la vie ; pour les autres, une odeur de mort qui conduit à la mort"
+          ],
+          [
+            "Suivons l'exemple des Gabaonites en recherchant la paix avec Dieu, humiliés à cause de notre péché.",
+            "Suivons l'exemple des Gabaonites en recherchant la paix avec Dieu, revêtus des haillons de l'humiliation et animés d'une tristesse selon Dieu ; ainsi notre péché ne causera pas notre ruine."
+          ],
+          [
+            "Pourtant, épargner les Cananéens qui se soumettaient sincèrement et abandonnaient l'idolâtrie n'était",
+            "Pourtant, épargner les Cananéens qui se soumettaient et abandonnaient l'idolâtrie, ne demandant que d'avoir la vie sauve, n'était"
+          ],
+          [
+            "en demandant à Éléazar de les en délier",
+            "en demandant au grand-prêtre Éléazar de les en délier"
+          ],
+          [
+            "Leur exemple nous apprend à tenir consciencieusement nos promesses et à honorer les accords que nous avons conclus.",
+            "Leur exemple nous apprend à tenir nos promesses, à honorer les accords que nous avons conclus et à attacher une importance scrupuleuse à notre parole."
+          ],
+          [
+            "Ils ne craignaient pas simplement la puissance militaire d'Israël, mais la puissance de Dieu, qu'ils savaient à l'œuvre contre eux.",
+            "Ils ne craignaient pas simplement la puissance humaine, contre laquelle on pourrait chercher refuge sous la protection divine, mais la puissance de Dieu lui-même, qu'ils voyaient à l'œuvre contre eux."
+          ],
+          [
+            "mais sauve nos âmes. »",
+            "mais sauve nos âmes. » Et nous ne le regretterons pas."
+          ],
+          [
+            "ce travail ne sera ni honteux ni une cause de chagrin durable pour nous.",
+            "ce travail ne sera pour nous ni une honte ni un sujet de chagrin."
+          ],
+          [
+            "Le service le plus humble dans sa maison s'accompagne de la promesse de demeurer auprès de lui.",
+            "La tâche la plus humble au service de Dieu nous donnera le droit de demeurer dans la maison du Seigneur tous les jours de notre vie."
+          ]
+        ],
+        "ordered_tags_preserved": true
       }
     ],
-    "next": "Deut.32 and Josh.9 malformed clauses, then remaining explicit source anomalies and omissions from cohort decisions and #596"
+    "next": "Review remaining explicit source anomalies and omissions from cohort decisions and #596; seek better historical concise witnesses for 1Kgs.2, Deut.32 and Josh.9."
   }
 }
