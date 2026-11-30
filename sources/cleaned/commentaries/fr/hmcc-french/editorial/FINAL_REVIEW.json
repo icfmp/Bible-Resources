@@ -5,8 +5,8 @@
   "source_cache_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
   "source_master_commit": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
   "total_chapters": 1189,
-  "cumulative_reviewed": 710,
-  "next": "Isa.32",
+  "cumulative_reviewed": 800,
+  "next": "Lam.4",
   "cohorts": [
     {
       "id": 1,
@@ -5014,6 +5014,1036 @@
           "editorial_review": "French and classic chapter projection compared in second AI pass"
         }
       ]
+    },
+    {
+      "id": 8,
+      "range": "Isa.22–Lam.3",
+      "technical_screening": {
+        "chapters": 100,
+        "source_text_segments": 7456,
+        "source_projection_words": 48082,
+        "paragraphs": 3000,
+        "reference_elements": 288,
+        "structural_failures": 0,
+        "method": "Ordered tag/attribute and nonempty text segment count comparison with pinned modern packets; targeted replacements preserve tags and counts; not full XML/OSIS schema validation.",
+        "observations": [
+          "87 manuscripts modified in the resumed 90-chapter pass; 10 already corrected in the initial checkpoint; Isaiah 36, 37, 39 unchanged. No manuscript added or removed. Existing reference and grouping anomalies retained for review."
+        ]
+      },
+      "editorial_review": {
+        "chapters_read": 100,
+        "method": "Second-pass AI comparison against pinned classic reading projections; modern packets used primarily for structural checks; not independent audit",
+        "corrected_manuscripts": [
+          "Isa.22",
+          "Isa.23",
+          "Isa.24",
+          "Isa.25",
+          "Isa.26",
+          "Isa.27",
+          "Isa.28",
+          "Isa.29",
+          "Isa.30",
+          "Isa.31",
+          "Isa.32",
+          "Isa.33",
+          "Isa.34",
+          "Isa.35",
+          "Isa.38",
+          "Isa.40",
+          "Isa.41",
+          "Isa.42",
+          "Isa.43",
+          "Isa.44",
+          "Isa.45",
+          "Isa.46",
+          "Isa.47",
+          "Isa.48",
+          "Isa.49",
+          "Isa.50",
+          "Isa.51",
+          "Isa.52",
+          "Isa.53",
+          "Isa.54",
+          "Isa.55",
+          "Isa.56",
+          "Isa.57",
+          "Isa.58",
+          "Isa.59",
+          "Isa.60",
+          "Isa.61",
+          "Isa.62",
+          "Isa.63",
+          "Isa.64",
+          "Isa.65",
+          "Isa.66",
+          "Jer.1",
+          "Jer.2",
+          "Jer.3",
+          "Jer.4",
+          "Jer.5",
+          "Jer.6",
+          "Jer.7",
+          "Jer.8",
+          "Jer.9",
+          "Jer.10",
+          "Jer.11",
+          "Jer.12",
+          "Jer.13",
+          "Jer.14",
+          "Jer.15",
+          "Jer.16",
+          "Jer.17",
+          "Jer.18",
+          "Jer.19",
+          "Jer.20",
+          "Jer.21",
+          "Jer.22",
+          "Jer.23",
+          "Jer.24",
+          "Jer.25",
+          "Jer.26",
+          "Jer.27",
+          "Jer.28",
+          "Jer.29",
+          "Jer.30",
+          "Jer.31",
+          "Jer.32",
+          "Jer.33",
+          "Jer.34",
+          "Jer.35",
+          "Jer.36",
+          "Jer.37",
+          "Jer.38",
+          "Jer.39",
+          "Jer.40",
+          "Jer.41",
+          "Jer.42",
+          "Jer.43",
+          "Jer.44",
+          "Jer.45",
+          "Jer.46",
+          "Jer.47",
+          "Jer.48",
+          "Jer.49",
+          "Jer.50",
+          "Jer.51",
+          "Jer.52",
+          "Lam.1",
+          "Lam.2",
+          "Lam.3"
+        ],
+        "correction_issue": 596,
+        "decisions": [
+          "Restore classic meaning and explicit theological formulations in French, including repentance, spiritual idolatry, judgment and hell, Christ's strength and salvation, divine agency, prayer, and the historical qualification of the Jewish dispersion at Isaiah 27. Preserve inherited attribution and structure. English masters remain unchanged.",
+          "Further independent review of all editorial additions and source differences remains necessary.",
+          "Restore original theological scope, force and explicit language concerning divine wrath, hell, eternal destruction, repentance, grace, Christ's mediation, the Spirit's work, and Israel's restoration. Retain historical and theological attributions and inherited editorial explanatory additions pending independent review.",
+          "Isaiah 36, 37 and 39 contain short cross-reference-only classic commentary; no additional commentary invented. Isaiah 63 apparent classic wording anomaly (conversation/conversion), Jeremiah 22 outline identification and Jeremiah 50 malformed classic outline reference ranges require primary witness review. Existing verified editorial reference notes retained. Book introduction candidate labels remain for metadata inventory.",
+          "No English master, reference target, markup structure or publication state modified; second AI pass does not certify exhaustive equivalence."
+        ],
+        "status": "cohort reviewed and corrected; pending independent editorial validation and full-corpus technical validation"
+      },
+      "chapters": [
+        {
+          "chapter": "Isa.22",
+          "segments": 75,
+          "paragraphs": 35,
+          "reference_elements": 3,
+          "source_projection_words": 627,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.23",
+          "segments": 41,
+          "paragraphs": 14,
+          "reference_elements": 2,
+          "source_projection_words": 276,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.24",
+          "segments": 72,
+          "paragraphs": 32,
+          "reference_elements": 3,
+          "source_projection_words": 711,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.25",
+          "segments": 71,
+          "paragraphs": 26,
+          "reference_elements": 3,
+          "source_projection_words": 578,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.26",
+          "segments": 96,
+          "paragraphs": 42,
+          "reference_elements": 5,
+          "source_projection_words": 779,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.27",
+          "segments": 82,
+          "paragraphs": 33,
+          "reference_elements": 2,
+          "source_projection_words": 693,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.28",
+          "segments": 111,
+          "paragraphs": 46,
+          "reference_elements": 4,
+          "source_projection_words": 879,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.29",
+          "segments": 80,
+          "paragraphs": 40,
+          "reference_elements": 3,
+          "source_projection_words": 681,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.30",
+          "segments": 95,
+          "paragraphs": 52,
+          "reference_elements": 4,
+          "source_projection_words": 822,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.31",
+          "segments": 44,
+          "paragraphs": 18,
+          "reference_elements": 2,
+          "source_projection_words": 257,
+          "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
+          "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.32",
+          "segments": 49,
+          "paragraphs": 24,
+          "reference_elements": 2,
+          "source_projection_words": 387,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.33",
+          "segments": 70,
+          "paragraphs": 31,
+          "reference_elements": 2,
+          "source_projection_words": 526,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.34",
+          "segments": 46,
+          "paragraphs": 21,
+          "reference_elements": 2,
+          "source_projection_words": 311,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.35",
+          "segments": 72,
+          "paragraphs": 31,
+          "reference_elements": 2,
+          "source_projection_words": 540,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.36",
+          "segments": 12,
+          "paragraphs": 4,
+          "reference_elements": 0,
+          "source_projection_words": 11,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; no correction required in this pass"
+        },
+        {
+          "chapter": "Isa.37",
+          "segments": 8,
+          "paragraphs": 4,
+          "reference_elements": 0,
+          "source_projection_words": 12,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; no correction required in this pass"
+        },
+        {
+          "chapter": "Isa.38",
+          "segments": 58,
+          "paragraphs": 24,
+          "reference_elements": 3,
+          "source_projection_words": 419,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.39",
+          "segments": 10,
+          "paragraphs": 4,
+          "reference_elements": 0,
+          "source_projection_words": 12,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; no correction required in this pass"
+        },
+        {
+          "chapter": "Isa.40",
+          "segments": 109,
+          "paragraphs": 51,
+          "reference_elements": 4,
+          "source_projection_words": 893,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.41",
+          "segments": 70,
+          "paragraphs": 26,
+          "reference_elements": 3,
+          "source_projection_words": 722,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.42",
+          "segments": 89,
+          "paragraphs": 40,
+          "reference_elements": 4,
+          "source_projection_words": 674,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.43",
+          "segments": 92,
+          "paragraphs": 37,
+          "reference_elements": 4,
+          "source_projection_words": 568,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.44",
+          "segments": 88,
+          "paragraphs": 47,
+          "reference_elements": 3,
+          "source_projection_words": 721,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.45",
+          "segments": 100,
+          "paragraphs": 47,
+          "reference_elements": 4,
+          "source_projection_words": 673,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.46",
+          "segments": 77,
+          "paragraphs": 34,
+          "reference_elements": 2,
+          "source_projection_words": 510,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.47",
+          "segments": 37,
+          "paragraphs": 18,
+          "reference_elements": 2,
+          "source_projection_words": 270,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.48",
+          "segments": 98,
+          "paragraphs": 43,
+          "reference_elements": 3,
+          "source_projection_words": 604,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.49",
+          "segments": 118,
+          "paragraphs": 50,
+          "reference_elements": 5,
+          "source_projection_words": 708,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.50",
+          "segments": 86,
+          "paragraphs": 34,
+          "reference_elements": 4,
+          "source_projection_words": 568,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.51",
+          "segments": 86,
+          "paragraphs": 35,
+          "reference_elements": 4,
+          "source_projection_words": 525,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.52",
+          "segments": 71,
+          "paragraphs": 32,
+          "reference_elements": 2,
+          "source_projection_words": 427,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.53",
+          "segments": 107,
+          "paragraphs": 47,
+          "reference_elements": 3,
+          "source_projection_words": 691,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.54",
+          "segments": 110,
+          "paragraphs": 44,
+          "reference_elements": 4,
+          "source_projection_words": 600,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.55",
+          "segments": 147,
+          "paragraphs": 67,
+          "reference_elements": 2,
+          "source_projection_words": 881,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.56",
+          "segments": 74,
+          "paragraphs": 31,
+          "reference_elements": 3,
+          "source_projection_words": 399,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.57",
+          "segments": 114,
+          "paragraphs": 48,
+          "reference_elements": 3,
+          "source_projection_words": 675,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.58",
+          "segments": 90,
+          "paragraphs": 33,
+          "reference_elements": 4,
+          "source_projection_words": 481,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.59",
+          "segments": 92,
+          "paragraphs": 32,
+          "reference_elements": 3,
+          "source_projection_words": 492,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.60",
+          "segments": 93,
+          "paragraphs": 41,
+          "reference_elements": 3,
+          "source_projection_words": 668,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.61",
+          "segments": 108,
+          "paragraphs": 42,
+          "reference_elements": 4,
+          "source_projection_words": 694,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.62",
+          "segments": 78,
+          "paragraphs": 25,
+          "reference_elements": 3,
+          "source_projection_words": 357,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.63",
+          "segments": 85,
+          "paragraphs": 35,
+          "reference_elements": 3,
+          "source_projection_words": 529,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.64",
+          "segments": 94,
+          "paragraphs": 45,
+          "reference_elements": 2,
+          "source_projection_words": 597,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.65",
+          "segments": 110,
+          "paragraphs": 47,
+          "reference_elements": 4,
+          "source_projection_words": 718,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Isa.66",
+          "segments": 92,
+          "paragraphs": 36,
+          "reference_elements": 5,
+          "source_projection_words": 636,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.1",
+          "segments": 102,
+          "paragraphs": 35,
+          "reference_elements": 2,
+          "source_projection_words": 555,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.2",
+          "segments": 105,
+          "paragraphs": 46,
+          "reference_elements": 5,
+          "source_projection_words": 679,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.3",
+          "segments": 110,
+          "paragraphs": 44,
+          "reference_elements": 4,
+          "source_projection_words": 627,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.4",
+          "segments": 73,
+          "paragraphs": 30,
+          "reference_elements": 4,
+          "source_projection_words": 416,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.5",
+          "segments": 75,
+          "paragraphs": 23,
+          "reference_elements": 4,
+          "source_projection_words": 465,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.6",
+          "segments": 89,
+          "paragraphs": 32,
+          "reference_elements": 3,
+          "source_projection_words": 563,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.7",
+          "segments": 85,
+          "paragraphs": 30,
+          "reference_elements": 4,
+          "source_projection_words": 480,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.8",
+          "segments": 74,
+          "paragraphs": 28,
+          "reference_elements": 4,
+          "source_projection_words": 471,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.9",
+          "segments": 76,
+          "paragraphs": 25,
+          "reference_elements": 3,
+          "source_projection_words": 403,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.10",
+          "segments": 64,
+          "paragraphs": 23,
+          "reference_elements": 2,
+          "source_projection_words": 360,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.11",
+          "segments": 65,
+          "paragraphs": 29,
+          "reference_elements": 3,
+          "source_projection_words": 400,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.12",
+          "segments": 72,
+          "paragraphs": 28,
+          "reference_elements": 3,
+          "source_projection_words": 469,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.13",
+          "segments": 77,
+          "paragraphs": 28,
+          "reference_elements": 4,
+          "source_projection_words": 449,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.14",
+          "segments": 74,
+          "paragraphs": 24,
+          "reference_elements": 4,
+          "source_projection_words": 420,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.15",
+          "segments": 69,
+          "paragraphs": 23,
+          "reference_elements": 3,
+          "source_projection_words": 424,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.16",
+          "segments": 68,
+          "paragraphs": 22,
+          "reference_elements": 3,
+          "source_projection_words": 389,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.17",
+          "segments": 121,
+          "paragraphs": 53,
+          "reference_elements": 4,
+          "source_projection_words": 894,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.18",
+          "segments": 68,
+          "paragraphs": 24,
+          "reference_elements": 3,
+          "source_projection_words": 383,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.19",
+          "segments": 45,
+          "paragraphs": 18,
+          "reference_elements": 0,
+          "source_projection_words": 239,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.20",
+          "segments": 79,
+          "paragraphs": 30,
+          "reference_elements": 4,
+          "source_projection_words": 506,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.21",
+          "segments": 45,
+          "paragraphs": 13,
+          "reference_elements": 2,
+          "source_projection_words": 203,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.22",
+          "segments": 111,
+          "paragraphs": 43,
+          "reference_elements": 3,
+          "source_projection_words": 659,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.23",
+          "segments": 133,
+          "paragraphs": 48,
+          "reference_elements": 4,
+          "source_projection_words": 788,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.24",
+          "segments": 69,
+          "paragraphs": 28,
+          "reference_elements": 0,
+          "source_projection_words": 365,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.25",
+          "segments": 97,
+          "paragraphs": 36,
+          "reference_elements": 4,
+          "source_projection_words": 578,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.26",
+          "segments": 64,
+          "paragraphs": 23,
+          "reference_elements": 3,
+          "source_projection_words": 357,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.27",
+          "segments": 77,
+          "paragraphs": 28,
+          "reference_elements": 3,
+          "source_projection_words": 430,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.28",
+          "segments": 51,
+          "paragraphs": 15,
+          "reference_elements": 2,
+          "source_projection_words": 270,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.29",
+          "segments": 107,
+          "paragraphs": 43,
+          "reference_elements": 2,
+          "source_projection_words": 720,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.30",
+          "segments": 84,
+          "paragraphs": 32,
+          "reference_elements": 3,
+          "source_projection_words": 536,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.31",
+          "segments": 180,
+          "paragraphs": 60,
+          "reference_elements": 6,
+          "source_projection_words": 1002,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.32",
+          "segments": 97,
+          "paragraphs": 34,
+          "reference_elements": 3,
+          "source_projection_words": 523,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.33",
+          "segments": 53,
+          "paragraphs": 18,
+          "reference_elements": 2,
+          "source_projection_words": 374,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.34",
+          "segments": 44,
+          "paragraphs": 13,
+          "reference_elements": 2,
+          "source_projection_words": 232,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.35",
+          "segments": 49,
+          "paragraphs": 18,
+          "reference_elements": 2,
+          "source_projection_words": 316,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.36",
+          "segments": 47,
+          "paragraphs": 19,
+          "reference_elements": 3,
+          "source_projection_words": 322,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.37",
+          "segments": 48,
+          "paragraphs": 19,
+          "reference_elements": 3,
+          "source_projection_words": 299,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.38",
+          "segments": 39,
+          "paragraphs": 14,
+          "reference_elements": 2,
+          "source_projection_words": 255,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.39",
+          "segments": 42,
+          "paragraphs": 18,
+          "reference_elements": 3,
+          "source_projection_words": 253,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.40",
+          "segments": 50,
+          "paragraphs": 19,
+          "reference_elements": 2,
+          "source_projection_words": 326,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.41",
+          "segments": 32,
+          "paragraphs": 13,
+          "reference_elements": 2,
+          "source_projection_words": 217,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.42",
+          "segments": 51,
+          "paragraphs": 20,
+          "reference_elements": 2,
+          "source_projection_words": 351,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.43",
+          "segments": 37,
+          "paragraphs": 11,
+          "reference_elements": 2,
+          "source_projection_words": 180,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.44",
+          "segments": 63,
+          "paragraphs": 27,
+          "reference_elements": 3,
+          "source_projection_words": 454,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.45",
+          "segments": 21,
+          "paragraphs": 10,
+          "reference_elements": 0,
+          "source_projection_words": 166,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.46",
+          "segments": 40,
+          "paragraphs": 13,
+          "reference_elements": 4,
+          "source_projection_words": 201,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.47",
+          "segments": 15,
+          "paragraphs": 7,
+          "reference_elements": 0,
+          "source_projection_words": 80,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.48",
+          "segments": 50,
+          "paragraphs": 17,
+          "reference_elements": 2,
+          "source_projection_words": 328,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.49",
+          "segments": 75,
+          "paragraphs": 29,
+          "reference_elements": 5,
+          "source_projection_words": 424,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.50",
+          "segments": 97,
+          "paragraphs": 38,
+          "reference_elements": 8,
+          "source_projection_words": 532,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.51",
+          "segments": 53,
+          "paragraphs": 21,
+          "reference_elements": 2,
+          "source_projection_words": 379,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Jer.52",
+          "segments": 58,
+          "paragraphs": 18,
+          "reference_elements": 4,
+          "source_projection_words": 276,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Lam.1",
+          "segments": 58,
+          "paragraphs": 22,
+          "reference_elements": 2,
+          "source_projection_words": 375,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Lam.2",
+          "segments": 37,
+          "paragraphs": 26,
+          "reference_elements": 0,
+          "source_projection_words": 319,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        },
+        {
+          "chapter": "Lam.3",
+          "segments": 84,
+          "paragraphs": 44,
+          "reference_elements": 0,
+          "source_projection_words": 598,
+          "technical_screening": "ordered tags and nonempty text counts matched pinned modern packet; targeted edits retain tags and counts",
+          "editorial_review": "French and classic chapter projection compared in second AI pass; targeted corrections applied"
+        }
+      ]
     }
   ],
   "remaining_release_checks": [
@@ -5021,136 +6051,5 @@
     "Normalize inconsistent candidate language/status in introduction titles (e.g. Exod.1, Lev.1), as part of global metadata inventory.",
     "Resolve earlier discrepancy queues and review English QA issue #596 separately.",
     "Independent editorial validation, full OSIS/reference/typography validation, native SWORD compilation and readback, rights, release authorization."
-  ],
-  "active_cohort": {
-    "id": 8,
-    "planned_range": "Isa.22–Lam.3",
-    "target_chapters": 100,
-    "completed_chapters": 10,
-    "range_reviewed": "Isa.22–Isa.31",
-    "next": "Isa.32",
-    "status": "partial checkpoint; continue same cohort, do not count as complete",
-    "technical_screening": {
-      "chapters": 10,
-      "source_text_segments": 767,
-      "paragraphs": 338,
-      "reference_elements": 31,
-      "source_projection_words": 6303,
-      "structural_failures": 0,
-      "method": "Exact ordered tag/attribute and nonempty text-segment count comparison with pinned modern packets; not OSIS schema validation."
-    },
-    "editorial_review": {
-      "chapters_read": 10,
-      "method": "AI comparison of French manuscripts against classic reading projection, with modern packet structure checks and modern prose where retrieved in full; not independent audit",
-      "corrected_manuscripts": [
-        "Isa.22",
-        "Isa.23",
-        "Isa.24",
-        "Isa.25",
-        "Isa.26",
-        "Isa.27",
-        "Isa.28",
-        "Isa.29",
-        "Isa.30",
-        "Isa.31"
-      ],
-      "correction_issue": 596,
-      "decisions": [
-        "Restore classic meaning and explicit theological formulations in French, including repentance, spiritual idolatry, judgment and hell, Christ's strength and salvation, divine agency, prayer, and the historical qualification of the Jewish dispersion at Isaiah 27. Preserve inherited attribution and structure. English masters remain unchanged.",
-        "Further independent review of all editorial additions and source differences remains necessary."
-      ]
-    },
-    "chapters": [
-      {
-        "chapter": "Isa.22",
-        "segments": 75,
-        "paragraphs": 35,
-        "reference_elements": 3,
-        "source_projection_words": 627,
-        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
-        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
-      },
-      {
-        "chapter": "Isa.23",
-        "segments": 41,
-        "paragraphs": 14,
-        "reference_elements": 2,
-        "source_projection_words": 276,
-        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
-        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
-      },
-      {
-        "chapter": "Isa.24",
-        "segments": 72,
-        "paragraphs": 32,
-        "reference_elements": 3,
-        "source_projection_words": 711,
-        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
-        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
-      },
-      {
-        "chapter": "Isa.25",
-        "segments": 71,
-        "paragraphs": 26,
-        "reference_elements": 3,
-        "source_projection_words": 578,
-        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
-        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
-      },
-      {
-        "chapter": "Isa.26",
-        "segments": 96,
-        "paragraphs": 42,
-        "reference_elements": 5,
-        "source_projection_words": 779,
-        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
-        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
-      },
-      {
-        "chapter": "Isa.27",
-        "segments": 82,
-        "paragraphs": 33,
-        "reference_elements": 2,
-        "source_projection_words": 693,
-        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
-        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
-      },
-      {
-        "chapter": "Isa.28",
-        "segments": 111,
-        "paragraphs": 46,
-        "reference_elements": 4,
-        "source_projection_words": 879,
-        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
-        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
-      },
-      {
-        "chapter": "Isa.29",
-        "segments": 80,
-        "paragraphs": 40,
-        "reference_elements": 3,
-        "source_projection_words": 681,
-        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
-        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
-      },
-      {
-        "chapter": "Isa.30",
-        "segments": 95,
-        "paragraphs": 52,
-        "reference_elements": 4,
-        "source_projection_words": 822,
-        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
-        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
-      },
-      {
-        "chapter": "Isa.31",
-        "segments": 44,
-        "paragraphs": 18,
-        "reference_elements": 2,
-        "source_projection_words": 257,
-        "technical_screening": "ordered tags and nonempty text segment counts match pinned modern packet",
-        "editorial_review": "French and classic chapter projection compared; targeted corrections applied"
-      }
-    ]
-  }
+  ]
 }
