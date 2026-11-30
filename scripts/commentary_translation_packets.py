@@ -6,6 +6,7 @@ No editorial decisions or publication; source OSIS remains authoritative.
 from __future__ import annotations
 
 import argparse
+from copy import deepcopy
 from hashlib import sha1, sha256
 from io import BytesIO
 import json
@@ -291,12 +292,78 @@ def check(args):
                       "semantic_review": False}))
 
 
+def template_from_header(source_root, header_path, language):
+    """Replace only the header and work identity of a chapter-only source.
+
+    Reject any non-chapter body text rather than silently copying untranslated
+    prose. The explicit reviewed target header owns the target work identity;
+    all non-header structural nodes and attributes are retained.
+    """
+    template = deepcopy(source_root)
+    text = template.find(OSIS + "osisText")
+    if len(template) != 1 or text is None:
+        raise ValueError("Expected exactly one OSIS text")
+    old_header = text.find(OSIS + "header")
+    if old_header is None or len(text.findall(OSIS + "header")) != 1 or text[0] is not old_header:
+        raise ValueError("Expected exactly one leading source header")
+    chapter_nodes = set(chapters(template).values())
+    for node in template.iter():
+        if node is old_header or any(a is old_header or a in chapter_nodes for a in node.iterancestors()):
+            continue
+        if not isinstance(node.tag, str):
+            raise ValueError("Non-chapter XML node requires explicit target template")
+        if (node.tail or "").strip() or (node not in chapter_nodes and (node.text or "").strip()):
+            raise ValueError("Non-chapter text requires explicit target template")
+    if (old_header.tail or "").strip():
+        raise ValueError("Non-chapter text follows source header")
+    raw = _read_source(Path(header_path))
+    parser = etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False)
+    target_text = etree.fromstring(raw, parser)
+    if (target_text.getroottree().docinfo.doctype
+            or target_text.tag != OSIS + "osisText" or len(target_text) != 1
+            or target_text[0].tag != OSIS + "header"
+            or (target_text.text or "").strip() or (target_text[0].tail or "").strip()
+            or any(not isinstance(node.tag, str) or not node.tag.startswith(OSIS)
+                   for node in target_text.iter())):
+        raise ValueError("Expected standalone target osisText with only an OSIS header")
+    lang_attr = "{http://www.w3.org/XML/1998/namespace}lang"
+    mutable = {lang_attr, "osisIDWork"}
+    if ({k: v for k, v in text.attrib.items() if k not in mutable}
+            != {k: v for k, v in target_text.attrib.items() if k not in mutable}):
+        raise ValueError("Target header changes non-identity OSIS text attributes")
+    work_id = target_text.get("osisIDWork", "")
+    if (target_text.get(lang_attr) != language
+            or not re.fullmatch(r"[A-Za-z][A-Za-z0-9._-]*", work_id)
+            or work_id == text.get("osisIDWork")):
+        raise ValueError("Target requires distinct work identity and selected language")
+    works = target_text[0].findall(OSIS + "work")
+    ids = [w.get("osisWork") for w in works]
+    if ids.count(work_id) != 1 or len(ids) != len(set(ids)) or not all(ids):
+        raise ValueError("Target header work identity must match osisIDWork exactly once")
+    work = next(w for w in works if w.get("osisWork") == work_id)
+    if not any((t.text or "").strip() for t in work.findall(OSIS + "title")):
+        raise ValueError("Target work title required")
+    text.set(lang_attr, language)
+    text.set("osisIDWork", work_id)
+    new_header = deepcopy(target_text[0])
+    new_header.tail = old_header.tail
+    text.replace(old_header, new_header)
+    return template
+
+
 def assemble(args):
     """Assemble a complete editorial candidate, never an approved module."""
-    source = chapters(read(args.modern, args.modern_sha))
+    source_root = read(args.modern, args.modern_sha)
+    source = chapters(source_root)
     plan = restoration_plan(args, source)
     revisions = revision_plan(args, source)
-    template = _source_tree(_read_source(Path(args.template)))
+    header = getattr(args, "header", None)
+    if header:
+        if getattr(args, "template", None):
+            raise ValueError("Choose target template or header, not both")
+        template = template_from_header(source_root, header, args.language)
+    else:
+        template = _source_tree(_read_source(Path(args.template)))
     target = chapters(template)
     if list(source) != list(target):
         raise ValueError("Target template chapter order/coverage differs")
@@ -404,8 +471,11 @@ def main():
     c.add_argument("--revisions", help="Source-pinned manifest of ordered exact revision receipts")
     c.set_defaults(run=check)
     a = subs.add_parser("assemble")
-    for name in ("modern", "modern-sha", "manuscripts", "template", "language", "output"):
+    for name in ("modern", "modern-sha", "manuscripts", "language", "output"):
         a.add_argument("--" + name, required=True)
+    target = a.add_mutually_exclusive_group(required=True)
+    target.add_argument("--template", help="Reviewed full target OSIS template")
+    target.add_argument("--header", help="Reviewed standalone target osisText/header; chapter-only source body")
     a.add_argument("--restorations", help="Source-pinned editorial ledger of exact additive exceptions")
     a.add_argument("--revisions", help="Source-pinned manifest of ordered exact revision receipts")
     a.set_defaults(run=assemble)

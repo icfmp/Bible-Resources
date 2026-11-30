@@ -59,3 +59,20 @@ Use `RECONCILIATION_QUEUE.json` as the compact navigation index for explicitly r
 ## Exact reviewed revision receipts
 
 Use `--revisions <editorial/STRUCTURAL_REVISIONS.json>` alongside `--restorations <editorial/FINAL_REVIEW.json>` in both `check` and `assemble`. The source-pinned manifest references the existing 46 annotation and 8 reference-link receipts in chronological order. Each stage is reversed on an in-memory copy, requiring a unique exact anchor and matching the complete recorded pre-stage Git blob. The normal strict source structure and additive-restoration checks run on the projection; the original revised XML is parsed and retained in assembly. Any changed or stale receipt, unexpected extra edit, missing manuscript, duplicate or wrong-stage receipt is rejected. Future approved changes require updated exact evidence. This mechanism neither approves the edits nor waives official OSIS schema, complete coverage, native readback or independent editorial review. The branch has not yet passed the full regression or corpus runs.
+
+## CCMH OSIS editorial candidate
+
+The owner chose **Commentaire Concis de Matthew Henry**, short name **CCMH**. Use `CCMH` as the distinct OSIS work and prospective SWORD module ID; retain the internal resource slug `hmcc-french` and existing manuscript paths. `CCMH_HEADER.xml` is the explicit target work metadata; it is not release approval. The pinned Modern master has no non-header body text outside the 1,189 chapter containers. The generic `assemble --header` alternative rejects any nonblank outside-chapter text and unexpected target attribute changes; it retains all source body structure, checks the exact manuscript inventory and revisions, and writes a new candidate only. If any non-chapter body text exists in another source, supply a separately reviewed full `--template` instead.
+
+From the repository root:
+
+```sh
+E=sources/cleaned/commentaries/fr/hmcc-french/editorial
+M=sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml
+S=784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38
+python -m unittest discover -s tests -p test_commentary_translation_packets.py -v
+python scripts/commentary_translation_packets.py check --modern "$M" --modern-sha "$S" --manuscripts "$E/manuscripts" --restorations "$E/FINAL_REVIEW.json" --revisions "$E/STRUCTURAL_REVISIONS.json"
+python scripts/commentary_translation_packets.py assemble --modern "$M" --modern-sha "$S" --manuscripts "$E/manuscripts" --restorations "$E/FINAL_REVIEW.json" --revisions "$E/STRUCTURAL_REVISIONS.json" --header "$E/CCMH_HEADER.xml" --language fr --output /tmp/ccmh-candidate.osis.xml
+```
+
+Full runtime, official OSIS XSD, compiler projection, native and reader checks remain separate. Do not copy the candidate into a published module or catalogue until rights and editorial/release gates are explicitly satisfied.

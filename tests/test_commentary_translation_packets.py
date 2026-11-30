@@ -189,3 +189,51 @@ class TranslationPacketsTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 check(args)
 
+    def test_header_only_template_preserves_structure_and_rejects_outside_text(self):
+        from commentary_translation_packets import template_from_header, xml
+        ns = "http://www.bibletechnologies.net/2003/OSIS/namespace"
+        source = (f'<osis xmlns="{ns}"><osisText osisIDWork="English" osisRefWork="Bible" '
+                  'xml:lang="en" canonical="false"><header><work osisWork="English">'
+                  '<title>Original</title></work></header><div type="book" osisID="Gen">'
+                  '<chapter osisID="Gen.1"><p>Text.</p></chapter></div></osisText></osis>')
+        header = (f'<osisText xmlns="{ns}" osisIDWork="French" osisRefWork="Bible" '
+                  'xml:lang="fr" canonical="false"><header><work osisWork="French">'
+                  '<title>Traduction</title></work></header></osisText>')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            modern = root / "source.xml"
+            modern.write_text(source)
+            target_header = root / "header.xml"
+            target_header.write_text(header)
+            fragments = root / "fragments"
+            fragments.mkdir()
+            fragment = fragments / "Gen.1.xml"
+            fragment.write_text(f'<chapter xmlns="{ns}" osisID="Gen.1"><p>Texte.</p></chapter>')
+            output = root / "candidate.xml"
+            args = SimpleNamespace(modern=modern, modern_sha=sha256(source.encode()).hexdigest(),
+                                   header=target_header, language="fr", manuscripts=fragments,
+                                   output=output)
+            original = _source_tree(source.encode())
+            template = template_from_header(original, target_header, "fr")
+            self.assertEqual(signature(chapters(template)["Gen.1"]), signature(chapters(original)["Gen.1"]))
+            self.assertIn('osisIDWork="English"', xml(original))
+            self.assertIn('osisIDWork="French"', xml(template))
+            assemble(args)
+            self.assertIn(b"Texte.", output.read_bytes())
+            self.assertIn(b"Traduction", output.read_bytes())
+            self.assertNotIn(b"Original", output.read_bytes())
+            for wrong in (header.replace('canonical="false"', 'canonical="true"'),
+                          header.replace('osisWork="French"', 'osisWork="Other"'),
+                          header.replace('xml:lang="fr"', 'xml:lang="en"'),
+                          header.replace('</osisText>', '<p>Unexpected</p></osisText>')):
+                target_header.write_text(wrong)
+                with self.assertRaises(ValueError):
+                    template_from_header(original, target_header, "fr")
+            target_header.write_text(header)
+            for outside in (source.replace('<chapter osisID=', 'Outside<chapter osisID='),
+                            source.replace('</chapter>', '</chapter>Outside'),
+                            source.replace('</header>', '</header>Outside'),
+                            source.replace('<chapter osisID=', '<title>Outside</title><chapter osisID=')):
+                with self.assertRaises(ValueError):
+                    template_from_header(_source_tree(outside.encode()), target_header, "fr")
+

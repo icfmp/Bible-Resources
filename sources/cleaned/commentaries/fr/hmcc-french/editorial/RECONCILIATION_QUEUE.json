@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Technical continuation: prepare reviewed French header/template and non-chapter inventory, execute regression and complete receipt-aware structural checks, assemble and validate OSIS then SWORD/native readback. Generic revision checker implemented and all 54 exact receipts connector-screened (52 chapters). Obtain exact historical witness for 24 dossiers; resolve 10 reference/outline dossiers, exhaustiveness, independent validation and rights/release gates in parallel. No publication.",
+  "next": "Execute unit regressions, complete receipt-aware check, assemble the CCMH OSIS editorial candidate using the reviewed target header, run official XSD and inventory checks, then native SWORD/reader validation. Keep all unresolved editorial and release gates open.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2446,5 +2446,22 @@
       "Historical witness, unresolved outline/reference decisions, exhaustive source/target occurrence audit, independent editorial audit, rights and release gates unchanged."
     ],
     "next": "Prepare explicitly reviewed French candidate metadata/header and non-chapter inventory; run Python regression and full check with both --restorations FINAL_REVIEW.json and --revisions STRUCTURAL_REVISIONS.json; assemble candidate, validate OSIS/XSD, compile and read back SWORD; regenerate tool registry. Keep unresolved editorial cases open."
+  },
+  "osis_candidate_preparation": {
+    "status": "header_and_reproducible_assembly_prepared_runtime_pending",
+    "header": "CCMH_HEADER.xml",
+    "target_identity": {
+      "display_title": "Commentaire Concis de Matthew Henry",
+      "short_name": "CCMH",
+      "osis_work_id": "CCMH",
+      "sword_id": "CCMH",
+      "language": "fr",
+      "versification": "KJV",
+      "internal_resource_slug": "hmcc-french",
+      "owner_decision": "Owner supplied display title and short name on 2026-12-01; distinct OSIS and future SWORD identifier follows short name. No release approval.",
+      "candidate_header": "CCMH_HEADER.xml",
+      "publication_status": "not_authorized"
+    },
+    "non_chapter_policy": "Pinned modern source has no non-header text outside chapter containers, as recorded in FINAL_REVIEW.json. Generic header-only assembly fails on any nonblank outside-chapter text; classic-only introductions already restored in chapter manuscripts. Rights, independent audit and historical decisions remain open."
   }
 }

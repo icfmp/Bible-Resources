@@ -225,5 +225,17 @@
     "paragraphs": 154,
     "reference_occurrences": 12,
     "next": "Gen.16"
+  },
+  "target_identity": {
+    "display_title": "Commentaire Concis de Matthew Henry",
+    "short_name": "CCMH",
+    "osis_work_id": "CCMH",
+    "sword_id": "CCMH",
+    "language": "fr",
+    "versification": "KJV",
+    "internal_resource_slug": "hmcc-french",
+    "owner_decision": "Owner supplied display title and short name on 2026-12-01; distinct OSIS and future SWORD identifier follows short name. No release approval.",
+    "candidate_header": "CCMH_HEADER.xml",
+    "publication_status": "not_authorized"
   }
 }
