@@ -141,7 +141,7 @@ def restoration_plan(args, source):
         # Inherit the normal OSIS namespace for fragments stored in the ledger.
         wrapper = etree.fromstring(
             ('<wrapper xmlns="' + OSIS[1:-1] + '">' +
-             record["french_added_xml"] + '</wrapper>').encode("utf-8"), parser)
+             record["added_xml"] + '</wrapper>').encode("utf-8"), parser)
         if (len(wrapper) != 1 or (wrapper.text or "").strip()
                 or (wrapper[0].tail or "").strip()):
             raise ValueError(f"Restoration must be exactly one child: {key}")

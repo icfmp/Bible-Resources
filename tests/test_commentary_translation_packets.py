@@ -71,7 +71,7 @@ class TranslationPacketsTest(unittest.TestCase):
             output = root / "candidate.xml"
             added = '<div type="introduction"><p>Introduction.</p></div>'
             record = {"chapter": "Gen.1", "child_index": 0, "source_issue": 1,
-                      "source_evidence": "Reviewed source omission", "french_added_xml": added}
+                      "source_evidence": "Reviewed source omission", "added_xml": added}
             plan = {"schema_version": 1, "modern_sha256": sha256(source).hexdigest(),
                     "records": [record]}
             def save():
@@ -103,7 +103,7 @@ class TranslationPacketsTest(unittest.TestCase):
             write(added + '<p>Bonjour.</p>')
             for records in ([record, record], [{**record, "chapter": "Gen.2"}],
                             [{**record, "child_index": 99}],
-                            [{**record, "french_added_xml": added + '<p>Extra.</p>'}]):
+                            [{**record, "added_xml": added + '<p>Extra.</p>'}]):
                 plan["records"] = records
                 save()
                 with self.assertRaises(ValueError):

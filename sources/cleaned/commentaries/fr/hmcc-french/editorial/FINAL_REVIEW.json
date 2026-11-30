@@ -10004,98 +10004,115 @@
         "classic_milestone": "gen10074",
         "classic_text": "This prophet denounces the certain and approaching destruction of the Assyrian empire, particularly of Nineveh, which is described very minutely. Together with this is consolation for his countrymen, encouraging them to trust in God.",
         "modern_status": "No separate book introduction at original placement",
-        "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Nahum — Introduction au livre</title>\n    <p>Ce prophète annonce la destruction certaine et prochaine de l'Empire assyrien, en particulier de Ninive, dont il décrit la ruine avec beaucoup de précision. À cette annonce s'ajoute une consolation pour ses compatriotes, qu'il encourage à mettre leur confiance en Dieu.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
         "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
         "child_index": 0,
-        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10074; exact source wording recorded in classic_text."
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10074; exact source wording recorded in classic_text.",
+        "added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Nahum — Introduction au livre</title>\n    <p>Ce prophète annonce la destruction certaine et prochaine de l'Empire assyrien, en particulier de Ninive, dont il décrit la ruine avec beaucoup de précision. À cette annonce s'ajoute une consolation pour ses compatriotes, qu'il encourage à mettre leur confiance en Dieu.</p>\n  </div>"
       },
       {
         "chapter": "Hab.1",
         "classic_milestone": "gen10105",
         "classic_text": "The subject of this prophecy is the destruction of Judea and Jerusalem for the sins of the people, and the consolation of the faithful under national calamities.",
         "modern_status": "No separate book introduction at original placement",
-        "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Habacuc — Introduction au livre</title>\n    <p>Cette prophétie a pour sujet la destruction de la Judée et de Jérusalem à cause des péchés du peuple, ainsi que la consolation des fidèles au milieu des calamités nationales.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
         "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
         "child_index": 0,
-        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10105; exact source wording recorded in classic_text."
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10105; exact source wording recorded in classic_text.",
+        "added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Habacuc — Introduction au livre</title>\n    <p>Cette prophétie a pour sujet la destruction de la Judée et de Jérusalem à cause des péchés du peuple, ainsi que la consolation des fidèles au milieu des calamités nationales.</p>\n  </div>"
       },
       {
         "chapter": "Zeph.1",
         "classic_milestone": "gen10143",
         "classic_text": "Zephaniah excites to repentance, foretells the destruction of the enemies of the Jews, and comforts the pious among them with promises of future blessings, the restoration of their nation, and the prosperity of the church in the latter days.",
         "modern_status": "No separate book introduction at original placement",
-        "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Sophonie — Introduction au livre</title>\n    <p>Sophonie appelle à la repentance, annonce la destruction des ennemis des Juifs et console ceux d'entre eux qui sont pieux par des promesses de bénédictions futures, de restauration de leur nation et de prospérité de l'Église dans les derniers jours.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
         "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
         "child_index": 0,
-        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10143; exact source wording recorded in classic_text."
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10143; exact source wording recorded in classic_text.",
+        "added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Sophonie — Introduction au livre</title>\n    <p>Sophonie appelle à la repentance, annonce la destruction des ennemis des Juifs et console ceux d'entre eux qui sont pieux par des promesses de bénédictions futures, de restauration de leur nation et de prospérité de l'Église dans les derniers jours.</p>\n  </div>"
       },
       {
         "chapter": "Hag.1",
         "classic_milestone": "gen10181",
         "classic_text": "After the return from captivity, Haggai was sent to encourage the people to rebuild the temple, and to reprove their neglect. To encourage their undertaking, the people are assured that the glory of the second temple shall far exceed that of the first, by the appearing therein of Christ, the Desire of all nations.",
         "modern_status": "No separate book introduction at original placement",
-        "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Aggée — Introduction au livre</title>\n    <p>Après le retour de la captivité, Aggée fut envoyé pour encourager le peuple à reconstruire le temple et lui reprocher sa négligence. Pour encourager les Israélites dans leur entreprise, Dieu leur assure que la gloire du second temple surpassera de beaucoup celle du premier, car Christ, le Désiré de toutes les nations, y apparaîtra.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
         "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
         "child_index": 0,
-        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10181; exact source wording recorded in classic_text."
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10181; exact source wording recorded in classic_text.",
+        "added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Aggée — Introduction au livre</title>\n    <p>Après le retour de la captivité, Aggée fut envoyé pour encourager le peuple à reconstruire le temple et lui reprocher sa négligence. Pour encourager les Israélites dans leur entreprise, Dieu leur assure que la gloire du second temple surpassera de beaucoup celle du premier, car Christ, le Désiré de toutes les nations, y apparaîtra.</p>\n  </div>"
       },
       {
         "chapter": "Zech.1",
         "classic_milestone": "gen10205",
         "classic_text": "This prophecy is suitable to all, as the scope is to reprove for sin, and threaten God's judgments against the impenitent, and to encourage those that feared God, with assurances of the mercy God had in store for his church, and especially of the coming of the Messiah, and the setting up his kingdom in the world.",
         "modern_status": "No separate book introduction at original placement",
-        "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Zacharie — Introduction au livre</title>\n    <p>Cette prophétie convient à tous, car elle a pour but de reprendre le péché, de menacer les impénitents des jugements de Dieu et d'encourager ceux qui craignaient Dieu en leur donnant l'assurance de la miséricorde qu'il réservait à son Église, et tout particulièrement de la venue du Messie et de l'établissement de son royaume dans le monde.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
         "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
         "child_index": 0,
-        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10205; exact source wording recorded in classic_text."
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10205; exact source wording recorded in classic_text.",
+        "added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Zacharie — Introduction au livre</title>\n    <p>Cette prophétie convient à tous, car elle a pour but de reprendre le péché, de menacer les impénitents des jugements de Dieu et d'encourager ceux qui craignaient Dieu en leur donnant l'assurance de la miséricorde qu'il réservait à son Église, et tout particulièrement de la venue du Messie et de l'établissement de son royaume dans le monde.</p>\n  </div>"
       },
       {
         "chapter": "Mal.1",
         "classic_milestone": "gen10362",
         "classic_text": "Malachi was the last of the prophets, and is supposed to have prophesied B.C. 420. He reproves the priests and the people for the evil practices into which they had fallen, and invites them to repentance and reformation, with promises of the blessings to be bestowed at the coming of the Messiah. And now that prophecy was to cease, he speaks clearly of the Messiah, as nigh at hand, and directs the people of God to keep in rememberance the law of Moses, while they were in expectation of the gospel of Christ.",
         "modern_status": "No separate book introduction at original placement",
-        "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Malachie — Introduction au livre</title>\n    <p>Malachie fut le dernier des prophètes, et l'on suppose qu'il prophétisa en 420 avant Jésus-Christ. Il reproche aux sacrificateurs et au peuple les mauvaises pratiques dans lesquelles ils étaient tombés, et les invite à la repentance et à la réforme de leur conduite, avec des promesses de bénédictions qui leur seraient accordées lors de la venue du Messie. Maintenant que la prophétie allait cesser, il parle clairement du Messie comme étant proche et invite le peuple de Dieu à garder en mémoire la loi de Moïse, dans l'attente de l'Évangile de Christ.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
         "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
         "child_index": 0,
-        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10362; exact source wording recorded in classic_text."
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10362; exact source wording recorded in classic_text.",
+        "added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Malachie — Introduction au livre</title>\n    <p>Malachie fut le dernier des prophètes, et l'on suppose qu'il prophétisa en 420 avant Jésus-Christ. Il reproche aux sacrificateurs et au peuple les mauvaises pratiques dans lesquelles ils étaient tombés, et les invite à la repentance et à la réforme de leur conduite, avec des promesses de bénédictions qui leur seraient accordées lors de la venue du Messie. Maintenant que la prophétie allait cesser, il parle clairement du Messie comme étant proche et invite le peuple de Dieu à garder en mémoire la loi de Moïse, dans l'attente de l'Évangile de Christ.</p>\n  </div>"
       },
       {
         "chapter": "Matt.1",
         "classic_milestone": "gen10410",
         "classic_text": "Matthew, surnamed Levi, before his conversion was a publican, or tax-gatherer under the Romans at Capernaum. He is generally allowed to have written his Gospel before any other of the evangelists. The contents of this Gospel, and the evidence of ancient writers, show that it was written primarily for the use of the Jewish nation. The fulfilment of prophecy was regarded by the Jews as strong evidence, therefore this is especially dwelt upon by St. Matthew. Here are particularly selected such parts of our Saviour's history and discourses as were best suited to awaken the Jewish nation to a sense of their sins; to remove their erroneous expectations of an earthly kingdom; to abate their pride and self-conceit; to teach them the spiritual nature and extent of the gospel; and to prepare them for the admission of the Gentiles into the church.",
         "modern_status": "No separate book introduction at original placement",
-        "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Matthieu — Introduction au livre</title>\n    <p>Matthieu, surnommé Lévi, était avant sa conversion un publicain, c'est-à-dire un percepteur d'impôts au service des Romains à Capernaüm. On admet généralement qu'il a écrit son Évangile avant tous les autres évangélistes. Le contenu de cet Évangile et le témoignage des auteurs anciens montrent qu'il était destiné en premier lieu à la nation juive. Les Juifs considéraient l'accomplissement des prophéties comme une preuve convaincante ; c'est pourquoi Matthieu s'y attarde particulièrement. Il a notamment choisi les épisodes de la vie de notre Sauveur et les discours les plus propres à éveiller chez les Juifs la conscience de leurs péchés, à dissiper leurs attentes erronées d'un royaume terrestre, à abaisser leur orgueil et leur suffisance, à leur enseigner la nature spirituelle et la portée de l'Évangile, et à les préparer à l'admission des non-Juifs dans l'Église.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
         "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
         "child_index": 0,
-        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10410; exact source wording recorded in classic_text."
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10410; exact source wording recorded in classic_text.",
+        "added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Matthieu — Introduction au livre</title>\n    <p>Matthieu, surnommé Lévi, était avant sa conversion un publicain, c'est-à-dire un percepteur d'impôts au service des Romains à Capernaüm. On admet généralement qu'il a écrit son Évangile avant tous les autres évangélistes. Le contenu de cet Évangile et le témoignage des auteurs anciens montrent qu'il était destiné en premier lieu à la nation juive. Les Juifs considéraient l'accomplissement des prophéties comme une preuve convaincante ; c'est pourquoi Matthieu s'y attarde particulièrement. Il a notamment choisi les épisodes de la vie de notre Sauveur et les discours les plus propres à éveiller chez les Juifs la conscience de leurs péchés, à dissiper leurs attentes erronées d'un royaume terrestre, à abaisser leur orgueil et leur suffisance, à leur enseigner la nature spirituelle et la portée de l'Évangile, et à les préparer à l'admission des non-Juifs dans l'Église.</p>\n  </div>"
       },
       {
         "chapter": "Gal.1",
         "classic_milestone": "gen13569",
         "classic_text": "The churches in Galatia were formed partly of converted Jews, and partly of Gentile converts, as was generally the case. St. Paul asserts his apostolic character and the doctrines he taught, that he might confirm the Galatian churches in the faith of Christ, especially with respect to the important point of justification by faith alone. Thus the subject is mainly the same as that which is discussed in the epistle to the Romans, that is, justification by faith alone. In this epistle, however, attention is particularly directed to the point, that men are justified by faith without the works of the law of Moses. Of the importance of the doctrines prominently set forth in this epistle, Luther thus speaks: \"We have to fear as the greatest and nearest danger, lest Satan take from us this doctrine of faith, and bring into the church again the doctrine of works and of men's traditions. Wherefore it is very necessary that this doctrine be kept in continual practice and public exercise, both of reading and hearing. If this doctrine be lost, then is also the doctrine of truth, life and salvation, lost and gone.\"",
         "modern_status": "No separate book introduction at original placement",
-        "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Galates — Introduction au livre</title>\n    <p>Les Églises de Galatie étaient composées en partie de Juifs convertis et en partie de non-Juifs convertis, comme c'était généralement le cas. L'apôtre Paul affirme sa qualité d'apôtre et les doctrines qu'il enseignait afin d'affermir les Églises de Galatie dans la foi en Christ, particulièrement sur le point important de la justification par la foi seule. Le sujet est donc essentiellement le même que celui de l'épître aux Romains, à savoir la justification par la foi seule. Dans cette épître, toutefois, l'attention porte particulièrement sur le fait que les hommes sont justifiés par la foi, sans les œuvres de la loi de Moïse. Voici ce que dit Luther de l'importance des doctrines mises en relief dans cette épître : « Nous devons redouter comme le danger le plus grand et le plus imminent que Satan nous ôte cette doctrine de la foi et réintroduise dans l'Église la doctrine des œuvres et des traditions humaines. C'est pourquoi il est absolument nécessaire que cette doctrine soit continuellement mise en pratique et fasse l'objet d'un exercice public constant, par la lecture aussi bien que par l'écoute. Si cette doctrine se perd, alors celle de la vérité, de la vie et du salut est elle aussi perdue et disparaît. »</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
         "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
         "child_index": 0,
-        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen13569; exact source wording recorded in classic_text."
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen13569; exact source wording recorded in classic_text.",
+        "added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Galates — Introduction au livre</title>\n    <p>Les Églises de Galatie étaient composées en partie de Juifs convertis et en partie de non-Juifs convertis, comme c'était généralement le cas. L'apôtre Paul affirme sa qualité d'apôtre et les doctrines qu'il enseignait afin d'affermir les Églises de Galatie dans la foi en Christ, particulièrement sur le point important de la justification par la foi seule. Le sujet est donc essentiellement le même que celui de l'épître aux Romains, à savoir la justification par la foi seule. Dans cette épître, toutefois, l'attention porte particulièrement sur le fait que les hommes sont justifiés par la foi, sans les œuvres de la loi de Moïse. Voici ce que dit Luther de l'importance des doctrines mises en relief dans cette épître : « Nous devons redouter comme le danger le plus grand et le plus imminent que Satan nous ôte cette doctrine de la foi et réintroduise dans l'Église la doctrine des œuvres et des traditions humaines. C'est pourquoi il est absolument nécessaire que cette doctrine soit continuellement mise en pratique et fasse l'objet d'un exercice public constant, par la lecture aussi bien que par l'écoute. Si cette doctrine se perd, alors celle de la vérité, de la vie et du salut est elle aussi perdue et disparaît. »</p>\n  </div>"
       }
     ],
-    "validation": "For each of eight manuscripts, pre-insertion tag and nonempty segment equality with the frozen modern chapter was checked; removing the exact recorded addition reproduces the preceding French manuscript. No reference elements added. Full OSIS/native validation pending; existing strict modern-structure checker needs a reviewed generic exception mechanism or equivalent reconciled template. Generic additive check implemented; Python regression tests and full run pending."
+    "validation": "For each of eight manuscripts, pre-insertion tag and nonempty segment equality with the frozen modern chapter was checked; removing the exact recorded addition reproduces the preceding French manuscript. No reference elements added. Full OSIS/native validation pending; existing strict modern-structure checker needs a reviewed generic exception mechanism or equivalent reconciled template. Generic additive check implemented; Python regression tests and full run pending.",
+    "verification_checkpoint": {
+      "source_witness": "Re-extracted each of the eight complete introductory milestone blocks from the pinned classic blob; exact normalized text equality to the ledger.",
+      "editorial_review": "Compared all eight restored French introductions to the exact classic wording; no substantive missing claim found. Historical qualifications and the Luther quotation retained. Same-editor review, not independent.",
+      "target_screening": "Each exact added XML string occurs once immediately after the chapter opening tag. Removing it yields the exact ordered modern packet tags and attributes in all eight manuscripts. No inline reference added.",
+      "source_words": 637,
+      "checked_chapters": [
+        "Nah.1",
+        "Hab.1",
+        "Zeph.1",
+        "Hag.1",
+        "Zech.1",
+        "Mal.1",
+        "Matt.1",
+        "Gal.1"
+      ],
+      "limitations": "Connector lexical screening only; not XML parser validation. Python regression suite, registry generation and full OSIS/native validation pending."
+    }
   }
 }
