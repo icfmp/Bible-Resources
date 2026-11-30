@@ -4,21 +4,27 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "R-1Kgs.6",
+  "next": "R-1Chr.1",
   "records": [
     {
       "id": "R-1Kgs.6",
       "chapter": "1Kgs.6",
       "locator": "unexpected Mark 5.27 reference",
       "origin": "FINAL_REVIEW.json/cohort 3",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "1Kgs.6.1-1Kgs.6.10",
+      "review_note": "Classic projection and both current editions retain Mark 5:27. Keep linked destination until primary concise witness establishes a correction.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-2Kgs.5",
       "chapter": "2Kgs.5",
       "locator": "Elijah/Elisha identification",
       "origin": "FINAL_REVIEW.json/cohort 4",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "2Kgs.5.15-2Kgs.5.19",
+      "review_note": "Classic switches Elisha to Elijah; modern and French avoid the apparent mistaken name by using 'the prophet' / 'le prophète'. Context identifies Elisha; no new correction or certification.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-1Chr.1",
@@ -116,7 +122,10 @@
       "chapter": "Isa.63",
       "locator": "conversation/conversion",
       "origin": "FINAL_REVIEW.json/cohort 8",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "Isa.63.7-Isa.63.14",
+      "review_note": "Classic conversation versus modern/French conversion. Existing reading plausible but not historically certified; retain provisionally.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Jer.22",
@@ -151,35 +160,57 @@
       "chapter": "Dan.12",
       "locator": "heathenism of Judaism",
       "origin": "FINAL_REVIEW.json/cohort 9",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "Dan.12.1-Dan.12.4",
+      "review_note": "Classic heathenism of Judaism; French explicitly marks conjectural paganism or Judaism. Preserve note pending witness.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Matt.10",
       "chapter": "Matt.10",
       "locator": "a slave for every sore",
       "origin": "FINAL_REVIEW.json/cohort 10",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "Matt.10.1-Matt.10.4",
+      "review_note": "Classic slave for every sore; existing French remedy for spiritual wound and disease conveys the contextual sense without perpetuating the apparent typo.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Matt.12",
       "chapter": "Matt.12",
       "locator": "to froward",
       "origin": "FINAL_REVIEW.json/cohort 10",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "Matt.12.1-Matt.12.8",
+      "review_note": "Classic to froward, not to hinder; existing French favoriser le culte, non l'empêcher conveys context.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Mark.16",
       "chapter": "Mark.16",
       "locator": "The men ran",
       "origin": "FINAL_REVIEW.json/cohort 10",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "Mark.16.1-Mark.16.8",
+      "review_note": "Classic The men ran; modern/French women went quickly, consistent with the immediate narrative. Retain existing contextual reading; historical witness still unverified.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Luke.1",
       "chapter": "Luke.1",
       "locator": "Jewish/Gentile origin and he believers",
       "origin": "FINAL_REVIEW.json/cohort 10",
-      "status": "pending_triage"
+      "status": "french_corrected",
+      "anchor": "book introduction; Luke.1.57-Luke.1.66",
+      "review_note": "Gentile origin rendered more precisely as origine non juive, without altering emphasis or the attributed historical tension. Existing Il crut, et c'est pourquoi il parla correctly conveys the second apparent typo he believers.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification",
+      "change": {
+        "commit": "4afdab2561dc65315c8aa0b6b6d3c1e34f670e7b",
+        "from": "une origine païenne",
+        "to": "une origine non juive",
+        "readback": true,
+        "ordered_literal_tags_preserved": true
+      }
     },
     {
       "id": "R-Luke.17",
@@ -193,7 +224,10 @@
       "chapter": "John.3",
       "locator": "Something is wrong",
       "origin": "FINAL_REVIEW.json/cohort 10",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "John.3.1-John.3.8",
+      "review_note": "Classic Something is wrong; modern/French state a new life begins and lasts forever. Existing contextual sense retained, not a certified repair of the English witness.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-John.15",
@@ -214,7 +248,10 @@
       "chapter": "2Cor.11",
       "locator": "outline range 1–14 overlap",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "chapter outline",
+      "review_note": "Original outline 1–14 overlaps 5–15; both editions retain it, while actual first section is 1–4. Preserve source outline and assess annotation in occurrence inventory.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-John.10",
@@ -228,7 +265,10 @@
       "chapter": "John.12",
       "locator": "the troubled",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "John.12.27-John.12.33",
+      "review_note": "Classic the troubled of Christ's soul; French le péché de nos âmes troubla l'âme de Christ, retains contextual meaning.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-John.20",
@@ -242,28 +282,40 @@
       "chapter": "Acts.4",
       "locator": "Is 17",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "Acts.4.23-Acts.4.31",
+      "review_note": "Classic Is 17; both editions explicitly flag unresolved abbreviated Isaiah reference. No destination invented.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Acts.8",
       "chapter": "Acts.8",
       "locator": "coverts",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "Acts.8.14-Acts.8.25",
+      "review_note": "Classic coverts; modern converts, French convertis. No new change.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Acts.19",
       "chapter": "Acts.19",
       "locator": "coverts; never design",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "Acts.19.1-Acts.19.7",
+      "review_note": "Classic never design and coverts; modern/French convey John's intention and Gentile converts. Existing rendering retained.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Acts.12",
       "chapter": "Acts.12",
       "locator": "range",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "Acts.12.12-Acts.12.19 (exact section anchor to confirm)",
+      "review_note": "Classic range of persecutors; modern rage, French fureur. Context supports existing rendering; section locator not independently verified.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Rom.2",
@@ -277,21 +329,30 @@
       "chapter": "Rom.5",
       "locator": "power of the enemy",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "Rom.5.1-Rom.5.5",
+      "review_note": "Classic power of the enemy versus modern divine power/French puissance divine; meaningful divergent reading, retain provisionally pending primary witness.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Rom.13",
       "chapter": "Rom.13",
       "locator": "2Cor.2.2 versus 1Tim.2.2",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "blocked_historical_witness",
+      "anchor": "Rom.13.1-Rom.13.7",
+      "review_note": "Classic linked 2Cor.2.2 while visible sequence 1Ti 2:1, 2 suggests 1 Timothy 2:2. Modern and French linked 1Tim.2.1 and 1Tim.2.2 exactly match each other. Preserve previous correction pending primary witness and occurrence inventory.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-1Cor.3",
       "chapter": "1Cor.3",
       "locator": "day of trail",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "1Cor.3.10-1Cor.3.15",
+      "review_note": "Classic day of trail; modern coming test, French épreuve à venir, retains contextual meaning.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-1Cor.12",
@@ -319,7 +380,10 @@
       "chapter": "2Cor.12",
       "locator": "vast verses",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_triage"
+      "status": "french_contextual_reading_retained",
+      "anchor": "2Cor.12.11-2Cor.12.21",
+      "review_note": "Classic vast verses; French behavior showed the excesses caused by false teachers. Existing sense retained; no historical emendation certified.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Col.2",
@@ -361,7 +425,10 @@
       "chapter": "Rev.12",
       "locator": "outline-range differences",
       "origin": "FINAL_REVIEW.json/cohort 12",
-      "status": "pending_triage"
+      "status": "deferred_occurrence_inventory",
+      "anchor": "chapter outline",
+      "review_note": "Original outline ranges 1–6, 7–12, 13–14, 14–17 are preserved in both editions; modern and French section anchors agree (1–6, 7–11, 12–17). Resolve in occurrence inventory, not by silently changing original outline.",
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
     },
     {
       "id": "R-Jude.1",
@@ -599,5 +666,37 @@
     "Job/Psalms unspecified lacunae and duplicated/corrupt wording (cohort 5); recover exact IDs from earlier evidence, do not invent",
     "Inherited editorial additions/disclaimers and unmatched prior replacement candidates; identify occurrences and reconcile separately",
     "Non-chapter source inventory and metadata, reference occurrences, source integrity, technical and independent validation"
+  ],
+  "checkpoints": [
+    {
+      "id": 1,
+      "chapter_cases": 20,
+      "scope": "targeted residual triage and French reconciliation; non-actionable cases explicitly deferred",
+      "corrected_manuscripts": 1,
+      "source_cache": "354b145094512d69ec5649a39338a9989cd5fe0e",
+      "limitations": "Literal markup equality and readback for Luke.1 only; no full parser/XSD, direct historical witness research, or independent audit.",
+      "records": [
+        "R-1Kgs.6",
+        "R-2Kgs.5",
+        "R-Isa.63",
+        "R-Dan.12",
+        "R-Matt.10",
+        "R-Matt.12",
+        "R-Mark.16",
+        "R-Luke.1",
+        "R-John.3",
+        "R-Acts.4",
+        "R-Acts.8",
+        "R-Acts.19",
+        "R-Acts.12",
+        "R-Rom.5",
+        "R-Rom.13",
+        "R-1Cor.3",
+        "R-2Cor.12",
+        "R-John.12",
+        "R-Rev.12",
+        "R-2Cor.11"
+      ]
+    }
   ]
 }
