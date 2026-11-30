@@ -16,7 +16,7 @@ permissions:
 jobs:
   osis:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     env:
       EDITORIAL: sources/cleaned/commentaries/fr/hmcc-french/editorial
       MODERN: sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml
@@ -371,6 +371,160 @@ jobs:
           (t/"ccmh-markup-screen.json").write_text(json.dumps(receipt,indent=2)+"\n")
           print("CCMH_MARKUP_SCREEN",json.dumps(receipt))
           PY
+      - name: Diagnose paragraph boundary and whitespace transformations
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import collections, json, os, re, subprocess, hashlib
+          from pathlib import Path
+          from lxml import etree
+          from commentary_translation_packets import chapters
+          from source_osis_inventory import _source_tree
+          from sword_native_raw_corpus_inventory import parse_native_raw_corpus
+          t=Path(os.environ["RUNNER_TEMP"])
+          env=dict(os.environ,SWORD_PATH=str(t/"ccmh-sword"))
+          def scan(n):
+              pieces=[]; marks=[]; offset=0
+              def append(s):
+                  nonlocal offset
+                  if s:
+                      pieces.append(s); offset+=len(re.sub(r"\s","",s))
+              def walk(e):
+                  if not isinstance(e.tag,str): return
+                  tag=etree.QName(e).localname
+                  if tag=="p": marks.append(("p_start",offset))
+                  if tag in {"div","milestone"} and e.get("type")=="x-p":
+                      if e.get("sID"): marks.append(("p_start",offset))
+                      elif e.get("eID"): marks.append(("p_end",offset))
+                      else: marks.append(("p_unclassified",offset))
+                  if tag in {"table","row","cell"}: marks.append((tag+"_start",offset))
+                  append(e.text)
+                  for child in e:
+                      walk(child); append(child.tail)
+                  if tag=="p": marks.append(("p_end",offset))
+                  if tag in {"table","row","cell"}: marks.append((tag+"_end",offset))
+              walk(n)
+              s="".join(pieces)
+              return s,re.sub(r"\s","",s),marks
+          assert scan(etree.XML(b"<p>A <hi>B</hi>.</p>"))[1:]==scan(etree.XML(b'<x><div type="x-p" sID="a"/>A<hi>B</hi>.<div type="x-p" eID="a"/></x>'))[1:]
+          cache={};records={};groups=collections.defaultdict(set)
+          def capture(k,key,raw):
+              h=hashlib.sha256(raw).hexdigest()
+              if h not in cache:
+                  cache[h]=scan(etree.fromstring(b"<doc>"+raw+b"</doc>",etree.XMLParser(resolve_entities=False,no_network=True,load_dtd=False)))
+              records[k,key]=h
+              if k=="K": groups[key.rsplit(".",1)[0]].add(h)
+              elif k=="I":
+                  chapter=key[:-2] if key.endswith(".0") else key
+                  groups[chapter].add(h)
+                  if "." not in chapter: groups[chapter+".1"].add(h)
+          with subprocess.Popen([str(t/"ccmh-raw"),"CCMH"],env=env,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL) as p:
+              stats,*_=parse_native_raw_corpus(p.stdout,on_entry=capture)
+              assert p.wait(timeout=240)==0
+          prev=json.loads((t/"ccmh-native-receipt.json").read_text())
+          assert stats["all_native_raw_entries_ordered_sha256"]==prev["native_raw_corpus_sha256"]
+          def assess(source,actual):
+              st,sc,sm=source; at,ac,am=actual
+              # Match only uniquely located non-whitespace content, then compare
+              # structural positions in that precise occurrence. Whitespace-only
+              # differences remain separately counted, not accepted as fidelity.
+              start=ac.find(sc)
+              if not sc or start<0 or ac.find(sc,start+1)>=0: return (False,False,False,False)
+              expected=collections.Counter((kind,pos+start) for kind,pos in sm)
+              found=collections.Counter(am)
+              para=all(found[k]>=v for k,v in expected.items() if k[0].startswith("p_"))
+              table=all(found[k]>=v for k,v in expected.items() if not k[0].startswith("p_"))
+              # Extract whitespace gaps between corresponding nonspace characters,
+              # excluding the outer edges; distinguish layout and ordinary space.
+              def gaps(s):
+                  return re.split(r"\S",s)
+              sg=gaps(st);ag=gaps(at)
+              return True,para,table,sg[1:-1]==ag[start+1:start+len(sc)]
+          counts=collections.Counter();samples=[]
+          for chapter,element in chapters(_source_tree((t/"ccmh-candidate.osis.xml").read_bytes())).items():
+              for pos,part in enumerate(element):
+                  section=part.get("annotateType")=="commentary"
+                  scope="section" if section else "intro"
+                  hh=set()
+                  if section:
+                      for token in part.get("annotateRef").split():
+                          first,last=token.split("-")[0],token.split("-")[-1]
+                          c1,v1=first.rsplit(".",1);c2,v2=last.rsplit(".",1)
+                          assert c1==c2==chapter
+                          hh.update(records["K",f"{chapter}.{v}"] for v in range(int(v1),int(v2)+1))
+                  else: hh=groups[chapter]
+                  assert hh
+                  source=scan(part)
+                  comparisons=[assess(source,cache[h]) for h in hh]
+                  counts[scope+"_units"]+=1
+                  for i,name in enumerate(("unique_compact_text","paragraph_boundary_containment","table_boundary_containment","exact_internal_whitespace")):
+                      ok=(all if section else any)(x[0] and x[i] for x in comparisons)
+                      counts[scope+"_"+name+"_pass"]+=int(ok)
+                      if not ok and len(samples)<30:samples.append([chapter,pos,name])
+          assert counts["section_units"]==4049 and counts["intro_units"]==1250
+          report={"native_sha256":stats["all_native_raw_entries_ordered_sha256"],"counts":dict(counts),"samples":samples,
+                  "limitation":"Matched unique compact text and source boundary occurrence containment only; no extra marker exclusion or ownership guarantee. Exact interior whitespace is a separate check. No source modification or publication."}
+          print("CCMH_BOUNDARY_SCREEN",json.dumps(report))
+          PY
+      - name: Real Bible source-build GTK candidate check in a disposable profile
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          git clone --quiet --no-checkout https://github.com/icfmp/Bible.git "$RUNNER_TEMP/bible-app"
+          git -C "$RUNNER_TEMP/bible-app" checkout --quiet --detach fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a
+          test "$(git -C "$RUNNER_TEMP/bible-app" rev-parse HEAD)" = fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a
+          timeout 90s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 update -qq
+          timeout 180s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 install -y --no-install-recommends adwaita-icon-theme librsvg2-common python3-yaml python3-gi python3-cairo python3-gi-cairo gir1.2-gtk-4.0 gir1.2-adw-1 python3-sword python3-babel iso-codes fonts-dejavu-core xvfb xauth dbus-x11
+          cd "$RUNNER_TEMP/bible-app"
+          export GSK_RENDERER=cairo GTK_A11Y=none
+          export HOME="$RUNNER_TEMP/bible-home" XDG_CONFIG_HOME="$RUNNER_TEMP/bible-home/config" XDG_CACHE_HOME="$RUNNER_TEMP/bible-home/cache" XDG_DATA_HOME="$RUNNER_TEMP/bible-home/data"
+          mkdir -p "$HOME" "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME" "$XDG_DATA_HOME"
+          dbus-run-session -- xvfb-run -a /usr/bin/python3 - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          from unittest.mock import patch
+          from bible.library import Library
+          from bible.providers import identity
+          from bible.sword_provider import CommentaryReader
+          from bible.ui import Application,Window
+          from bible.session import Session,SessionStore,TabState
+          from tests.test_ui import spin
+          t=Path(os.environ["RUNNER_TEMP"])
+          profile=t/"ccmh-bible-profile";profile.mkdir()
+          lib=Library(profile/"translations")
+          module=identity("bible-resources","CCMH")
+          dest=lib.root/module
+          shutil.copytree(t/"ccmh-sword",dest)
+          (dest/".complete").touch()
+          (dest/".source.json").write_text(json.dumps({"provider_id":"bible-resources","module_name":"CCMH","source":"Bible Resources — private test candidate"}))
+          # Use a released French Bible already present in the resource repo.
+          source=Path(os.environ["GITHUB_WORKSPACE"])/"modules/lsg-1910/payload"
+          bible_id=identity("bible-resources","BRLSG1910")
+          b=lib.root/bible_id;shutil.copytree(source,b)
+          (b/".complete").touch()
+          (b/".source.json").write_text(json.dumps({"provider_id":"bible-resources","module_name":"BRLSG1910"}))
+          assert module in lib.installed("commentary") and bible_id in lib.installed("bible")
+          SessionStore(profile/"session.json").save(Session([TabState(bible_id,"Gen.1.1",study_visible=True,commentary=module)]))
+          results=[]
+          with patch("urllib.request.urlopen",side_effect=AssertionError("Offline test")):
+              app=Application();app.register()
+              w=Window(app,lib);w.set_default_size(1200,800);w.present()
+              try:
+                  reader=CommentaryReader(dest,"CCMH")
+                  for ref in ["Gen.1.1","Gen.17.27","Lev.19.37","Ps.108.13","Matt.13.24","Matt.13.36","John.20.30","Rev.22.21"]:
+                      assert w.active_tab.navigate(bible_id,ref),ref
+                      w.active_tab.state.commentary=module
+                      w.study_button.set_active(True);w.study.refresh(force=True)
+                      spin(lambda:not w.active_tab._restoring_scroll and not w.study._positioning,timeout=30)
+                      expected=reader.entry(ref,w.active_tab.reader.versification)
+                      assert expected and w.study.entry_text==expected,ref
+                      assert w.study.current_position is not None,ref
+                      buffer=w.study.text.get_buffer()
+                      assert buffer.get_char_count()>0,ref
+                      assert w.study.reader.module.getName()=="CCMH"
+                      results.append({"reference":ref,"sha256":hashlib.sha256(expected.encode()).hexdigest(),"gtk_buffer_nonempty":True})
+              finally:w.close()
+          print("CCMH_BIBLE_READER",json.dumps({"app_commit":"fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a","samples":results,"source_build_real_gtk":True,"packaged_flatpak_verified":False,"actual_link_clicks_verified":False,"publication":False}))
+          PY
       - name: Install real Xiphos and reuse historical commentary reader harness
         run: |
           set -euo pipefail
@@ -416,10 +570,11 @@ jobs:
                   launch(["Xvfb",":91","-screen","0","1280x800x24","-nolisten","tcp"],stream);time.sleep(1.5)
                   launch(["openbox"],stream);time.sleep(1)
                   app=launch(["dbus-run-session","--","xiphos"],stream);win=None
-                  for _ in range(110):
+                  for _ in range(160):
                       if app.poll() is not None:raise RuntimeError("Xiphos exited")
                       win=reader._main_xiphos_window(env)
                       if win:break
+                      _dismiss_transient_xiphos_notice(env)
                       ids=subprocess.run(["xdotool","search","--onlyvisible","--class","[Xx]iphos"],env=env,capture_output=True).stdout.decode().split()
                       for wid in ids:
                           g=subprocess.run(["xdotool","getwindowgeometry","--shell",wid],env=env,capture_output=True).stdout.decode()
@@ -438,5 +593,5 @@ jobs:
                       os.killpg(p.pid,signal.SIGTERM)
                       try:p.wait(timeout=5)
                       except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);p.wait()
-              if not (t/"ccmh-reader.json").exists():print("XIPHOS_STARTUP: no reader receipt generated")
+              if not (t/"ccmh-reader.json").exists():print("XIPHOS_STARTUP: no reader receipt generated; startup diagnostic counters",json.dumps({word:log.read_text(errors="replace").lower().count(word) for word in ("error","warning","critical","display","webkit","module","failed")}))
           PY
