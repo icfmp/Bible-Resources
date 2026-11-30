@@ -106,6 +106,85 @@ jobs:
           print(json.dumps(receipt))
           raise SystemExit(0 if ok else 1)
           PY
+      - name: Independently inventory every French reference and editorial note occurrence
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import collections, hashlib, json, os
+          from pathlib import Path
+          from lxml import etree
+          from commentary_translation_packets import chapters, OSIS
+          from source_osis_inventory import _source_tree
+          t=Path(os.environ["RUNNER_TEMP"])
+          editorial=Path(os.environ["EDITORIAL"])
+          source=Path(os.environ["MODERN"]).read_bytes()
+          assert hashlib.sha256(source).hexdigest()==os.environ["MODERN_SHA"]
+          fr=(t/"ccmh-candidate.osis.xml").read_bytes()
+          modern=chapters(_source_tree(source))
+          french=chapters(_source_tree(fr))
+          assert list(modern)==list(french)
+          added_link_resp="BibleResourcesEditorialVisibleCitationLink"
+          added_note_resp="BibleResourcesEditorialAnnotation"
+          quarantine_resp="BibleResourcesOriginalLinkTargetUnapproved"
+          def scope(n):
+              return next((a.get("annotateRef") for a in n.iterancestors() if a.get("annotateType")=="commentary"),None)
+          def signature(n):
+              return scope(n),tuple(sorted(n.attrib.items()))
+          def note_parent(n):
+              return next((a.get("resp") or a.get("type") for a in n.iterancestors(OSIS+"note")),None)
+          def local(n):
+              return etree.QName(n).localname
+          link_receipts=json.loads((editorial/"REFERENCE_LINK_RECONCILIATION.json").read_text())["receipts"]
+          links=collections.Counter((x["chapter"],x["target"],None if x["anchor"]=="original outline" else x["anchor"]) for x in link_receipts)
+          manifest=json.loads((editorial/"STRUCTURAL_REVISIONS.json").read_text())
+          annotations=collections.Counter()
+          for stage in manifest["stages"]:
+              for evidence in stage["evidence_files"]:
+                  for record in json.loads((editorial/evidence["path"]).read_text())[evidence["records_key"]]:
+                      if "<note " in record.get("after","") and added_note_resp in record.get("after","") and added_note_resp not in record.get("before",""):
+                          annotations[record["chapter"]]+=1
+          actual_links=collections.Counter();actual_annotations=collections.Counter()
+          totals=collections.Counter();mismatches=[];role_changes=[]
+          for chapter,a in modern.items():
+              b=french[chapter]
+              old_refs=list(a.iter(OSIS+"reference"));new_refs=list(b.iter(OSIS+"reference"))
+              inherited=[n for n in new_refs if n.get("resp")!=added_link_resp]
+              totals["modern_refs"]+=len(old_refs);totals["french_refs"]+=len(new_refs)
+              if [signature(n) for n in old_refs]!=[signature(n) for n in inherited]:
+                  mismatches.append([chapter,"inherited_reference_scope_attributes_or_order"])
+              else:
+                  totals["inherited_reference_occurrences_matched"]+=len(old_refs)
+                  for ordinal,(x,y) in enumerate(zip(old_refs,inherited),1):
+                      if (local(x.getparent()),note_parent(x))!=(local(y.getparent()),note_parent(y)):
+                          role_changes.append({"chapter":chapter,"ordinal":ordinal,"target":y.get("osisRef"),"source_note_role":note_parent(x),"french_note_role":note_parent(y)})
+              for n in new_refs:
+                  if n.get("resp")==added_link_resp:
+                      actual_links[chapter,n.get("osisRef"),scope(n)]+=1
+              old_notes=list(a.iter(OSIS+"note"));new_notes=list(b.iter(OSIS+"note"))
+              totals["modern_notes"]+=len(old_notes);totals["french_notes"]+=len(new_notes)
+              if [signature(n) for n in old_notes]!=[signature(n) for n in new_notes if n.get("resp")!=added_note_resp]:
+                  mismatches.append([chapter,"inherited_note_scope_attributes_or_order"])
+              else: totals["inherited_note_occurrences_matched"]+=len(old_notes)
+              for n in new_notes:
+                  if n.get("resp")==added_note_resp:actual_annotations[chapter]+=1
+              qa=[signature(n) for n in a.iter(OSIS+"seg") if n.get("resp")==quarantine_resp]
+              qb=[signature(n) for n in b.iter(OSIS+"seg") if n.get("resp")==quarantine_resp]
+              totals["modern_quarantine"]+=len(qa);totals["french_quarantine"]+=len(qb)
+              if qa!=qb:mismatches.append([chapter,"quarantine_scope_attributes_or_order"])
+              else:totals["quarantine_occurrences_matched"]+=len(qa)
+          # Retain exact occurrence identity, not merely a set of destinations.
+          assert not any(n.get("resp")==added_link_resp for c in modern.values() for n in c.iter(OSIS+"reference"))
+          assert not any(n.get("resp")==added_note_resp for c in modern.values() for n in c.iter(OSIS+"note"))
+          report={"source_sha256":hashlib.sha256(source).hexdigest(),"french_sha256":hashlib.sha256(fr).hexdigest(),
+                  "chapters_checked":len(modern),"counts":dict(totals),"approved_added_link_receipts":sum(links.values()),
+                  "actual_added_links":sum(actual_links.values()),"added_link_receipt_parity":links==actual_links,
+                  "editorial_annotation_receipts":sum(annotations.values()),"actual_editorial_annotations":sum(actual_annotations.values()),
+                  "annotation_chapter_count_parity":annotations==actual_annotations,"scope_attribute_order_mismatches":mismatches[:40],
+                  "mismatch_count":len(mismatches),"reference_parent_or_note_role_changes":role_changes[:40],
+                  "role_change_count":len(role_changes),"publication":False,
+                  "limitation":"Mechanical occurrence transfer against frozen Modern, not verification of historic citation accuracy, translated labels, all semantic paragraph anchors, note scope editorial correctness or independent translation audit."}
+          print("CCMH_OCCURRENCE_AUDIT",json.dumps(report))
+          assert not mismatches and links==actual_links and annotations==actual_annotations
+          PY
       - name: Install stock SWORD compiler and native inspectors
         run: |
           set -euo pipefail
