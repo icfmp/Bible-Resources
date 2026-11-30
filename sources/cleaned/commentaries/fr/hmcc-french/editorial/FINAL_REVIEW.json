@@ -10342,10 +10342,281 @@
             "éclairent également"
           ]
         ]
+      },
+      {
+        "book": "Ezra",
+        "chapter": "Ezra.1",
+        "source_words": 92,
+        "paragraphs": 5,
+        "references": 0,
+        "changes": [
+          [
+            "Esdras — Introduction au livre (version candidate de production en anglais moderne)",
+            "Esdras — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "Neh",
+        "chapter": "Neh.1",
+        "source_words": 28,
+        "paragraphs": 2,
+        "references": 0,
+        "changes": [
+          [
+            "Néhémie — Introduction au livre (version candidate en anglais moderne)",
+            "Néhémie — Introduction au livre"
+          ],
+          [
+            "les dispositions du cœur de Néhémie",
+            "les mouvements du cœur de Néhémie"
+          ]
+        ]
+      },
+      {
+        "book": "Esth",
+        "chapter": "Esth.1",
+        "source_words": 64,
+        "paragraphs": 4,
+        "references": 0,
+        "changes": [
+          [
+            "Esther — Introduction au livre (version candidate en anglais moderne)",
+            "Esther — Introduction au livre"
+          ],
+          [
+            "des Juifs dispersés parmi les peuples d'un empire étranger",
+            "même des Juifs dispersés dans les provinces des païens"
+          ],
+          [
+            "sa main providentielle",
+            "le doigt de Dieu"
+          ]
+        ]
+      },
+      {
+        "book": "Job",
+        "chapter": "Job.1",
+        "source_words": 179,
+        "paragraphs": 10,
+        "references": 0,
+        "changes": [
+          [
+            "Job — Introduction au livre (édition anglaise moderne candidate)",
+            "Job — Introduction au livre"
+          ],
+          [
+            "aussi nécessaires aujourd'hui qu'autrefois",
+            "aussi utiles et nécessaires aujourd'hui qu'autrefois"
+          ],
+          [
+            "particulièrement l'orgueil de <hi type=\"bold\">sa propre justice</hi>",
+            "particulièrement l'orgueil et la vantardise de celui qui se prévaut de <hi type=\"bold\">sa propre justice</hi>"
+          ],
+          [
+            "Un autre grand enseignement",
+            "Une autre grande doctrine de la foi"
+          ]
+        ],
+        "note": "Modern editorial qualification of Henry's historical judgments retained as inherited editorial content, not attributed to classic Henry."
+      },
+      {
+        "book": "Ps",
+        "chapter": "Ps.1",
+        "source_words": 267,
+        "paragraphs": 11,
+        "references": 0,
+        "changes": [
+          [
+            "Psaumes — Introduction au livre (édition anglaise moderne candidate)",
+            "Psaumes — Introduction au livre"
+          ],
+          [
+            "ou célèbrent l'espérance ou l'expérience de la délivrance",
+            "ou triomphent dans l'espérance ou la jouissance de la délivrance"
+          ],
+          [
+            "le remercient pour sa miséricorde",
+            "le remercient pour ses bienfaits"
+          ],
+          [
+            "À mesure que la vraie religion se fortifie dans le cœur, les Psaumes deviennent de plus en plus précieux.",
+            "Les Psaumes ont à cet égard une très grande valeur, et nous en ferons un usage croissant à mesure que la puissance de la vraie religion grandira dans le cœur."
+          ],
+          [
+            "demander miséricorde",
+            "présenter nos demandes"
+          ],
+          [
+            "des paroles dignes de l'exprimer",
+            "des paroles saines pour l'exprimer, que personne ne peut condamner"
+          ],
+          [
+            "l'Église a offert à Dieu ses prières",
+            "l'Église a offert au trône de la grâce ses prières"
+          ]
+        ]
+      },
+      {
+        "book": "Prov",
+        "chapter": "Prov.1",
+        "source_words": 187,
+        "paragraphs": 8,
+        "references": 0,
+        "changes": [
+          [
+            "Proverbes — Introduction distincte au livre (version anglaise moderne candidate)",
+            "Proverbes — Introduction distincte au livre"
+          ],
+          [
+            "la réflexion sur les commandements de Dieu",
+            "une réflexion approfondie sur ces préceptes"
+          ]
+        ]
+      },
+      {
+        "book": "Eccl",
+        "chapter": "Eccl.1",
+        "source_words": 133,
+        "paragraphs": 9,
+        "references": 0,
+        "changes": [
+          [
+            "Ecclésiaste — Introduction au livre (version anglaise moderne candidate)",
+            "Ecclésiaste — Introduction au livre"
+          ],
+          [
+            "« Le Prédicateur. »",
+            "« Le Prédicateur »"
+          ],
+          [
+            "Il dévoile aussi le mal du péché",
+            "Il dévoile aussi la bassesse du péché"
+          ]
+        ]
+      },
+      {
+        "book": "Song",
+        "chapter": "Song.1",
+        "source_words": 237,
+        "paragraphs": 11,
+        "references": 4,
+        "changes": [
+          [
+            "Cantique des cantiques — Introduction au livre (version anglaise moderne candidate)",
+            "Cantique des cantiques — Introduction au livre"
+          ],
+          [
+            "d'une relation particulièrement étroite, ferme et sûre",
+            "de la relation la plus étroite, la plus ferme et la plus sûre"
+          ],
+          [
+            "chaque type de croyant et chaque circonstance que les croyants traversent, lorsqu'on compare soigneusement ce livre aux autres Écritures",
+            "chaque caractère que l'on trouve dans l'Église de Christ et chaque situation que traversent les croyants, comme le découvriront ceux qui cherchent humblement en comparant ce livre aux autres Écritures"
+          ],
+          [
+            "de l'Europe et du Proche-Orient ancien",
+            "de l'Europe et de l'Orient"
+          ],
+          [
+            "bien des traducteurs et interprètes d'autrefois les a parfois empêchés",
+            "la plupart de nos premiers commentateurs et traducteurs les a souvent empêchés"
+          ],
+          [
+            "Les changements intervenus dans les langues européennes au cours des deux ou trois siècles précédents",
+            "Les changements intervenus dans la langue de Henry au cours des deux ou trois siècles qui l'ont précédé"
+          ]
+        ],
+        "note": "Classic reference labels and four modern linked destinations retained; no link invention."
+      },
+      {
+        "book": "Isa",
+        "chapter": "Isa.1",
+        "source_words": 125,
+        "paragraphs": 4,
+        "references": 0,
+        "changes": [
+          [
+            "Ésaïe — Introduction au livre (version anglaise moderne candidate)",
+            "Ésaïe — Introduction au livre"
+          ],
+          [
+            "il est tellement absorbé par cette délivrance ultérieure",
+            "il est tellement transporté de joie à la perspective de cette délivrance plus lointaine"
+          ],
+          [
+            "la personne, de l'œuvre, du caractère",
+            "la personne, de la fonction, du caractère"
+          ]
+        ]
+      },
+      {
+        "book": "Jer",
+        "chapter": "Jer.1",
+        "source_words": 151,
+        "paragraphs": 9,
+        "references": 0,
+        "changes": [
+          [
+            "Jérémie — Introduction au livre (version anglaise moderne candidate)",
+            "Jérémie — Introduction au livre"
+          ],
+          [
+            "poursuivit fidèlement son ministère",
+            "poursuivit son ministère avec une grande fidélité"
+          ],
+          [
+            "les péchés de Juda atteignent",
+            "les péchés de la nation juive atteignent"
+          ],
+          [
+            "l'idolâtrie et les autres péchés de Juda",
+            "l'idolâtrie et les autres péchés des Juifs"
+          ]
+        ],
+        "note": "Modern editorial paragraph on Blayney and SWORD retained as inherited editorial content, not attributed to classic Henry."
+      },
+      {
+        "book": "Lam",
+        "chapter": "Lam.1",
+        "source_words": 61,
+        "paragraphs": 3,
+        "references": 0,
+        "changes": [
+          [
+            "Lamentations — Introduction au livre (version anglaise moderne candidate)",
+            "Lamentations — Introduction au livre"
+          ],
+          [
+            "en nous confiant dans la délivrance promise",
+            "dans l'espérance de la délivrance promise"
+          ]
+        ]
+      },
+      {
+        "book": "Ezek",
+        "chapter": "Ezek.1",
+        "source_words": 103,
+        "paragraphs": 6,
+        "references": 0,
+        "changes": [
+          [
+            "Ézéchiel — Introduction au livre (version anglaise moderne candidate)",
+            "Ézéchiel — Introduction au livre"
+          ],
+          [
+            "Leur principal objectif était de",
+            "Leur principal objectif semble avoir été de"
+          ],
+          [
+            "depuis les lieux de leur dispersion",
+            "à partir de leurs différentes dispersions"
+          ]
+        ]
       }
     ],
     "status": "partial cohort; direct AI editorial comparison, ordered tags equal; not independent or schema validation",
     "cache_commit": "2558295b5c0a166ee7c6352dcb9ba03121e04fac",
-    "next": "Ezra"
+    "next": "Dan"
   }
 }
