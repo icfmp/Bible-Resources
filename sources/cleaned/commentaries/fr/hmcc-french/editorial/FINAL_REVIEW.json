@@ -10777,6 +10777,10 @@
           [
             "les détails suggèrent le témoignage d'un témoin oculaire",
             "la précision du récit montre que les faits furent rapportés par un témoin oculaire"
+          ],
+          [
+            "si même il n'avait pas été lui-même du nombre de ses disciples",
+            "si toutefois il n'était pas lui-même du nombre de ses disciples"
           ]
         ]
       },
@@ -11177,6 +11181,10 @@
           [
             "le Père et le Seigneur Jésus-Christ",
             "Dieu et le Seigneur Jésus-Christ"
+          ],
+          [
+            "et pour mettre en garde contre eux.",
+            "et pour en prémunir les croyants."
           ]
         ],
         "note": "Restored classic 'God and the Lord Jesus Christ' rather than modern narrowing to 'the Father'."
@@ -11242,6 +11250,10 @@
           [
             "celui dont la conscience s'éveille",
             "celui qui, réveillé dans sa conscience, cherche la voie du salut"
+          ],
+          [
+            "celui qui, réveillé dans sa conscience, cherche la voie du salut",
+            "celui qui cherche, la conscience éveillée"
           ]
         ],
         "note": "Restored classic explicit mention of John's letter to the seven churches before the appearance account."
@@ -11262,7 +11274,7 @@
       "source_words": 6890,
       "paragraphs": 341,
       "linked_reference_elements": 10,
-      "correction_operations": 151
+      "correction_operations": 154
     }
   }
 }
