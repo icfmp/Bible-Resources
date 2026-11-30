@@ -9993,7 +9993,9 @@
     "modern_outside_chapter_text_excluding_header": [],
     "status": "Container/markup inventory only; full occurrence mapping and introduction text audit remain pending."
   },
-  "classic_introduction_restorations": {
+  "structural_restorations": {
+    "schema_version": 1,
+    "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
     "source_issue": 597,
     "decision": "Owner's classic-authority policy in #587; preserve existing modern chapter content and document explicit additive exceptions.",
     "records": [
@@ -10005,7 +10007,9 @@
         "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Nahum — Introduction au livre</title>\n    <p>Ce prophète annonce la destruction certaine et prochaine de l'Empire assyrien, en particulier de Ninive, dont il décrit la ruine avec beaucoup de précision. À cette annonce s'ajoute une consolation pour ses compatriotes, qu'il encourage à mettre leur confiance en Dieu.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
-        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes."
+        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
+        "child_index": 0,
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10074; exact source wording recorded in classic_text."
       },
       {
         "chapter": "Hab.1",
@@ -10015,7 +10019,9 @@
         "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Habacuc — Introduction au livre</title>\n    <p>Cette prophétie a pour sujet la destruction de la Judée et de Jérusalem à cause des péchés du peuple, ainsi que la consolation des fidèles au milieu des calamités nationales.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
-        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes."
+        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
+        "child_index": 0,
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10105; exact source wording recorded in classic_text."
       },
       {
         "chapter": "Zeph.1",
@@ -10025,7 +10031,9 @@
         "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Sophonie — Introduction au livre</title>\n    <p>Sophonie appelle à la repentance, annonce la destruction des ennemis des Juifs et console ceux d'entre eux qui sont pieux par des promesses de bénédictions futures, de restauration de leur nation et de prospérité de l'Église dans les derniers jours.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
-        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes."
+        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
+        "child_index": 0,
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10143; exact source wording recorded in classic_text."
       },
       {
         "chapter": "Hag.1",
@@ -10035,7 +10043,9 @@
         "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Aggée — Introduction au livre</title>\n    <p>Après le retour de la captivité, Aggée fut envoyé pour encourager le peuple à reconstruire le temple et lui reprocher sa négligence. Pour encourager les Israélites dans leur entreprise, Dieu leur assure que la gloire du second temple surpassera de beaucoup celle du premier, car Christ, le Désiré de toutes les nations, y apparaîtra.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
-        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes."
+        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
+        "child_index": 0,
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10181; exact source wording recorded in classic_text."
       },
       {
         "chapter": "Zech.1",
@@ -10045,7 +10055,9 @@
         "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Zacharie — Introduction au livre</title>\n    <p>Cette prophétie convient à tous, car elle a pour but de reprendre le péché, de menacer les impénitents des jugements de Dieu et d'encourager ceux qui craignaient Dieu en leur donnant l'assurance de la miséricorde qu'il réservait à son Église, et tout particulièrement de la venue du Messie et de l'établissement de son royaume dans le monde.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
-        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes."
+        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
+        "child_index": 0,
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10205; exact source wording recorded in classic_text."
       },
       {
         "chapter": "Mal.1",
@@ -10055,7 +10067,9 @@
         "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Malachie — Introduction au livre</title>\n    <p>Malachie fut le dernier des prophètes, et l'on suppose qu'il prophétisa en 420 avant Jésus-Christ. Il reproche aux sacrificateurs et au peuple les mauvaises pratiques dans lesquelles ils étaient tombés, et les invite à la repentance et à la réforme de leur conduite, avec des promesses de bénédictions qui leur seraient accordées lors de la venue du Messie. Maintenant que la prophétie allait cesser, il parle clairement du Messie comme étant proche et invite le peuple de Dieu à garder en mémoire la loi de Moïse, dans l'attente de l'Évangile de Christ.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
-        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes."
+        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
+        "child_index": 0,
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10362; exact source wording recorded in classic_text."
       },
       {
         "chapter": "Matt.1",
@@ -10065,7 +10079,9 @@
         "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Matthieu — Introduction au livre</title>\n    <p>Matthieu, surnommé Lévi, était avant sa conversion un publicain, c'est-à-dire un percepteur d'impôts au service des Romains à Capernaüm. On admet généralement qu'il a écrit son Évangile avant tous les autres évangélistes. Le contenu de cet Évangile et le témoignage des auteurs anciens montrent qu'il était destiné en premier lieu à la nation juive. Les Juifs considéraient l'accomplissement des prophéties comme une preuve convaincante ; c'est pourquoi Matthieu s'y attarde particulièrement. Il a notamment choisi les épisodes de la vie de notre Sauveur et les discours les plus propres à éveiller chez les Juifs la conscience de leurs péchés, à dissiper leurs attentes erronées d'un royaume terrestre, à abaisser leur orgueil et leur suffisance, à leur enseigner la nature spirituelle et la portée de l'Évangile, et à les préparer à l'admission des non-Juifs dans l'Église.</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
-        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes."
+        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
+        "child_index": 0,
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen10410; exact source wording recorded in classic_text."
       },
       {
         "chapter": "Gal.1",
@@ -10075,9 +10091,11 @@
         "french_added_xml": "\n  <div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\">\n    <title>Galates — Introduction au livre</title>\n    <p>Les Églises de Galatie étaient composées en partie de Juifs convertis et en partie de non-Juifs convertis, comme c'était généralement le cas. L'apôtre Paul affirme sa qualité d'apôtre et les doctrines qu'il enseignait afin d'affermir les Églises de Galatie dans la foi en Christ, particulièrement sur le point important de la justification par la foi seule. Le sujet est donc essentiellement le même que celui de l'épître aux Romains, à savoir la justification par la foi seule. Dans cette épître, toutefois, l'attention porte particulièrement sur le fait que les hommes sont justifiés par la foi, sans les œuvres de la loi de Moïse. Voici ce que dit Luther de l'importance des doctrines mises en relief dans cette épître : « Nous devons redouter comme le danger le plus grand et le plus imminent que Satan nous ôte cette doctrine de la foi et réintroduise dans l'Église la doctrine des œuvres et des traditions humaines. C'est pourquoi il est absolument nécessaire que cette doctrine soit continuellement mise en pratique et fasse l'objet d'un exercice public constant, par la lecture aussi bien que par l'écoute. Si cette doctrine se perd, alors celle de la vérité, de la vie et du salut est elle aussi perdue et disparaît. »</p>\n  </div>",
         "reference_occurrences_added": 0,
         "source_issue": 597,
-        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes."
+        "structural_exception": "Exactly one source-attested introductory div inserted at start of chapter; removing exact added XML restores previous manuscript bytes.",
+        "child_index": 0,
+        "source_evidence": "Pinned classic blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; milestone gen13569; exact source wording recorded in classic_text."
       }
     ],
-    "validation": "For each of eight manuscripts, pre-insertion tag and nonempty segment equality with the frozen modern chapter was checked; removing the exact recorded addition reproduces the preceding French manuscript. No reference elements added. Full OSIS/native validation pending; existing strict modern-structure checker needs a reviewed generic exception mechanism or equivalent reconciled template."
+    "validation": "For each of eight manuscripts, pre-insertion tag and nonempty segment equality with the frozen modern chapter was checked; removing the exact recorded addition reproduces the preceding French manuscript. No reference elements added. Full OSIS/native validation pending; existing strict modern-structure checker needs a reviewed generic exception mechanism or equivalent reconciled template. Generic additive check implemented; Python regression tests and full run pending."
   }
 }

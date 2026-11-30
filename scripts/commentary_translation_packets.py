@@ -116,25 +116,101 @@ def extract(args):
     print(json.dumps({"chapters": len(left), "outside_text_nodes": len(outside)}))
 
 
+def restoration_plan(args, source):
+    """Load explicitly documented, source-pinned additive chapter exceptions.
+
+    The ledger is editorial evidence, not automatic proof of its authority.
+    Only exact standalone child insertions are supported; no removals, moves
+    or attribute overrides of the pinned source are permitted.
+    """
+    path = getattr(args, "restorations", None)
+    if path is None:
+        return {}
+    ledger = json.loads(Path(path).read_text(encoding="utf-8"))
+    plan = ledger["structural_restorations"]
+    if plan["schema_version"] != 1 or plan["modern_sha256"] != args.modern_sha:
+        raise ValueError("Restoration plan version/source pin mismatch")
+    result = {}
+    parser = etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False)
+    for record in plan["records"]:
+        key, index = record["chapter"], record["child_index"]
+        if (key not in source or type(index) is not int or index < 0
+                or type(record["source_issue"]) is not int or record["source_issue"] <= 0
+                or not record["source_evidence"].strip()):
+            raise ValueError(f"Invalid restoration record: {key}")
+        # Inherit the normal OSIS namespace for fragments stored in the ledger.
+        wrapper = etree.fromstring(
+            ('<wrapper xmlns="' + OSIS[1:-1] + '">' +
+             record["french_added_xml"] + '</wrapper>').encode("utf-8"), parser)
+        if (len(wrapper) != 1 or (wrapper.text or "").strip()
+                or (wrapper[0].tail or "").strip()):
+            raise ValueError(f"Restoration must be exactly one child: {key}")
+        node = wrapper[0]
+        if any(not isinstance(n.tag, str) or not n.tag.startswith(OSIS)
+               for n in node.iter()):
+            raise ValueError(f"Non-OSIS node in restoration: {key}")
+        entries = result.setdefault(key, {})
+        if index in entries:
+            raise ValueError(f"Duplicate restoration index: {key}/{index}")
+        entries[index] = node
+    for key, entries in result.items():
+        for offset, index in enumerate(sorted(entries)):
+            if index > len(source[key]) + offset:
+                raise ValueError(f"Restoration index out of bounds: {key}/{index}")
+    return result
+
+
+def exact_content(node):
+    """Compare restored markup and text, ignoring only outer formatting tail."""
+    return (node.tag, tuple(sorted(node.attrib.items())), node.text,
+            tuple((exact_content(child), child.tail) for child in node))
+
+
+def check_fragment(target, source, additions):
+    """Validate all additions exactly, then retain the original strict check."""
+    if target.docinfo.doctype:
+        raise ValueError("DOCTYPE in manuscript")
+    root = target.getroot()
+    # Copy before removing documented additions; assembly uses the original.
+    projected = etree.fromstring(etree.tostring(root, with_tail=False),
+                                 etree.XMLParser(resolve_entities=False, no_network=True))
+    for index, expected in sorted(additions.items(), reverse=True):
+        if (index >= len(projected)
+                or exact_content(projected[index]) != exact_content(expected)
+                or (projected[index].tail or "").strip()):
+            raise ValueError(f"Missing, misplaced or changed restoration at index {index}")
+        projected.remove(projected[index])
+    if signature(projected) != signature(source):
+        raise ValueError("Structure/attributes differ from pinned source")
+
+
 def check(args):
     root = read(args.modern, args.modern_sha)
     source = chapters(root)
+    plan = restoration_plan(args, source)
     parser = etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False)
     files = sorted(Path(args.manuscripts).glob("*.xml"))
     if not files:
         raise ValueError("No manuscript fragments found")
+    if set(plan) - {file.stem for file in files}:
+        raise ValueError("Declared restorations missing from manuscript inventory")
     for file in files:
         if file.stem not in source:
             raise ValueError(f"Unexpected manuscript: {file.name}")
         target = etree.parse(str(file), parser)
-        if target.docinfo.doctype or signature(target.getroot()) != signature(source[file.stem]):
-            raise ValueError(f"Structure/attributes differ: {file.name}")
-    print(json.dumps({"checked_fragments": len(files), "semantic_review": False}))
+        try:
+            check_fragment(target, source[file.stem], plan.get(file.stem, {}))
+        except ValueError as exc:
+            raise ValueError(f"{file.name}: {exc}") from exc
+    print(json.dumps({"checked_fragments": len(files),
+                      "checked_restorations": sum(map(len, plan.values())),
+                      "semantic_review": False}))
 
 
 def assemble(args):
     """Assemble a complete editorial candidate, never an approved module."""
     source = chapters(read(args.modern, args.modern_sha))
+    plan = restoration_plan(args, source)
     template = _source_tree(_read_source(Path(args.template)))
     target = chapters(template)
     if list(source) != list(target):
@@ -151,8 +227,10 @@ def assemble(args):
     for key, old in target.items():
         fragment = etree.parse(str(files[key]), parser)
         replacement = fragment.getroot()
-        if fragment.docinfo.doctype or signature(replacement) != signature(source[key]):
-            raise ValueError(f"Source structure/attributes differ: {key}")
+        try:
+            check_fragment(fragment, source[key], plan.get(key, {}))
+        except ValueError as exc:
+            raise ValueError(f"{key}: {exc}") from exc
         if signature(old) != signature(source[key]):
             raise ValueError(f"Template structure/attributes differ: {key}")
         replacement.tail = old.tail
@@ -237,10 +315,12 @@ def main():
     c = subs.add_parser("check")
     for name in ("modern", "modern-sha", "manuscripts"):
         c.add_argument("--" + name, required=True)
+    c.add_argument("--restorations", help="Source-pinned editorial ledger of exact additive exceptions")
     c.set_defaults(run=check)
     a = subs.add_parser("assemble")
     for name in ("modern", "modern-sha", "manuscripts", "template", "language", "output"):
         a.add_argument("--" + name, required=True)
+    a.add_argument("--restorations", help="Source-pinned editorial ledger of exact additive exceptions")
     a.set_defaults(run=assemble)
     s = subs.add_parser("sync")
     s.add_argument("--progress", required=True)
