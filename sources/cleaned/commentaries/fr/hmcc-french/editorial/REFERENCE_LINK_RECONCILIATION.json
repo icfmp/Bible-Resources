@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "issue": 587,
+  "baseline": "1af71f07dd851a5493996aaa008632b2623ecc9b",
+  "source_issue": 602,
+  "classic_blob": "7ee8dc3fc0bb52dce4853e70170954a4fc4c8354",
+  "modern_blob": "5a060fe516d9715e868f27e315be3981ac6eb215",
+  "policy": "Complete only links whose exact target is already explicitly visible in both pinned editions; retain every existing reference element and every character of visible text. New links are explicitly marked editorial markup, not inherited source links.",
+  "summary": {
+    "examined": 18,
+    "confirmed_link_coverage_defects_fixed_in_french": 8,
+    "source_associations_retained": 2,
+    "outline_interpretation_retained": 1,
+    "historical_witness_required": 3,
+    "outline_correction_pending": 1,
+    "approved_note_scope_pending": 3,
+    "manuscripts_changed": 8,
+    "visible_text_changes": 0,
+    "added_active_links": 8,
+    "historical_blocks_unchanged": 24
+  },
+  "receipts": [
+    {
+      "chapter": "Gen.17",
+      "anchor": "Gen.17.23-Gen.17.27",
+      "original_blob": "827d44f51d3ce5abe51bfbbcef30d21a7bac7958",
+      "target": "Rom.2.29",
+      "classic_visible_label": "Ro 2:28, 29",
+      "before": "<reference osisRef=\"Rom.2.28\">28</reference>–29",
+      "after": "<reference osisRef=\"Rom.2.28\">28</reference>–<reference osisRef=\"Rom.2.29\" resp=\"BibleResourcesEditorialVisibleCitationLink\">29</reference>",
+      "added_xml": "<reference osisRef=\"Rom.2.29\" resp=\"BibleResourcesEditorialVisibleCitationLink\">29</reference>",
+      "source_issue": 602,
+      "prior_reference_count": 2,
+      "post_reference_count": 3
+    },
+    {
+      "chapter": "2Chr.9",
+      "anchor": "2Chr.9.13-2Chr.9.31",
+      "original_blob": "7dc7ace906a99e6ba6253a0fcbefd816502e3d59",
+      "target": "Eccl.2.19",
+      "classic_visible_label": "Ec 2:18, 19",
+      "before": "<reference osisRef=\"Eccl.2.18\">18</reference>–19",
+      "after": "<reference osisRef=\"Eccl.2.18\">18</reference>–<reference osisRef=\"Eccl.2.19\" resp=\"BibleResourcesEditorialVisibleCitationLink\">19</reference>",
+      "added_xml": "<reference osisRef=\"Eccl.2.19\" resp=\"BibleResourcesEditorialVisibleCitationLink\">19</reference>",
+      "source_issue": 602,
+      "prior_reference_count": 2,
+      "post_reference_count": 3
+    },
+    {
+      "chapter": "Isa.11",
+      "anchor": "Isa.11.1-Isa.11.9",
+      "original_blob": "704cc066d6f6e8fc4d2178192b625e01f5d6d91f",
+      "target": "Col.2.9",
+      "classic_visible_label": "Col. 1:19; 2:9",
+      "before": "<reference osisRef=\"Col.1.19\">Colossiens 1.19</reference> ; 2.9",
+      "after": "<reference osisRef=\"Col.1.19\">Colossiens 1.19</reference> ; <reference osisRef=\"Col.2.9\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2.9</reference>",
+      "added_xml": "<reference osisRef=\"Col.2.9\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2.9</reference>",
+      "source_issue": 602,
+      "prior_reference_count": 3,
+      "post_reference_count": 4
+    },
+    {
+      "chapter": "Isa.56",
+      "anchor": "original outline",
+      "original_blob": "37dd209b7225ccd9a7ef19ccc74dc0a2c278c09c",
+      "target": "Isa.56.2",
+      "classic_visible_label": "Is. 56:1,2",
+      "before": "<reference osisRef=\"Isa.56.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, 2",
+      "after": "<reference osisRef=\"Isa.56.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, <reference osisRef=\"Isa.56.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "added_xml": "<reference osisRef=\"Isa.56.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "source_issue": 602,
+      "prior_reference_count": 3,
+      "post_reference_count": 4
+    },
+    {
+      "chapter": "Isa.57",
+      "anchor": "original outline",
+      "original_blob": "dc1bacd339b169565d7f9052572b829c15403744",
+      "target": "Isa.57.2",
+      "classic_visible_label": "Is. 57:1,2",
+      "before": "<reference osisRef=\"Isa.57.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, 2",
+      "after": "<reference osisRef=\"Isa.57.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, <reference osisRef=\"Isa.57.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "added_xml": "<reference osisRef=\"Isa.57.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "source_issue": 602,
+      "prior_reference_count": 3,
+      "post_reference_count": 4
+    },
+    {
+      "chapter": "Isa.58",
+      "anchor": "original outline",
+      "original_blob": "34ffe614de8025374f1f5f0734e9e02902139115",
+      "target": "Isa.58.2",
+      "classic_visible_label": "Is. 58:1,2",
+      "before": "<reference osisRef=\"Isa.58.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, 2",
+      "after": "<reference osisRef=\"Isa.58.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, <reference osisRef=\"Isa.58.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "added_xml": "<reference osisRef=\"Isa.58.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "source_issue": 602,
+      "prior_reference_count": 4,
+      "post_reference_count": 5
+    },
+    {
+      "chapter": "Matt.1",
+      "anchor": "Matt.1.1-Matt.1.17",
+      "original_blob": "f0b2f8aa0d00f6347d08aeed13e4dc46b8a3097d",
+      "target": "Ps.132.11",
+      "classic_visible_label": "Psa 89:3, &c.; 132:11",
+      "before": "<reference osisRef=\"Ps.89.3\">Psaume 89.3</reference> et Psaume 132.11",
+      "after": "<reference osisRef=\"Ps.89.3\">Psaume 89.3</reference> et <reference osisRef=\"Ps.132.11\" resp=\"BibleResourcesEditorialVisibleCitationLink\">Psaume 132.11</reference>",
+      "added_xml": "<reference osisRef=\"Ps.132.11\" resp=\"BibleResourcesEditorialVisibleCitationLink\">Psaume 132.11</reference>",
+      "source_issue": 602,
+      "prior_reference_count": 4,
+      "post_reference_count": 5
+    },
+    {
+      "chapter": "John.20",
+      "anchor": "John.20.26-John.20.29",
+      "original_blob": "f209f0db20a19bd525a73e23834f513040df3629",
+      "target": "Rom.15.2",
+      "classic_visible_label": "Ro 15:1, 2",
+      "before": "<reference osisRef=\"Rom.15.1\">1</reference>–2",
+      "after": "<reference osisRef=\"Rom.15.1\">1</reference>–<reference osisRef=\"Rom.15.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "added_xml": "<reference osisRef=\"Rom.15.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "source_issue": 602,
+      "prior_reference_count": 2,
+      "post_reference_count": 3
+    }
+  ],
+  "remaining_dispositions": {
+    "1Kgs.6": [
+      "historical_witness_required",
+      "Exact classic active Mark.5.27 preserved; context does not justify replacing it with a conjectured Mark 4 citation."
+    ],
+    "Matt.4": [
+      "historical_witness_required",
+      "Classic explicitly attaches Deut.8.3 to the second temptation's omitted wording. Keep the existing target in the attributed provenance note; no inferred replacement."
+    ],
+    "Matt.12": [
+      "source_association_retained",
+      "Classic explicitly attaches Gen.4.7 to accepted mercy works. French preserves active target at authorial clause and attribution in separate editorial note; no new reference needed."
+    ],
+    "John.8": [
+      "source_association_retained",
+      "Classic explicitly attaches Exod.14.13 to the place where death is no more. French retains it with separate provenance note; do not replace with a more obvious cross-reference."
+    ],
+    "Heb.2": [
+      "historical_witness_required",
+      "Classic visibly and actively cites Ps.18.2 among three citations, although context suggests a discrepancy. Keep the three exact targets and provenance note."
+    ],
+    "Jer.22": [
+      "outline_correction_pending_owner_or_witness",
+      "Classic outline names Jehoiakim and Jeconiah, prose and biblical scope concern captive Shallum and death of Jehoiakim. Preserve original outline pending explicit correction decision; do not silently overwrite an inherited heading."
+    ],
+    "Ezek.19": [
+      "outline_interpretation_retained",
+      "Classic outline explicitly names Jehoahaz and Jehoiakim, prose does not name kings. Historical identification is an inherited interpretation, not a proven typo; preserve."
+    ],
+    "Song.1": [
+      "approved_note_scope_pending",
+      "Classic visible Song 1:7,8 linked to 1Cor.7.8. Existing approved correction n=6 and quarantine retained; note placement is inherited, not independently re-approved."
+    ],
+    "Jer.50": [
+      "approved_note_scope_pending",
+      "Classic two composite outline labels have malformed linked endpoints. Existing approved notes n=1/2 cover the eight visible ranges, retained; moving notes to other structural anchors needs explicit approved decision."
+    ],
+    "Matt.23": [
+      "approved_note_scope_pending",
+      "Classic malformed Deut.9.13-21 and Exodus range; two approved notes include repeated Deut.11.13-21 for distinct correction records. Preserve both identities; deduplication not authorized."
+    ]
+  },
+  "limitations": [
+    "No historical printed witness certified; all 24 historical blocks remain open.",
+    "No alteration of frozen source masters or published editions.",
+    "No XML parser/XSD, SWORD readback, independent review or release. The strict structural validator requires generic acceptance of reviewed exact markup transformations. Other approved correction notes were not relocated or deduplicated."
+  ]
+}

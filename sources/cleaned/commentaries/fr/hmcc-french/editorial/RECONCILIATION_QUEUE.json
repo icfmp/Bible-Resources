@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Review and resolve remaining 18 source/outline cases and 24 historical-witness blocks (potential overlap); check exhaustive detection and recover unmatched proposals if available. Extend generic structural validation/assembly to explicitly verify and accept reviewed annotation transformations, then run full parser/XSD, SWORD/readers and independent audit before release.",
+  "next": "Validate eight explicitly documented visible-citation link additions with generic structural transformation support. Resolve remaining historical witness and editorial outline/note-placement decisions, including 24 historical cases (overlap with reference-context queue). Exhaustive detection, independent audit and release validation pending.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -1410,9 +1410,15 @@
         "chapter": "Gen.17",
         "anchor": "Gen.17.23-Gen.17.27",
         "reviewed_blob": "827d44f51d3ce5abe51bfbbcef30d21a7bac7958",
-        "status": "reviewed_source_link_open",
+        "status": "corrected_french_visible_citation_link_pending_validation",
         "evidence": "Classic text cites Romans 2:28, 29 but only Rom.2.28 is linked; modern and French display both verses and preserve that same linked target. No French change. Source link completeness remains open under #559; do not silently widen the target.",
-        "modern_issue": 559
+        "modern_issue": 559,
+        "source_link_disposition": "confirmed inherited incomplete active link coverage; visible citation unambiguous in both frozen editions",
+        "french_markup_change": {
+          "target": "Rom.2.29",
+          "receipt": "REFERENCE_LINK_RECONCILIATION.json",
+          "source_issue": 602
+        }
       },
       {
         "chapter": "Gen.33",
@@ -1552,15 +1558,26 @@
         "reviewed_blob": "d3f8c5f665b4b4ec237f00afb06d84266cdf4275",
         "status": "reviewed_source_link_open",
         "evidence": "Classic associates Mark.5.27 with silent growth of God's kingdom; French retains modern caution. Historical witness required for correction; R-1Kgs.6 remains blocked.",
-        "modern_issue": 603
+        "modern_issue": 603,
+        "latest_disposition": {
+          "disposition": "historical_witness_required",
+          "evidence": "Exact classic active Mark.5.27 preserved; context does not justify replacing it with a conjectured Mark 4 citation.",
+          "review_basis": "Exact pinned classic and Modern OSIS extracts and current French manuscript (post-annotation baseline)."
+        }
       },
       {
         "chapter": "2Chr.9",
         "anchor": "2Chr.9.13-2Chr.9.31",
         "reviewed_blob": "7dc7ace906a99e6ba6253a0fcbefd816502e3d59",
-        "status": "reviewed_source_link_open",
+        "status": "corrected_french_visible_citation_link_pending_validation",
         "evidence": "Classic visible Ec 2:18,19 has only Eccl.2.18 target, matching modern and French. Keep pending shared markup review.",
-        "modern_issue": 602
+        "modern_issue": 602,
+        "source_link_disposition": "confirmed inherited incomplete active link coverage; visible citation unambiguous in both frozen editions",
+        "french_markup_change": {
+          "target": "Eccl.2.19",
+          "receipt": "REFERENCE_LINK_RECONCILIATION.json",
+          "source_issue": 602
+        }
       },
       {
         "chapter": "Neh.13",
@@ -1654,9 +1671,15 @@
         "chapter": "Isa.11",
         "anchor": "Isa.11.1-Isa.11.9",
         "reviewed_blob": "704cc066d6f6e8fc4d2178192b625e01f5d6d91f",
-        "status": "reviewed_source_link_open",
+        "status": "corrected_french_visible_citation_link_pending_validation",
         "evidence": "Classic Col.1.19 linked and 2:9 visible unlinked; same modern/French. Pending shared link review.",
-        "modern_issue": 602
+        "modern_issue": 602,
+        "source_link_disposition": "confirmed inherited incomplete active link coverage; visible citation unambiguous in both frozen editions",
+        "french_markup_change": {
+          "target": "Col.2.9",
+          "receipt": "REFERENCE_LINK_RECONCILIATION.json",
+          "source_issue": 602
+        }
       },
       {
         "chapter": "Hos.14",
@@ -1710,9 +1733,15 @@
         "chapter": "Matt.1",
         "anchor": "Matt.1.1-Matt.1.17",
         "reviewed_blob": "f0b2f8aa0d00f6347d08aeed13e4dc46b8a3097d",
-        "status": "reviewed_source_link_open",
+        "status": "corrected_french_visible_citation_link_pending_validation",
         "evidence": "Classic Psalm 132:11 visible but unlinked, same modern/French. Pending markup review.",
-        "modern_issue": 602
+        "modern_issue": 602,
+        "source_link_disposition": "confirmed inherited incomplete active link coverage; visible citation unambiguous in both frozen editions",
+        "french_markup_change": {
+          "target": "Ps.132.11",
+          "receipt": "REFERENCE_LINK_RECONCILIATION.json",
+          "source_issue": 602
+        }
       },
       {
         "chapter": "Matt.3",
@@ -1736,7 +1765,12 @@
         "reviewed_blob": "526244150614330ff145238a553861a6ac59d200",
         "status": "reviewed_source_link_open",
         "evidence": "Classic places Deut.8.3 in discussion of tempter's omitted phrase in second temptation; contextual mismatch remains, so preserve current caution and target pending historical source review.",
-        "modern_issue": 603
+        "modern_issue": 603,
+        "latest_disposition": {
+          "disposition": "historical_witness_required",
+          "evidence": "Classic explicitly attaches Deut.8.3 to the second temptation's omitted wording. Keep the existing target in the attributed provenance note; no inferred replacement.",
+          "review_basis": "Exact pinned classic and Modern OSIS extracts and current French manuscript (post-annotation baseline)."
+        }
       },
       {
         "chapter": "Matt.12",
@@ -1744,7 +1778,12 @@
         "reviewed_blob": "7208ec5741a637346afe121769169cadff617666",
         "status": "reviewed_source_link_open",
         "evidence": "Classic explicitly attaches Gen.4.7 to acceptable works of mercy; French retains modern note about secondary witness. Current classic association confirmed, historical provenance and handling of caution remain open.",
-        "modern_issue": 603
+        "modern_issue": 603,
+        "latest_disposition": {
+          "disposition": "source_association_retained",
+          "evidence": "Classic explicitly attaches Gen.4.7 to accepted mercy works. French preserves active target at authorial clause and attribution in separate editorial note; no new reference needed.",
+          "review_basis": "Exact pinned classic and Modern OSIS extracts and current French manuscript (post-annotation baseline)."
+        }
       },
       {
         "chapter": "Matt.22",
@@ -1768,7 +1807,12 @@
         "reviewed_blob": "de635ccc3f56b4c4c197388463ca83bdca4bede1",
         "status": "reviewed_source_link_open",
         "evidence": "Classic explicitly associates Exod.14.13 with believers going where death is no more. Modern and French retain source association caution; historical relevance remains open.",
-        "modern_issue": 603
+        "modern_issue": 603,
+        "latest_disposition": {
+          "disposition": "source_association_retained",
+          "evidence": "Classic explicitly attaches Exod.14.13 to the place where death is no more. French retains it with separate provenance note; do not replace with a more obvious cross-reference.",
+          "review_basis": "Exact pinned classic and Modern OSIS extracts and current French manuscript (post-annotation baseline)."
+        }
       },
       {
         "chapter": "John.9",
@@ -1782,9 +1826,15 @@
         "chapter": "John.20",
         "anchor": "John.20.26-John.20.29",
         "reviewed_blob": "f209f0db20a19bd525a73e23834f513040df3629",
-        "status": "reviewed_source_link_open",
+        "status": "corrected_french_visible_citation_link_pending_validation",
         "evidence": "Classic visible Rom.15.1,2 links only first; retain pending #602. French 1John.5.11 context restores duty to believe and embrace doctrine and record; English narrower. Wording follow-up #592.",
-        "modern_issue": 602
+        "modern_issue": 602,
+        "source_link_disposition": "confirmed inherited incomplete active link coverage; visible citation unambiguous in both frozen editions",
+        "french_markup_change": {
+          "target": "Rom.15.2",
+          "receipt": "REFERENCE_LINK_RECONCILIATION.json",
+          "source_issue": 602
+        }
       },
       {
         "chapter": "Acts.7",
@@ -1880,7 +1930,12 @@
         "reviewed_blob": "1b2e42c6e5fd35711a7d5c62b57ce8a2eb600ba5",
         "status": "reviewed_source_link_open",
         "evidence": "Classic explicitly lists Ps.18.2 among three citations, despite contextual difficulty; retain pending historical source review; #594 also tracks placement.",
-        "modern_issue": 603
+        "modern_issue": 603,
+        "latest_disposition": {
+          "disposition": "historical_witness_required",
+          "evidence": "Classic visibly and actively cites Ps.18.2 among three citations, although context suggests a discrepancy. Keep the three exact targets and provenance note.",
+          "review_basis": "Exact pinned classic and Modern OSIS extracts and current French manuscript (post-annotation baseline)."
+        }
       },
       {
         "chapter": "Heb.11",
@@ -1986,25 +2041,43 @@
         "chapter": "Isa.56",
         "anchor": "Isa.56.1-Isa.56.2",
         "reviewed_blob": "37dd209b7225ccd9a7ef19ccc74dc0a2c278c09c",
-        "status": "reviewed_source_link_open",
+        "status": "corrected_french_visible_citation_link_pending_validation",
         "evidence": "Classic visible outline range 1,2 links only verse 1. Modern and French match. Preserve until #602 decision.",
-        "modern_issue": 602
+        "modern_issue": 602,
+        "source_link_disposition": "confirmed inherited incomplete active link coverage; visible citation unambiguous in both frozen editions",
+        "french_markup_change": {
+          "target": "Isa.56.2",
+          "receipt": "REFERENCE_LINK_RECONCILIATION.json",
+          "source_issue": 602
+        }
       },
       {
         "chapter": "Isa.57",
         "anchor": "Isa.57.1-Isa.57.2",
         "reviewed_blob": "dc1bacd339b169565d7f9052572b829c15403744",
-        "status": "reviewed_source_link_open",
+        "status": "corrected_french_visible_citation_link_pending_validation",
         "evidence": "Classic visible outline range 1,2 links only verse 1. Modern and French match. Preserve until #602 decision.",
-        "modern_issue": 602
+        "modern_issue": 602,
+        "source_link_disposition": "confirmed inherited incomplete active link coverage; visible citation unambiguous in both frozen editions",
+        "french_markup_change": {
+          "target": "Isa.57.2",
+          "receipt": "REFERENCE_LINK_RECONCILIATION.json",
+          "source_issue": 602
+        }
       },
       {
         "chapter": "Isa.58",
         "anchor": "Isa.58.1-Isa.58.2",
         "reviewed_blob": "34ffe614de8025374f1f5f0734e9e02902139115",
-        "status": "reviewed_source_link_open",
+        "status": "corrected_french_visible_citation_link_pending_validation",
         "evidence": "Classic visible outline range 1,2 links only verse 1. Modern and French match. Preserve until #602 decision.",
-        "modern_issue": 602
+        "modern_issue": 602,
+        "source_link_disposition": "confirmed inherited incomplete active link coverage; visible citation unambiguous in both frozen editions",
+        "french_markup_change": {
+          "target": "Isa.58.2",
+          "receipt": "REFERENCE_LINK_RECONCILIATION.json",
+          "source_issue": 602
+        }
       },
       {
         "chapter": "Jer.8",
@@ -2028,7 +2101,12 @@
         "reviewed_blob": "6ed91e4589d353ef01b6038398352afdeae43a8c",
         "status": "reviewed_source_link_open",
         "evidence": "Classic outline has captivity of Jehoiakim and end of Jeconiah, yet corresponding classic prose says captive Shallum and death of Jehoiakim. Modern/French inherit erroneous-looking heading. Preserve pending approved historical/editorial decision #604.",
-        "modern_issue": 604
+        "modern_issue": 604,
+        "latest_disposition": {
+          "disposition": "outline_correction_pending_owner_or_witness",
+          "evidence": "Classic outline names Jehoiakim and Jeconiah, prose and biblical scope concern captive Shallum and death of Jehoiakim. Preserve original outline pending explicit correction decision; do not silently overwrite an inherited heading.",
+          "review_basis": "Exact pinned classic and Modern OSIS extracts and current French manuscript (post-annotation baseline)."
+        }
       },
       {
         "chapter": "Jer.40",
@@ -2072,7 +2150,12 @@
         "reviewed_blob": "0f55f2d4c5b90688d1be18a3d0b7c2cf32d1bfd7",
         "status": "reviewed_source_link_open",
         "evidence": "Classic outline explicitly names Jehoahaz and Jehoiakim; prose refers generically to kings. Modern and French retain historical identification; no conjectural correction before #604.",
-        "modern_issue": 604
+        "modern_issue": 604,
+        "latest_disposition": {
+          "disposition": "outline_interpretation_retained",
+          "evidence": "Classic outline explicitly names Jehoahaz and Jehoiakim, prose does not name kings. Historical identification is an inherited interpretation, not a proven typo; preserve.",
+          "review_basis": "Exact pinned classic and Modern OSIS extracts and current French manuscript (post-annotation baseline)."
+        }
       },
       {
         "chapter": "Dan.7",
@@ -2096,7 +2179,12 @@
         "reviewed_blob": "30ee630e29522af0d4832fab739016cbe171e4b3",
         "status": "reviewed_source_link_open",
         "evidence": "Classic outline visibly references Song.1.7–8 but malformed linked target 1Cor.7.8. Modern approved correction in note n=6 attached to first section, French matches. Preserve approved correction, scope provenance pending #603.",
-        "modern_issue": 603
+        "modern_issue": 603,
+        "latest_disposition": {
+          "disposition": "approved_note_scope_pending",
+          "evidence": "Classic visible Song 1:7,8 linked to 1Cor.7.8. Existing approved correction n=6 and quarantine retained; note placement is inherited, not independently re-approved.",
+          "review_basis": "Exact pinned classic and Modern OSIS extracts and current French manuscript (post-annotation baseline)."
+        }
       },
       {
         "chapter": "Jer.50",
@@ -2104,7 +2192,12 @@
         "reviewed_blob": "85c1e82446360c4affcb7b4f92a5bd9d34f27c28",
         "status": "reviewed_source_link_open",
         "evidence": "Classic outline gives composite ranges but malformed active endpoints. Modern notes n=1/2 preserve eight corrected targets representing both outline categories at first section; French matches. Scope decision pending #603, no relocation.",
-        "modern_issue": 603
+        "modern_issue": 603,
+        "latest_disposition": {
+          "disposition": "approved_note_scope_pending",
+          "evidence": "Classic two composite outline labels have malformed linked endpoints. Existing approved notes n=1/2 cover the eight visible ranges, retained; moving notes to other structural anchors needs explicit approved decision.",
+          "review_basis": "Exact pinned classic and Modern OSIS extracts and current French manuscript (post-annotation baseline)."
+        }
       },
       {
         "chapter": "Matt.23",
@@ -2112,16 +2205,22 @@
         "reviewed_blob": "d2c97e5fe4a4f6c4ce2f01418b4c1c193781beda",
         "status": "reviewed_source_link_open",
         "evidence": "Classic visible Deut.11.13–21 but malformed linked Deut.9.13–21 and Exodus target; modern note n=2 corrects single target, n=1 groups four, repeating corrected link. French matches. Prior correction provenance and deduplication decision pending #603.",
-        "modern_issue": 603
+        "modern_issue": 603,
+        "latest_disposition": {
+          "disposition": "approved_note_scope_pending",
+          "evidence": "Classic malformed Deut.9.13-21 and Exodus range; two approved notes include repeated Deut.11.13-21 for distinct correction records. Preserve both identities; deduplication not authorized.",
+          "review_basis": "Exact pinned classic and Modern OSIS extracts and current French manuscript (post-annotation baseline)."
+        }
       }
     ],
     "summary": {
       "expected": 73,
       "examined": 73,
       "wording_reconciled": 55,
-      "source_link_open": 18,
+      "source_link_open": 10,
       "not_examined": 0,
-      "manuscripts_changed": 15
+      "manuscripts_changed": 15,
+      "french_visible_citation_links_corrected": 8
     },
     "next": "Inventory untagged additions/unmatched replacement proposals; coordinate 18 unresolved source/outline contexts via #602/#603/#604 and 24 historical-witness cases (separate overlapping ledger). Complete assembly, technical and independent validation after editorial decisions.",
     "status": "all_flagged_contexts_examined_source_decisions_pending"
@@ -2179,5 +2278,20 @@
         "Original unmatched replacement proposals remain unrecovered. Other source/outline and historical-witness blocks unchanged."
       ]
     }
+  },
+  "reference_link_reconciliation": {
+    "path": "REFERENCE_LINK_RECONCILIATION.json",
+    "examined": 18,
+    "confirmed_link_coverage_defects_fixed_in_french": 8,
+    "source_associations_retained": 2,
+    "outline_interpretation_retained": 1,
+    "historical_witness_required": 3,
+    "outline_correction_pending": 1,
+    "approved_note_scope_pending": 3,
+    "manuscripts_changed": 8,
+    "visible_text_changes": 0,
+    "added_active_links": 8,
+    "historical_blocks_unchanged": 24,
+    "status": "candidate_markup_corrected_pending_validation"
   }
 }
