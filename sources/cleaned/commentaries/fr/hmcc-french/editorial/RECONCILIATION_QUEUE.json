@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Matt.12, Matt.22, John.3 and remaining unexamined flagged contexts. Existing source-link questions tracked in #602/#603; historical 95-case ledger unchanged.",
+  "next": "Inventory untagged additions/unmatched replacement proposals; coordinate 18 unresolved source/outline contexts via #602/#603/#604 and 24 historical-witness cases (separate overlapping ledger). Complete assembly, technical and independent validation after editorial decisions.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -1737,16 +1737,393 @@
         "status": "reviewed_source_link_open",
         "evidence": "Classic places Deut.8.3 in discussion of tempter's omitted phrase in second temptation; contextual mismatch remains, so preserve current caution and target pending historical source review.",
         "modern_issue": 603
+      },
+      {
+        "chapter": "Matt.12",
+        "anchor": "Matt.12.9-Matt.12.13",
+        "reviewed_blob": "7208ec5741a637346afe121769169cadff617666",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic explicitly attaches Gen.4.7 to acceptable works of mercy; French retains modern note about secondary witness. Current classic association confirmed, historical provenance and handling of caution remain open.",
+        "modern_issue": 603
+      },
+      {
+        "chapter": "Matt.22",
+        "anchor": "Matt.22.1-Matt.22.14",
+        "reviewed_blob": "0d9fed71171add73af67830149e91a2cfbca9405",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic design of gospel is gathering all scattered children of God, as French states; modern substitutes souls from across world.",
+        "modern_issue": 605
+      },
+      {
+        "chapter": "John.3",
+        "anchor": "John.3.1-John.3.8",
+        "reviewed_blob": "c92046052d544376c5f79c81112675d1577e2375",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic explicitly save us by healing us, with Israelites cured and living by looking at serpent; French retains healing, modern foregrounds looking. Retain.",
+        "modern_issue": 591
+      },
+      {
+        "chapter": "John.8",
+        "anchor": "John.8.48-John.8.53",
+        "reviewed_blob": "de635ccc3f56b4c4c197388463ca83bdca4bede1",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic explicitly associates Exod.14.13 with believers going where death is no more. Modern and French retain source association caution; historical relevance remains open.",
+        "modern_issue": 603
+      },
+      {
+        "chapter": "John.9",
+        "anchor": "John.9.1-John.9.7; John.9.18-John.9.23",
+        "reviewed_blob": "864b91ed903cdee3e65d95ca35ef2a661773ed82",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic explicitly many good works forever undone; fear often leads to denying Christ, truths and ways and acting against conscience. French restores both, no edit.",
+        "modern_issue": 592
+      },
+      {
+        "chapter": "John.20",
+        "anchor": "John.20.26-John.20.29",
+        "reviewed_blob": "f209f0db20a19bd525a73e23834f513040df3629",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic visible Rom.15.1,2 links only first; retain pending #602. French 1John.5.11 context restores duty to believe and embrace doctrine and record; English narrower. Wording follow-up #592.",
+        "modern_issue": 602
+      },
+      {
+        "chapter": "Acts.7",
+        "anchor": "Acts.7.30-Acts.7.41",
+        "reviewed_blob": "a7d5c4ef50247279dedf3bde1d07e5ccdb34d065",
+        "status": "confirmed_french",
+        "evidence": "Classic covenant relation explicitly stated in preceding sentence and demonstrative relation in French correctly refers back. No meaning loss requiring change.",
+        "modern_issue": null
+      },
+      {
+        "chapter": "Acts.12",
+        "anchor": "Acts.12.1-Acts.12.5",
+        "reviewed_blob": "4946bcb768091e342b0037c36f133e2add29e83b",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic refers to sons of Zebedee plural as recipients of Christ's words, then fulfilled in James. French plural correct; modern singular narrows audience.",
+        "modern_issue": 592
+      },
+      {
+        "chapter": "Rom.4",
+        "anchor": "Rom.4.23-Rom.4.25",
+        "reviewed_blob": "3bca291aaffdb915cfd85bf9919ea1f1e69e918f",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic paid our debt and received our acquittance, legal debt discharge metaphor. French notre quittance retains it; modern omits explicit our. Preserve.",
+        "modern_issue": 593
+      },
+      {
+        "chapter": "Rom.8",
+        "anchor": "Rom.8.1-Rom.8.9",
+        "reviewed_blob": "4dd3f39ce293b59cf1ce291d1473267197b52af1",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic live in pleasure, without only. French dans les plaisirs follows it. Preserve.",
+        "modern_issue": 593
+      },
+      {
+        "chapter": "Rom.11",
+        "anchor": "Rom.11.33-Rom.11.36",
+        "reviewed_blob": "818e15ff1c9316dddaa1a76d582f223d5cf2a490",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic divine counsels plural and complete; French retains plural and completeness, modern singular lacks explicit completeness.",
+        "modern_issue": 593
+      },
+      {
+        "chapter": "1Cor.12",
+        "anchor": "1Cor.12.12-1Cor.12.26",
+        "reviewed_blob": "656f4fa4fe409d8fd3505273273fed5f3f1f0ff1",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic outward baptism is sign of new birth and is therefore called washing of regeneration; only Spirit makes members. French retains called and distinction, modern associated with.",
+        "modern_issue": 593
+      },
+      {
+        "chapter": "Gal.5",
+        "anchor": "Gal.5.16-Gal.5.26",
+        "reviewed_blob": "36570021ef157b167be7be5b5e9052f60537e59e",
+        "status": "corrected_to_classic",
+        "evidence": "Classic indicative sin does not reign so that believers obey it. French already restores indicative, now also restores qualification about obedience.",
+        "modern_issue": 593,
+        "revised_blob": "7a90691f74c5ff2d905366fa1070392c572dcc19",
+        "replacements": [
+          [
+            "Le péché ne règne plus dans leur corps mortel (<hi",
+            "Le péché ne règne plus dans leur corps mortel au point qu'ils lui obéissent (<hi"
+          ]
+        ],
+        "validation": "Unique exact text replacement; identical ordered literal XML tags and attributes. No parser or XSD run."
+      },
+      {
+        "chapter": "Phil.2",
+        "anchor": "Phil.2.5-Phil.2.11",
+        "reviewed_blob": "d17ae08ba146e3a17eede7592a148009381ab41e",
+        "status": "corrected_french",
+        "evidence": "Classic and modern affirm the Son shares divine nature; French relative clause could refer to Father. Clarify Jesus as subject without altering theology.",
+        "modern_issue": null,
+        "revised_blob": "2113cebfd17dd4d1437978b8379c39627d0fecd1",
+        "replacements": [
+          [
+            "Jésus est le Fils éternel et unique, engendré du Père qui participe à la nature de Dieu",
+            "Jésus, le Fils éternel et unique engendré du Père, participe à la nature de Dieu"
+          ]
+        ],
+        "validation": "Unique exact text replacement; identical ordered literal XML tags and attributes. No parser or XSD run."
+      },
+      {
+        "chapter": "2Tim.2",
+        "anchor": "2Tim.2.14-2Tim.2.21",
+        "reviewed_blob": "48293614f7a5ff24a5dca2a6c669a059d6b33299",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic comfort of privilege and duty, French retains both rather than generic promises.",
+        "modern_issue": 594
+      },
+      {
+        "chapter": "Heb.2",
+        "anchor": "Heb.2.10-Heb.2.13",
+        "reviewed_blob": "1b2e42c6e5fd35711a7d5c62b57ce8a2eb600ba5",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic explicitly lists Ps.18.2 among three citations, despite contextual difficulty; retain pending historical source review; #594 also tracks placement.",
+        "modern_issue": 603
+      },
+      {
+        "chapter": "Heb.11",
+        "anchor": "Heb.11.8-Heb.11.19; Heb.11.32-Heb.11.38",
+        "reviewed_blob": "5e39c02caa77fd3b6ebbc40483046890b32e396e",
+        "status": "corrected_french",
+        "evidence": "Classic greatest trial and act of faith and world's unworthiness of saints with ignorance of their worth and rejection of Christ's offer. French retains both; fix plural agreement in first sentence. Heb.11.39 anchor preserved; separate historical placement review under #594.",
+        "modern_issue": 594,
+        "revised_blob": "9e9d4b306a7a88eb4d9e4c6381645f315bf8952a",
+        "replacements": [
+          [
+            "la plus grande épreuve et le plus grand acte de foi rapporté dans l'Écriture",
+            "la plus grande épreuve et le plus grand acte de foi rapportés dans l'Écriture"
+          ]
+        ],
+        "validation": "Unique exact text replacement; identical ordered literal XML tags and attributes. No parser or XSD run."
+      },
+      {
+        "chapter": "1Pet.4",
+        "anchor": "1Pet.4.12-1Pet.4.19",
+        "reviewed_blob": "78713a2161723db67e1ea67a3955f0b8ebda17fd",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic universal calamity, French exact rather than modern great calamity. No change to flagged phrase.",
+        "modern_issue": 594
+      },
+      {
+        "chapter": "2Pet.1",
+        "anchor": "2Pet.1.16-2Pet.1.21",
+        "reviewed_blob": "25c2bd4c7ea73892fa8be13ed67dfc88515bac82",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic good men's hearts burn and evil men including Agrippa nearly persuaded to be Christians; French restores this specific contrast and wording.",
+        "modern_issue": 594
+      },
+      {
+        "chapter": "2Pet.2",
+        "anchor": "2Pet.2.1-2Pet.2.9",
+        "reviewed_blob": "fb4cf07688c220c0e8514664969da252e676af40",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic fire or water destroys enemies never safe, and God commands deliverance; French retains stronger explicit assertions.",
+        "modern_issue": 595
+      },
+      {
+        "chapter": "2Pet.3",
+        "anchor": "2Pet.3.1-2Pet.3.4",
+        "reviewed_blob": "1a573cfa729ee01f44d35ae858d288b6cfedc4ba",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic explicit refusal to believe Christ will come; French preserves omitted sentence.",
+        "modern_issue": 595
+      },
+      {
+        "chapter": "Rev.6",
+        "anchor": "Rev.6.1-Rev.6.8",
+        "reviewed_blob": "becdfc460cc1163705698d4419775b8df589b574",
+        "status": "confirmed_classic_restoration",
+        "evidence": "Classic nourishment of religious knowledge sustains souls to eternal life and is invited to be bought; French acquérir retains acquisition image.",
+        "modern_issue": 595
+      },
+      {
+        "chapter": "1Kgs.2",
+        "anchor": "1Kgs.2.1-1Kgs.2.4; 1Kgs.2.5-1Kgs.2.11",
+        "reviewed_blob": "1078576b3f0d95ba6678684b4effb200b2994270",
+        "status": "corrected_french",
+        "evidence": "Classic outline charge twice; French instructions more accurately retains force. No change to separate damaged classic prose or historical-witness block.",
+        "modern_issue": null,
+        "revised_blob": "e3a147370571725a8055795f67b9da265b4ef7ba",
+        "replacements": [
+          [
+            "Les dernières recommandations de David à Salomon.",
+            "Les dernières instructions de David à Salomon."
+          ],
+          [
+            "Les recommandations de David concernant Joab et d'autres personnes.",
+            "Les instructions de David concernant Joab et d'autres personnes."
+          ]
+        ],
+        "validation": "Unique exact text replacement; identical ordered literal XML tags and attributes. No parser or XSD run."
+      },
+      {
+        "chapter": "2Kgs.24",
+        "anchor": "2Kgs.24.8-2Kgs.24.20",
+        "reviewed_blob": "686e30ceae98c801dfb42b8673fee43bc3995175",
+        "status": "confirmed_prior_classic_restoration",
+        "evidence": "Classic outline has Jehoiachim but classic prose Jehoiachin; modern retains former spelling. French Jojakin agrees with classic prose, preserve; source outline maintenance #604 remains open.",
+        "modern_issue": 604
+      },
+      {
+        "chapter": "Job.37",
+        "anchor": "Job.37.14-Job.37.20",
+        "reviewed_blob": "3bb4da5633d66faccfe015e231515302444d5305",
+        "status": "corrected_french",
+        "evidence": "Classic and modern required to explain; est invité too weak. Job est mis au défi preserves force.",
+        "modern_issue": null,
+        "revised_blob": "f9471966b9e155823f3009b97d378bd67b946ebd",
+        "replacements": [
+          [
+            "Job est invité à expliquer les œuvres de la nature.",
+            "Job est mis au défi d'expliquer les œuvres de la nature."
+          ]
+        ],
+        "validation": "Unique exact text replacement; identical ordered literal XML tags and attributes. No parser or XSD run."
+      },
+      {
+        "chapter": "Isa.56",
+        "anchor": "Isa.56.1-Isa.56.2",
+        "reviewed_blob": "37dd209b7225ccd9a7ef19ccc74dc0a2c278c09c",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic visible outline range 1,2 links only verse 1. Modern and French match. Preserve until #602 decision.",
+        "modern_issue": 602
+      },
+      {
+        "chapter": "Isa.57",
+        "anchor": "Isa.57.1-Isa.57.2",
+        "reviewed_blob": "dc1bacd339b169565d7f9052572b829c15403744",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic visible outline range 1,2 links only verse 1. Modern and French match. Preserve until #602 decision.",
+        "modern_issue": 602
+      },
+      {
+        "chapter": "Isa.58",
+        "anchor": "Isa.58.1-Isa.58.2",
+        "reviewed_blob": "34ffe614de8025374f1f5f0734e9e02902139115",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic visible outline range 1,2 links only verse 1. Modern and French match. Preserve until #602 decision.",
+        "modern_issue": 602
+      },
+      {
+        "chapter": "Jer.8",
+        "anchor": "Jer.8.4-Jer.8.13",
+        "reviewed_blob": "285e6bd96bd1732533cf0a61f109a5c7e1e8035f",
+        "status": "corrected_french",
+        "evidence": "Classic and modern stupidity contrasted with animal instinct; use sottise, not aveuglement. Reference unchanged.",
+        "modern_issue": null,
+        "revised_blob": "3729daf1805bc81e6a3cd0b60e0eca3883401bca",
+        "replacements": [
+          [
+            "L'aveuglement du peuple comparé à l'instinct des animaux.",
+            "La sottise du peuple comparée à l'instinct des animaux."
+          ]
+        ],
+        "validation": "Unique exact text replacement; identical ordered literal XML tags and attributes. No parser or XSD run."
+      },
+      {
+        "chapter": "Jer.22",
+        "anchor": "Jer.22.10-Jer.22.19",
+        "reviewed_blob": "6ed91e4589d353ef01b6038398352afdeae43a8c",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic outline has captivity of Jehoiakim and end of Jeconiah, yet corresponding classic prose says captive Shallum and death of Jehoiakim. Modern/French inherit erroneous-looking heading. Preserve pending approved historical/editorial decision #604.",
+        "modern_issue": 604
+      },
+      {
+        "chapter": "Jer.40",
+        "anchor": "Jer.40.1-Jer.40.6",
+        "reviewed_blob": "f8492387908c0fed0a48c0143ae1d2dcd2951607",
+        "status": "corrected_french",
+        "evidence": "Classic outline directed to go, classic prose specifically advised with liberty of choice; French conseillé reflects advice, not a command or mere invitation.",
+        "modern_issue": null,
+        "revised_blob": "03888048b72c12c129653401466765a08a05a3d3",
+        "replacements": [
+          [
+            "Jérémie est invité à rejoindre Guedalia.",
+            "Il est conseillé à Jérémie de rejoindre Guedalia."
+          ]
+        ],
+        "validation": "Unique exact text replacement; identical ordered literal XML tags and attributes. No parser or XSD run."
+      },
+      {
+        "chapter": "Jer.48",
+        "anchor": "Jer.48.1-Jer.48.13",
+        "reviewed_blob": "ef417ffd3f06965f42abc3b76dd895ce107defa7",
+        "status": "corrected_french",
+        "evidence": "Classic security denotes complacency amid prosperity despite sin. Fausse sécurité in outline and heading clarifies that meaning.",
+        "modern_issue": null,
+        "revised_blob": "3ed6b08797582298527b9c41959f0da806cf4c94",
+        "replacements": [
+          [
+            "Prophéties contre Moab à cause de son orgueil et de sa sécurité.",
+            "Prophéties contre Moab à cause de son orgueil et de sa fausse sécurité."
+          ],
+          [
+            "La sécurité orgueilleuse de Moab aboutit à sa ruine",
+            "La fausse sécurité de Moab, nourrie par son orgueil, aboutit à sa ruine"
+          ]
+        ],
+        "validation": "Unique exact text replacement; identical ordered literal XML tags and attributes. No parser or XSD run."
+      },
+      {
+        "chapter": "Ezek.19",
+        "anchor": "Ezek.19.1-Ezek.19.9",
+        "reviewed_blob": "0f55f2d4c5b90688d1be18a3d0b7c2cf32d1bfd7",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic outline explicitly names Jehoahaz and Jehoiakim; prose refers generically to kings. Modern and French retain historical identification; no conjectural correction before #604.",
+        "modern_issue": 604
+      },
+      {
+        "chapter": "Dan.7",
+        "anchor": "Dan.7.1-Dan.7.8",
+        "reviewed_blob": "f1f08fa1cdee9062d3844149738b58e63390e878",
+        "status": "corrected_french",
+        "evidence": "Classic and modern Daniel's vision of four beasts; rephrase to unambiguously attach Daniel to vision.",
+        "modern_issue": null,
+        "revised_blob": "0842286595a7f55d55210b9edaa2b51fa40e3b63",
+        "replacements": [
+          [
+            "La vision des quatre bêtes de Daniel.",
+            "La vision de Daniel concernant les quatre bêtes."
+          ]
+        ],
+        "validation": "Unique exact text replacement; identical ordered literal XML tags and attributes. No parser or XSD run."
+      },
+      {
+        "chapter": "Song.1",
+        "anchor": "Song.1.1; Song.1.9-Song.1.17",
+        "reviewed_blob": "30ee630e29522af0d4832fab739016cbe171e4b3",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic outline visibly references Song.1.7–8 but malformed linked target 1Cor.7.8. Modern approved correction in note n=6 attached to first section, French matches. Preserve approved correction, scope provenance pending #603.",
+        "modern_issue": 603
+      },
+      {
+        "chapter": "Jer.50",
+        "anchor": "Jer.50.1-Jer.50.7",
+        "reviewed_blob": "85c1e82446360c4affcb7b4f92a5bd9d34f27c28",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic outline gives composite ranges but malformed active endpoints. Modern notes n=1/2 preserve eight corrected targets representing both outline categories at first section; French matches. Scope decision pending #603, no relocation.",
+        "modern_issue": 603
+      },
+      {
+        "chapter": "Matt.23",
+        "anchor": "Matt.23.1-Matt.23.12",
+        "reviewed_blob": "d2c97e5fe4a4f6c4ce2f01418b4c1c193781beda",
+        "status": "reviewed_source_link_open",
+        "evidence": "Classic visible Deut.11.13–21 but malformed linked Deut.9.13–21 and Exodus target; modern note n=2 corrects single target, n=1 groups four, repeating corrected link. French matches. Prior correction provenance and deduplication decision pending #603.",
+        "modern_issue": 603
       }
     ],
     "summary": {
       "expected": 73,
-      "examined": 36,
-      "wording_reconciled": 30,
-      "source_link_open": 6,
-      "not_examined": 37,
-      "manuscripts_changed": 6
+      "examined": 73,
+      "wording_reconciled": 55,
+      "source_link_open": 18,
+      "not_examined": 0,
+      "manuscripts_changed": 15
     },
-    "next": "Matt.12, Matt.22, John.3 and remaining unexamined flagged contexts. Existing source-link questions tracked in #602/#603; historical 95-case ledger unchanged."
+    "next": "Inventory untagged additions/unmatched replacement proposals; coordinate 18 unresolved source/outline contexts via #602/#603/#604 and 24 historical-witness cases (separate overlapping ledger). Complete assembly, technical and independent validation after editorial decisions.",
+    "status": "all_flagged_contexts_examined_source_decisions_pending"
   }
 }
