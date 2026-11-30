@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "R-1Cor.15",
+  "next": "historical_witness_queue",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -101,40 +101,88 @@
       "chapter": "Prov.14",
       "locator": "section grouping",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "chapter section inventory",
       "review_note": "Classic projection, modern and French anchors match exactly (33 each); no separate section 13; 26–27 grouped. No French-specific structural difference. Preserve pending occurrence inventory.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 33,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          0,
+          0,
+          0
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Exact ordered section anchors match; no separate verse 13, 26–27 grouped. No linked references."
+      }
     },
     {
       "id": "R-Prov.16",
       "chapter": "Prov.16",
       "locator": "section grouping",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "chapter section inventory",
       "review_note": "Classic projection, modern and French anchors match exactly (28 each); no separate 10 or 20; ranges 14–15, 27–28 and 29–30 grouped. Preserve source grouping pending occurrence inventory.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 28,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          0,
+          0,
+          0
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Exact ordered section anchors match; no separate 10 or 20; grouped ranges retained. No linked references."
+      }
     },
     {
       "id": "R-Prov.22",
       "chapter": "Prov.22",
       "locator": "section grouping",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "chapter section inventory",
       "review_note": "Classic projection, modern and French anchors match exactly (21 each), ending at 28. No later commentary invented; preserve pending occurrence inventory.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 21,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          0,
+          0,
+          0
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Exact ordered section anchors match, ending at verse 28. No linked references or invented section."
+      }
     },
     {
       "id": "R-Eccl.5",
       "chapter": "Eccl.5",
       "locator": "previous reference correction",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "chapter outline, 9–17",
       "review_note": "Classic visible range 9–7; modern/French 9–17 matches actual commentary section. Preserve previous correction and account for it in occurrence inventory.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 4,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          0,
+          0,
+          0
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Classic outline 9–7; modern/French 9–17 agrees with actual source section. Existing range repair retained; no linked references."
+      }
     },
     {
       "id": "R-Eccl.10",
@@ -151,10 +199,22 @@
       "chapter": "Song.1",
       "locator": "previous reference correction",
       "origin": "FINAL_REVIEW.json/cohort 7",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "book introduction and chapter 1 reference occurrences",
       "review_note": "Modern/French linked destinations match exactly (9 each). Classic projection contains 2Cor.3.1, 1Cor.7.8, 1Cor.10.11 where modern/French use Jer.3.1, Song.1.7–8, Song.1.10–11. Preserve existing explicit source correction decisions; verify occurrence-level provenance separately.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 4,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          7,
+          9,
+          9
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Classic 2Cor.3.1 at introduction citation, 1Cor.7.8 in outline, 1Cor.10.11 in ornaments commentary. Modern/French preserve corresponding quarantined original targets and inherited editorial corrections Jer.3.1, Song.1.7/8 and Song.1.10/11; ordered active targets identical. Provenance observed in actual note markup, not newly approved."
+      }
     },
     {
       "id": "R-Isa.63",
@@ -181,10 +241,22 @@
       "chapter": "Jer.50",
       "locator": "malformed outline ranges",
       "origin": "FINAL_REVIEW.json/cohort 8",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "chapter outline",
       "review_note": "Classic malformed linked range endpoints Jer.3.8 and Jer.7.17; modern/French preserve visible composite ranges and identical actual four commentary sections. Reconcile linked occurrence provenance separately.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 4,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          2,
+          8,
+          8
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Two malformed classic linked targets Jer.50.1-Jer.3.8 and Jer.50.4-Jer.7.17 represent composite outline references. Eight ordered modern/French links reproduce visible ranges; two numbered approved-derivative correction notes match. No new links."
+      }
     },
     {
       "id": "R-Dan.1",
@@ -268,10 +340,22 @@
       "chapter": "Luke.17",
       "locator": "swapped outline ranges",
       "origin": "FINAL_REVIEW.json/cohort 10",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "chapter outline, 1–19",
       "review_note": "Classic visible outline swaps 11–19 and 1–10; modern/French correct the two ranges to match the commentary anchors. Preserve prior correction pending occurrence inventory.",
-      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at 9fcec627a0b9ae5023b8cd8467244fce0c60d941; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 3,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          0,
+          0,
+          0
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Classic outline ranges 11–19 and 1–10 swapped; modern/French 1–10 and 11–19 align with unchanged actual sections. Existing repair retained."
+      }
     },
     {
       "id": "R-John.3",
@@ -308,10 +392,22 @@
       "chapter": "2Cor.11",
       "locator": "outline range 1–14 overlap",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "chapter outline",
       "review_note": "Original outline 1–14 overlaps 5–15; both editions retain it, while actual first section is 1–4. Preserve source outline and assess annotation in occurrence inventory.",
-      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 4,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          0,
+          0,
+          0
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Original outline 1–14 overlaps 5–15; actual first section 1–4 in all three. Both derivatives retain the original outline; source anomaly recorded, no silent correction."
+      }
     },
     {
       "id": "R-John.10",
@@ -428,20 +524,32 @@
       "chapter": "1Cor.12",
       "locator": "displaced cross-reference",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "1Cor.12.12-1Cor.12.26",
       "review_note": "Modern/French linked destinations agree (1Cor.12.12-26 and Titus.3.5), both present in classic projection. Exact displaced occurrence anchor still requires inventory.",
-      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 3,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          2,
+          2,
+          2
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Classic 1Cor.12.12-26 link occurs at end of preceding section; modern/French place same destination in outline row for 12–26. Titus.3.5 remains anchored to washing of regeneration in all three. Existing displacement documented, not a French-specific defect."
+      }
     },
     {
       "id": "R-1Cor.15",
       "chapter": "1Cor.15",
       "locator": "malformed sentence and duplicated resurrection clause",
       "origin": "FINAL_REVIEW.json/cohort 11",
-      "status": "pending_exact_locator",
-      "anchor": "resurrection bodies passage; other malformed sentence not pinpointed",
-      "review_note": "Classic repeats the clause about bodies fitted for heavenly state; modern/French convey it once. Remaining malformed sentence not yet precisely identified, so this dossier is not closed.",
-      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
+      "status": "blocked_historical_witness",
+      "anchor": "1Cor.15.20-1Cor.15.34; 1Cor.15.35-1Cor.15.50",
+      "review_note": "Classic broken sentence 'if it proposed advantage to themselves by their faithfulness to God; and to have our fruit to holiness' has no complete grammatical sense. Modern/French preserve the contextual reward argument, but missing clause requires historical concise witness. Duplicated resurrection-body phrase is represented once, as previously checked.",
+      "review_basis": "pinned paired cache and French manuscript at 18293e17b6ba26aa55dbbe5d7505fde5b2ca6dd8; targeted comparison"
     },
     {
       "id": "R-2Cor.10",
@@ -508,30 +616,54 @@
       "chapter": "Rev.11",
       "locator": "transcription",
       "origin": "FINAL_REVIEW.json/cohort 12",
-      "status": "pending_exact_locator",
-      "anchor": "chapter outline and Rev.11.3-Rev.11.13",
-      "review_note": "Classic 'prophesy is sackcloth' is correctly conveyed as vêtus de sacs in French body. Other classic 'not a present' clause located but exact three-way correspondence and outline not fully verified; retain as pending.",
-      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
+      "status": "french_contextual_reading_retained",
+      "anchor": "chapter outline; Rev.11.3-Rev.11.13",
+      "review_note": "French outline correctly reads deux témoins prophétisent, vêtus de sacs despite classic/modern 'is sackcloth'. French body explicitly preserves the classic temporal contrast (witnesses not then enduring former outward suffering, recurrence possible), even where modern omits that contrast. Apparent typo 'not a present' contextually resolved; no historical emendation certified.",
+      "review_basis": "pinned paired cache and French manuscript at 18293e17b6ba26aa55dbbe5d7505fde5b2ca6dd8; targeted comparison"
     },
     {
       "id": "R-Rev.12",
       "chapter": "Rev.12",
       "locator": "outline-range differences",
       "origin": "FINAL_REVIEW.json/cohort 12",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "chapter outline",
       "review_note": "Original outline ranges 1–6, 7–12, 13–14, 14–17 are preserved in both editions; modern and French section anchors agree (1–6, 7–11, 12–17). Resolve in occurrence inventory, not by silently changing original outline.",
-      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at a83c75fff8d6e13268820654dbd446a1c10e3679; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 3,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          0,
+          0,
+          0
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Original outline 1–6, 7–12, 13–14, 14–17 differs from actual section anchors 1–6, 7–11, 12–17; all three preserve corresponding actual anchors and derivatives retain source outline ranges."
+      }
     },
     {
       "id": "R-Jude.1",
       "chapter": "Jude.1",
       "locator": "annotated reference discrepancy",
       "origin": "FINAL_REVIEW.json/cohort 12",
-      "status": "deferred_occurrence_inventory",
+      "status": "structural_source_difference_documented",
       "anchor": "Jude.1.17-Jude.1.23",
       "review_note": "Classic projection has Judg.1.17-23 alongside Jude.1.17-23; modern and French linked occurrence inventories agree (five each, including Jude not Judges). Exact inherited annotation/provenance needs occurrence-level check.",
-      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification"
+      "review_basis": "pinned paired chapter cache and French manuscript at d6850a86517329a20b22d6814cb30f65c88f209b; targeted comparison, not direct historical witness certification",
+      "occurrence_review": {
+        "sections_each": 5,
+        "ordered_section_anchors_equal": true,
+        "linked_reference_counts_classic_modern_french": [
+          5,
+          5,
+          5
+        ],
+        "ordered_modern_french_destinations_equal": true,
+        "scope": "literal chapter-scoped source markup screening; not parser/XSD or full corpus inventory",
+        "note": "Classic Judg.1.17-23 at end of preceding section; modern/French preserve original Judges target in quarantine note and active corrected Jude.1.17-23 as section reference; other four destinations retained. No new correction."
+      }
     },
     {
       "id": "Q-Gen.5",
@@ -844,6 +976,41 @@
         "R-2John.1",
         "R-Rev.11",
         "R-Jude.1"
+      ]
+    },
+    {
+      "id": 4,
+      "chapter_cases": 13,
+      "scope": "Complete two partial dossiers; review eleven targeted structural dossiers directly against pinned master blobs and French chapters",
+      "corrected_manuscripts": 0,
+      "source_master_blobs": {
+        "classic": "7ee8dc3fc0bb52dce4853e70170954a4fc4c8354",
+        "modern": "5a060fe516d9715e868f27e315be3981ac6eb215"
+      },
+      "metrics": {
+        "chapter_structural_cases": 11,
+        "sections_each": 112,
+        "linked_references_classic_modern_french": [
+          16,
+          24,
+          24
+        ]
+      },
+      "limitations": "Literal markup extraction and comparison, not parser-based full corpus validation; inherited editorial decisions are documented not independently re-approved. Historical witnesses pending.",
+      "records": [
+        "R-Prov.14",
+        "R-Prov.16",
+        "R-Prov.22",
+        "R-Eccl.5",
+        "R-Song.1",
+        "R-Jer.50",
+        "R-Luke.17",
+        "R-2Cor.11",
+        "R-1Cor.12",
+        "R-Rev.12",
+        "R-Jude.1",
+        "R-1Cor.15",
+        "R-Rev.11"
       ]
     }
   ]
