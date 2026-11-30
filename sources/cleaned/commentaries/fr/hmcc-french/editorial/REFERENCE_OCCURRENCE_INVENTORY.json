@@ -22940,9 +22940,9 @@
       "baseline": "f9c35ececfa3185bb21b1843b3b344c0a18c6401",
       "method": "Balanced literal tag traversal of pinned French manuscripts; compare ordered targets, containing section, immediate parent role and reference resp; require editorial grouping table row ancestry and matching displayed numeric range. Does not certify surrounding translated outline wording or XML schema.",
       "summary": {
-        "chapters": 126,
+        "chapters": 140,
         "total_chapters": 176,
-        "occurrences": 326,
+        "occurrences": 370,
         "total_occurrences": 466,
         "ordered_target_mismatches": 0,
         "location_mismatches": 0,
@@ -29894,6 +29894,926 @@
                 "cell",
                 null,
                 "14–47"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Jer.52": {
+          "manuscript_blob": "104a834ac01cab162cd0fbe7c2e07e9e6806f810",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Jer.52.1-Jer.52.11",
+                "cell",
+                null,
+                "1–11"
+              ],
+              "actual": [
+                null,
+                "Jer.52.1-Jer.52.11",
+                "cell",
+                null,
+                "1–11"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Jer.52.12-Jer.52.23",
+                "cell",
+                null,
+                "12–23"
+              ],
+              "actual": [
+                null,
+                "Jer.52.12-Jer.52.23",
+                "cell",
+                null,
+                "12–23"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                null,
+                "Jer.52.24-Jer.52.30",
+                "cell",
+                null,
+                "24–30"
+              ],
+              "actual": [
+                null,
+                "Jer.52.24-Jer.52.30",
+                "cell",
+                null,
+                "24–30"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 4,
+              "expected": [
+                null,
+                "Jer.52.31-Jer.52.34",
+                "cell",
+                null,
+                "31–34"
+              ],
+              "actual": [
+                null,
+                "Jer.52.31-Jer.52.34",
+                "cell",
+                null,
+                "31–34"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.1": {
+          "manuscript_blob": "2bed33bd70355eebf30d27750d34e83836af43fa",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Ezek.1.1-Ezek.1.14",
+                "cell",
+                null,
+                "1–14"
+              ],
+              "actual": [
+                null,
+                "Ezek.1.1-Ezek.1.14",
+                "cell",
+                null,
+                "1–14"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Ezek.1.15-Ezek.1.25",
+                "cell",
+                null,
+                "15–25"
+              ],
+              "actual": [
+                null,
+                "Ezek.1.15-Ezek.1.25",
+                "cell",
+                null,
+                "15–25"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                null,
+                "Ezek.1.26-Ezek.1.28",
+                "cell",
+                null,
+                "26–28"
+              ],
+              "actual": [
+                null,
+                "Ezek.1.26-Ezek.1.28",
+                "cell",
+                null,
+                "26–28"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Lam.1": {
+          "manuscript_blob": "e7faea6f2b1c72a292f96e8c3be298b13141108b",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Lam.1.1-Lam.1.11",
+                "cell",
+                null,
+                "1–11"
+              ],
+              "actual": [
+                null,
+                "Lam.1.1-Lam.1.11",
+                "cell",
+                null,
+                "1–11"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Lam.1.12-Lam.1.22",
+                "cell",
+                null,
+                "12–22"
+              ],
+              "actual": [
+                null,
+                "Lam.1.12-Lam.1.22",
+                "cell",
+                null,
+                "12–22"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Jer.51": {
+          "manuscript_blob": "1592931769356f65220ac7cd37b24970d1fc79de",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Jer.51.1-Jer.51.58",
+                "cell",
+                null,
+                "1–58"
+              ],
+              "actual": [
+                null,
+                "Jer.51.1-Jer.51.58",
+                "cell",
+                null,
+                "1–58"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Jer.51.59-Jer.51.64",
+                "cell",
+                null,
+                "59–64"
+              ],
+              "actual": [
+                null,
+                "Jer.51.59-Jer.51.64",
+                "cell",
+                null,
+                "59–64"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Jer.49": {
+          "manuscript_blob": "639d77879dd0e774f8d2de4e2796c3f9c89273b2",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Jer.49.1-Jer.49.6",
+                "cell",
+                null,
+                "1–6"
+              ],
+              "actual": [
+                null,
+                "Jer.49.1-Jer.49.6",
+                "cell",
+                null,
+                "1–6"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Jer.49.7-Jer.49.22",
+                "cell",
+                null,
+                "7–22"
+              ],
+              "actual": [
+                null,
+                "Jer.49.7-Jer.49.22",
+                "cell",
+                null,
+                "7–22"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                null,
+                "Jer.49.23-Jer.49.27",
+                "cell",
+                null,
+                "23–27"
+              ],
+              "actual": [
+                null,
+                "Jer.49.23-Jer.49.27",
+                "cell",
+                null,
+                "23–27"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 4,
+              "expected": [
+                null,
+                "Jer.49.28-Jer.49.33",
+                "cell",
+                null,
+                "28–33"
+              ],
+              "actual": [
+                null,
+                "Jer.49.28-Jer.49.33",
+                "cell",
+                null,
+                "28–33"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 5,
+              "expected": [
+                null,
+                "Jer.49.34-Jer.49.39",
+                "cell",
+                null,
+                "34–39"
+              ],
+              "actual": [
+                null,
+                "Jer.49.34-Jer.49.39",
+                "cell",
+                null,
+                "34–39"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.2": {
+          "manuscript_blob": "87191a46aaedabad8212520ca608c7e3e84040d5",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Ezek.2.1-Ezek.2.5",
+                "cell",
+                null,
+                "1–5"
+              ],
+              "actual": [
+                null,
+                "Ezek.2.1-Ezek.2.5",
+                "cell",
+                null,
+                "1–5"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Ezek.2.6-Ezek.2.10",
+                "cell",
+                null,
+                "6–10"
+              ],
+              "actual": [
+                null,
+                "Ezek.2.6-Ezek.2.10",
+                "cell",
+                null,
+                "6–10"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.4": {
+          "manuscript_blob": "e4cdf6bc635cb2dc1d05c1cec8ff253cd456554a",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Ezek.4.1-Ezek.4.8",
+                "cell",
+                null,
+                "1–8"
+              ],
+              "actual": [
+                null,
+                "Ezek.4.1-Ezek.4.8",
+                "cell",
+                null,
+                "1–8"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Ezek.4.9-Ezek.4.17",
+                "cell",
+                null,
+                "9–17"
+              ],
+              "actual": [
+                null,
+                "Ezek.4.9-Ezek.4.17",
+                "cell",
+                null,
+                "9–17"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.5": {
+          "manuscript_blob": "2d92b86ae268531db5ebe939bb9a766e2988abf4",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Ezek.5.1-Ezek.5.4",
+                "cell",
+                null,
+                "1–4"
+              ],
+              "actual": [
+                null,
+                "Ezek.5.1-Ezek.5.4",
+                "cell",
+                null,
+                "1–4"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Ezek.5.5-Ezek.5.17",
+                "cell",
+                null,
+                "5–17"
+              ],
+              "actual": [
+                null,
+                "Ezek.5.5-Ezek.5.17",
+                "cell",
+                null,
+                "5–17"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.6": {
+          "manuscript_blob": "684dce9a2df772861da0f6c94d5e34308b119998",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Ezek.6.1-Ezek.6.7",
+                "cell",
+                null,
+                "1–7"
+              ],
+              "actual": [
+                null,
+                "Ezek.6.1-Ezek.6.7",
+                "cell",
+                null,
+                "1–7"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Ezek.6.8-Ezek.6.10",
+                "cell",
+                null,
+                "8–10"
+              ],
+              "actual": [
+                null,
+                "Ezek.6.8-Ezek.6.10",
+                "cell",
+                null,
+                "8–10"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                null,
+                "Ezek.6.11-Ezek.6.14",
+                "cell",
+                null,
+                "11–14"
+              ],
+              "actual": [
+                null,
+                "Ezek.6.11-Ezek.6.14",
+                "cell",
+                null,
+                "11–14"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.7": {
+          "manuscript_blob": "05197c6349d6c86df4fb3b4d1ba12be646e49070",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Ezek.7.1-Ezek.7.15",
+                "cell",
+                null,
+                "1–15"
+              ],
+              "actual": [
+                null,
+                "Ezek.7.1-Ezek.7.15",
+                "cell",
+                null,
+                "1–15"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Ezek.7.16-Ezek.7.22",
+                "cell",
+                null,
+                "16–22"
+              ],
+              "actual": [
+                null,
+                "Ezek.7.16-Ezek.7.22",
+                "cell",
+                null,
+                "16–22"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                null,
+                "Ezek.7.23-Ezek.7.27",
+                "cell",
+                null,
+                "23–27"
+              ],
+              "actual": [
+                null,
+                "Ezek.7.23-Ezek.7.27",
+                "cell",
+                null,
+                "23–27"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.10": {
+          "manuscript_blob": "476986af90e2cf29b169d9ae3dc59fa6ff8e47d8",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Ezek.10.1-Ezek.10.7",
+                "cell",
+                null,
+                "1–7"
+              ],
+              "actual": [
+                null,
+                "Ezek.10.1-Ezek.10.7",
+                "cell",
+                null,
+                "1–7"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Ezek.10.8-Ezek.10.22",
+                "cell",
+                null,
+                "8–22"
+              ],
+              "actual": [
+                null,
+                "Ezek.10.8-Ezek.10.22",
+                "cell",
+                null,
+                "8–22"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.8": {
+          "manuscript_blob": "0eec5322a3464cffb63bd22bb01ace08d232e0b5",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Ezek.8.1-Ezek.8.6",
+                "cell",
+                null,
+                "1–6"
+              ],
+              "actual": [
+                null,
+                "Ezek.8.1-Ezek.8.6",
+                "cell",
+                null,
+                "1–6"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Ezek.8.7-Ezek.8.12",
+                "cell",
+                null,
+                "7–12"
+              ],
+              "actual": [
+                null,
+                "Ezek.8.7-Ezek.8.12",
+                "cell",
+                null,
+                "7–12"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                null,
+                "Ezek.8.13",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "13"
+              ],
+              "actual": [
+                null,
+                "Ezek.8.13",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "13"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 4,
+              "expected": [
+                null,
+                "Ezek.8.14",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "14"
+              ],
+              "actual": [
+                null,
+                "Ezek.8.14",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "14"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 5,
+              "expected": [
+                null,
+                "Ezek.8.15",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "15"
+              ],
+              "actual": [
+                null,
+                "Ezek.8.15",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "15"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 6,
+              "expected": [
+                null,
+                "Ezek.8.16",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "16"
+              ],
+              "actual": [
+                null,
+                "Ezek.8.16",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "16"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 7,
+              "expected": [
+                null,
+                "Ezek.8.17",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "17"
+              ],
+              "actual": [
+                null,
+                "Ezek.8.17",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "17"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 8,
+              "expected": [
+                null,
+                "Ezek.8.18",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "18"
+              ],
+              "actual": [
+                null,
+                "Ezek.8.18",
+                "cell",
+                "BibleResourcesSourceFirstKOriginalOutlineVerseNavigation",
+                "18"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.11": {
+          "manuscript_blob": "38bc106bb498eaa1c9a2150608e8f46f1f2d8d95",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Ezek.11.1-Ezek.11.13",
+                "cell",
+                null,
+                "1–13"
+              ],
+              "actual": [
+                null,
+                "Ezek.11.1-Ezek.11.13",
+                "cell",
+                null,
+                "1–13"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Ezek.11.14-Ezek.11.21",
+                "cell",
+                null,
+                "14–21"
+              ],
+              "actual": [
+                null,
+                "Ezek.11.14-Ezek.11.21",
+                "cell",
+                null,
+                "14–21"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                null,
+                "Ezek.11.22-Ezek.11.25",
+                "cell",
+                null,
+                "22–25"
+              ],
+              "actual": [
+                null,
+                "Ezek.11.22-Ezek.11.25",
+                "cell",
+                null,
+                "22–25"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Ezek.12": {
+          "manuscript_blob": "664895018a7b196d9327464cb1f36b05e1e09fea",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Ezek.12.1-Ezek.12.16",
+                "cell",
+                null,
+                "1–16"
+              ],
+              "actual": [
+                null,
+                "Ezek.12.1-Ezek.12.16",
+                "cell",
+                null,
+                "1–16"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Ezek.12.17-Ezek.12.20",
+                "cell",
+                null,
+                "17–20"
+              ],
+              "actual": [
+                null,
+                "Ezek.12.17-Ezek.12.20",
+                "cell",
+                null,
+                "17–20"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                null,
+                "Ezek.12.21-Ezek.12.28",
+                "cell",
+                null,
+                "21–28"
+              ],
+              "actual": [
+                null,
+                "Ezek.12.21-Ezek.12.28",
+                "cell",
+                null,
+                "21–28"
               ],
               "location_equal": true,
               "visible_range_equal": true
