@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Retain the exact already-XSD-validated CCMH working OSIS in the editorial branch; remove temporary write permission from the workflow after successful retention. Then validate compiler projection, SWORD readback, readers, and regenerate the script registry. Editorial and release gates remain open.",
+  "next": "Validate the CCMH compiler projection, SWORD compilation and native readback and independent reader/editorial tests; regenerate script registry. Resolve outstanding historical/outline/reference cases and rights/release gates. Retained OSIS candidate is official-XSD valid.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2448,7 +2448,7 @@
     "next": "Prepare explicitly reviewed French candidate metadata/header and non-chapter inventory; run Python regression and full check with both --restorations FINAL_REVIEW.json and --revisions STRUCTURAL_REVISIONS.json; assemble candidate, validate OSIS/XSD, compile and read back SWORD; regenerate tool registry. Keep unresolved editorial cases open."
   },
   "osis_candidate_preparation": {
-    "status": "assembled_and_official_xsd_validated_working_file_retention_pending",
+    "status": "assembled_official_xsd_validated_and_retained",
     "header": "CCMH_HEADER.xml",
     "target_identity": {
       "display_title": "Commentaire Concis de Matthew Henry",
@@ -2481,13 +2481,17 @@
       "official_xsd_valid": true,
       "schema_sha256": "bee01a2e957e9128a60328639761922b7aa701edad5efa5c8e885f762ff1baa2",
       "xsd_errors": 0,
-      "publication": false
+      "publication": false,
+      "retention_run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46537268839",
+      "retention_commit": "2b6c165352c9b26acba1d271a5fb6780a0604b80",
+      "git_blob": "1c935090fc1a6a61077d6aba1e2aa60c57aa365d",
+      "repeated_assembly_sha256_identical": true
     },
     "working_candidate_path": "CCMH_CANDIDATE.osis.xml",
     "limitations": [
       "This is an editorial candidate, not an approved release. Native compiler projection, SWORD readback and independent reader/editorial tests remain pending.",
       "Historical and reference/outline dossiers remain open. No new manuscript edits or rights authorization.",
-      "The first CI job assembled the complete file in a disposable runner. A guarded branch-only regeneration will retain the exact SHA-pinned candidate in the editorial directory, not the catalogue or a module payload."
+      "The reproducibly assembled candidate is retained in the editorial branch only. It is not a catalogue entry, release, or published SWORD module. Temporary branch-only workflow write permission has been removed."
     ]
   }
 }

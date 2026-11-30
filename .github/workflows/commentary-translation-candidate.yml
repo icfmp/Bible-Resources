@@ -6,10 +6,13 @@ on:
       - '.github/workflows/commentary-translation-candidate.yml'
       - 'scripts/commentary_translation_packets.py'
       - 'tests/test_commentary_translation_packets.py'
-      - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/**'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/manuscripts/**'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/CCMH_HEADER.xml'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/FINAL_REVIEW.json'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/STRUCTURAL_REVISIONS.json'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   osis:
     runs-on: ubuntu-latest
@@ -21,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: true
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -103,20 +106,3 @@ jobs:
           print(json.dumps(receipt))
           raise SystemExit(0 if ok else 1)
           PY
-      - name: Retain the exact verified working OSIS on the translation branch only
-        if: github.event_name == 'push' && github.ref == 'refs/heads/feature/hmcc-french-translation'
-        run: |
-          set -euo pipefail
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          test "$(git ls-remote origin refs/heads/feature/hmcc-french-translation | cut -f1)" = "$GITHUB_SHA"
-          candidate="$RUNNER_TEMP/ccmh-candidate.osis.xml"
-          echo "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065  $candidate" | sha256sum -c -
-          target="$EDITORIAL/CCMH_CANDIDATE.osis.xml"
-          test ! -e "$target"
-          cp "$candidate" "$target"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- "$target"
-          test "$(git diff --cached --name-only)" = "$target"
-          git commit -m "Retain validated CCMH editorial OSIS candidate (#587)"
-          git push origin HEAD:refs/heads/feature/hmcc-french-translation

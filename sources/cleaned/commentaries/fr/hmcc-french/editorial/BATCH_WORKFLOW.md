@@ -76,3 +76,7 @@ python scripts/commentary_translation_packets.py assemble --modern "$M" --modern
 ```
 
 Full runtime, official OSIS XSD, compiler projection, native and reader checks remain separate. Do not copy the candidate into a published module or catalogue until rights and editorial/release gates are explicitly satisfied.
+
+### Reproducible candidate checkpoint
+
+`CCMH_CANDIDATE.osis.xml` is retained as a working file, not a released module. Both CI runs ([first validation](https://github.com/icfmp/Bible-Resources/actions/runs/46537088457), [repeat and retention](https://github.com/icfmp/Bible-Resources/actions/runs/46537268839)) reconstructed the same 6,451,443-byte XML (SHA-256 `221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065`), matched the content of all 1,189 chapter manuscripts exactly, and passed the pinned official OSIS XSD with zero errors. Seven unit tests, eight structural restorations and 54 exact revision receipts passed. The candidate contains 4,049 commentary sections, 1,217 reference elements and 73 notes. Retention commit `2b6c165352c9b26acba1d271a5fb6780a0604b80`, Git blob `1c935090fc1a6a61077d6aba1e2aa60c57aa365d`. The workflow is read-only again. Compiler projection, native and reader checks, registry regeneration, independent review and editorial/rights/release gates remain open.
