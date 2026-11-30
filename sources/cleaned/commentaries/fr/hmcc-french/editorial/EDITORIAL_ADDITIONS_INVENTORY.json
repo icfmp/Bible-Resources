@@ -431,7 +431,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "9a524277fa651e5493c7c24e58e71f3bcda1c0ed",
       "evidence": "Classic gives historical and prophetic interpretation, no standalone modern disclaimer. French retains this contextual caution; do not silently delete.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 28
+      }
     },
     {
       "id": "Deut.28:p36",
@@ -447,7 +452,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "9a524277fa651e5493c7c24e58e71f3bcda1c0ed",
       "evidence": "Classic predicts future conversion and spread of Christianity; French retains modern added distinction between interpretation and historical claim.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 36
+      }
     },
     {
       "id": "Deut.29:p16",
@@ -479,7 +489,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "25bcfb9ffc0ec8bdd01caed51024909eec46a641",
       "evidence": "Classic directly asserts prophetic promise, attributing possible return to many interpreters. Editor disclaimer absent from classic; retained pending policy.",
-      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 6
+      }
     },
     {
       "id": "Josh.5:p21",
@@ -511,7 +526,12 @@
       "status": "mixed_authorial_and_editorial",
       "reviewed_french_blob": "9d6aef5c70e58becddf764f3e554f076ecf39c2b",
       "evidence": "Classic infers Canaan fruitfulness from many thronging there; Modern/French add pleasantness and relative prosperity of petty rulers. Preserve attested core, flag extrapolation.",
-      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 8
+      }
     },
     {
       "id": "Josh.12:p11",
@@ -527,7 +547,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "9d6aef5c70e58becddf764f3e554f076ecf39c2b",
       "evidence": "Classic links contemporary barrenness to rejection of Christ; French retains modern qualification distinguishing attributed historical claim from verification.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 11
+      }
     },
     {
       "id": "Judg.4:p36",
@@ -543,7 +568,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "381d4e3fb47aafdb6e1c844cf52c67fdcc22d014",
       "evidence": "Classic says Jael probably acted by divine impulse, but no standalone private-violence disclaimer. French retains modern caution.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 36
+      }
     },
     {
       "id": "Ruth.3:p6",
@@ -623,7 +653,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "dfd8fa94f1fd3601e4123e830e1dd8aae4615da0",
       "evidence": "Classic treats expressly commanded judgment and disobedience; separate modern private violence disclaimer retained in French.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 14
+      }
     },
     {
       "id": "1Sam.15:p15",
@@ -687,7 +722,12 @@
       "status": "mixed_authorial_and_editorial",
       "reviewed_french_blob": "7f09d38bcef04af133ad15caa666bb49580a7abf",
       "evidence": "Classic describes injured pride, perceived danger and self-inflicted judgment; explicit not-an-example safeguard absent from classic. French contains both; no wholesale deletion.",
-      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and French manuscript at 967307b0775dca54ef28db7277b6e56d23ceaa33; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 14
+      }
     },
     {
       "id": "2Sam.21:p16",
@@ -703,7 +743,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "0601ffea29841282344def838f6b007cef2a0fad",
       "evidence": "Classic discusses divine judgment and public welfare; contemporary collective-punishment/private violence disclaimer is modern addition retained in French.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 16
+      }
     },
     {
       "id": "1Kgs.6:p14",
@@ -783,7 +828,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "7995dad98ec28563f95afdad9f3013dc694c354c",
       "evidence": "Classic introduction states its dating/authorship judgments directly; the separate independently-verified-conclusions disclaimer is absent, retained in French.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 4
+      }
     },
     {
       "id": "Job.15:p15",
@@ -847,7 +897,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "a625fe91641c63ffdf7c202a608f630a7f7d4fdb",
       "evidence": "Classic gives insufficient humiliation as reason for unanswered prayer; French retains modern caution and preceding softened modality. Flag wording for later reconciliation; do not remove protective contextual note silently.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 17
+      }
     },
     {
       "id": "Job.40:p32",
@@ -863,7 +918,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "ab0c45e57d950e5c1395df7958440ae4098f7ad8",
       "evidence": "Classic says most understand Behemoth as hippopotamus. Separate disclaimer of zoological certainty absent from classic; French retains it. Do not equate reported common view with certainty.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-01.json",
+        "paragraph_in_french": 32
+      }
     },
     {
       "id": "Ps.60:p7",
@@ -927,7 +987,12 @@
       "status": "retained_source_provenance",
       "reviewed_french_blob": "9a32de271468fa0b6bb2a2b7b8ee13035746e333",
       "evidence": "Classic has chapter label without independent topical heading. French retains modern CCEL note; provenance metadata decision pending.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 1
+      }
     },
     {
       "id": "Ps.119:p2",
@@ -959,7 +1024,12 @@
       "status": "retained_source_provenance",
       "reviewed_french_blob": "26ab749cbab1539a98537baee4f7e99c32f712d4",
       "evidence": "Classic has general introduction before Verses 1–8. French retains modern note about secondary witness placement; distinguish structural evidence from authorial prose.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 4
+      }
     },
     {
       "id": "Ps.124:p3",
@@ -1103,7 +1173,12 @@
       "status": "mixed_authorial_and_editorial",
       "reviewed_french_blob": "d904e4d786b6cc3d9c81d872e379e184c8bca914",
       "evidence": "Classic describes wife's esteem, affection, knowledge of husband's mind and willing submission. First French sentence translates it; second is modern attribution/disclaimer.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 12
+      }
     },
     {
       "id": "Eccl.1:p2",
@@ -1215,7 +1290,12 @@
       "status": "retained_source_provenance",
       "reviewed_french_blob": "64e60687ac8edf4f4b56696c4ccafee5b9db3036",
       "evidence": "Classic links Isa.25.8 after highway image; contextual mismatch remains. French preserves modern caution; historical/reference review required.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 20
+      }
     },
     {
       "id": "Isa.2:p14",
@@ -1263,7 +1343,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "e40fb966260c40a6d2f31e1391ce8ee17518c1cb",
       "evidence": "Classic distinguishes promised Messiah and the possible reading of the second sign involving Shear-jashub; explicit disclaimer is additional editorial clarification retained in French.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 23
+      }
     },
     {
       "id": "Isa.13:p17",
@@ -1279,7 +1364,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "b1850b11bb791caf9af635aa62f10e409759aef1",
       "evidence": "Classic condemns human cruelty and discusses original guilt; modern standalone non-endorsement retained in French.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 17
+      }
     },
     {
       "id": "Isa.18:p2",
@@ -1343,7 +1433,12 @@
       "status": "retained_source_provenance",
       "reviewed_french_blob": "8edb9107c2f416ffd5cbfc32826e6f1e5eb406b6",
       "evidence": "Classic chapter consists only of a cross-reference to 2 Kings 19. Explicit statement of absence of further exposition is editorial source-navigation information retained in French.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 2
+      }
     },
     {
       "id": "Isa.38:p18",
@@ -1487,7 +1582,12 @@
       "status": "mixed_authorial_and_editorial",
       "reviewed_french_blob": "a54b7923c2ac0d5557ad1998394421d0030ed61a",
       "evidence": "Classic says fulfillment unreported but certain and recounts travelers' reports of Rechabites. French translates these and adds modern final historical verification disclaimer.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 17
+      }
     },
     {
       "id": "Jer.49:p21",
@@ -1519,7 +1619,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "1592931769356f65220ac7cd37b24970d1fc79de",
       "evidence": "Classic interprets New Testament Babylon and antichristian power; modern clarification that this is not new group identification remains in French.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 9
+      }
     },
     {
       "id": "Lam.4:p17",
@@ -1615,7 +1720,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "5c202e85ebc79abc105eb32a3dac2d957838a5ac",
       "evidence": "Classic identifies empires, attempted reunification and Christ's kingdom; French retains modern distinction between Henry's interpretation and symbol's explicit details.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 35
+      }
     },
     {
       "id": "Dan.3:p32",
@@ -1663,7 +1773,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "0842286595a7f55d55210b9edaa2b51fa40e3b63",
       "evidence": "Classic directly identifies papal Rome and relates John's visions; the separate disclaimer about explicit biblical naming is editorial and retained in French.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 21
+      }
     },
     {
       "id": "Dan.8:p3",
@@ -1728,7 +1843,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "4b6460281a7b63d44f10eed93ea78d3861d70c91",
       "evidence": "Classic gives seventy-week chronology and polemical reading; French retains modern caution against collective condemnation and treating chronology as correction to Scripture.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-02.json",
+        "paragraph_in_french": 39
+      }
     },
     {
       "id": "Dan.10:p3",
@@ -1776,7 +1896,12 @@
       "status": "mixed_authorial_and_editorial",
       "reviewed_french_blob": "f26c996a4466659432d658f576e2af87630286f5",
       "evidence": "Classic mentions awakening both Jews and Gentiles, with defective phrase 'heathenism of Judaism'. Modern sentence source-supported; current French paragraph adds conjectural reading and explicit witness note. Keep the note distinct; historical witness uncertainty remains.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 9
+      }
     },
     {
       "id": "Amos.4:p3",
@@ -1824,7 +1949,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "2f4441b2bb7be58721f6ac6d82a05b5d20e9252b",
       "evidence": "Classic identifies Roman destruction and continued fulfillment; French translates preceding statement and retains modern standalone attribution.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 20
+      }
     },
     {
       "id": "Zeph.3:p24",
@@ -1856,7 +1986,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "cb13470f3d988cd4b578d2080a72cf9c2b6297a9",
       "evidence": "French paragraph offset +1 due to restored introduction; exact corresponding sentence found after attributed future church restoration. Classic anticipates future event; disclaimer remains.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 38
+      }
     },
     {
       "id": "Zech.4:p26",
@@ -1904,7 +2039,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "4bb224d557a280ce1b31a309032a1f15cce71209",
       "evidence": "Classic interprets Jewish exile and unbelief; French retains modern qualification distinguishing attributed interpretation from independent findings.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 19
+      }
     },
     {
       "id": "Zech.8:p11",
@@ -1920,7 +2060,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "90c54e437c584a0ad3fa9712dc07b761def54e34",
       "evidence": "Classic gives alternative future fulfillment in Christian church or restoration of Jews; extra statement denying verified sequence is editorial, retained in French.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 11
+      }
     },
     {
       "id": "Zech.9:p27",
@@ -1968,7 +2113,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "52f9d911649d9833d7973cba6398252f7dbf946f",
       "evidence": "Classic names Roman judgment and remnant; French retains attribution disclaimer not found as separate sentence in classic.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 31
+      }
     },
     {
       "id": "Matt.2:p37",
@@ -2048,7 +2198,12 @@
       "status": "retained_source_provenance",
       "reviewed_french_blob": "526244150614330ff145238a553861a6ac59d200",
       "evidence": "Classic includes Deut.8.3 near discussion of second temptation; contextual difficulty unresolved. French retains modern caution #603.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 28
+      }
     },
     {
       "id": "Matt.4:p76",
@@ -2112,7 +2267,12 @@
       "status": "retained_source_provenance",
       "reviewed_french_blob": "7208ec5741a637346afe121769169cadff617666",
       "evidence": "Classic Gen.4.7 attached to accepted charitable works; French translates content plus modern attribution. Historical provenance pending #603.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 12
+      }
     },
     {
       "id": "Matt.12:p68",
@@ -2208,7 +2368,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "6b75e9d33aedecb1f42e6d906ba125b05a61814a",
       "evidence": "Classic reports many applying purchase typologically to Gentiles. Separate disclaimer about original purpose of land is editorial clarification retained in French.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 13
+      }
     },
     {
       "id": "Mark.1:p46",
@@ -2256,7 +2421,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "aeba1a43543e0f15ade36c649dc1a55a74f6a3e8",
       "evidence": "Classic fig tree figure of doom upon Jewish church; French retains modern caution about individual Jewish people.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 17
+      }
     },
     {
       "id": "Mark.11:p23",
@@ -2289,7 +2459,12 @@
       "status": "retained_source_provenance",
       "reviewed_french_blob": "87db9c12c8ff1d3a3102433585b7138850aca82f",
       "evidence": "Classic contains both Jewish and Gentile-origin claims; French preserves modern note explaining unresolved contradiction. Existing source decision retained.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 3
+      }
     },
     {
       "id": "Luke.3:p42",
@@ -2401,7 +2576,12 @@
       "status": "mixed_authorial_and_editorial",
       "reviewed_french_blob": "4af842b5335d92c2b077d74a9d1687743261b839",
       "evidence": "Classic reports tentative date AD 97 and death soon after. French first sentence preserves uncertainty; second modern historical disclaimer is separate.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-03.json",
+        "paragraph_in_french": 4
+      }
     },
     {
       "id": "John.3:p26",
@@ -2465,7 +2645,12 @@
       "status": "mixed_authorial_and_editorial",
       "reviewed_french_blob": "de635ccc3f56b4c4c197388463ca83bdca4bede1",
       "evidence": "Classic asserts believers will be where death is no more and cites Ex 14:13. Modern/French add source-provenance label to the attested prose/citation; preserve both pending reference and note policy.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-04.json",
+        "paragraph_in_french": 80
+      }
     },
     {
       "id": "Acts.1:p5",
@@ -2497,7 +2682,12 @@
       "status": "retained_source_provenance",
       "reviewed_french_blob": "d2b0ee6abef9d003125efe981687196bce877cc4",
       "evidence": "Classic ends with ambiguous Is 17. French translates classic sentence and retains parenthetical source caution. Existing historical block remains.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-04.json",
+        "paragraph_in_french": 36
+      }
     },
     {
       "id": "Acts.4:p39",
@@ -2561,7 +2751,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "60077077b1318e90537924f7eae399c66b56046a",
       "evidence": "Classic attributes Hebrews to Paul along with other prison epistles; French retains modern caution about disputed authorship.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-04.json",
+        "paragraph_in_french": 59
+      }
     },
     {
       "id": "Rom.4:p8",
@@ -2833,7 +3028,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "59cea47d282a237108ab5fd764c9feb1aac3bb77",
       "evidence": "Classic identifies papal system with antichristian pattern; French retains explicit historical attribution and modern disclaimer.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-04.json",
+        "paragraph_in_french": 35
+      }
     },
     {
       "id": "1Tim.2:p23",
@@ -2929,7 +3129,12 @@
       "status": "mixed_authorial_and_editorial",
       "reviewed_french_blob": "1b2e42c6e5fd35711a7d5c62b57ce8a2eb600ba5",
       "evidence": "Classic gives the three visible references exactly as stated. Modern/French append source-attribution wording to authorial passage; preserve distinction and do not infer correct biblical destinations from visible labels.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-04.json",
+        "paragraph_in_french": 21
+      }
     },
     {
       "id": "Heb.4:p8",
@@ -3105,7 +3310,12 @@
       "status": "mixed_authorial_and_editorial",
       "reviewed_french_blob": "becdfc460cc1163705698d4419775b8df589b574",
       "evidence": "Classic tentatively identifies overthrow of Roman paganism. French first sentence preserves tentative interpretation; second is modern disclaimer.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-04.json",
+        "paragraph_in_french": 44
+      }
     },
     {
       "id": "Rev.9:p19",
@@ -3121,7 +3331,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "55580eaed0cff1fe955b793441dd089ab1ff5a9a",
       "evidence": "Classic identifies Turkish power and polemical religious interpretation; French retains modern contextual disclaimer about historical attribution and individual people.",
-      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned modern/paired classic chapter packet and current French manuscript; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-04.json",
+        "paragraph_in_french": 19
+      }
     },
     {
       "id": "Rev.12:p7",
@@ -3169,7 +3384,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "bc5d8c06f6717e1f7e3dee95669eded217ffd93c",
       "evidence": "Classic interprets wound/healing in terms of pagan and papal idolatry with initial 'may'. Separate disclaimer of disputability is editorial and retained in French.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-04.json",
+        "paragraph_in_french": 8
+      }
     },
     {
       "id": "Rev.13:p21",
@@ -3217,7 +3437,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "4b846560e42c5ab2424f62ffdee7c8fac115acae",
       "evidence": "Classic says progress of Reformation appears set forth; separate disclaimer about independent date/identification is editorial, retained in French.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-04.json",
+        "paragraph_in_french": 15
+      }
     },
     {
       "id": "Rev.17:p1",
@@ -3249,7 +3474,12 @@
       "status": "retained_editorial_context",
       "reviewed_french_blob": "ce04e7628c027020e6acb95419fd0ad55c2e6337",
       "evidence": "Classic directly contrasts pagan and papal Rome; separate qualification on inconclusive identification and individual Catholic believers is editorial, retained in French.",
-      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification."
+      "review_basis": "Pinned Modern paragraph inventory, classic paired packet or exact frozen classic OSIS section, and French manuscript at 2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf; targeted paragraph/section comparison, not historical witness certification.",
+      "editorial_annotation": {
+        "status": "implemented_pending_technical_validation",
+        "receipt": "editorial-annotation-cohort/part-04.json",
+        "paragraph_in_french": 4
+      }
     },
     {
       "id": "Rev.20:p9",
@@ -3284,5 +3514,32 @@
     "next": null,
     "baseline": "2eeeee913b7df8aa7a06f0e1e47ea3a7e61c7adf",
     "review_scope": "All 202 regex-detected candidates now classified. This is not exhaustive detection or independent editorial audit; author-attribution paraphrases distinguished from substantive additions."
+  },
+  "annotation_cohort": {
+    "baseline": "01721768d2d7a427ad4351627185975a6f99635d",
+    "owner_approved_policy": "Retain useful modern editorial material but identify it as editorial notes, separate the authentic classic commentary from mixed additions, and keep source provenance distinct.",
+    "scope": "All 46 confirmed occurrences from the completed 202-candidate lexical inventory; not an exhaustive semantic additions inventory.",
+    "occurrences": 46,
+    "chapters": 44,
+    "original_classifications": {
+      "retained_editorial_context": 29,
+      "retained_source_provenance": 8,
+      "mixed_authorial_and_editorial": 9
+    },
+    "receipt_paths": [
+      "editorial-annotation-cohort/part-01.json",
+      "editorial-annotation-cohort/part-02.json",
+      "editorial-annotation-cohort/part-03.json",
+      "editorial-annotation-cohort/part-04.json"
+    ],
+    "annotation_markup": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">",
+    "status": "annotations_inserted_pending_independent_and_technical_validation",
+    "limitations": [
+      "Existing exact-structure comparison and assembly checks require explicit reviewed annotation support; current annotations are intentional structural differences, not yet accepted by the existing checker.",
+      "Standalone notes remain inside their original paragraph; SWORD note display, note-only paragraphs, and references inside notes require reader tests.",
+      "Daniel 12:9 inventory paragraph: conjectural reading moved to a provenance note; exact concise historical witness remains unresolved.",
+      "No exhaustive semantic additions detection, independent editorial audit, XML parser/XSD validation, SWORD compilation, or publication.",
+      "Original unmatched replacement proposals remain unrecovered. Other source/outline and historical-witness blocks unchanged."
+    ]
   }
 }

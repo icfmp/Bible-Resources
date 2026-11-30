@@ -1,0 +1,125 @@
+{
+  "baseline": "01721768d2d7a427ad4351627185975a6f99635d",
+  "changes": [
+    {
+      "id": "Ps.108:p1",
+      "chapter": "Ps.108",
+      "paragraph_in_french": 1,
+      "classification": "retained_source_provenance",
+      "original_blob": "9a32de271468fa0b6bb2a2b7b8ee13035746e333",
+      "before": "<hi type=\"italic\">Le témoin CCEL ne fournit aucun titre thématique indépendant.</hi>",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : <hi type=\"italic\">Le témoin CCEL ne fournit aucun titre thématique indépendant.</hi></note>",
+      "source_evidence": "Classic has chapter label without independent topical heading. French retains modern CCEL note; provenance metadata decision pending."
+    },
+    {
+      "id": "Ps.119:p4",
+      "chapter": "Ps.119",
+      "paragraph_in_french": 4,
+      "classification": "retained_source_provenance",
+      "original_blob": "26ab749cbab1539a98537baee4f7e99c32f712d4",
+      "before": "Le témoin secondaire original présente cette introduction avant le premier commentaire, sans l'attribuer à une section de versets inventée.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : Le témoin secondaire original présente cette introduction avant le premier commentaire, sans l'attribuer à une section de versets inventée.</note>",
+      "source_evidence": "Classic has general introduction before Verses 1–8. French retains modern note about secondary witness placement; distinguish structural evidence from authorial prose."
+    },
+    {
+      "id": "Prov.31:p12",
+      "chapter": "Prov.31",
+      "paragraph_in_french": 12,
+      "classification": "mixed_authorial_and_editorial",
+      "original_blob": "d904e4d786b6cc3d9c81d872e379e184c8bca914",
+      "before": "Elle recherche soigneusement l'estime et l'affection de son mari, comprend ses souhaits et accepte volontiers son autorité. Cela reflète la description originale des relations conjugales donnée par Henry, plutôt qu'un nouveau jugement éditorial sur les attentes de la société.",
+      "after": "Elle recherche soigneusement l'estime et l'affection de son mari, comprend ses souhaits et accepte volontiers son autorité. <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Cela reflète la description originale des relations conjugales donnée par Henry, plutôt qu'un nouveau jugement éditorial sur les attentes de la société.</note>",
+      "source_evidence": "Classic describes wife's esteem, affection, knowledge of husband's mind and willing submission. First French sentence translates it; second is modern attribution/disclaimer."
+    },
+    {
+      "id": "Eccl.10:p20",
+      "chapter": "Eccl.10",
+      "paragraph_in_french": 20,
+      "classification": "retained_source_provenance",
+      "original_blob": "64e60687ac8edf4f4b56696c4ccafee5b9db3036",
+      "before": "Le témoin CCEL rattache la référence <hi type=\"bold\">« És. 25.8 »</hi> à cette comparaison ; le verset cité nécessite une vérification de la source primaire et de la référence biblique avant toute correction éditoriale.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : Le témoin CCEL rattache la référence <hi type=\"bold\">« És. 25.8 »</hi> à cette comparaison ; le verset cité nécessite une vérification de la source primaire et de la référence biblique avant toute correction éditoriale.</note>",
+      "source_evidence": "Classic links Isa.25.8 after highway image; contextual mismatch remains. French preserves modern caution; historical/reference review required."
+    },
+    {
+      "id": "Isa.7:p23",
+      "chapter": "Isa.7",
+      "paragraph_in_french": 23,
+      "classification": "retained_editorial_context",
+      "original_blob": "e40fb966260c40a6d2f31e1391ce8ee17518c1cb",
+      "before": "Cela est présenté comme <hi type=\"bold\">l'interprétation de Henry</hi>, et non comme une identification de Schear-Jaschub au Messie promis.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Cela est présenté comme <hi type=\"bold\">l'interprétation de Henry</hi>, et non comme une identification de Schear-Jaschub au Messie promis.</note>",
+      "source_evidence": "Classic distinguishes promised Messiah and the possible reading of the second sign involving Shear-jashub; explicit disclaimer is additional editorial clarification retained in French."
+    },
+    {
+      "id": "Isa.13:p17",
+      "chapter": "Isa.13",
+      "paragraph_in_french": 17,
+      "classification": "retained_editorial_context",
+      "original_blob": "b1850b11bb791caf9af635aa62f10e409759aef1",
+      "before": "C'est là <hi type=\"bold\">son explication théologique</hi> de cette tragédie, et non une approbation de la brutalité.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : C'est là <hi type=\"bold\">son explication théologique</hi> de cette tragédie, et non une approbation de la brutalité.</note>",
+      "source_evidence": "Classic condemns human cruelty and discusses original guilt; modern standalone non-endorsement retained in French."
+    },
+    {
+      "id": "Isa.37:p2",
+      "chapter": "Isa.37",
+      "paragraph_in_french": 2,
+      "classification": "retained_source_provenance",
+      "original_blob": "8edb9107c2f416ffd5cbfc32826e6f1e5eb406b6",
+      "before": "Henry ne donne aucune explication supplémentaire sous Ésaïe 37.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : Henry ne donne aucune explication supplémentaire sous Ésaïe 37.</note>",
+      "source_evidence": "Classic chapter consists only of a cross-reference to 2 Kings 19. Explicit statement of absence of further exposition is editorial source-navigation information retained in French."
+    },
+    {
+      "id": "Jer.35:p17",
+      "chapter": "Jer.35",
+      "paragraph_in_french": 17,
+      "classification": "mixed_authorial_and_editorial",
+      "original_blob": "a54b7923c2ac0d5557ad1998394421d0030ed61a",
+      "before": "L'Écriture ne rapporte pas <hi type=\"bold\">comment cette promesse fut accomplie</hi>. Henry exprima sa certitude qu'elle l'avait été et releva les récits de voyageurs affirmant qu'on pouvait encore trouver un peuple récabite distinct <hi type=\"bold\">à son époque</hi>. Ce témoignage constitue une affirmation historique du commentateur, et non une identification établie indépendamment.",
+      "after": "L'Écriture ne rapporte pas <hi type=\"bold\">comment cette promesse fut accomplie</hi>. Henry exprima sa certitude qu'elle l'avait été et releva les récits de voyageurs affirmant qu'on pouvait encore trouver un peuple récabite distinct <hi type=\"bold\">à son époque</hi>. <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Ce témoignage constitue une affirmation historique du commentateur, et non une identification établie indépendamment.</note>",
+      "source_evidence": "Classic says fulfillment unreported but certain and recounts travelers' reports of Rechabites. French translates these and adds modern final historical verification disclaimer."
+    },
+    {
+      "id": "Jer.51:p9",
+      "chapter": "Jer.51",
+      "paragraph_in_french": 9,
+      "classification": "retained_editorial_context",
+      "original_blob": "1592931769356f65220ac7cd37b24970d1fc79de",
+      "before": "Il s'agit de l'interprétation de Henry concernant ces images bibliques ultérieures, et non d'une nouvelle identification d'un groupe moderne particulier.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit de l'interprétation de Henry concernant ces images bibliques ultérieures, et non d'une nouvelle identification d'un groupe moderne particulier.</note>",
+      "source_evidence": "Classic interprets New Testament Babylon and antichristian power; modern clarification that this is not new group identification remains in French."
+    },
+    {
+      "id": "Dan.2:p35",
+      "chapter": "Dan.2",
+      "paragraph_in_french": 35,
+      "classification": "retained_editorial_context",
+      "original_blob": "5c202e85ebc79abc105eb32a3dac2d957838a5ac",
+      "before": "Ce sont <hi type=\"bold\">les interprétations de la vision proposées par Henry</hi>, et non des précisions établies indépendamment et fournies par ses symboles.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Ce sont <hi type=\"bold\">les interprétations de la vision proposées par Henry</hi>, et non des précisions établies indépendamment et fournies par ses symboles.</note>",
+      "source_evidence": "Classic identifies empires, attempted reunification and Christ's kingdom; French retains modern distinction between Henry's interpretation and symbol's explicit details."
+    },
+    {
+      "id": "Dan.7:p21",
+      "chapter": "Dan.7",
+      "paragraph_in_french": 21,
+      "classification": "retained_editorial_context",
+      "original_blob": "0842286595a7f55d55210b9edaa2b51fa40e3b63",
+      "before": "Ce sont <hi type=\"bold\">les identifications historiques et prophétiques de Henry</hi>, et non des précisions que les symboles bibliques nomment eux-mêmes explicitement.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Ce sont <hi type=\"bold\">les identifications historiques et prophétiques de Henry</hi>, et non des précisions que les symboles bibliques nomment eux-mêmes explicitement.</note>",
+      "source_evidence": "Classic directly identifies papal Rome and relates John's visions; the separate disclaimer about explicit biblical naming is editorial and retained in French."
+    },
+    {
+      "id": "Dan.9:p39",
+      "chapter": "Dan.9",
+      "paragraph_in_french": 39,
+      "classification": "retained_editorial_context",
+      "original_blob": "4b6460281a7b63d44f10eed93ea78d3861d70c91",
+      "before": "Il s'agit <hi type=\"bold\">des lectures théologiques et chronologiques de Henry</hi>, et non d'une autorisation de condamner collectivement les Juifs ou de traiter sa chronologie comme une correction éditoriale de l'Écriture.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit <hi type=\"bold\">des lectures théologiques et chronologiques de Henry</hi>, et non d'une autorisation de condamner collectivement les Juifs ou de traiter sa chronologie comme une correction éditoriale de l'Écriture.</note>",
+      "source_evidence": "Classic gives seventy-week chronology and polemical reading; French retains modern caution against collective condemnation and treating chronology as correction to Scripture."
+    }
+  ]
+}

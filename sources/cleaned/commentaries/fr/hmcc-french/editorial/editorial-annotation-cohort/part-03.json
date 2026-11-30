@@ -1,0 +1,126 @@
+{
+  "baseline": "01721768d2d7a427ad4351627185975a6f99635d",
+  "changes": [
+    {
+      "id": "Dan.12:p9",
+      "chapter": "Dan.12",
+      "paragraph_in_french": 9,
+      "classification": "mixed_authorial_and_editorial",
+      "original_blob": "f26c996a4466659432d658f576e2af87630286f5",
+      "before": "Henry parle de cet éveil de <hi type=\"bold\">nombreux Juifs et non-Juifs</hi> hors de leur paganisme ou de leur judaïsme (lecture conjecturale : le témoin anglais porte « heathenism of Judaism »).",
+      "after": "Henry parle de cet éveil de <hi type=\"bold\">nombreux Juifs et non-Juifs</hi>. <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : La lecture « hors de leur paganisme ou de leur judaïsme » est conjecturale : le témoin anglais porte « heathenism of Judaism ».</note>",
+      "source_evidence": "Classic mentions awakening both Jews and Gentiles, with defective phrase 'heathenism of Judaism'. Modern sentence source-supported; current French paragraph adds conjectural reading and explicit witness note. Keep the note distinct; historical witness uncertainty remains.",
+      "unresolved": "Exact historical reading remains unresolved; conjecture retained in provenance note, not asserted as authorial text."
+    },
+    {
+      "id": "Mic.3:p20",
+      "chapter": "Mic.3",
+      "paragraph_in_french": 20,
+      "classification": "retained_editorial_context",
+      "original_blob": "2f4441b2bb7be58721f6ac6d82a05b5d20e9252b",
+      "before": "Cette interprétation historique appartient à Henry.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Cette interprétation historique appartient à Henry.</note>",
+      "source_evidence": "Classic identifies Roman destruction and continued fulfillment; French translates preceding statement and retains modern standalone attribution."
+    },
+    {
+      "id": "Zech.1:p37",
+      "chapter": "Zech.1",
+      "paragraph_in_french": 38,
+      "classification": "retained_editorial_context",
+      "original_blob": "cb13470f3d988cd4b578d2080a72cf9c2b6297a9",
+      "before": "Cette application ultérieure relève <hi type=\"bold\">de l'attente interprétative de Henry</hi>, et non d'un accomplissement historique nouvellement établi.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Cette application ultérieure relève <hi type=\"bold\">de l'attente interprétative de Henry</hi>, et non d'un accomplissement historique nouvellement établi.</note>",
+      "source_evidence": "French paragraph offset +1 due to restored introduction; exact corresponding sentence found after attributed future church restoration. Classic anticipates future event; disclaimer remains."
+    },
+    {
+      "id": "Zech.5:p19",
+      "chapter": "Zech.5",
+      "paragraph_in_french": 19,
+      "classification": "retained_editorial_context",
+      "original_blob": "4bb224d557a280ce1b31a309032a1f15cce71209",
+      "before": "Ce sont <hi type=\"bold\">les identifications historiques et théologiques de Henry</hi>, et non des conclusions établies indépendamment ni une révision silencieuse de l'Écriture.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Ce sont <hi type=\"bold\">les identifications historiques et théologiques de Henry</hi>, et non des conclusions établies indépendamment ni une révision silencieuse de l'Écriture.</note>",
+      "source_evidence": "Classic interprets Jewish exile and unbelief; French retains modern qualification distinguishing attributed interpretation from independent findings."
+    },
+    {
+      "id": "Zech.8:p11",
+      "chapter": "Zech.8",
+      "paragraph_in_french": 11,
+      "classification": "retained_editorial_context",
+      "original_blob": "90c54e437c584a0ad3fa9712dc07b761def54e34",
+      "before": "Il s'agit <hi type=\"bold\">de possibilités alternatives dans l'interprétation de Henry</hi>, et non d'une succession d'événements vérifiée.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit <hi type=\"bold\">de possibilités alternatives dans l'interprétation de Henry</hi>, et non d'une succession d'événements vérifiée.</note>",
+      "source_evidence": "Classic gives alternative future fulfillment in Christian church or restoration of Jews; extra statement denying verified sequence is editorial, retained in French."
+    },
+    {
+      "id": "Zech.13:p31",
+      "chapter": "Zech.13",
+      "paragraph_in_french": 31,
+      "classification": "retained_editorial_context",
+      "original_blob": "52f9d911649d9833d7973cba6398252f7dbf946f",
+      "before": "Il s'agit <hi type=\"bold\">de l'interprétation historique et théologique de Henry</hi>, et non d'un fait nouvellement établi au sujet du peuple juif.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit <hi type=\"bold\">de l'interprétation historique et théologique de Henry</hi>, et non d'un fait nouvellement établi au sujet du peuple juif.</note>",
+      "source_evidence": "Classic names Roman judgment and remnant; French retains attribution disclaimer not found as separate sentence in classic."
+    },
+    {
+      "id": "Matt.4:p28",
+      "chapter": "Matt.4",
+      "paragraph_in_french": 28,
+      "classification": "retained_source_provenance",
+      "original_blob": "526244150614330ff145238a553861a6ac59d200",
+      "before": "Le témoin secondaire CCEL place une référence à <hi type=\"bold\"><reference osisRef=\"Deut.8.3\">Deutéronome 8.3</reference></hi> près de ce passage ; elle doit être confrontée au texte natif publié plutôt que déplacée silencieusement.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : Le témoin secondaire CCEL place une référence à <hi type=\"bold\"><reference osisRef=\"Deut.8.3\">Deutéronome 8.3</reference></hi> près de ce passage ; elle doit être confrontée au texte natif publié plutôt que déplacée silencieusement.</note>",
+      "source_evidence": "Classic includes Deut.8.3 near discussion of second temptation; contextual difficulty unresolved. French retains modern caution #603."
+    },
+    {
+      "id": "Matt.12:p12",
+      "chapter": "Matt.12",
+      "paragraph_in_french": 12,
+      "classification": "retained_source_provenance",
+      "original_blob": "7208ec5741a637346afe121769169cadff617666",
+      "before": "De telles choses doivent procéder de l'amour et de la générosité, avec humilité et renoncement à soi-même, et sont agréables à Dieu (<hi type=\"bold\"><reference osisRef=\"Gen.4.7\">Genèse 4.7</reference></hi>, tel que cité dans ce témoin secondaire).",
+      "after": "De telles choses doivent procéder de l'amour et de la générosité, avec humilité et renoncement à soi-même, et sont agréables à Dieu (<hi type=\"bold\"><reference osisRef=\"Gen.4.7\">Genèse 4.7</reference></hi>). <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : Cette référence est citée dans le témoin secondaire.</note>",
+      "source_evidence": "Classic Gen.4.7 attached to accepted charitable works; French translates content plus modern attribution. Historical provenance pending #603."
+    },
+    {
+      "id": "Matt.27:p13",
+      "chapter": "Matt.27",
+      "paragraph_in_french": 13,
+      "classification": "retained_editorial_context",
+      "original_blob": "6b75e9d33aedecb1f42e6d906ba125b05a61814a",
+      "before": "Henry le mentionne comme <hi type=\"bold\">une interprétation</hi>, et non comme un fait établi concernant la destination originelle du terrain.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Henry le mentionne comme <hi type=\"bold\">une interprétation</hi>, et non comme un fait établi concernant la destination originelle du terrain.</note>",
+      "source_evidence": "Classic reports many applying purchase typologically to Gentiles. Separate disclaimer about original purpose of land is editorial clarification retained in French."
+    },
+    {
+      "id": "Mark.11:p17",
+      "chapter": "Mark.11",
+      "paragraph_in_french": 17,
+      "classification": "retained_editorial_context",
+      "original_blob": "aeba1a43543e0f15ade36c649dc1a55a74f6a3e8",
+      "before": "C'est son interprétation historique, et non une affirmation concernant chaque personne juive.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : C'est son interprétation historique, et non une affirmation concernant chaque personne juive.</note>",
+      "source_evidence": "Classic fig tree figure of doom upon Jewish church; French retains modern caution about individual Jewish people."
+    },
+    {
+      "id": "Luke.1:p3",
+      "chapter": "Luke.1",
+      "paragraph_in_french": 3,
+      "classification": "retained_source_provenance",
+      "original_blob": "87db9c12c8ff1d3a3102433585b7138850aca82f",
+      "before": "Ces observations apparemment contradictoires sont conservées comme les affirmations propres au commentateur, plutôt que conciliées par une décision éditoriale non documentée.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : Ces observations apparemment contradictoires sont conservées comme les affirmations propres au commentateur, plutôt que conciliées par une décision éditoriale non documentée.</note>",
+      "source_evidence": "Classic contains both Jewish and Gentile-origin claims; French preserves modern note explaining unresolved contradiction. Existing source decision retained."
+    },
+    {
+      "id": "John.1:p4",
+      "chapter": "John.1",
+      "paragraph_in_french": 4,
+      "classification": "mixed_authorial_and_editorial",
+      "original_blob": "4af842b5335d92c2b077d74a9d1687743261b839",
+      "before": "Henry rapporte qu'on <hi type=\"italic\">pensait</hi> que Jean y écrivit son Évangile et ses lettres, <hi type=\"bold\">vers l'an 97</hi>, et qu'il mourut peu après. Il s'agit des indications historiques et des propositions de datation du commentateur, et non de faits établis de manière indépendante.",
+      "after": "Henry rapporte qu'on <hi type=\"italic\">pensait</hi> que Jean y écrivit son Évangile et ses lettres, <hi type=\"bold\">vers l'an 97</hi>, et qu'il mourut peu après. <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit des indications historiques et des propositions de datation du commentateur, et non de faits établis de manière indépendante.</note>",
+      "source_evidence": "Classic reports tentative date AD 97 and death soon after. French first sentence preserves uncertainty; second modern historical disclaimer is separate."
+    }
+  ]
+}

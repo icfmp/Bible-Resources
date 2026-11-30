@@ -1,0 +1,125 @@
+{
+  "baseline": "01721768d2d7a427ad4351627185975a6f99635d",
+  "changes": [
+    {
+      "id": "Deut.28:p36",
+      "chapter": "Deut.28",
+      "paragraph_in_french": 36,
+      "classification": "retained_editorial_context",
+      "original_blob": "9a524277fa651e5493c7c24e58e71f3bcda1c0ed",
+      "before": "Là encore, il s'agit de la lecture des prophéties par Henry, et non d'une nouvelle affirmation historique indépendante.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Là encore, il s'agit de la lecture des prophéties par Henry, et non d'une nouvelle affirmation historique indépendante.</note>",
+      "source_evidence": "Classic predicts future conversion and spread of Christianity; French retains modern added distinction between interpretation and historical claim."
+    },
+    {
+      "id": "Deut.28:p28",
+      "chapter": "Deut.28",
+      "paragraph_in_french": 28,
+      "classification": "retained_editorial_context",
+      "original_blob": "9a524277fa651e5493c7c24e58e71f3bcda1c0ed",
+      "before": "<hi type=\"bold\">Ce sont les interprétations historiques et théologiques de Henry</hi>, conservées comme partie intégrante du commentaire et non comme de nouveaux jugements éditoriaux sur le peuple juif aujourd'hui.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : <hi type=\"bold\">Ce sont les interprétations historiques et théologiques de Henry</hi>, conservées comme partie intégrante du commentaire et non comme de nouveaux jugements éditoriaux sur le peuple juif aujourd'hui.</note>",
+      "source_evidence": "Classic gives historical and prophetic interpretation, no standalone modern disclaimer. French retains this contextual caution; do not silently delete."
+    },
+    {
+      "id": "Deut.30:p6",
+      "chapter": "Deut.30",
+      "paragraph_in_french": 6,
+      "classification": "retained_editorial_context",
+      "original_blob": "25bcfb9ffc0ec8bdd01caed51024909eec46a641",
+      "before": "Il s'agit de <hi type=\"bold\">l'interprétation de la prophétie par Henry</hi>, fidèlement rapportée plutôt que présentée par l'éditeur comme une nouvelle prédiction établie.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit de <hi type=\"bold\">l'interprétation de la prophétie par Henry</hi>, fidèlement rapportée plutôt que présentée par l'éditeur comme une nouvelle prédiction établie.</note>",
+      "source_evidence": "Classic directly asserts prophetic promise, attributing possible return to many interpreters. Editor disclaimer absent from classic; retained pending policy."
+    },
+    {
+      "id": "Josh.12:p11",
+      "chapter": "Josh.12",
+      "paragraph_in_french": 11,
+      "classification": "retained_editorial_context",
+      "original_blob": "9d6aef5c70e58becddf764f3e554f076ecf39c2b",
+      "before": "Il s'agit de l'appréciation historique et théologique de Henry, et non d'une affirmation moderne vérifiée indépendamment au sujet du pays ou de ses habitants.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit de l'appréciation historique et théologique de Henry, et non d'une affirmation moderne vérifiée indépendamment au sujet du pays ou de ses habitants.</note>",
+      "source_evidence": "Classic links contemporary barrenness to rejection of Christ; French retains modern qualification distinguishing attributed historical claim from verification."
+    },
+    {
+      "id": "Josh.12:p8",
+      "chapter": "Josh.12",
+      "paragraph_in_french": 8,
+      "classification": "mixed_authorial_and_editorial",
+      "original_blob": "9d6aef5c70e58becddf764f3e554f076ecf39c2b",
+      "before": "Henry décrit Canaan comme exceptionnellement fertile et agréable au moment où Israël y entra, de sorte que de nombreux petits souverains pouvaient y vivre dans une relative prospérité.",
+      "after": "Ce nombre de rois montre combien Canaan était alors fertile, puisque tant de personnes choisirent de s'y rassembler. <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : L'édition anglaise modernisée qualifie aussi le pays d'agréable et évoque la relative prospérité de ses petits souverains ; ces précisions ne sont pas exprimées dans le texte classique.</note>",
+      "source_evidence": "Classic infers Canaan fruitfulness from many thronging there; Modern/French add pleasantness and relative prosperity of petty rulers. Preserve attested core, flag extrapolation."
+    },
+    {
+      "id": "Judg.4:p36",
+      "chapter": "Judg.4",
+      "paragraph_in_french": 36,
+      "classification": "retained_editorial_context",
+      "original_blob": "381d4e3fb47aafdb6e1c844cf52c67fdcc22d014",
+      "before": "C'est l'interprétation de Henry de cet événement historique exceptionnel, et non un modèle de violence privée.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : C'est l'interprétation de Henry de cet événement historique exceptionnel, et non un modèle de violence privée.</note>",
+      "source_evidence": "Classic says Jael probably acted by divine impulse, but no standalone private-violence disclaimer. French retains modern caution."
+    },
+    {
+      "id": "1Sam.15:p14",
+      "chapter": "1Sam.15",
+      "paragraph_in_french": 14,
+      "classification": "retained_editorial_context",
+      "original_blob": "dfd8fa94f1fd3601e4123e830e1dd8aae4615da0",
+      "before": "L'ancien commandement est décrit ici comme un acte historique de jugement, <hi type=\"bold\">et non comme une autorisation de violence privée ou de campagne religieuse moderne</hi>.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : L'ancien commandement est décrit ici comme un acte historique de jugement, <hi type=\"bold\">et non comme une autorisation de violence privée ou de campagne religieuse moderne</hi>.</note>",
+      "source_evidence": "Classic treats expressly commanded judgment and disobedience; separate modern private violence disclaimer retained in French."
+    },
+    {
+      "id": "2Sam.17:p14",
+      "chapter": "2Sam.17",
+      "paragraph_in_french": 14,
+      "classification": "mixed_authorial_and_editorial",
+      "original_blob": "7f09d38bcef04af133ad15caa666bb49580a7abf",
+      "before": "Henry décrit cela comme un jugement qu'il s'infligea lui-même sous l'effet de l'orgueil blessé et de la crainte, et non comme un exemple à suivre.",
+      "after": "Henry décrit cela comme un jugement qu'il s'infligea lui-même sous l'effet de l'orgueil blessé et de la crainte. <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Ce récit n'est pas présenté comme un exemple à suivre.</note>",
+      "source_evidence": "Classic describes injured pride, perceived danger and self-inflicted judgment; explicit not-an-example safeguard absent from classic. French contains both; no wholesale deletion."
+    },
+    {
+      "id": "2Sam.21:p16",
+      "chapter": "2Sam.21",
+      "paragraph_in_french": 16,
+      "classification": "retained_editorial_context",
+      "original_blob": "0601ffea29841282344def838f6b007cef2a0fad",
+      "before": "Il s'agit de son interprétation d'un jugement historique ancien, et non d'une autorisation contemporaine de punition collective ou de violence privée.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit de son interprétation d'un jugement historique ancien, et non d'une autorisation contemporaine de punition collective ou de violence privée.</note>",
+      "source_evidence": "Classic discusses divine judgment and public welfare; contemporary collective-punishment/private violence disclaimer is modern addition retained in French."
+    },
+    {
+      "id": "Job.1:p4",
+      "chapter": "Job.1",
+      "paragraph_in_french": 4,
+      "classification": "retained_editorial_context",
+      "original_blob": "7995dad98ec28563f95afdad9f3013dc694c354c",
+      "before": "Il s'agit des jugements historiques du commentateur ; le texte ne permet pas de les établir comme des conclusions vérifiées indépendamment.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit des jugements historiques du commentateur ; le texte ne permet pas de les établir comme des conclusions vérifiées indépendamment.</note>",
+      "source_evidence": "Classic introduction states its dating/authorship judgments directly; the separate independently-verified-conclusions disclaimer is absent, retained in French."
+    },
+    {
+      "id": "Job.35:p17",
+      "chapter": "Job.35",
+      "paragraph_in_french": 17,
+      "classification": "retained_editorial_context",
+      "original_blob": "a625fe91641c63ffdf7c202a608f630a7f7d4fdb",
+      "before": "C'est l'explication d'Élihu dans le débat présent, <hi type=\"bold\">non une autorisation de supposer que toute demande de soulagement restée sans réponse prouve un péché particulier chez une autre personne qui souffre</hi>.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : C'est l'explication d'Élihu dans le débat présent, <hi type=\"bold\">non une autorisation de supposer que toute demande de soulagement restée sans réponse prouve un péché particulier chez une autre personne qui souffre</hi>.</note>",
+      "source_evidence": "Classic gives insufficient humiliation as reason for unanswered prayer; French retains modern caution and preceding softened modality. Flag wording for later reconciliation; do not remove protective contextual note silently."
+    },
+    {
+      "id": "Job.40:p32",
+      "chapter": "Job.40",
+      "paragraph_in_french": 32,
+      "classification": "retained_editorial_context",
+      "original_blob": "ab0c45e57d950e5c1395df7958440ae4098f7ad8",
+      "before": "Cette identification est rapportée comme son interprétation, non comme une certitude zoologique établie par le texte original.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Cette identification est rapportée comme son interprétation, non comme une certitude zoologique établie par le texte original.</note>",
+      "source_evidence": "Classic says most understand Behemoth as hippopotamus. Separate disclaimer of zoological certainty absent from classic; French retains it. Do not equate reported common view with certainty."
+    }
+  ]
+}

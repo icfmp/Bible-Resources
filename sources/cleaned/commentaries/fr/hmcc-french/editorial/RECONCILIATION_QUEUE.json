@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "All 202 detected editorial-language candidates reviewed. Owner decision required for treatment of editorial context, provenance and mixed paragraphs, including exact clause-level boundaries; recover unmatched proposals if available. Other blocked source/outline and historical-witness cases unchanged; final independent and technical validation remain pending.",
+  "next": "Review and resolve remaining 18 source/outline cases and 24 historical-witness blocks (potential overlap); check exhaustive detection and recover unmatched proposals if available. Extend generic structural validation/assembly to explicitly verify and accept reviewed annotation transformations, then run full parser/XSD, SWORD/readers and independent audit before release.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -1067,7 +1067,7 @@
     }
   ],
   "additional_unscoped_work": [
-    "Inherited editorial additions/disclaimers and unmatched prior replacement candidates; identify occurrences and reconcile separately",
+    "Exhaustiveness of inherited editorial additions and unmatched prior replacement proposals; 46 detected additions now annotated, original unmatched proposals not recovered.",
     "Non-chapter source inventory and metadata, reference occurrences, source integrity, technical and independent validation"
   ],
   "checkpoints": [
@@ -2129,7 +2129,7 @@
   "editorial_additions_inventory": {
     "path": "EDITORIAL_ADDITIONS_INVENTORY.json",
     "baseline": "388d5602e3195365bd0117cb0e7129f87d3ce97c",
-    "status": "all_detected_candidates_reviewed_editorial_policy_pending",
+    "status": "all_detected_candidates_reviewed_46_annotations_implemented_pending_validation",
     "summary": {
       "chapters_scanned": 1189,
       "paragraphs_scanned": 40435,
@@ -2151,6 +2151,33 @@
       },
       "remaining": 0
     },
-    "unmatched_proposals": "exact_original_proposals_not_recovered"
+    "unmatched_proposals": "exact_original_proposals_not_recovered",
+    "annotation_cohort": {
+      "baseline": "01721768d2d7a427ad4351627185975a6f99635d",
+      "owner_approved_policy": "Retain useful modern editorial material but identify it as editorial notes, separate the authentic classic commentary from mixed additions, and keep source provenance distinct.",
+      "scope": "All 46 confirmed occurrences from the completed 202-candidate lexical inventory; not an exhaustive semantic additions inventory.",
+      "occurrences": 46,
+      "chapters": 44,
+      "original_classifications": {
+        "retained_editorial_context": 29,
+        "retained_source_provenance": 8,
+        "mixed_authorial_and_editorial": 9
+      },
+      "receipt_paths": [
+        "editorial-annotation-cohort/part-01.json",
+        "editorial-annotation-cohort/part-02.json",
+        "editorial-annotation-cohort/part-03.json",
+        "editorial-annotation-cohort/part-04.json"
+      ],
+      "annotation_markup": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">",
+      "status": "annotations_inserted_pending_independent_and_technical_validation",
+      "limitations": [
+        "Existing exact-structure comparison and assembly checks require explicit reviewed annotation support; current annotations are intentional structural differences, not yet accepted by the existing checker.",
+        "Standalone notes remain inside their original paragraph; SWORD note display, note-only paragraphs, and references inside notes require reader tests.",
+        "Daniel 12:9 inventory paragraph: conjectural reading moved to a provenance note; exact concise historical witness remains unresolved.",
+        "No exhaustive semantic additions detection, independent editorial audit, XML parser/XSD validation, SWORD compilation, or publication.",
+        "Original unmatched replacement proposals remain unrecovered. Other source/outline and historical-witness blocks unchanged."
+      ]
+    }
   }
 }
