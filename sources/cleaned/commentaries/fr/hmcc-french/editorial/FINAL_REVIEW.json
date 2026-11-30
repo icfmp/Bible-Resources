@@ -9956,8 +9956,8 @@
     }
   ],
   "remaining_release_checks": [
-    "Complete source-unit and occurrence inventory, audit all 64 book introductions and other non-chapter material; eight classic omissions restored and recorded under #597.",
-    "Normalize inconsistent candidate language/status in introduction titles (e.g. Exod.1, Lev.1), as part of global metadata inventory.",
+    "Complete source-unit and occurrence inventory and audit other non-chapter material; all 64 book introductions reviewed (eight classic omissions restored under #597).",
+    "Check remaining candidate language/status in other editorial metadata; all 56 paired book introduction titles screened and normalized where needed.",
     "Resolve earlier discrepancy queues and review English QA issue #596 separately.",
     "Independent editorial validation, full OSIS/reference/typography validation, native SWORD compilation and readback, rights, release authorization."
   ],
@@ -9991,7 +9991,8 @@
       "Jude"
     ],
     "modern_outside_chapter_text_excluding_header": [],
-    "status": "Container/markup inventory only; full occurrence mapping and introduction text audit remain pending."
+    "status": "Container/markup inventory only; full occurrence mapping and introduction text audit remain pending.",
+    "book_introduction_review": "64/64 AI editorial comparisons completed (56 paired plus 8 prior restorations); other non-chapter material and full occurrence mapping pending."
   },
   "structural_restorations": {
     "schema_version": 1,
@@ -11035,10 +11036,233 @@
             "Tite — Introduction au livre"
           ]
         ]
+      },
+      {
+        "book": "Phlm",
+        "chapter": "Phlm.1",
+        "source_words": 117,
+        "paragraphs": 5,
+        "references": 0,
+        "changes": [
+          [
+            "Philémon — Introduction au livre (version française candidate)",
+            "Philémon — Introduction au livre"
+          ],
+          [
+            "un homme de quelque importance et fortune",
+            "un homme d'une certaine importance et jouissant d'une certaine fortune"
+          ],
+          [
+            "le tort causé par sa fuite",
+            "le tort qu'il avait causé à son maître"
+          ],
+          [
+            "la beauté particulière de son raisonnement et la force de ses supplications",
+            "la beauté de son raisonnement et la force de ses supplications, qui semblent n'avoir d'égal dans aucune autre de ses lettres"
+          ]
+        ]
+      },
+      {
+        "book": "Heb",
+        "chapter": "Heb.1",
+        "source_words": 253,
+        "paragraphs": 7,
+        "references": 0,
+        "changes": [
+          [
+            "Hébreux — Introduction au livre (version française candidate)",
+            "Hébreux — Introduction au livre"
+          ],
+          [
+            "Ces cérémonies n'avaient en elles-mêmes aucune vertu salutaire pour l'âme",
+            "Ces figures n'avaient en elles-mêmes aucune vertu pour l'âme"
+          ],
+          [
+            "Les Juifs non convertis cherchaient à détourner",
+            "Les Juifs non convertis recouraient à de nombreux arguments pour détourner"
+          ],
+          [
+            "comme supérieure à l'Évangile",
+            "comme supérieure à l'économie chrétienne"
+          ],
+          [
+            "Jésus-Christ, le Fils de Dieu",
+            "Jésus de Nazareth, le Fils de Dieu"
+          ]
+        ]
+      },
+      {
+        "book": "Jas",
+        "chapter": "Jas.1",
+        "source_words": 160,
+        "paragraphs": 6,
+        "references": 0,
+        "changes": [
+          [
+            "Jacques — Introduction au livre (version française candidate)",
+            "Jacques — Introduction au livre"
+          ],
+          [
+            "Elle s'adresse principalement aux",
+            "Elle est principalement dirigée contre les"
+          ],
+          [
+            "à l'obéissance de la foi et à l'amour en action",
+            "à l'obéissance de la foi et de l'amour"
+          ]
+        ]
+      },
+      {
+        "book": "1Pet",
+        "chapter": "1Pet.1",
+        "source_words": 90,
+        "paragraphs": 4,
+        "references": 0,
+        "changes": [
+          [
+            "1 Pierre — Introduction au livre (version française candidate)",
+            "1 Pierre — Introduction au livre"
+          ],
+          [
+            "à <hi type=\"bold\">la vie pratique des croyants",
+            "aux <hi type=\"bold\">mêmes fins pratiques"
+          ],
+          [
+            "contre <hi type=\"bold\">la corruption",
+            "contre toute opposition sur son chemin, qu'elle vienne de <hi type=\"bold\">la corruption"
+          ],
+          [
+            "au-dedans, les tentations et les afflictions",
+            "au-dedans ou des tentations et des afflictions"
+          ]
+        ]
+      },
+      {
+        "book": "2Pet",
+        "chapter": "2Pet.1",
+        "source_words": 94,
+        "paragraphs": 5,
+        "references": 0,
+        "changes": [
+          [
+            "2 Pierre — Introduction au livre (version française candidate)",
+            "2 Pierre — Introduction au livre"
+          ],
+          [
+            "Il réfute leurs affirmations et explique",
+            "Il réfute leurs fausses affirmations (chapitre 3.1–7) et explique"
+          ],
+          [
+            "la diligence, à la fermeté de la foi et à la sainteté de la vie",
+            "la diligence et à la sainteté de la vie"
+          ]
+        ],
+        "note": "Restored the classic explicit textual reference ch. 3:1–7, absent in modern; no new linked reference element. Removed modern addition 'steadfast faith' from closing list to retain classic scope."
+      },
+      {
+        "book": "1John",
+        "chapter": "1John.1",
+        "source_words": 146,
+        "paragraphs": 7,
+        "references": 0,
+        "changes": [
+          [
+            "1 Jean — Introduction au livre (version française candidate)",
+            "1 Jean — Introduction au livre"
+          ],
+          [
+            "les pratiques erronés et impies.",
+            "les pratiques erronés et impies et pour mettre en garde contre eux."
+          ],
+          [
+            "le Père et le Seigneur Jésus-Christ",
+            "Dieu et le Seigneur Jésus-Christ"
+          ]
+        ],
+        "note": "Restored classic 'God and the Lord Jesus Christ' rather than modern narrowing to 'the Father'."
+      },
+      {
+        "book": "2John",
+        "chapter": "2John.1",
+        "source_words": 71,
+        "paragraphs": 4,
+        "references": 0,
+        "changes": [
+          [
+            "2 Jean — Introduction au livre (version française candidate)",
+            "2 Jean — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "3John",
+        "chapter": "3John.1",
+        "source_words": 27,
+        "paragraphs": 2,
+        "references": 0,
+        "changes": [
+          [
+            "3 Jean — Introduction au livre (version française candidate)",
+            "3 Jean — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "Jude",
+        "chapter": "Jude.1",
+        "source_words": 106,
+        "paragraphs": 5,
+        "references": 0,
+        "changes": [
+          [
+            "Jude — Introduction au livre (version française candidate)",
+            "Jude — Introduction au livre"
+          ]
+        ]
+      },
+      {
+        "book": "Rev",
+        "chapter": "Rev.1",
+        "source_words": 194,
+        "paragraphs": 8,
+        "references": 0,
+        "changes": [
+          [
+            "Apocalypse — Introduction au livre (version française candidate)",
+            "Apocalypse — Introduction au livre"
+          ],
+          [
+            "Elle comprend la vision de",
+            "Elle comprend la lettre de Jean aux sept Églises, le récit de l'apparition de"
+          ],
+          [
+            "d'écrire ce qu'il voit",
+            "d'écrire ce qu'il avait vu"
+          ],
+          [
+            "celui dont la conscience s'éveille",
+            "celui qui, réveillé dans sa conscience, cherche la voie du salut"
+          ]
+        ],
+        "note": "Restored classic explicit mention of John's letter to the seven churches before the appearance account."
       }
     ],
-    "status": "partial cohort; direct AI editorial comparison, ordered tags equal; not independent or schema validation",
+    "status": "Complete 56 remaining paired book introduction AI comparisons; 8 prior restored and reviewed; 64/64 overall. Ordered literal tags and attributes match modern introduction subtrees in all 56 pairs. Independent and schema validation pending.",
     "cache_commit": "2558295b5c0a166ee7c6352dcb9ba03121e04fac",
-    "next": "Phlm"
+    "next": null,
+    "books_without_separate_introduction": [
+      "2Kgs",
+      "2Chr"
+    ],
+    "summary": {
+      "new_reviewed": 56,
+      "previously_reviewed": 8,
+      "total_reviewed": 64,
+      "changed_manuscripts": 55,
+      "source_words": 6890,
+      "paragraphs": 341,
+      "linked_reference_elements": 10,
+      "correction_operations": 151
+    }
   }
 }
