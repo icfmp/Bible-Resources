@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "remaining_unscoped_editorial_additions_and_reference_occurrence_inventory; obtain Moody Press printed witness",
+  "next": "French reference occurrence verification against inventory; untagged editorial additions and remaining historical witnesses",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -1296,5 +1296,18 @@
     ],
     "policy": "Do not import wording from the complete commentary or another abridgment as if attested in this exact concise edition.",
     "last_result": "Ten formerly unscoped chapter dossiers recovered and classified from issue #596 cohort 5. Priority printed comparator is the already documented Moody Press edition identified by CrossWire, not an arbitrary abridgment. No actual printed pages inspected; 24 blocked chapter dossiers now require witness verification."
+  },
+  "reference_occurrence_inventory": {
+    "path": "REFERENCE_OCCURRENCE_INVENTORY.json",
+    "status": "English source occurrence extraction complete; French and semantic reconciliation pending",
+    "counts": {
+      "classic": 1204,
+      "modern": 1209,
+      "target_difference_chapters": 28,
+      "anchor_only_chapters": 201,
+      "section_difference_chapters": 2,
+      "modern_notes": 27,
+      "quarantine": 11
+    }
   }
 }
