@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "status": "technical_candidate_compiled_native_containment_and_key_parity_verified_not_release_approved",
+  "source_candidate": {
+    "path": "CCMH_CANDIDATE.osis.xml",
+    "sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+    "bytes": 6451443
+  },
+  "run": {
+    "url": "https://github.com/icfmp/Bible-Resources/actions/runs/46537853989",
+    "id": 46537853989,
+    "job_id": 142268455705,
+    "commit": "7fae7bbe37ac4f068fad534f49e73fbb5df6374a",
+    "conclusion": "success"
+  },
+  "compiler": {
+    "version": "SWORD 1.9.0 (Ubuntu package 1.9.0+dfsg-8build2)",
+    "command": "osis2mod <isolated zCom directory> <exact CCMH candidate OSIS> -z z -b 3",
+    "direct_source_compilation": true,
+    "compiler_projection_changed": false,
+    "driver": "zCom",
+    "versification": "KJV",
+    "license_metadata": "Private",
+    "module_id": "CCMH",
+    "candidate_version": "0.0.0",
+    "members": [
+      {
+        "path": "mods.d/ccmh.conf",
+        "bytes": 258,
+        "sha256": "d63fd2dad5997616af3fcb328e6f0ebb108d006e9bf5b58e720d736d3bcd4fc0"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/nt.czs",
+        "bytes": 3456,
+        "sha256": "1d5cf0a8c1763d522769e405442839771bcecef1d10a0bc619a4cc979433ff62"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/nt.czv",
+        "bytes": 82460,
+        "sha256": "8b705e50aa7c1ab0bee81e89c8190e3af7e46e29846f1f2567c72008fa7a4389"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/nt.czz",
+        "bytes": 1244777,
+        "sha256": "702233f890de7e555cb6b1b555226d5f0243c714b10d61270735890655beca5e"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/ot.czs",
+        "bytes": 11628,
+        "sha256": "939b667933cb63165e41d8f202258f5b53a538a5b98f8c42d7685ed8bd8cacbb"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/ot.czv",
+        "bytes": 241150,
+        "sha256": "288f62c863e392d1ed6688aef9b3ffeabada889a0497d621e7e40dfb29ba8504"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/ot.czz",
+        "bytes": 3073600,
+        "sha256": "b68a4d623d833cf8ec82072557c99a79d59870d1206f8478fe446ab391049462"
+      }
+    ],
+    "total_payload_bytes": 4657329
+  },
+  "osis": {
+    "status": "assembled_not_release_approved",
+    "commit": "7fae7bbe37ac4f068fad534f49e73fbb5df6374a",
+    "chapter_count": 1189,
+    "chapter_content_readback_matches": 1189,
+    "bytes": 6451443,
+    "sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+    "osis_work": "CCMH",
+    "commentary_sections": 4049,
+    "active_reference_elements": 1217,
+    "notes": 73,
+    "publication": false
+  },
+  "schema": {
+    "official_xsd_valid": true,
+    "schema_sha256": "bee01a2e957e9128a60328639761922b7aa701edad5efa5c8e885f762ff1baa2",
+    "error_count": 0,
+    "error_types": {},
+    "first_error_lines": [],
+    "publication": false
+  },
+  "native": {
+    "expected_verse_keys": 28792,
+    "actual_verse_keys": 28792,
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "missing_key_samples": [],
+    "extra_key_samples": [],
+    "native_intro_keys": 1255,
+    "native_top_keys": 2,
+    "native_raw_corpus_sha256": "bcdba7dacf96b412317658ad6ebd84cf544015b9f5a91b1f1073e61c6dad8f15",
+    "unique_raw_bodies": 5305,
+    "unparseable_unique_raw_bodies": 0,
+    "sections": 4049,
+    "intro_and_outline_blocks": 1250,
+    "expected_adjacent_range_links": 24742,
+    "native_adjacent_range_links_missing": 0,
+    "missing_alias_samples": [],
+    "checks": {
+      "section_text_pass": 4049,
+      "section_reference_pass": 4049,
+      "section_note_pass": 4049,
+      "intro_text_pass": 1250,
+      "intro_reference_pass": 1250,
+      "intro_note_pass": 1250
+    },
+    "failure_counts": {},
+    "failure_samples": [],
+    "publication": false,
+    "whitespace_insensitive_substring_and_ordered_reference_note_containment_only": true
+  },
+  "reader": {
+    "diatheke_samples": [
+      {
+        "key": "Genesis 1:1",
+        "bytes": 1758,
+        "sha256": "74269f32adbb80793d64d095463076916347ecbf26a22757b71446c61e5af14f",
+        "nontrivial": true
+      },
+      {
+        "key": "Genesis 17:27",
+        "bytes": 1381,
+        "sha256": "f11cd6c4b99aad34cdf80f189106c44da75d004b14324b69be5c5dd2c2862ffe",
+        "nontrivial": true
+      },
+      {
+        "key": "Leviticus 19:37",
+        "bytes": 4328,
+        "sha256": "f4e152b55302392bcaf5e0500d86eef0767721450a484ce6c44cc199b87c6315",
+        "nontrivial": true
+      },
+      {
+        "key": "Psalms 108:13",
+        "bytes": 1054,
+        "sha256": "4934c8b812dce9133c2c5476156e0e5a52058d56b232daefbe18d0bc609251a5",
+        "nontrivial": true
+      },
+      {
+        "key": "Matthew 13:24",
+        "bytes": 1573,
+        "sha256": "30cc6fa175e19835ce0f8bab22e9880cd939b9dcf06a4f2db2cf3c01d3a11962",
+        "nontrivial": true
+      },
+      {
+        "key": "Matthew 13:36",
+        "bytes": 1573,
+        "sha256": "d32bb31a9efc266753e570adf1d5b44643c184a3b58da3d291430812318698a5",
+        "nontrivial": true
+      },
+      {
+        "key": "John 20:30",
+        "bytes": 481,
+        "sha256": "ed730b7480385d460bd92c6c14dd964df20e68891a93ce86ea51fa69583cfd4d",
+        "nontrivial": true
+      },
+      {
+        "key": "Revelation 22:21",
+        "bytes": 1637,
+        "sha256": "4514f0bd0789353b47e13a2f6781e65e83557fd9a60271f31ac88af5d3f362d4",
+        "nontrivial": true
+      }
+    ],
+    "gui_reader_verified": false,
+    "publication": false
+  },
+  "limitations": [
+    "All occupied K keys independently enumerated with native commentary index and raw inspector. Native adjacent link checks use actual isLinked. Full source text is checked as whitespace-insensitive containment at every expected verse key, not exact punctuation-and-spacing equality or absence of all extra native markup.",
+    "References and note type/body are checked for ordered containment at each expected source section or introduction/outline. This is not exhaustive attribute/formatting equivalence or GUI note-link activation. Native introduction/top slots are observed, not all independently certified for ownership.",
+    "Eight diatheke sample reads are nontrivial, not independent exact-text comparisons or actual Xiphos/Bible/AndBible GUI acceptance.",
+    "The seven native module members were compiled and hashed in a disposable runner. No binary archive retained or uploaded and no rights or release approval inferred.",
+    "Independent semantic editorial audit, ten reference/outline dossiers, 24 historical witness dossiers, occurrence and formatting completeness, registry regeneration, real reader QA and publication authorization remain pending."
+  ],
+  "publication": false
+}

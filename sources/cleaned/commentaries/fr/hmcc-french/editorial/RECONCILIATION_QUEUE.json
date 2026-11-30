@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Validate the CCMH compiler projection, SWORD compilation and native readback and independent reader/editorial tests; regenerate script registry. Resolve outstanding historical/outline/reference cases and rights/release gates. Retained OSIS candidate is official-XSD valid.",
+  "next": "Native SWORD technical candidate compilation, key parity and source text/reference/note containment passed. Next: exact native source occurrence and formatting audit, real reader QA, independent editorial review, registry regeneration and unresolved historical/outline/reference and rights/release gates.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2493,5 +2493,25 @@
       "Historical and reference/outline dossiers remain open. No new manuscript edits or rights authorization.",
       "The reproducibly assembled candidate is retained in the editorial branch only. It is not a catalogue entry, release, or published SWORD module. Temporary branch-only workflow write permission has been removed."
     ]
+  },
+  "sword_candidate_validation": {
+    "status": "technical_candidate_compiled_native_containment_and_key_parity_verified_not_release_approved",
+    "receipt": "CCMH_NATIVE_VALIDATION.json",
+    "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46537853989",
+    "tested_commit": "7fae7bbe37ac4f068fad534f49e73fbb5df6374a",
+    "expected_verse_keys": 28792,
+    "actual_verse_keys": 28792,
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "sections": 4049,
+    "section_text_pass": 4049,
+    "introduction_and_outline_blocks": 1250,
+    "intro_text_pass": 1250,
+    "adjacent_range_links": 24742,
+    "missing_adjacent_links": 0,
+    "reader_samples_passed": 8,
+    "source_changed": false,
+    "publication": false,
+    "next": "Run exact ordered native source-markup/whitespace and reference/notes occurrence audit; real reader QA in Xiphos and Bible or JSword, resolve editorial and rights gates. Regenerate tool registry. No binary retention or publication authorized."
   }
 }
