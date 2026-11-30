@@ -22940,9 +22940,9 @@
       "baseline": "f9c35ececfa3185bb21b1843b3b344c0a18c6401",
       "method": "Balanced literal tag traversal of pinned French manuscripts; compare ordered targets, containing section, immediate parent role and reference resp; require editorial grouping table row ancestry and matching displayed numeric range. Does not certify surrounding translated outline wording or XML schema.",
       "summary": {
-        "chapters": 168,
+        "chapters": 176,
         "total_chapters": 176,
-        "occurrences": 451,
+        "occurrences": 466,
         "total_occurrences": 466,
         "ordered_target_mismatches": 0,
         "location_mismatches": 0,
@@ -32521,6 +32521,339 @@
                 "cell",
                 null,
                 "25–28"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Dan.7": {
+          "manuscript_blob": "f1f08fa1cdee9062d3844149738b58e63390e878",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Dan.7.1-Dan.7.8",
+                "cell",
+                null,
+                "1–8"
+              ],
+              "actual": [
+                null,
+                "Dan.7.1-Dan.7.8",
+                "cell",
+                null,
+                "1–8"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Dan.7.9-Dan.7.14",
+                "cell",
+                null,
+                "9–14"
+              ],
+              "actual": [
+                null,
+                "Dan.7.9-Dan.7.14",
+                "cell",
+                null,
+                "9–14"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                null,
+                "Dan.7.15-Dan.7.28",
+                "cell",
+                null,
+                "15–28"
+              ],
+              "actual": [
+                null,
+                "Dan.7.15-Dan.7.28",
+                "cell",
+                null,
+                "15–28"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Dan.8": {
+          "manuscript_blob": "7480da5fa5655a4a01cbb578da4a6e20d87ceb0a",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Dan.8.1-Dan.8.14",
+                "cell",
+                null,
+                "1–14"
+              ],
+              "actual": [
+                null,
+                "Dan.8.1-Dan.8.14",
+                "cell",
+                null,
+                "1–14"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Dan.8.15-Dan.8.27",
+                "cell",
+                null,
+                "15–27"
+              ],
+              "actual": [
+                null,
+                "Dan.8.15-Dan.8.27",
+                "cell",
+                null,
+                "15–27"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Dan.9": {
+          "manuscript_blob": "4b6460281a7b63d44f10eed93ea78d3861d70c91",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Dan.9.1-Dan.9.3",
+                "cell",
+                null,
+                "1–3"
+              ],
+              "actual": [
+                null,
+                "Dan.9.1-Dan.9.3",
+                "cell",
+                null,
+                "1–3"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Dan.9.4-Dan.9.19",
+                "cell",
+                null,
+                "4–19"
+              ],
+              "actual": [
+                null,
+                "Dan.9.4-Dan.9.19",
+                "cell",
+                null,
+                "4–19"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 3,
+              "expected": [
+                null,
+                "Dan.9.20-Dan.9.27",
+                "cell",
+                null,
+                "20–27"
+              ],
+              "actual": [
+                null,
+                "Dan.9.20-Dan.9.27",
+                "cell",
+                null,
+                "20–27"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Dan.12": {
+          "manuscript_blob": "f26c996a4466659432d658f576e2af87630286f5",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Dan.12.1-Dan.12.4",
+                "cell",
+                null,
+                "1–4"
+              ],
+              "actual": [
+                null,
+                "Dan.12.1-Dan.12.4",
+                "cell",
+                null,
+                "1–4"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Dan.12.5-Dan.12.13",
+                "cell",
+                null,
+                "5–13"
+              ],
+              "actual": [
+                null,
+                "Dan.12.5-Dan.12.13",
+                "cell",
+                null,
+                "5–13"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Dan.10": {
+          "manuscript_blob": "33edd0e17af92e42dc4d5bd71e3fe6d77bef9109",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Dan.10.1-Dan.10.9",
+                "cell",
+                null,
+                "1–9"
+              ],
+              "actual": [
+                null,
+                "Dan.10.1-Dan.10.9",
+                "cell",
+                null,
+                "1–9"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            },
+            {
+              "ordinal": 2,
+              "expected": [
+                null,
+                "Dan.10.10-Dan.10.21",
+                "cell",
+                null,
+                "10–21"
+              ],
+              "actual": [
+                null,
+                "Dan.10.10-Dan.10.21",
+                "cell",
+                null,
+                "10–21"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "1Cor.12": {
+          "manuscript_blob": "656f4fa4fe409d8fd3505273273fed5f3f1f0ff1",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "1Cor.12.12-1Cor.12.26",
+                "cell",
+                null,
+                "12–26"
+              ],
+              "actual": [
+                null,
+                "1Cor.12.12-1Cor.12.26",
+                "cell",
+                null,
+                "12–26"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "Col.1": {
+          "manuscript_blob": "060ba87d81494cc08ddbc5b30cb8fbed91542c02",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "Col.1.9-Col.1.14",
+                "cell",
+                null,
+                "9–14"
+              ],
+              "actual": [
+                null,
+                "Col.1.9-Col.1.14",
+                "cell",
+                null,
+                "9–14"
+              ],
+              "location_equal": true,
+              "visible_range_equal": true
+            }
+          ]
+        },
+        "1Tim.6": {
+          "manuscript_blob": "3985b343445f032fb4718aafb2b15ce91adbc4cc",
+          "ordered_targets_equal": true,
+          "relocations": [
+            {
+              "ordinal": 1,
+              "expected": [
+                null,
+                "1Tim.6.6-1Tim.6.10",
+                "cell",
+                null,
+                "6–10"
+              ],
+              "actual": [
+                null,
+                "1Tim.6.6-1Tim.6.10",
+                "cell",
+                null,
+                "6–10"
               ],
               "location_equal": true,
               "visible_range_equal": true
