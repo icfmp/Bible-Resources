@@ -11,7 +11,7 @@ permissions:
 jobs:
   reconcile:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       MODERN: sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml
       CLASSIC: sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml
@@ -340,3 +340,145 @@ jobs:
           assert r["missing_keys"]==r["extra_keys"]==r["native_adjacent_range_links_missing"]==r["unparseable_unique_raw_bodies"]==0 and not r["failure_counts"], r
           PY
           SWORD_PATH="$RUNNER_TEMP/hmcc-qa-sword" diatheke -b HMCCModernQA -k "Luke 5:12"
+
+      - name: Prepare exact private 1.1.0 release candidate
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import hashlib,json,os,shutil,zipfile
+          from pathlib import Path
+          t=Path(os.environ["RUNNER_TEMP"])
+          out=t/"hmcc-modern-1.1.0-rc"
+          out.mkdir()
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          receipt=json.loads((Path(os.environ["LEDGERS"])/"VALIDATION_027.json").read_text())
+          candidate=t/"hmcc-qa-candidate.osis.xml"
+          assert sha(candidate)==receipt["candidate"]["candidate_sha256"]
+          original=Path(os.environ["MODERN"])
+          assert sha(original)==receipt["candidate"]["source_sha256"]
+          shutil.copyfile(candidate,out/"hmcc-modern.osis.xml")
+          shutil.copyfile(original,out/"hmcc-modern-1.0.0.osis.xml")
+          payload=out/"payload"
+          dest=payload/"modules/comments/zcom/hmccmodern"
+          dest.mkdir(parents=True)
+          source=t/"hmcc-qa-sword/modules/comments/zcom/hmcc-qa"
+          expected={Path(x["path"]).name:x["sha256"] for x in receipt["compiler"]["members"] if "/zcom/" in x["path"]}
+          assert len(expected)==6
+          for name,digest in expected.items():
+              assert sha(source/name)==digest, name
+              shutil.copyfile(source/name,dest/name)
+          conf=payload/"mods.d/hmccmodern.conf"
+          conf.parent.mkdir()
+          old=Path("modules/hmcc-modern/payload/mods.d/hmccmodern.conf").read_text()
+          assert old.count("Version=1.0.0")==1
+          new=old.replace("Version=1.0.0","Version=1.1.0")
+          new="\n".join("About=Modern English rendering of Matthew Henry's Concise Commentary; reconciled against MHCC classic 1.0.0. Source-bound editorial corrections and separately marked notes; historical source uncertainties documented." if line.startswith("About=") else line for line in new.splitlines())+"\n"
+          conf.write_text(new)
+          # Same deterministic ZIP member ordering and metadata as scripts/build.py.
+          package=out/"HMCCModern-1.1.0.zip"
+          files=sorted(p for p in payload.rglob("*") if p.is_file())
+          with zipfile.ZipFile(package,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+              for p in files:
+                  info=zipfile.ZipInfo(p.relative_to(payload).as_posix(),(1980,1,1,0,0,0))
+                  info.compress_type=zipfile.ZIP_DEFLATED
+                  info.external_attr=0o100644<<16
+                  z.writestr(info,p.read_bytes())
+          with zipfile.ZipFile(package) as z:
+              assert z.testzip() is None
+              assert z.namelist()==[p.relative_to(payload).as_posix() for p in files]
+              assert all(z.read(p.relative_to(payload).as_posix())==p.read_bytes() for p in files)
+          record={"status":"private_release_candidate_not_publication_approved","version":"1.1.0","module_id":"hmcc-modern","sword_id":"HMCCModern","source_sha256":sha(candidate),"previous_source_sha256":sha(original),"package_sha256":sha(package),"package_size_bytes":package.stat().st_size,"payload_sha256":{p.relative_to(payload).as_posix():sha(p) for p in files},"validation_run":receipt["run_url"],"candidate_commit":os.environ["GITHUB_SHA"],"publication":False}
+          (out/"RC_PACKAGE.json").write_text(json.dumps(record,indent=2)+"\n")
+          print("HMCC_RC_PACKAGE",json.dumps(record))
+          PY
+          export SWORD_PATH="$RUNNER_TEMP/hmcc-modern-1.1.0-rc/payload"
+          "$RUNNER_TEMP/hmcc-qa-index" HMCCModern > "$RUNNER_TEMP/hmcc-rc-index.txt"
+          SWORD_PATH="$RUNNER_TEMP/hmcc-qa-sword" "$RUNNER_TEMP/hmcc-qa-index" HMCCModernQA > "$RUNNER_TEMP/hmcc-qa-index.txt"
+          grep '^K' "$RUNNER_TEMP/hmcc-rc-index.txt" > "$RUNNER_TEMP/hmcc-rc-keys.txt"
+          grep '^K' "$RUNNER_TEMP/hmcc-qa-index.txt" > "$RUNNER_TEMP/hmcc-qa-keys.txt"
+          cmp "$RUNNER_TEMP/hmcc-rc-keys.txt" "$RUNNER_TEMP/hmcc-qa-keys.txt"
+          for key in "Gen 1:1" "Luke 5:12" "Dan 12:1" "Rev 22:21"; do
+            diatheke -b HMCCModern -k "$key"
+          done
+      - name: Real Bible source-build GTK candidate check in a disposable profile
+        run: |
+          set -euo pipefail
+          git clone --quiet --no-checkout https://github.com/icfmp/Bible.git "$RUNNER_TEMP/bible-app"
+          git -C "$RUNNER_TEMP/bible-app" checkout --quiet --detach fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a
+          test "$(git -C "$RUNNER_TEMP/bible-app" rev-parse HEAD)" = fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a
+          timeout 90s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 update -qq
+          timeout 180s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 install -y --no-install-recommends adwaita-icon-theme librsvg2-common python3-yaml python3-gi python3-cairo python3-gi-cairo gir1.2-gtk-4.0 gir1.2-adw-1 python3-sword python3-babel iso-codes fonts-dejavu-core xvfb xauth dbus-x11
+          cd "$RUNNER_TEMP/bible-app"
+          export GSK_RENDERER=cairo GTK_A11Y=none
+          export HOME="$RUNNER_TEMP/bible-home" XDG_CONFIG_HOME="$RUNNER_TEMP/bible-home/config" XDG_CACHE_HOME="$RUNNER_TEMP/bible-home/cache" XDG_DATA_HOME="$RUNNER_TEMP/bible-home/data"
+          mkdir -p "$HOME" "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME" "$XDG_DATA_HOME"
+          dbus-run-session -- xvfb-run -a /usr/bin/python3 - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          from unittest.mock import patch
+          from bible.library import Library
+          from bible.providers import identity
+          from bible.sword_provider import CommentaryReader
+          from bible.ui import Application,Window
+          from bible.session import Session,SessionStore,TabState
+          from tests.test_ui import spin
+          from bible.paged_sources import CommentaryPages
+          t=Path(os.environ["RUNNER_TEMP"])
+          profile=t/"hmcc-modern-bible-profile";profile.mkdir()
+          lib=Library(profile/"translations")
+          module=identity("bible-resources","HMCCModern")
+          dest=lib.root/module
+          shutil.copytree(t/"hmcc-modern-1.1.0-rc"/"payload",dest)
+          (dest/".complete").touch()
+          (dest/".source.json").write_text(json.dumps({"provider_id":"bible-resources","module_name":"HMCCModern","source":"Bible Resources — private test candidate"}))
+          # Use a released French Bible already present in the resource repo.
+          source=Path(os.environ["GITHUB_WORKSPACE"])/"modules/lsg-1910/payload"
+          bible_id=identity("bible-resources","BRLSG1910")
+          b=lib.root/bible_id;shutil.copytree(source,b)
+          (b/".complete").touch()
+          (b/".source.json").write_text(json.dumps({"provider_id":"bible-resources","module_name":"BRLSG1910"}))
+          assert module in lib.installed("commentary") and bible_id in lib.installed("bible")
+          SessionStore(profile/"session.json").save(Session([TabState(bible_id,"Gen.1.1",study_visible=True,commentary=module)]))
+          results=[]
+          with patch("urllib.request.urlopen",side_effect=AssertionError("Offline test")):
+              app=Application();app.register()
+              w=Window(app,lib);w.set_default_size(1200,800);w.present()
+              try:
+                  reader=CommentaryReader(dest,"HMCCModern")
+                  for ref in ["Gen.1.1","Gen.17.27","1Chr.22.17","Dan.12.1","Matt.3.6","Luke.5.12","John.8.48","Rev.22.21"]:
+                      assert w.active_tab.navigate(bible_id,ref),ref
+                      w.active_tab.state.commentary=module
+                      w.study_button.set_active(True);w.study.refresh(force=True)
+                      spin(lambda:not w.active_tab._restoring_scroll and not w.study._positioning,timeout=30)
+                      expected=reader.entry(ref,w.active_tab.reader.versification)
+                      assert expected and w.study.entry_text==expected,ref
+                      assert w.study.current_position is not None,ref
+                      buffer=w.study.text.get_buffer()
+                      assert buffer.get_char_count()>0,ref
+                      assert w.study.reader.module.getName()=="HMCCModern"
+                      pos=w.study.current_position
+                      doc=CommentaryPages(w.study.reader,lib.resource(module)).document(pos,w.preferences.value)
+                      start,body,end=w.study.ranges[pos]
+                      actual=buffer.get_text(buffer.get_iter_at_offset(start),buffer.get_iter_at_offset(end),True)
+                      assert actual==doc.text,ref
+                      checked={}
+                      for style in doc.styles:
+                          if style.kind not in {"bold","italic","heading","hidden","native-decoration","paragraph-space"}:continue
+                          tag=buffer.get_tag_table().lookup("source-"+style.kind)
+                          assert tag is not None, (ref,style.kind)
+                          assert all(buffer.get_iter_at_offset(start+k).has_tag(tag) for k in range(style.start,style.end)),(ref,style.kind)
+                          checked[style.kind]=checked.get(style.kind,0)+1
+                      results.append({"reference":ref,"sha256":hashlib.sha256(expected.encode()).hexdigest(),"gtk_buffer_nonempty":True,"gtk_section_matches_document":True,"gtk_style_spans_verified":checked})
+                  assert any(x["gtk_style_spans_verified"].get("bold") or x["gtk_style_spans_verified"].get("italic") for x in results)
+              finally:w.close()
+          receipt={"candidate_sha256":hashlib.sha256((t/"hmcc-modern-1.1.0-rc"/"hmcc-modern.osis.xml").read_bytes()).hexdigest(),"app_commit":"fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a","samples":results,"source_build_real_gtk":True,"packaged_flatpak_verified":False,"actual_link_clicks_verified":False,"publication":False}
+          (t/"hmcc-modern-1.1.0-rc"/"RC_READER.json").write_text(json.dumps(receipt,indent=2)+"\n")
+          print("HMCC_MODERN_BIBLE_READER",json.dumps(receipt))
+          PY
+
+      - name: Retain private candidate source, package and reader receipts
+        uses: actions/upload-artifact@v4
+        with:
+          name: hmcc-modern-1.1.0-rc
+          path: ${{ runner.temp }}/hmcc-modern-1.1.0-rc/
+          if-no-files-found: error
+          retention-days: 30
