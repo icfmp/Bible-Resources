@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "publication_approved": false,
+  "limitations": "Transfer three precise contextual/source clauses from existing French review, no new historical reconstruction.",
+  "records": [
+    {
+      "id": "R759",
+      "issue": 596,
+      "chapter": "Ps.18",
+      "kind": "meaning",
+      "before": "He continues overcoming his enemies until even <hi type=\"bold\">death, the last enemy</hi>, is destroyed.",
+      "after": "He proceeds to reconcile his other enemies or put them under his feet, until <hi type=\"bold\">death, the last enemy</hi>, is destroyed.",
+      "classic_evidence": [
+        "proceeding to reconcile, or to put under his feet all other enemies, till death, the last enemy, shall be destroyed."
+      ],
+      "reason": "Transfer the intact classic clause already retained in French, while keeping preceding damaged passage's provisional reconstruction."
+    },
+    {
+      "id": "R760",
+      "issue": 596,
+      "chapter": "2Cor.12",
+      "kind": "meaning",
+      "before": "The Corinthians' behavior showed how far the false teachers had drawn their followers away from godliness.",
+      "after": "The Corinthians' behavior showed the excesses to which the false teachers had led their deceived followers.",
+      "classic_evidence": [
+        "show to what excesses the false teachers had drawn aside their deluded followers."
+      ],
+      "reason": "Transfer contextual correction of malformed 'vast verses' without guessing missing words."
+    },
+    {
+      "id": "R761",
+      "issue": 596,
+      "chapter": "Luke.1",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">a Gentile background</hi>",
+      "after": "<hi type=\"bold\">a non-Jewish origin</hi>",
+      "classic_evidence": [
+        "speak his Gentile origin."
+      ],
+      "reason": "Transfer French precision; retain the attributed tension between both historical claims."
+    }
+  ]
+}
