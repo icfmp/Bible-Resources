@@ -1,4 +1,4 @@
-name: MHCC classic reconciliation (unpublished)
+name: MHCC classic 1.1.0 package candidate (unpublished)
 on:
   push:
     branches: [feature/mhcc-classic-reconciliation]
@@ -6,7 +6,7 @@ on:
 permissions:
   contents: read
 jobs:
-  inspect:
+  verify:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -17,73 +17,84 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
-      - name: Authenticate exact classic master and inspect scoped occurrences
-        run: |
-          PYTHONPATH=scripts python - <<'PY'
-          import hashlib,json,re
-          from pathlib import Path
-          from lxml import etree
-          from source_osis_inventory import _source_tree
-          from commentary_translation_packets import chapters
-          edition=Path("sources/cleaned/commentaries/en/mhcc-crosswire")
-          raw=(edition/"mhcc.osis.xml").read_bytes()
-          sha=lambda x:hashlib.sha256(x).hexdigest()
-          assert sha(raw)=="6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e"
-          proof=json.loads(Path("config/commentary-rebuilds/mhcc-crosswire.json").read_text())
-          assert all(sha((Path("modules/mhcc-crosswire/payload")/p).read_bytes())==d for p,d in proof["payload_sha256"].items())
-          tree=_source_tree(raw);ch=chapters(tree)
-          print("CLASSIC_BASE",json.dumps({"source_sha256":sha(raw),"chapters":len(ch),"payload_hashes_match":True,"native_counts":proof["candidate_native_counts"]}))
-          targets={"Gen.17":["Rom.2.28"],"2Chr.9":["Eccl.2.18"],"Isa.11":["Col.1.19"],"Isa.56":["Isa.56.1"],"Isa.57":["Isa.57.1"],"Isa.58":["Isa.58.1"],"Matt.1":["Ps.89.3"],"John.20":["Rom.15.1"],"Rom.13":["2Cor.2.2","1Tim.2.2"],"Song.1":["1Cor.7.8","Song.1.7"],"Jer.50":["Jer.50.1-Jer.3.8","Jer.50.4-Jer.7.17"],"Matt.23":["Deut."],"1Kgs.6":["Mark.5.27"],"Matt.4":["Deut.8.3"],"Heb.2":["Ps.18.2"],"Eccl.10":["Isa.25.8","Isa.35.8"],"Acts.4":["Isa."],"Matt.12":["Gen.4.7"],"John.8":["Exod.14.13"],"Heb.11":["Heb.11.39"],"Jude.1":["Judg.1.17","Jude.1.17"],"1Cor.13":[""],"1Cor.15":[""],"1Cor.16":[""]}
-          for key,need in targets.items():
-              node=ch[key]
-              # Exact raw chapter slice (the canonical source uses div containers).
-              m=re.search(rb'<div\b[^>]*\btype="chapter"[^>]*\bosisID="'+key.encode()+rb'"[^>]*>',raw)
-              if not m:
-                  m=re.search(rb'<div\b[^>]*\bosisID="'+key.encode()+rb'"[^>]*\btype="chapter"[^>]*>',raw)
-              assert m,key
-              start=m.start()
-              next_ch=re.search(rb'<div\b[^>]*\btype="chapter"[^>]*>',raw[m.end():])
-              end=m.end()+next_ch.start() if next_ch else len(raw)
-              chunk=raw[start:end]
-              refs=[]
-              for n in node.iter():
-                  if not isinstance(n.tag,str) or etree.QName(n).localname!="reference":
-                      continue
-                  target=n.get("osisRef","")
-                  if not any(t in target for t in need):
-                      continue
-                  exact=[]
-                  for m2 in re.finditer(re.escape(target.encode()),chunk):
-                      exact.append(chunk[max(0,m2.start()-90):min(len(chunk),m2.end()+150)].decode(errors="replace"))
-                  refs.append({"target":target,"label":"".join(n.itertext()),"tail":(n.tail or "")[:100],"parent":dict(n.getparent().attrib),"raw_context":exact[:5]})
-              print("CLASSIC_REF",json.dumps({"chapter":key,"matches":refs},ensure_ascii=False),flush=True)
-          for key in ("2Kgs.24","Jer.22","Ezek.19","John.15"):
-              node=ch[key]
-              titles=[''.join(n.itertext()) for n in node.iter() if isinstance(n.tag,str) and etree.QName(n).localname=="title"]
-              print("CLASSIC_OUTLINE",json.dumps({"chapter":key,"titles":titles[:12],"opening_text":" ".join("".join(node.itertext()).split())[:600]},ensure_ascii=False),flush=True)
-          work=json.loads(Path("sources/cleaned/commentaries/fr/hmcc-french/editorial/HISTORICAL_WITNESS_WORKLIST.json").read_text())
-          for rec in work["records"]:
-              key=rec["chapter"]; normalized=" ".join("".join(ch[key].itertext()).split())
-              # Locators from the historic projection are not guaranteed to have
-              # identical whitespace around inline tags; report rather than guess.
-              print("CLASSIC_LOCATOR",json.dumps({"id":rec["id"],"chapter":key,"markers":[{"marker":x["marker"],"exact_normalized_count":normalized.count(x["marker"])} for x in rec["classic_projected_loci"]]},ensure_ascii=False),flush=True)
-          PY
-      - name: Apply exact reversible classic reference and outline corrections
+      - name: Reproduce exact previously approved-scope candidate
         run: PYTHONPATH=scripts python "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/classic-reconciliation/build_candidate.py"
-      - name: Validate official OSIS and BRNP candidate
+      - name: Check official OSIS schema and BRNP
         run: |
           python scripts/fetch_reviewed_schema.py --directory "$RUNNER_TEMP/brnp-osis"
           python scripts/check_brnp.py "$RUNNER_TEMP/classic-candidate/mhcc.osis.xml" --kind commentary --schema "$RUNNER_TEMP/brnp-osis/osisCore.2.1.1-cw-latest.xsd" --report "$RUNNER_TEMP/classic-candidate/BRNP.json"
-      - name: Install native SWORD compiler and readers
+      - name: Install native compiler and readers
         run: |
           sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 update -qq
           sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 install -y libsword-dev libsword-utils diatheke
           g++ -std=c++17 -O2 -I/usr/include/sword scripts/sword_native_commentary_index.cpp -o "$RUNNER_TEMP/mhcc-index" -lsword
           g++ -std=c++17 -O2 -I/usr/include/sword scripts/sword_native_commentary_raw_corpus.cpp -o "$RUNNER_TEMP/mhcc-raw" -lsword
-      - name: Compare full actual native corpus and alias topology
+      - name: Compare exact native corpus
         run: PYTHONPATH=scripts python "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/classic-reconciliation/compare_candidate_native.py"
+      - name: Build deterministic versioned package and verify actual readers
+        run: PYTHONPATH=scripts python "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/classic-reconciliation/package_candidate.py"
+      - name: Inventory live witness dependencies
+        run: |
+          git grep -l -F 'sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml' -- config modules scripts tests .github/workflows sources/cleaned/commentaries/fr/hmcc-french sources/cleaned/commentaries/en/hmcc-modern ':!*.osis.xml' > "$RUNNER_TEMP/classic-candidate/WITNESS_PATHS.txt" || test "$?" = 1
+          cat "$RUNNER_TEMP/classic-candidate/WITNESS_PATHS.txt"
       - uses: actions/upload-artifact@v4
         with:
-          name: mhcc-classic-candidate-source
+          name: mhcc-classic-1.1.0-package
           path: ${{ runner.temp }}/classic-candidate/
           if-no-files-found: error
+  retain:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: mhcc-classic-1.1.0-package
+          path: ${{ runner.temp }}/classic-candidate
+      - name: Retain exact unpublished package and previous release evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/feature/mhcc-classic-reconciliation
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          root=Path.cwd()
+          src=Path(os.environ["RUNNER_TEMP"])/"classic-candidate"
+          edition=root/"sources/cleaned/commentaries/en/mhcc-crosswire"
+          previous=edition/"editorial/evidence/release-1.0.0"
+          previous.mkdir()
+          targets={"mhcc.osis.xml":edition/"mhcc.osis.xml","CLEANUP_MANIFEST.json":edition/"CLEANUP_MANIFEST.json",
+                   "review-manifest.json":root/"config/commentary-rebuilds/mhcc-crosswire.json",
+                   "metadata.json":root/"modules/mhcc-crosswire/metadata.json",
+                   "SOURCE_VALIDATION.json":root/"modules/mhcc-crosswire/SOURCE_VALIDATION.json",
+                   "SOURCE_AUDIT.json":root/"modules/mhcc-crosswire/SOURCE_AUDIT.json",
+                   "EDITORIAL.md":root/"modules/mhcc-crosswire/EDITORIAL.md",
+                   "module.conf":root/"modules/mhcc-crosswire/payload/mods.d/mhcc.conf",
+                   "release-plan.json":root/"config/release-plans/mhcc-1.0.0.json"}
+          sha=lambda path:hashlib.sha256(path.read_bytes()).hexdigest()
+          for name,path in targets.items():shutil.copyfile(path,previous/name)
+          assert sha(previous/"mhcc.osis.xml")=="6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e"
+          receipt=json.loads((src/"PACKAGE_RECEIPT.json").read_text())
+          assert receipt["status"]=="validated_unpublished_release_candidate" and not receipt["publication_approved"]
+          assert sha(src/"mhcc.osis.xml")==receipt["source_sha256"]
+          assert sha(src/"MHCC-1.1.0.zip")==receipt["package_sha256"]
+          assert all(sha(src/"payload"/name)==d for name,d in receipt["payload_sha256"].items())
+          candidate=edition/"editorial/releases/1.1.0-candidate"
+          shutil.copytree(src,candidate)
+          (candidate/"MHCC-1.1.0.zip").unlink()
+          (previous/"ARCHIVE_RECEIPT.json").write_text(json.dumps({"version":"1.0.0","files":{name:sha(previous/name) for name in targets},"source_commit":os.environ["GITHUB_SHA"]},indent=2)+"\n")
+          PY
+          git add -f -- "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/release-1.0.0/" "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/releases/1.1.0-candidate/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Retain exact validated unpublished MHCC 1.1.0 package and archive 1.0.0"
+          gh auth setup-git --hostname github.com
+          git push origin HEAD:refs/heads/feature/mhcc-classic-reconciliation
