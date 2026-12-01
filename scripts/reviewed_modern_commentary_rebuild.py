@@ -487,6 +487,12 @@ def verify_editorial_revision_candidate(directory, root, metadata, conf, plan, p
     require(review["compiler"]["compiled"] is True, "Revision compiler evidence missing")
     compiled = {Path(m["path"]).name:m["sha256"] for m in review["compiler"]["members"]
                 if not m["path"].startswith("mods.d/")}
+    # Re-read the exact retained configuration rather than trusting a
+    # caller-provided driver/version dictionary that can drift from payload.
+    from validate import parse_conf
+    conf_path=directory/"payload/mods.d"/(sid.lower()+".conf")
+    actual_sid, actual_conf=parse_conf(conf_path)
+    require(actual_sid==sid and actual_conf==conf, "Revision native metadata differs from retained configuration")
     actual=checked_zcom_payload_files(directory/"payload",sid,conf["BlockType"])
     require(set(actual)==set(package["payload_sha256"])==set(artifact["payload_sha256"])
             and len(compiled)==len(actual)-1
@@ -495,7 +501,9 @@ def verify_editorial_revision_candidate(directory, root, metadata, conf, plan, p
             and proof["candidate_sha256"]==artifact["candidate_sha256"]==digest(new)
             and proof["source_approved_osis_sha256"]==digest(new)
             and proof["package_sha256"]==package["package_sha256"]
+            and SHA.fullmatch(package["package_sha256"])
             and proof["package_size_bytes"]==package["package_size_bytes"]
+            and type(package["package_size_bytes"]) is int and package["package_size_bytes"]>0
             and proof["native_raw_corpus_sha256"]==artifact["native_raw_corpus_sha256"]==n["native_raw_corpus_sha256"]
             and proof["validation_sha256"]==plan["validation"]["sha256"]
             and proof["package_receipt_sha256"]==artifact["package_receipt_sha256"]==plan["package_receipt"]["sha256"],

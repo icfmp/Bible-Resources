@@ -11,7 +11,7 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     env:
       EDITION: sources/cleaned/commentaries/en/hmcc-modern
     steps:
@@ -109,6 +109,7 @@ jobs:
           for name,obj in (("review-manifest-candidate.json",plan),("SOURCE_VALIDATION-candidate.json",proof),("RELEASE_ARTIFACT_PROOF-candidate.json",artifact)):
               (out/name).write_text(json.dumps(obj,indent=2,sort_keys=True)+"\n")
           # These are pending templates, not an authorized active release plan.
+          meta["origin"]["source_revision"]="HMCC Modern 1.0.0 reconciled against MHCC classic 1.0.0; exact source-bound editorial revision, with inherited secondary-witness provenance"
           meta["quality"]["status"]="candidate"
           meta["quality"]["reviewed_by"]="PENDING explicit owner release authorization; source-bound candidate verified"
           release={"schema_version":1,"tag":"hmcc-modern-1.1.0","version":"1.1.0",
@@ -148,6 +149,109 @@ jobs:
           assert p["sources"]["drafting_source"]["sha256"]==hashlib.sha256((root/p["sources"]["drafting_source"]["path"]).read_bytes()).hexdigest()
           print("HMCC_FRENCH_ARCHIVE_PIN_OK")
           PY
+
+      - name: Rehearse canonical promotion with synthetic authorization in a disposable checkout
+        timeout-minutes: 8
+        run: |
+          set -euo pipefail
+          git worktree add --detach "$RUNNER_TEMP/promotion-trial" "$GITHUB_SHA"
+          cd "$RUNNER_TEMP/promotion-trial"
+          PYTHONPATH=scripts python - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          from validate import validate,parse_conf
+          from reviewed_modern_commentary_rebuild import reviewed_modern_commentary_errors
+          from build import build
+          from catalogue_release_coverage import coverage
+          from publish_reviewed_release import approved_release
+          root=Path.cwd()
+          t=Path(os.environ["RUNNER_TEMP"])
+          out=t/"revision-evidence"
+          edition=root/os.environ["EDITION"]
+          staging=edition/"editorial/releases/1.1.0-candidate"
+          module=root/"modules/hmcc-modern"
+          sha=lambda path:hashlib.sha256(path.read_bytes()).hexdigest()
+          def read(path):
+              return json.loads(path.read_text())
+          def save(path,obj):
+              path.write_text(json.dumps(obj,ensure_ascii=False,indent=2,sort_keys=True)+"\n")
+          plan=read(out/"review-manifest-candidate.json")
+          proof=read(out/"SOURCE_VALIDATION-candidate.json")
+          artifact=read(out/"RELEASE_ARTIFACT_PROOF-candidate.json")
+          meta=read(out/"metadata-candidate.json")
+          release=read(out/"release-plan-candidate.json")
+          # No credentials or public writes in this job. The values below are
+          # TEST-ONLY inputs to exercise the authorized branch of the contract.
+          # They are NEVER retained in release metadata or Git.
+          assert plan["authorization"]["publication_approved"] is False
+          trial="https://github.com/example/test-only/issues/1"
+          canonical=edition/"hmcc-modern.osis.xml"
+          shutil.copyfile(staging/"hmcc-modern.osis.xml",canonical)
+          shutil.rmtree(module/"payload")
+          shutil.copytree(staging/"payload",module/"payload")
+          assert sha(canonical)==plan["candidate"]["sha256"]
+          plan["candidate"]["path"]=canonical.relative_to(root).as_posix()
+          plan["status"]="owner_authorized_for_release"
+          plan["authorization"]={"approved_by":"Bible Resources project owner",
+              "editorial_approved":True,"publication_approved":True,"known_limitations_accepted":True,
+              "evidence_url":trial,"rights_evidence_url":trial}
+          plan["rights_components"]={k:{"cleared":True,"evidence_url":trial} for k in plan["rights_components"]}
+          proof.update(status="validated",editorial_approval_url=trial)
+          meta["quality"].update(status="approved",reviewed_by="TEST ONLY — synthetic authorization in disposable checkout")
+          meta["rights"].update(evidence_url=trial,reviewed_by="TEST ONLY — synthetic authorization")
+          release["authorization"]={"reviewed_by":"TEST ONLY — synthetic authorization","decision":"Disposable integration rehearsal only; not a publication decision",
+                                    "source_rights":"TEST ONLY — exercise existing validator","evidence_url":trial}
+          save(root/"config/commentary-rebuilds/hmcc-modern.json",plan)
+          save(module/"SOURCE_VALIDATION.json",proof)
+          save(module/"RELEASE_ARTIFACT_PROOF.json",artifact)
+          save(module/"metadata.json",meta)
+          manifest=read(staging/"CLEANUP_MANIFEST.json")
+          manifest.update(status="TEST_ONLY_disposable_rehearsal",publication_approved=False)
+          save(edition/"CLEANUP_MANIFEST.json",manifest)
+          notes=(edition/"editorial/releases/HMCC-Modern-1.1.0-RC.md").read_text()
+          (edition/"editorial/releases/HMCC-Modern-1.1.0.md").write_text(notes)
+          old_editorial=(module/"EDITORIAL.md").read_text()
+          (module/"EDITORIAL.md").write_text(old_editorial+"\n\n## 1.1.0 candidate\n\n"+notes)
+          old_plan=root/"config/release-plans/hmcc-modern-1.0.0.json"
+          old_plan.unlink()
+          target=root/"config/release-plans/hmcc-modern-1.1.0.json"
+          save(target,release)
+          snapshot=root/"catalog/v1/catalog.json"
+          catalog=read(snapshot)
+          entry=next(x for x in catalog["modules"] if x["id"]=="hmcc-modern")
+          entry["version"]="1.1.0"
+          entry["download"].update(sha256=release["package_sha256"],size_bytes=release["package_size_bytes"])
+          save(snapshot,catalog)
+          # Full repository validation, deterministic builder, catalogue and
+          # release-plan check; no publish function is invoked.
+          modules,errors=validate(root)
+          assert not errors,errors
+          dist=t/"promotion-dist"
+          build(root=root,output=dist)
+          result=coverage(root,built=dist)
+          approved_release(root,target,dist)
+          package=dist/"sword/packages/HMCCModern.zip"
+          assert sha(package)==release["package_sha256"] and package.stat().st_size==release["package_size_bytes"]
+          fr=next(x for x in catalog["modules"] if x["id"]=="hmcc-french")
+          assert sha(dist/"sword/packages/CCMH.zip")==fr["download"]["sha256"]
+          assert len([x for x in result["planned"] if x["module_id"]=="hmcc-modern"])==1
+          # Retain only the tested catalogue entry and real hash/count results,
+          # not simulated authorization or modified metadata.
+          save(out/"catalogue-entry-candidate.json",entry)
+          record={"status":"success","synthetic_authorization_only_in_disposable_checkout":True,
+                  "publication":False,"actual_publication_approved":False,"module_count":len(modules),
+                  "candidate_sha256":sha(canonical),"package_sha256":sha(package),"package_size_bytes":package.stat().st_size,
+                  "french_package_sha256":fr["download"]["sha256"],"verified_plan_count":len(result["planned"]),
+                  "validation":"repository validate, deterministic build, coverage, approved_release local check",
+                  "commit":os.environ["GITHUB_SHA"],"run_id":os.environ["GITHUB_RUN_ID"]}
+          save(out/"PROMOTION_REHEARSAL.json",record)
+          print("HMCC_PROMOTION_REHEARSAL",json.dumps(record))
+          PY
+          python -m unittest discover -s tests -p test_reviewed_modern_commentary_rebuild.py -v
+          python -m unittest discover -s tests -p test_recovered_cleaned_source_integrity.py -v
+          cd "$GITHUB_WORKSPACE"
+          git worktree remove --force "$RUNNER_TEMP/promotion-trial"
+          test -z "$(git status --porcelain --untracked-files=no)"
       - name: Regenerate tool registry without changing reviewed branch
         run: |
           python -m scripts.tool_registry --write
@@ -158,3 +262,50 @@ jobs:
           name: commentary-editorial-revision-evidence
           path: ${{ runner.temp }}/revision-evidence/
           if-no-files-found: error
+  retain:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: commentary-editorial-revision-evidence
+          path: ${{ runner.temp }}/revision-evidence
+      - name: Retain only verified pending candidate plans and receipts on feature branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/feature/hmcc-modern-1.1.0-release
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python - <<'PY'
+          import json,os,shutil
+          from pathlib import Path
+          src=Path(os.environ["RUNNER_TEMP"])/"revision-evidence"
+          dst=Path("sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.1.0-candidate")
+          p=json.loads((src/"review-manifest-candidate.json").read_text())
+          m=json.loads((src/"metadata-candidate.json").read_text())
+          r=json.loads((src/"release-plan-candidate.json").read_text())
+          receipt=json.loads((src/"PROMOTION_REHEARSAL.json").read_text())
+          assert p["authorization"]["publication_approved"] is False and m["quality"]["status"]=="candidate"
+          assert r["authorization"]["reviewed_by"]=="PENDING" and not r["authorization"]["evidence_url"]
+          assert receipt["status"]=="success" and receipt["publication"] is False and receipt["actual_publication_approved"] is False
+          assert receipt["candidate_sha256"]==p["candidate"]["sha256"] and receipt["package_sha256"]==r["package_sha256"]
+          for name in ("review-manifest-candidate.json","SOURCE_VALIDATION-candidate.json","RELEASE_ARTIFACT_PROOF-candidate.json",
+                       "metadata-candidate.json","release-plan-candidate.json","REVISION_GATE.json","PROMOTION_REHEARSAL.json","catalogue-entry-candidate.json"):
+              shutil.copyfile(src/name,dst/name)
+          for name in ("TOOL_REGISTRY.json","TOOL_REGISTRY.md"):
+              shutil.copyfile(src/name,Path("reports/tooling")/name)
+          PY
+          git add -f -- "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.1.0-candidate/"*.json reports/tooling/TOOL_REGISTRY.json reports/tooling/TOOL_REGISTRY.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Retain verified unpublished revision manifests and integration rehearsal"
+          gh auth setup-git --hostname github.com
+          git push origin HEAD:refs/heads/feature/hmcc-modern-1.1.0-release
+          echo "HMCC_INTEGRATION_RECEIPTS_COMMIT $(git rev-parse HEAD)"

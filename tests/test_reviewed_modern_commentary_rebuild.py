@@ -262,7 +262,8 @@ class EditorialRevisionReleaseContract(unittest.TestCase):
         from reviewed_compiled_commentary_rebuild import zcom_payload_paths
         hashes={}
         for name in zcom_payload_paths(self.sid,"CHAPTER"):
-            hashes[name]=self.put("modules/"+self.ident+"/payload/"+name,name.encode())["sha256"]
+            data=("["+self.sid+"]\n"+"\n".join(k+"="+v for k,v in self.conf.items())+"\n").encode() if name.startswith("mods.d/") else name.encode()
+            hashes[name]=self.put("modules/"+self.ident+"/payload/"+name,data)["sha256"]
         self.raw_digest="a"*64
         validation={"status":"success","run_url":self.run,"brnp_findings":0,
                     "candidate":{"source_sha256":old_spec["sha256"],"classic_sha256":witness["sha256"],
