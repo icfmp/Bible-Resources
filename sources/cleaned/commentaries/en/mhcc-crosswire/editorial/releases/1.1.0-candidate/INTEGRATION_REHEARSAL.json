@@ -1,0 +1,22 @@
+{
+  "candidate_sha256": "6b49161bb0602bc18ce6605062a168951a7a4a5ad86eabb3ed8cded7b1cea270",
+  "commit": "5b33a7540d0be1881d5630ee0cb21ef39b7f08fc",
+  "derivative_packages_unchanged": true,
+  "module_count": 7,
+  "native_addresses_changed": 398,
+  "negative_cases": [
+    "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/release-1.0.0/mhcc.osis.xml",
+    "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/release-1.1.0/SOURCE_LEDGER.json",
+    "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/release-1.1.0/NATIVE_RECEIPT.json",
+    "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/release-1.1.0/PACKAGE_RECEIPT.json",
+    "modules/mhcc-crosswire/payload/modules/comments/zcom/mhcc/ot.czz",
+    "unapproved review"
+  ],
+  "package_sha256": "b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5",
+  "publication_approved": false,
+  "reference_addresses_changed": 154,
+  "release_plans_verified": 7,
+  "run_id": "46697140122",
+  "status": "success",
+  "synthetic_authorization_only_in_disposable_checkout": true
+}
