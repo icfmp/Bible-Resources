@@ -1,0 +1,35 @@
+{
+  "candidate_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+  "editorial_review": {
+    "chapters_reviewed": 1189,
+    "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562",
+    "independent_third_pass": false,
+    "owner_accepted": true
+  },
+  "native_evidence_sha256": "740fa2b4798dab3f81e9ad49dd2ad5a45ae2cb3177efbee09bef1c3b59add3e1",
+  "native_raw_corpus_sha256": "bcdba7dacf96b412317658ad6ebd84cf544015b9f5a91b1f1073e61c6dad8f15",
+  "reader": {
+    "receipt": {
+      "path": "sources/cleaned/commentaries/fr/hmcc-french/editorial/CCMH_READER_VALIDATION.json",
+      "sha256": "887e0495dddb10bd575626c97c9eb6de8e88cacace308a554623f4a2fa62205a"
+    }
+  },
+  "schema_version": 1,
+  "source_inputs": {
+    "authorial_witness": {
+      "edition": "MHCC classic 1.0.0",
+      "language": "en",
+      "path": "sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml",
+      "sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e"
+    },
+    "drafting_source": {
+      "edition": "HMCC Modern 1.0.0",
+      "language": "en",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml",
+      "sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38"
+    }
+  },
+  "source_kind": "reviewed_commentary_translation",
+  "source_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+  "status": "validated"
+}

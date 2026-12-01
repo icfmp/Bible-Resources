@@ -1,0 +1,58 @@
+{
+  "authorization": {
+    "approved_by": "Bible Resources project owner",
+    "editorial_approved": true,
+    "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562",
+    "known_limitations_accepted": true,
+    "publication_approved": true,
+    "rights_evidence_url": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562"
+  },
+  "candidate": {
+    "path": "sources/cleaned/commentaries/fr/hmcc-french/hmcc-french.osis.xml",
+    "sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065"
+  },
+  "language": "fr",
+  "module_id": "hmcc-french",
+  "native_evidence": {
+    "path": "sources/cleaned/commentaries/fr/hmcc-french/editorial/CCMH_NATIVE_VALIDATION.json",
+    "sha256": "740fa2b4798dab3f81e9ad49dd2ad5a45ae2cb3177efbee09bef1c3b59add3e1"
+  },
+  "rights_components": {
+    "authorial_witness": {
+      "cleared": true,
+      "evidence_url": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC"
+    },
+    "drafting_source": {
+      "cleared": true,
+      "evidence_url": "https://github.com/icfmp/Bible-Resources/pull/272"
+    },
+    "secondary_material": {
+      "cleared": true,
+      "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562",
+      "scope": "Historical exposition only; StudyLight PD statements and separate provenance notes; no CCEL PDF or special editorial material"
+    },
+    "translation": {
+      "cleared": true,
+      "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562"
+    }
+  },
+  "schema_version": 1,
+  "source_kind": "reviewed_commentary_translation",
+  "sources": {
+    "authorial_witness": {
+      "edition": "MHCC classic 1.0.0",
+      "language": "en",
+      "path": "sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml",
+      "sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e"
+    },
+    "drafting_source": {
+      "edition": "HMCC Modern 1.0.0",
+      "language": "en",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml",
+      "sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38"
+    }
+  },
+  "status": "owner_authorized_for_release",
+  "sword_id": "CCMH",
+  "version": "1.0.0"
+}

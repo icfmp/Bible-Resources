@@ -406,7 +406,7 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "publication/release",
-      "static_reference_count": 15,
+      "static_reference_count": 16,
       "static_references": [
         "modules/lsg-1910/tools/stage_chapter_heading_hotfix.py",
         "modules/lsg-1910/tools/stage_empty_paragraph_hotfix.py",
@@ -415,6 +415,7 @@
         "scripts/publish_reviewed_release.py",
         "scripts/release_preflight.py",
         "scripts/tool_registry.py",
+        ".github/workflows/commentary-translation-candidate.yml",
         ".github/workflows/pages.yml",
         ".github/workflows/validate.yml",
         "docs/architecture/RESOURCE_PROFILES.md",
@@ -482,7 +483,7 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "publication/release",
-      "static_reference_count": 12,
+      "static_reference_count": 13,
       "static_references": [
         "modules/lsg-1910/tools/stage_chapter_heading_hotfix.py",
         "modules/lsg-1910/tools/stage_empty_paragraph_hotfix.py",
@@ -491,6 +492,7 @@
         "scripts/publish_reviewed_release.py",
         "scripts/release_preflight.py",
         "scripts/tool_registry.py",
+        ".github/workflows/commentary-translation-candidate.yml",
         ".github/workflows/pages.yml",
         ".github/workflows/validate.yml",
         "docs/workflows/PUBLISHING.md",
@@ -530,12 +532,13 @@
       "side_effects": "unknown; inspect CLI and subprocesses before use",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 10,
+      "static_reference_count": 11,
       "static_references": [
         "scripts/normalize_osis.py",
         "scripts/publish_reviewed_release.py",
         "scripts/tool_registry.py",
         ".github/workflows/brnp-review.yml",
+        ".github/workflows/commentary-translation-candidate.yml",
         ".github/workflows/lsg-chapter-heading-review.yml",
         ".github/workflows/lsg-reference-review.yml",
         ".github/workflows/lsg-v1-reviewed-candidate.yml",
@@ -1347,7 +1350,7 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "publication/release",
-      "static_reference_count": 15,
+      "static_reference_count": 16,
       "static_references": [
         "modules/lsg-1910/tools/stage_chapter_heading_hotfix.py",
         "modules/lsg-1910/tools/stage_empty_paragraph_hotfix.py",
@@ -1356,6 +1359,7 @@
         "scripts/release_preflight.py",
         "scripts/tool_registry.py",
         ".github/workflows/brnp-review.yml",
+        ".github/workflows/commentary-translation-candidate.yml",
         ".github/workflows/pages.yml",
         ".github/workflows/validate.yml",
         ".github/workflows/verify-previous-sword-release.yml",
@@ -2032,7 +2036,7 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "publication/release",
-      "static_reference_count": 7,
+      "static_reference_count": 8,
       "static_references": [
         "scripts/reviewed_modern_commentary_rebuild.py",
         "scripts/reviewed_osis_commentary_rebuild.py",
@@ -2040,6 +2044,7 @@
         "scripts/validate.py",
         "docs/workflows/PUBLISHING.md",
         "tests/test_reviewed_compiled_commentary_rebuild.py",
+        "tests/test_reviewed_modern_commentary_rebuild.py",
         "tests/test_tool_registry.py"
       ]
     },
@@ -2067,15 +2072,16 @@
       ],
       "reader_tool_signals": [],
       "release_approval": "never inferred from inventory",
-      "sha256_at_inventory": "c425bf01b719309de444d67275a7a1b5bfcfe5fa2d1a4a3dcd7cb292ab8e26df",
+      "sha256_at_inventory": "ab7cbebcb0264d4c07e06a0f29de8e066faf5d4444d666c57b1c4cec9780e617",
       "side_effects": "unknown; inspect CLI and subprocesses before use",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "publication/release",
-      "static_reference_count": 4,
+      "static_reference_count": 5,
       "static_references": [
         "scripts/check_brnp.py",
         "scripts/tool_registry.py",
         "scripts/validate.py",
+        ".github/workflows/commentary-translation-candidate.yml",
         "tests/test_reviewed_modern_commentary_rebuild.py"
       ]
     },
@@ -2729,7 +2735,7 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 23,
+      "static_reference_count": 24,
       "static_references": [
         "modules/lsg-1910/tools/stage_chapter_heading_hotfix.py",
         "modules/lsg-1910/tools/stage_empty_paragraph_hotfix.py",
@@ -2739,6 +2745,7 @@
         "scripts/release_preflight.py",
         "scripts/smoke.py",
         "scripts/tool_registry.py",
+        ".github/workflows/commentary-translation-candidate.yml",
         ".github/workflows/lsg-chapter-heading-review.yml",
         ".github/workflows/lsg-rendering-regression.yml",
         ".github/workflows/lsg-v1-reviewed-candidate.yml",
