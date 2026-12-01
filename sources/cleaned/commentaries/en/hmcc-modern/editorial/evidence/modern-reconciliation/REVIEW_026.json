@@ -1,0 +1,30 @@
+{
+  "issue": 596,
+  "scope": "Carry over documented CCMH French contextual and source-meaning decisions; 9 edits.",
+  "records": [
+    "R750",
+    "R751",
+    "R752",
+    "R753",
+    "R754",
+    "R755",
+    "R756",
+    "R757",
+    "R758"
+  ],
+  "modified_chapters": [
+    "1Chr.22",
+    "Job.5",
+    "Rev.11",
+    "Num.6",
+    "Num.24",
+    "Num.31",
+    "Col.2"
+  ],
+  "french_evidence": [
+    "RECONCILIATION_QUEUE.json Git blob bdee59ef2d10a645468b9a10b4d9b62b063af469",
+    "EDITORIAL_ADDITIONS_INVENTORY.json Git blob dbcfd6d2ced3c977e29e8443cac52e4f399f0ee0",
+    "French manuscripts 1Chr.22 Job.5 Rev.11 Num.6 Num.24 Num.31 Col.2 on published branch"
+  ],
+  "limitations": "No new primary witness claimed; inherited historical decisions retained; separate annotation transfer forthcoming."
+}
