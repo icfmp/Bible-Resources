@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R487",
+      "issue": 594,
+      "chapter": "1Tim.1",
+      "kind": "meaning",
+      "before": "Even according to Christ's glorious gospel,",
+      "after": "Even according to the gospel of the blessed God,",
+      "classic_evidence": [
+        "even according to the gospel of the blessed God"
+      ],
+      "reason": "Restore source designation."
+    },
+    {
+      "id": "R488",
+      "issue": 594,
+      "chapter": "1Tim.1",
+      "kind": "meaning",
+      "before": "He survived spiritually only because of the extraordinary <hi type=\"bold\">mercy and grace</hi> shown to him when he was <hi type=\"bold\">dead in sin</hi>.",
+      "after": "He would also have perished had God's <hi type=\"bold\">grace and mercy</hi> not been abundant toward him when he was <hi type=\"bold\">dead in sin</hi>.",
+      "classic_evidence": [
+        "if his grace and mercy had not been abundant to him when dead in sin"
+      ],
+      "reason": "Restore second condition."
+    },
+    {
+      "id": "R489",
+      "issue": 594,
+      "chapter": "1Tim.2",
+      "kind": "meaning",
+      "before": "Paul refers to the order of creation and to Eve's earlier participation in transgression.",
+      "after": "Henry takes woman's being last in creation as one reason for her subjection, and notes that she was first in the transgression.",
+      "classic_evidence": [
+        "As woman was last in the creation, which is one reason for her subjection, so she was first in the transgression."
+      ],
+      "reason": "Restore historical reasoning with attribution."
+    },
+    {
+      "id": "R490",
+      "issue": 594,
+      "chapter": "1Tim.2",
+      "kind": "meaning",
+      "before": "Women must also learn everything necessary for salvation.",
+      "after": "Women must not think themselves excused from learning what is necessary for salvation, though Henry says they must not usurp authority.",
+      "classic_evidence": [
+        "women must not think themselves excused from learning what is necessary to salvation, though they must not usurp authority."
+      ],
+      "reason": "Restore qualification."
+    },
+    {
+      "id": "R491",
+      "issue": 594,
+      "chapter": "1Tim.3",
+      "kind": "meaning",
+      "before": "Henry notes that some among the early deacons also became <hi type=\"bold\">pastors or evangelists</hi>.",
+      "after": "Henry notes that <hi type=\"bold\">pastors and evangelists</hi> were among the early deacons.",
+      "classic_evidence": [
+        "yet pastors and evangelists were among them"
+      ],
+      "reason": "Restore stated relation."
+    },
+    {
+      "id": "R492",
+      "issue": 594,
+      "chapter": "1Tim.3",
+      "kind": "meaning",
+      "before": "The great mystery of godliness concerns <hi type=\"bold\">Jesus Christ</hi>.",
+      "after": "The great mystery of godliness is <hi type=\"bold\">Jesus Christ</hi>.",
+      "classic_evidence": [
+        "The mystery of godliness is Christ."
+      ],
+      "reason": "Restore identification."
+    },
+    {
+      "id": "R493",
+      "issue": 594,
+      "chapter": "1Tim.4",
+      "kind": "meaning",
+      "before": "Such responsibilities leave little time for pursuing worldly pleasures, pointless social visits, frivolous conversation or purely decorative amusements.",
+      "after": "Such responsibilities leave no time for worldly pleasures, pointless visits or idle conversation, and little for mere amusement or ornament.",
+      "classic_evidence": [
+        "these duties leave no leisure for wordly pleasures, trifling visits, or idle conversation, and but little for what is mere amusement, and only ornamental."
+      ],
+      "reason": "Restore degree."
+    },
+    {
+      "id": "R494",
+      "issue": 594,
+      "chapter": "1Tim.5",
+      "kind": "meaning",
+      "before": "deserve <hi type=\"bold\">special honor and esteem</hi>",
+      "after": "deserve <hi type=\"bold\">double honor and esteem</hi>",
+      "classic_evidence": [
+        "worthy of double honour and esteem"
+      ],
+      "reason": "Restore double honor."
+    },
+    {
+      "id": "R495",
+      "issue": 594,
+      "chapter": "1Tim.6",
+      "kind": "meaning",
+      "before": "When they are also <hi type=\"bold\">content with their present circumstances</hi>, they already have enough.",
+      "after": "When they are also <hi type=\"bold\">content with their present circumstances</hi>, they already have enough; and all truly godly people are content.",
+      "classic_evidence": [
+        "and all truly godly people are content."
+      ],
+      "reason": "Restore assertion."
+    },
+    {
+      "id": "R496",
+      "issue": 594,
+      "chapter": "1Tim.6",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Grace is the beginning and pledge of glory</hi>.",
+      "after": "Grace includes all that is good; <hi type=\"bold\">grace is the beginning and pledge of glory</hi>.",
+      "classic_evidence": [
+        "Grace includes all that is good, and grace is an earnest, a beginning of glory"
+      ],
+      "reason": "Restore scope."
+    },
+    {
+      "id": "R497",
+      "issue": 594,
+      "chapter": "2Tim.1",
+      "kind": "meaning",
+      "before": "The gospel is a precious deposit entrusted to believers.",
+      "after": "Christian doctrine is a deposit entrusted to us, of unspeakable value in itself and unspeakable benefit to us.",
+      "classic_evidence": [
+        "The Christian doctrine is a trust committed to us; it is of unspeakable value in itself, and will be of unspeakable advantage to us."
+      ],
+      "reason": "Restore value and benefit."
+    },
+    {
+      "id": "R498",
+      "issue": 594,
+      "chapter": "2Tim.2",
+      "kind": "meaning",
+      "before": "When dishonorable vessels are removed, those God approves are prepared for his service.",
+      "after": "When dishonorable vessels are cast out to be destroyed, the others will be filled with all the fullness of God.",
+      "classic_evidence": [
+        "When the vessels of dishonour are cast out to be destroyed, the others will be filled with all the fulness of God."
+      ],
+      "reason": "Restore both outcomes."
+    },
+    {
+      "id": "R499",
+      "issue": 594,
+      "chapter": "2Tim.2",
+      "kind": "meaning",
+      "before": "but we cannot expect a crown unless we compete <hi type=\"bold\">according to the rules</hi>.",
+      "after": "but those who strive <hi type=\"bold\">according to the rules</hi> will be crowned at last.",
+      "classic_evidence": [
+        "But those who strive lawfully shall be crowned at last."
+      ],
+      "reason": "Restore affirmative promise."
+    },
+    {
+      "id": "R500",
+      "issue": 594,
+      "chapter": "2Tim.3",
+      "kind": "meaning",
+      "before": "The greatest education children can receive begins with Scripture.",
+      "after": "Those who would gain true learning must obtain it from Scripture.",
+      "classic_evidence": [
+        "those who would get true learning, must get it out of the Scriptures."
+      ],
+      "reason": "Restore necessity."
+    },
+    {
+      "id": "R501",
+      "issue": 594,
+      "chapter": "2Tim.4",
+      "kind": "meaning",
+      "before": "weaken the evidence of their faith and may approach death troubled by uncertainty.",
+      "after": "darken the evidence of their interest in Christ, and may expect uncertainty and distress to cloud and trouble their last hours.",
+      "classic_evidence": [
+        "his evidence of interest in Christ will be darkened, and uncertainty and distress may be expected to cloud and harass his last hours."
+      ],
+      "reason": "Restore interest in Christ and distress."
+    },
+    {
+      "id": "R502",
+      "issue": 594,
+      "chapter": "Titus.1",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Love of money</hi> lay beneath their actions.",
+      "after": "For <hi type=\"bold\">the love of money is the root of all evil</hi>.",
+      "classic_evidence": [
+        "for the love of money is the root of all evil"
+      ],
+      "reason": "Restore scriptural allusion."
+    },
+    {
+      "id": "R503",
+      "issue": 594,
+      "chapter": "Titus.2",
+      "kind": "meaning",
+      "before": "Their conduct should prevent <hi type=\"bold\">God's word from being dishonored</hi>.",
+      "after": "Their conduct should prevent <hi type=\"bold\">God's word from being blasphemed</hi>.",
+      "classic_evidence": [
+        "that the word of God may not be blasphemed"
+      ],
+      "reason": "Restore force."
+    },
+    {
+      "id": "R504",
+      "issue": 594,
+      "chapter": "Titus.3",
+      "kind": "meaning",
+      "before": "God remains righteous and upholds his own law because Christ has satisfied divine justice. The sinner cannot earn such acceptance.",
+      "after": "In justifying a sinner through the gospel, God is gracious to that sinner and just to himself and his law. Since forgiveness comes through perfect righteousness and Christ has satisfied justice, the sinner cannot earn it.",
+      "classic_evidence": [
+        "God, in justifying a sinner in the way of the gospel, is gracious to him, yet just to himself and his law."
+      ],
+      "reason": "Restore grace and justice."
+    },
+    {
+      "id": "R505",
+      "issue": 594,
+      "chapter": "Phlm.1",
+      "kind": "meaning",
+      "before": "A key sign of repentance is a desire to fulfill duties formerly neglected.",
+      "after": "One great evidence of true repentance is returning to fulfill duties formerly neglected.",
+      "classic_evidence": [
+        "One great evidence of true repentance consists in returning to practise the duties which have been neglected."
+      ],
+      "reason": "Restore action."
+    },
+    {
+      "id": "R506",
+      "issue": 594,
+      "chapter": "Phlm.1",
+      "kind": "meaning",
+      "before": "so that we may receive his righteousness",
+      "after": "so that we may receive the reward of his righteousness",
+      "classic_evidence": [
+        "that we might receive the reward of his righteousness"
+      ],
+      "reason": "Restore reward."
+    },
+    {
+      "id": "R507",
+      "issue": 594,
+      "chapter": "Heb.1",
+      "kind": "meaning",
+      "before": "Because of who Jesus is, <hi type=\"bold\">his suffering possessed sufficient worth to satisfy the honor of God</hi> offended by human sin.",
+      "after": "The glory of Christ's person and nature gave <hi type=\"bold\">his sufferings such merit as to make full satisfaction to God's honor</hi>, which human sins had infinitely injured and affronted.",
+      "classic_evidence": [
+        "The glory of His person and nature, gave to his sufferings such merit as was a full satisfaction to the honour of God, who suffered an infinite injury and affront by the sins of men."
+      ],
+      "reason": "Restore full satisfaction and infinite affront."
+    },
+    {
+      "id": "R508",
+      "issue": 594,
+      "chapter": "Heb.1",
+      "kind": "meaning",
+      "before": "Angels are servants who carry out God's will. But <hi type=\"bold\">Christ is God</hi>: without deity he could not have accomplished the Mediator's work or worn his crown.",
+      "after": "Angels are servants who carry out God's will. Let us acknowledge and honor <hi type=\"bold\">Christ as God</hi>: without deity he could not have accomplished the Mediator's work or worn his crown.",
+      "classic_evidence": [
+        "And let us own and honour him as God; for if he had not been God, he had never done the Mediator's work, and had never worn the Mediator's crown."
+      ],
+      "reason": "Restore exhortation."
+    },
+    {
+      "id": "R509",
+      "issue": 594,
+      "chapter": "Heb.2",
+      "kind": "meaning",
+      "before": "An angel could not provide an appropriate sacrifice for <hi type=\"bold\">human sins</hi>.",
+      "after": "The nature of angels could not provide an atoning sacrifice for <hi type=\"bold\">human sin</hi>.",
+      "classic_evidence": [
+        "the nature of angels could not be an atoning sacrifice for the sin of man."
+      ],
+      "reason": "Restore atonement and nature."
+    },
+    {
+      "id": "R510",
+      "issue": 594,
+      "chapter": "Heb.2",
+      "kind": "meaning",
+      "before": "The Son took <hi type=\"bold\">our human nature</hi>, despite fully knowing the suffering and death involved.",
+      "after": "The wonderful love of God is shown in that the Son readily took <hi type=\"bold\">our human nature</hi>, though he fully knew how he must suffer and die in it.",
+      "classic_evidence": [
+        "Here the wonderful love of God appeared, that, when Christ knew what he must suffer in our nature, and how he must die in it, yet he readily took it upon him."
+      ],
+      "reason": "Restore love and willingness."
+    },
+    {
+      "id": "R511",
+      "issue": 594,
+      "chapter": "Heb.3",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Perseverance gives evidence of the genuineness of our faith</hi>.",
+      "after": "<hi type=\"bold\">Perseverance in faith is the best evidence of the genuineness of our faith</hi>.",
+      "classic_evidence": [
+        "Perseverance in faith is the best evidence of the sincerity of our faith."
+      ],
+      "reason": "Restore superlative."
+    },
+    {
+      "id": "R512",
+      "issue": 594,
+      "chapter": "Heb.3",
+      "kind": "meaning",
+      "before": "the warning of everlasting misery",
+      "after": "the fear of God's wrath and everlasting misery",
+      "classic_evidence": [
+        "the fear of God's wrath and eternal misery"
+      ],
+      "reason": "Restore wrath."
+    },
+    {
+      "id": "R513",
+      "issue": 594,
+      "chapter": "Heb.4",
+      "kind": "meaning",
+      "before": "Labor for God makes final rest more satisfying.",
+      "after": "Sweet and satisfying rest will follow diligent labor, and labor now will make that rest more pleasant when it comes.",
+      "classic_evidence": [
+        "After due and diligent labour, sweet and satisfying rest shall follow; and labour now, will make that rest more pleasant when it comes."
+      ],
+      "reason": "Restore certainty."
+    },
+    {
+      "id": "R514",
+      "issue": 594,
+      "chapter": "Heb.5",
+      "kind": "meaning",
+      "before": "and can lead them back from error and suffering.",
+      "after": "and has the tenderness to lead them back from the bypaths of error, sin and misery.",
+      "classic_evidence": [
+        "one who has tenderness to lead them back from the by-paths of error, sin, and misery."
+      ],
+      "reason": "Restore sin and tenderness."
+    },
+    {
+      "id": "R515",
+      "issue": 594,
+      "chapter": "Heb.6",
+      "kind": "meaning",
+      "before": "Warn seriously against apostasy, but <hi type=\"bold\">do not unnecessarily terrorize weak believers or discourage those who have fallen and now repent</hi>.",
+      "after": "Let us beware of every approach to the terrible gulf of apostasy and warn others, while keeping close to God's word and taking care <hi type=\"bold\">not to wound or terrify the weak or discourage those who have fallen and now repent</hi>.",
+      "classic_evidence": [
+        "We should ourselves beware, and caution others, of every approach near to a gulf so awful as apostacy; yet in doing this we should keep close to the word of God, and be careful not to wound and terrify the weak, or discourage the fallen and penitent."
+      ],
+      "reason": "Restore scriptural safeguard."
+    },
+    {
+      "id": "R516",
+      "issue": 594,
+      "chapter": "Heb.7",
+      "kind": "meaning",
+      "before": "The new covenant gives Christ's church clearer knowledge, fuller liberty and richer privileges.",
+      "after": "The better covenant brought the church and every believer into clearer light, more perfect liberty and more abundant privileges.",
+      "classic_evidence": [
+        "The better covenant brought the church and every believer into clearer light, more perfect liberty, and more abundant privileges."
+      ],
+      "reason": "Restore individual scope."
+    },
+    {
+      "id": "R517",
+      "issue": 594,
+      "chapter": "Heb.8",
+      "kind": "meaning",
+      "before": "Forgiveness opens the door to every other spiritual blessing, while unforgiven sin blocks mercy and brings judgment.",
+      "after": "Forgiveness prevents judgment and opens a wide door to every spiritual blessing, while unforgiven sin blocks mercy and brings judgment.",
+      "classic_evidence": [
+        "unpardoned sin hinders mercy, and pulls down judgments; but the pardon of sin prevents judgment, and opens a wide door to all spiritual blessings."
+      ],
+      "reason": "Restore prevention of judgment."
+    },
+    {
+      "id": "R518",
+      "issue": 594,
+      "chapter": "Heb.9",
+      "kind": "meaning",
+      "before": "Nothing weakens gospel faith more than undermining",
+      "after": "Nothing destroys gospel faith more than weakening",
+      "classic_evidence": [
+        "Nothing more destroys the faith of the gospel, than by any means to weaken"
+      ],
+      "reason": "Restore force."
+    },
+    {
+      "id": "R519",
+      "issue": 594,
+      "chapter": "Heb.9",
+      "kind": "meaning",
+      "before": "We should present our spiritual offerings as <hi type=\"bold\">sprinkled and purified by Christ's blood</hi>.",
+      "after": "Let us ascribe all genuine good works to the same cause that secures them for us, and present our spiritual offerings as <hi type=\"bold\">sprinkled and purified by Christ's blood</hi>.",
+      "classic_evidence": [
+        "May we ascribe all real good works to the same all-procuring cause, and offer our spiritual sacrifices as sprinkled with Christ's blood, and so purified from their defilement."
+      ],
+      "reason": "Restore cause of good works."
+    },
+    {
+      "id": "R520",
+      "issue": 594,
+      "chapter": "Heb.10",
+      "kind": "meaning",
+      "before": "The righteousness he brought and the sacrifice he offered once have <hi type=\"bold\">lasting, eternal power</hi>.",
+      "after": "The righteousness he brought and the sacrifice he offered once have <hi type=\"bold\">eternal power</hi>, and his salvation will never be done away.",
+      "classic_evidence": [
+        "The righteousness brought in, and the sacrifice once offered by Christ, are of eternal power, and his salvation shall never be done away."
+      ],
+      "reason": "Restore permanence."
+    },
+    {
+      "id": "R521",
+      "issue": 594,
+      "chapter": "Heb.10",
+      "kind": "meaning",
+      "before": "Dying after refusing divine mercy is more dreadful than suffering ordinary punishment.",
+      "after": "What punishment can be more severe than dying without mercy? To die by the very mercy and grace one has despised.",
+      "classic_evidence": [
+        "But what punishment can be sorer than to die without mercy? We answer, to die by mercy, by the mercy and grace which they have despised."
+      ],
+      "reason": "Restore contrast."
+    },
+    {
+      "id": "R522",
+      "issue": 594,
+      "chapter": "Heb.11",
+      "kind": "meaning",
+      "before": "Worldly pleasures become sinful whenever enjoying them requires turning from God and his people.",
+      "after": "Most worldly pleasures are pleasures of sin, and they always are when we cannot enjoy them without forsaking God and his people.",
+      "classic_evidence": [
+        "The pleasures of this world are for the most part the pleasures of sin; they are always so when we cannot enjoy them without deserting God and his people."
+      ],
+      "reason": "Restore both propositions."
+    },
+    {
+      "id": "R523",
+      "issue": 594,
+      "chapter": "Heb.11",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Rahab's actions demonstrated her faith</hi>",
+      "after": "<hi type=\"bold\">By her works Rahab declared herself to be righteous</hi>",
+      "classic_evidence": [
+        "By her works Rahab declared herself to be just."
+      ],
+      "reason": "Restore declared righteousness."
+    },
+    {
+      "id": "R524",
+      "issue": 594,
+      "chapter": "Heb.12",
+      "kind": "meaning",
+      "before": "Although enemies may cause our troubles, God our heavenly Father can use those troubles as <hi type=\"bold\">fatherly correction</hi>.",
+      "after": "Though enemies and persecutors may be instruments of our suffering, these are <hi type=\"bold\">divine chastisements</hi>; our heavenly Father has his hand in them all and a wise purpose in each.",
+      "classic_evidence": [
+        "Though their enemies and persecutors may be instruments to inflict sufferings, yet they are Divine chastisements; their heavenly Father has his hand in all, and his wise end to answer by all."
+      ],
+      "reason": "Restore divine agency."
+    },
+    {
+      "id": "R525",
+      "issue": 594,
+      "chapter": "Heb.12",
+      "kind": "meaning",
+      "before": "But peace and holiness must remain together: there is no genuine peace in continuing sin.",
+      "after": "But peace and holiness go together; there can be no true peace without holiness.",
+      "classic_evidence": [
+        "But peace and holiness go together; there can be not right peace without holiness."
+      ],
+      "reason": "Restore necessity."
+    },
+    {
+      "id": "R526",
+      "issue": 594,
+      "chapter": "Heb.13",
+      "kind": "meaning",
+      "before": "receive their ministers' counsel insofar as it agrees with that standard.",
+      "after": "receive their ministers' instructions as God's word, which works in believers, insofar as their teaching agrees with that standard.",
+      "classic_evidence": [
+        "so far as the ministers teach according to that rule, they ought to receive their instructions as the word of God, which works in those that believe."
+      ],
+      "reason": "Restore conditional reception."
+    },
+    {
+      "id": "R527",
+      "issue": 594,
+      "chapter": "Jas.1",
+      "kind": "meaning",
+      "before": "Likewise, divine testing reveals the corruption already present in us; God is <hi type=\"bold\">not its author</hi>.",
+      "after": "Afflictions sent by God are designed to draw out our graces, not our corruptions; God is <hi type=\"bold\">not the author of sin</hi>.",
+      "classic_evidence": [
+        "Afflictions, as sent by God, are designed to draw out our graces, but not our corruptions."
+      ],
+      "reason": "Restore purpose."
+    },
+    {
+      "id": "R528",
+      "issue": 594,
+      "chapter": "Jas.2",
+      "kind": "meaning",
+      "before": "An opinion about the gospel, without obedience, is not living faith.",
+      "after": "An opinion about or assent to the gospel, without works, is not faith.",
+      "classic_evidence": [
+        "an opinion, or assent to the gospel, without works, is not faith."
+      ],
+      "reason": "Restore distinction."
+    },
+    {
+      "id": "R529",
+      "issue": 594,
+      "chapter": "Jas.3",
+      "kind": "meaning",
+      "before": "Some sins diminish with age as opportunities decrease. But uncontrolled speech can grow worse when physical strength fails and people become increasingly irritable, bitter or dissatisfied.",
+      "after": "Other sins diminish with age, but this sin often grows worse: we grow more irritable and fretful as natural strength declines and the days come when we have no pleasure in them.",
+      "classic_evidence": [
+        "Other sins decay with age, this many times gets worse; we grow more froward and fretful, as natural strength decays, and the days come on in which we have no pleasure."
+      ],
+      "reason": "Restore warning."
+    },
+    {
+      "id": "R530",
+      "issue": 594,
+      "chapter": "Jas.3",
+      "kind": "meaning",
+      "before": "Let us depend on God's grace, refuse to <hi type=\"bold\">bless and curse with the same tongue</hi>, and strive for consistency between speech and behavior.",
+      "after": "Let us depend on God's grace and refuse to <hi type=\"bold\">bless and curse with the same tongue</hi>. The tongue contradicts itself when it professes to adore God's perfections and refer all things to him, yet condemns even good people because they use different words and expressions.",
+      "classic_evidence": [
+        "That man's tongue confutes itself, which at one time pretends to adore the perfections of God, and to refer all things to him; and at another time condemns even good men, if they do not use the same words and expressions."
+      ],
+      "reason": "Restore omitted example."
+    },
+    {
+      "id": "R531",
+      "issue": 594,
+      "chapter": "Jas.4",
+      "kind": "meaning",
+      "before": "An enemy can be reconciled, but a settled attitude of hostility must itself be abandoned.",
+      "after": "An enemy can be reconciled, but enmity itself can never be reconciled.",
+      "classic_evidence": [
+        "An enemy may be reconciled, but \"enmity\" never can be reconciled."
+      ],
+      "reason": "Restore distinction."
+    },
+    {
+      "id": "R532",
+      "issue": 594,
+      "chapter": "Jas.5",
+      "kind": "meaning",
+      "before": "minister's absolution, words of exhortation or religious ceremony",
+      "after": "minister's absolution, words of exhortation or the sacrament",
+      "classic_evidence": [
+        "a minister's absolution and exhortation, or the sacrament"
+      ],
+      "reason": "Restore specific warning."
+    },
+    {
+      "id": "R533",
+      "issue": 594,
+      "chapter": "1Pet.1",
+      "kind": "meaning",
+      "before": "The hope of this inheritance ought to show in the believer's demeanor and conduct.",
+      "after": "This well-grounded hope of salvation is an active and living principle of obedience in the believer's soul.",
+      "classic_evidence": [
+        "this well-grounded hope of salvation, is an active and living principle of obedience in the soul of the believer."
+      ],
+      "reason": "Restore operative principle."
+    },
+    {
+      "id": "R534",
+      "issue": 594,
+      "chapter": "1Pet.1",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Gold loses material in the refining fire; faith may gain firmness and strength through testing.</hi>",
+      "after": "<hi type=\"bold\">Gold loses material in the refining fire; faith is made firm and increased through troubles and afflictions.</hi>",
+      "classic_evidence": [
+        "faith is made firm, and multiplied, by troubles and afflictions."
+      ],
+      "reason": "Restore indicative."
+    },
+    {
+      "id": "R535",
+      "issue": 594,
+      "chapter": "1Pet.2",
+      "kind": "meaning",
+      "before": "In Peter's time many servants were <hi type=\"bold\">enslaved people</hi>",
+      "after": "In Peter's time servants were generally <hi type=\"bold\">enslaved people</hi>",
+      "classic_evidence": [
+        "Servants in those days generally were slaves"
+      ],
+      "reason": "Restore historical scope."
+    },
+    {
+      "id": "R536",
+      "issue": 594,
+      "chapter": "1Pet.2",
+      "kind": "meaning",
+      "before": "Christ was wounded and crucified as the sacrifice for sin; by his wounds the diseases of our souls are healed.",
+      "after": "Here is also our justification: Christ was wounded and crucified as a sacrifice for our sins, and by his wounds the diseases of our souls are healed.",
+      "classic_evidence": [
+        "And our justification; Christ was bruised and crucified as a sacrifice for our sins, and by his stripes the diseases of our souls are cured."
+      ],
+      "reason": "Restore justification."
+    },
+    {
+      "id": "R537",
+      "issue": 594,
+      "chapter": "1Pet.3",
+      "kind": "meaning",
+      "before": "Noah's rescue in the ark through the flood pictured the rescue of true believers through <hi type=\"bold\">the Holy Spirit's saving work</hi>.",
+      "after": "Noah's temporal rescue in the ark through the flood pictured the eternal salvation of true believers through <hi type=\"bold\">the baptism of the Holy Spirit</hi>.",
+      "classic_evidence": [
+        "That temporal salvation by the ark was a type of the eternal salvation of believers by baptism of the Holy Spirit."
+      ],
+      "reason": "Restore temporal/eternal distinction."
+    },
+    {
+      "id": "R538",
+      "issue": 594,
+      "chapter": "1Pet.4",
+      "kind": "meaning",
+      "before": "This does <hi type=\"bold\">not</hi> mean God's purpose or promise of salvation is uncertain.",
+      "after": "This does <hi type=\"bold\">not</hi> mean God's purpose or its fulfillment is uncertain.",
+      "classic_evidence": [
+        "This does not mean that the purpose and performance of God are uncertain"
+      ],
+      "reason": "Restore fulfillment."
+    },
+    {
+      "id": "R539",
+      "issue": 594,
+      "chapter": "1Pet.5",
+      "kind": "meaning",
+      "before": "These cares become deeply harmful when they arise from unbelief, torment the mind, prevent us from doing our duty and steal the joy of serving God.",
+      "after": "These cares are burdensome and often very sinful when they arise from unbelief and distrust, torment and distract the mind, prevent us from doing our duty and hinder our delight in serving God.",
+      "classic_evidence": [
+        "These are burdensome, and often very sinful, when they arise from unbelief and distrust, when they torture and distract the mind, unfit us for duties, and hinder our delight in the service of God."
+      ],
+      "reason": "Restore moral qualification."
+    },
+    {
+      "id": "R540",
+      "issue": 594,
+      "chapter": "1Pet.5",
+      "kind": "meaning",
+      "before": "All lasting spiritual consolation comes from God and the Holy Spirit.",
+      "after": "All the golden mines of spiritual comfort and good are God's, and the Spirit himself is his. Will he not supply what is fitting for us if we humbly attend to him and entrust our provision to his wisdom and love?",
+      "classic_evidence": [
+        "The golden mines of all spiritual comfort and good are wholly his, and the Spirit itself. Then, will he not furnish what is fit for us, if we humbly attend on him, and lay the care of providing for us, upon his wisdom and love?"
+      ],
+      "reason": "Restore image and exhortation."
+    },
+    {
+      "id": "R541",
+      "issue": 594,
+      "chapter": "2Pet.1",
+      "kind": "meaning",
+      "before": "God is pleased with Christ and accepts people <hi type=\"bold\">in him</hi>.",
+      "after": "God is well pleased with Christ and with us <hi type=\"bold\">in him</hi>. This is the promised Messiah, through whom all who believe in him will be accepted and saved.",
+      "classic_evidence": [
+        "God is well pleased with Christ, and with us in him. This is the Messiah who was promised, through whom all who believe in him shall be accepted and saved."
+      ],
+      "reason": "Restore acceptance and salvation."
+    },
+    {
+      "id": "R542",
+      "issue": 594,
+      "chapter": "2Pet.1",
+      "kind": "meaning",
+      "before": "Fulfilled prophecies concerning Christ and his church testify to Christianity's truth.",
+      "after": "Prophecies already fulfilled in Christ's person and salvation, and in the great concerns of the church and the world, form an unanswerable proof of the truth of Christianity.",
+      "classic_evidence": [
+        "And the prophecies already fulfilled in the person and salvation of Christ, and in the great concerns of the church and the world, form an unanswerable proof of the truth of Christianity."
+      ],
+      "reason": "Restore scope and strength."
+    },
+    {
+      "id": "R543",
+      "issue": 594,
+      "chapter": "2Pet.1",
+      "kind": "meaning",
+      "before": "with all their clarity, simplicity and power from God.",
+      "after": "with all the plainness, simplicity, power and propriety of their words and expressions coming from God.",
+      "classic_evidence": [
+        "all the plainness and simplicity, all the power and all the propriety of the words and expressions, come from God."
+      ],
+      "reason": "Restore propriety."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted comparison of both Corinthian epistles against pinned source packets. Exact whole-master verification pending. Same-editor review only; not exhaustive verse-by-verse review. No publication."
+}

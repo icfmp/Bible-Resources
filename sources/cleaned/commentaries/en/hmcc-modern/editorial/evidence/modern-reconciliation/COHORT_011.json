@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R347",
+      "issue": 593,
+      "chapter": "1Cor.1",
+      "kind": "meaning",
+      "before": "Preaching that lost sinners are saved through the suffering and death of God's Son seems foolish to those moving toward destruction.",
+      "after": "Preaching that lost sinners are saved through the suffering and death of God's Son, when explained and faithfully applied, seems foolish to those on the road to destruction.",
+      "classic_evidence": [
+        "The preaching of salvation for lost sinners by the sufferings and death of the Son of God, if explained and faithfully applied, appears foolishness to those in the way to destruction."
+      ],
+      "reason": "Restore condition of faithful explanation and application."
+    },
+    {
+      "id": "R348",
+      "issue": 593,
+      "chapter": "1Cor.1",
+      "kind": "meaning",
+      "before": "History shows that this wisdom could not discover or preserve a right knowledge of God the Creator.",
+      "after": "The outcome has shown that human wisdom is foolishness and cannot discover or retain the knowledge of God as Creator.",
+      "classic_evidence": [
+        "the event has shown that human wisdom is folly, and is unable to find or retain the knowledge of God as the Creator."
+      ],
+      "reason": "Restore explicit folly."
+    },
+    {
+      "id": "R349",
+      "issue": 593,
+      "chapter": "1Cor.1",
+      "kind": "meaning",
+      "before": "Plain proclamation of Christ continues to distinguish those responding to God's saving grace from those refusing it.",
+      "after": "The gospel always has been, and always will be, foolishness to all on the road to destruction. Christ's message plainly delivered has always been a reliable test by which people may learn what road they are traveling.",
+      "classic_evidence": [
+        "The gospel ever was, and ever will be, foolishness to all in the road to destruction.",
+        "The message of Christ, plainly delivered, ever has been a sure touchstone by which men may learn what road they are travelling."
+      ],
+      "reason": "Restore omitted assertion and purpose of the test."
+    },
+    {
+      "id": "R350",
+      "issue": 593,
+      "chapter": "1Cor.2",
+      "kind": "meaning",
+      "before": "Henry sees here testimony to <hi type=\"bold\">the Holy Spirit's true deity and distinct personhood</hi>.",
+      "after": "Henry sees here the clearest testimony to both <hi type=\"bold\">the Holy Spirit's true deity and distinct personhood</hi>.",
+      "classic_evidence": [
+        "This is most clear testimony, both to the real Godhead and the distinct person of the Holy Spirit."
+      ],
+      "reason": "Restore strength of testimony."
+    },
+    {
+      "id": "R351",
+      "issue": 593,
+      "chapter": "1Cor.3",
+      "kind": "meaning",
+      "before": "Only things consistent with the foundation should be placed upon it.",
+      "after": "Nothing should be laid upon it except what the foundation can bear and what is consistent with it.",
+      "classic_evidence": [
+        "Nothing must be laid upon it, but what the foundation will bear, and what is of a piece with it."
+      ],
+      "reason": "Restore both conditions."
+    },
+    {
+      "id": "R352",
+      "issue": 593,
+      "chapter": "1Cor.3",
+      "kind": "meaning",
+      "before": "Others build things that cannot survive the coming test, though they profess the same good foundation.",
+      "after": "Others build upon the good foundation things that will not survive the coming day of testing.",
+      "classic_evidence": [
+        "Others build on the good foundation what will not abide the test, when the day of trail comes."
+      ],
+      "reason": "Restore actual building rather than mere profession."
+    },
+    {
+      "id": "R353",
+      "issue": 593,
+      "chapter": "1Cor.5",
+      "kind": "meaning",
+      "before": "Corrupt principles and sinful practices, if left uncorrected, can <hi type=\"bold\">harm the whole church</hi>.",
+      "after": "Corrupt principles and examples, if left uncorrected, would <hi type=\"bold\">harm the whole church</hi>.",
+      "classic_evidence": [
+        "Corrupt principles and examples, if not corrected, would hurt the whole church."
+      ],
+      "reason": "Restore consequence and examples."
+    },
+    {
+      "id": "R354",
+      "issue": 593,
+      "chapter": "1Cor.8",
+      "kind": "meaning",
+      "before": "Without <hi type=\"bold\">holy love and godly affections</hi>, all our knowledge is worthless.",
+      "after": "Without <hi type=\"bold\">holy affections</hi>, all human knowledge is worthless.",
+      "classic_evidence": [
+        "Without holy affections all human knowledge is worthless."
+      ],
+      "reason": "Restore universal scope."
+    },
+    {
+      "id": "R355",
+      "issue": 593,
+      "chapter": "1Cor.9",
+      "kind": "meaning",
+      "before": "It is a minister's honor to deny personal advantage in order to serve Christ and lead people to salvation.",
+      "after": "It is a minister's glory to deny themselves in order to serve Christ and save souls.",
+      "classic_evidence": [
+        "It is the glory of a minister to deny himself, that he may serve Christ and save souls."
+      ],
+      "reason": "Restore self-denial and authorial expression."
+    },
+    {
+      "id": "R356",
+      "issue": 593,
+      "chapter": "1Cor.10",
+      "kind": "meaning",
+      "before": "When we hold firmly to him, temptation cannot finally defeat us.",
+      "after": "We cannot fall through temptation if we hold firmly to him.",
+      "classic_evidence": [
+        "We cannot fall by temptation, if we cleave fast to him."
+      ],
+      "reason": "Restore conditional promise without added finally."
+    },
+    {
+      "id": "R357",
+      "issue": 593,
+      "chapter": "1Cor.13",
+      "kind": "meaning",
+      "before": "Paul described the effects of love so that we can examine whether <hi type=\"bold\">this grace is present in our hearts</hi>.",
+      "after": "Paul described the effects of love so that we can know whether <hi type=\"bold\">we have this grace</hi>, and if we do not, so that we may not rest until we have it.",
+      "classic_evidence": [
+        "Some of the effects of charity are stated, that we may know whether we have this grace; and that if we have not, we may not rest till we have it."
+      ],
+      "reason": "Restore exhortation."
+    },
+    {
+      "id": "R358",
+      "issue": 593,
+      "chapter": "1Cor.13",
+      "kind": "meaning",
+      "before": "Christian love is <hi type=\"bold\">evidence of regeneration</hi>, a test of our profession of faith in Jesus Christ.",
+      "after": "Christian love is <hi type=\"bold\">clear proof of regeneration</hi>, a test of our professed faith in Jesus Christ.",
+      "classic_evidence": [
+        "This love is a clear proof of regeneration, and is a touchstone of our professed faith in Christ."
+      ],
+      "reason": "Restore strength."
+    },
+    {
+      "id": "R359",
+      "issue": 593,
+      "chapter": "1Cor.16",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Whoever does not love the Lord Jesus Christ remains without the remedy of salvation</hi>.",
+      "after": "<hi type=\"bold\">Those who do not love the Lord Jesus Christ must perish without remedy</hi>.",
+      "classic_evidence": [
+        "Those who love not the Lord Jesus Christ, must perish without remedy."
+      ],
+      "reason": "Restore final warning."
+    },
+    {
+      "id": "R360",
+      "issue": 593,
+      "chapter": "2Cor.1",
+      "kind": "meaning",
+      "before": "while his consolations anticipate <hi type=\"bold\">everlasting joy</hi>.",
+      "after": "while his consolations are a pledge of <hi type=\"bold\">everlasting joy</hi>.",
+      "classic_evidence": [
+        "and the comforts of the Spirit are an earnest of everlasting joy."
+      ],
+      "reason": "Restore pledge parallelism."
+    },
+    {
+      "id": "R361",
+      "issue": 593,
+      "chapter": "2Cor.2",
+      "kind": "meaning",
+      "before": "We have no sufficient strength in ourselves; our sufficiency comes from God",
+      "after": "Of ourselves we have no strength at all; all our sufficiency comes from God",
+      "classic_evidence": [
+        "of ourselves we have no strength at all; all our sufficiency is of God."
+      ],
+      "reason": "Restore absolute dependence."
+    },
+    {
+      "id": "R362",
+      "issue": 593,
+      "chapter": "2Cor.3",
+      "kind": "meaning",
+      "before": "The written law exposes sin and announces its curse and death.",
+      "after": "The letter of the law is the ministry of death.",
+      "classic_evidence": [
+        "the letter of the law is the ministration of death"
+      ],
+      "reason": "Restore direct formulation."
+    },
+    {
+      "id": "R363",
+      "issue": 593,
+      "chapter": "2Cor.3",
+      "kind": "meaning",
+      "before": "But merely possessing the outward words or forms of the <hi type=\"bold\">gospel</hi> also leaves a person unchanged when the Holy Spirit does not give life through them.",
+      "after": "If we rest only in the letter of the <hi type=\"bold\">gospel</hi>, we shall be no better for it; but the Holy Spirit gives spiritual life and eternal life.",
+      "classic_evidence": [
+        "if we rest only in the letter of the gospel, we shall not be the better for so doing: but the Holy Spirit gives life spiritual, and life eternal."
+      ],
+      "reason": "Restore both forms of life."
+    },
+    {
+      "id": "R364",
+      "issue": 593,
+      "chapter": "2Cor.3",
+      "kind": "meaning",
+      "before": "The old covenant ministry revealed human guilt and God's just anger.",
+      "after": "The Old Testament dispensation was the ministry of death, but the New Testament that of life. The law revealed sin and God's wrath and curse; it showed us a God above us and a God against us.",
+      "classic_evidence": [
+        "The Old Testament dispensation was the ministration of death, but the New Testament of life.",
+        "The law made known sin, and the wrath and curse of God; it showed us a God above us, and a God against us"
+      ],
+      "reason": "Restore full law/gospel contrast."
+    },
+    {
+      "id": "R365",
+      "issue": 593,
+      "chapter": "2Cor.3",
+      "kind": "meaning",
+      "before": "It shows the righteousness God provides through faith and explains the mercy and forgiveness available <hi type=\"bold\">through Jesus Christ</hi>, leading to eternal life.",
+      "after": "In it God's righteousness by faith is revealed, showing that the righteous will live by faith. It makes known God's grace and mercy <hi type=\"bold\">through Jesus Christ</hi> for obtaining forgiveness of sins and eternal life.",
+      "classic_evidence": [
+        "Therein the righteousness of God by faith is revealed; and this shows us that the just shall live by his faith; this makes known the grace and mercy of God through Jesus Christ, for obtaining the forgiveness of sins and eternal life."
+      ],
+      "reason": "Restore the righteous living by faith."
+    },
+    {
+      "id": "R366",
+      "issue": 593,
+      "chapter": "2Cor.3",
+      "kind": "meaning",
+      "before": "But even the New Testament becomes merely a <hi type=\"bold\">dead letter</hi>",
+      "after": "But even the New Testament will be a <hi type=\"bold\">killing letter</hi>",
+      "classic_evidence": [
+        "But even the New Testament will be a killing letter"
+      ],
+      "reason": "Restore distinction between dead and killing."
+    },
+    {
+      "id": "R367",
+      "issue": 593,
+      "chapter": "2Cor.6",
+      "kind": "meaning",
+      "before": "choose wicked people as their closest companions",
+      "after": "join in friendship and acquaintance with wicked people and unbelievers",
+      "classic_evidence": [
+        "We should not join in friendship and acquaintance with wicked men and unbelievers."
+      ],
+      "reason": "Restore stated scope; explicit recognition of unavoidable encounters remains."
+    },
+    {
+      "id": "R368",
+      "issue": 593,
+      "chapter": "2Cor.8",
+      "kind": "meaning",
+      "before": "Henry expressly rejects a forced <hi type=\"bold\">leveling that would destroy private ownership</hi>; such a system, he argues, would remove the opportunity for voluntary generosity.",
+      "after": "Henry rejects a <hi type=\"bold\">leveling that would destroy property</hi>, for in that case there could be no exercise of charity.",
+      "classic_evidence": [
+        "not such a levelling as would destroy property, for in such a case there could be no exercise of charity."
+      ],
+      "reason": "Restore source language without added restriction."
+    },
+    {
+      "id": "R369",
+      "issue": 593,
+      "chapter": "2Cor.9",
+      "kind": "meaning",
+      "before": "Acts of charity show whether our professed submission to the gospel is real.",
+      "after": "We must show the reality of our submission to the gospel through acts of charity.",
+      "classic_evidence": [
+        "We must show the reality of our subjection to the gospel, by works of charity."
+      ],
+      "reason": "Restore duty."
+    },
+    {
+      "id": "R370",
+      "issue": 593,
+      "chapter": "2Cor.11",
+      "kind": "meaning",
+      "before": "Henry argues that Satan's servants can sometimes present <hi type=\"bold\">the law alone</hi> or <hi type=\"bold\">the gospel alone</hi> in misleading ways.",
+      "after": "Henry says that Satan will allow his ministers to preach either <hi type=\"bold\">the law</hi> or <hi type=\"bold\">the gospel</hi> separately.",
+      "classic_evidence": [
+        "Satan will allow his ministers to preach either the law or the gospel separately"
+      ],
+      "reason": "Restore authorial assertion."
+    },
+    {
+      "id": "R371",
+      "issue": 593,
+      "chapter": "2Cor.11",
+      "kind": "meaning",
+      "before": "The test of a sound system is whether it teaches the law as rightly understood and upheld <hi type=\"bold\">through faith in Christ's righteousness and atoning work, together with participation in his Spirit</hi>.",
+      "after": "The law as established <hi type=\"bold\">through faith in Christ's righteousness and atoning work, together with participation in his Spirit</hi>, is the test of every false system.",
+      "classic_evidence": [
+        "but the law as established by faith in Christ's righteousness and atonement, and the partaking of his Spirit, is the test of every false system."
+      ],
+      "reason": "Restore Henry's criterion."
+    },
+    {
+      "id": "R372",
+      "issue": 593,
+      "chapter": "2Cor.12",
+      "kind": "meaning",
+      "before": "Satan meant it for evil, but <hi type=\"bold\">God overruled it for good</hi>.",
+      "after": "Satan sent it for evil, but <hi type=\"bold\">God designed it and overruled it for good</hi>.",
+      "classic_evidence": [
+        "a messenger of Satan which he sent for evil; but God designed it, and overruled it for good."
+      ],
+      "reason": "Restore divine design as well as overruling."
+    },
+    {
+      "id": "R373",
+      "issue": 593,
+      "chapter": "2Cor.13",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">his resurrection and living power</hi> revealed that he was truly divine.",
+      "after": "<hi type=\"bold\">his resurrection and life</hi> showed his divine power.",
+      "classic_evidence": [
+        "but his resurrection and life showed his Divine power."
+      ],
+      "reason": "Restore divine power; complete inline anchor below."
+    },
+    {
+      "id": "R374",
+      "issue": 593,
+      "chapter": "2Cor.13",
+      "kind": "meaning",
+      "before": "Paul's blessing asks that believers receive every benefit made available through <hi type=\"bold\">the free grace and favor of Jesus Christ</hi>, purposed by <hi type=\"bold\">the Father's free love</hi>, and <hi type=\"bold\">applied and given by the Holy Spirit</hi>.",
+      "after": "Paul's blessing asks that believers share in every benefit Christ has purchased through <hi type=\"bold\">his free grace and favor</hi>, purposed by <hi type=\"bold\">the Father's free love</hi>, and <hi type=\"bold\">applied and given by the Holy Spirit</hi>.",
+      "classic_evidence": [
+        "He wishes that they may partake all the benefits which Christ of his free grace and favour has purchased; the Father out of his free love has purposed; and the Holy Ghost applies and bestows."
+      ],
+      "reason": "Restore purchase."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted comparison of both Corinthian epistles against pinned source packets. Exact whole-master verification pending. Same-editor review only; not exhaustive verse-by-verse review. No publication."
+}

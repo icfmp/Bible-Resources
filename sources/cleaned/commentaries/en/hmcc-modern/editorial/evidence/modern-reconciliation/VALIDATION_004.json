@@ -1,0 +1,633 @@
+{
+  "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46591017782",
+  "tested_commit": "d84eefdfe118c2bb48d067e9dbab11b813f0c7c8",
+  "job_id": 142448573150,
+  "status": "success",
+  "candidate": {
+    "source_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+    "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+    "candidate_sha256": "f4a2cdcd9dc58a41578d5c22edcb249442fc81dd641964fa318cfa5bfa3c309f",
+    "chapters": 1189,
+    "changed_chapters": 46,
+    "edits": 85,
+    "issues": {
+      "588": 1,
+      "589": 17,
+      "590": 21,
+      "597": 8,
+      "598": 2,
+      "600": 5,
+      "602": 8,
+      "603": 1,
+      "604": 1,
+      "605": 21
+    },
+    "kinds": {
+      "meaning": 66,
+      "restoration": 3,
+      "introduction": 8,
+      "link": 8
+    },
+    "book_intros_before": 55,
+    "book_intros_after": 63,
+    "references_before": 1209,
+    "references_after": 1217,
+    "exact_reversible_anchors": true,
+    "unchanged_scopes_and_notes": true,
+    "publication": false
+  },
+  "native": {
+    "expected_verse_keys": 28792,
+    "actual_verse_keys": 28792,
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "missing_key_samples": [],
+    "extra_key_samples": [],
+    "native_intro_keys": 1255,
+    "native_top_keys": 2,
+    "native_raw_corpus_sha256": "b1322d28c5b664ff17c98dac309131a4a1c69e801f9ef2e3118b056e3cc05883",
+    "unique_raw_bodies": 5305,
+    "unparseable_unique_raw_bodies": 0,
+    "sections": 4049,
+    "intro_and_outline_blocks": 1250,
+    "expected_adjacent_range_links": 24742,
+    "native_adjacent_range_links_missing": 0,
+    "missing_alias_samples": [],
+    "checks": {
+      "section_text_pass": 4049,
+      "section_reference_pass": 4049,
+      "section_note_pass": 4049,
+      "intro_text_pass": 1250,
+      "intro_reference_pass": 1250,
+      "intro_note_pass": 1250
+    },
+    "failure_counts": {},
+    "failure_samples": [],
+    "publication": false,
+    "whitespace_insensitive_substring_and_ordered_reference_note_containment_only": true
+  },
+  "compiler": {
+    "compiled": true,
+    "module_id": "HMCCModernQA",
+    "members": [
+      {
+        "path": "mods.d/hmcc-qa.conf",
+        "bytes": 295,
+        "sha256": "e233637227ea7fd57b77f2b2c56b98bfb8c5a61bac6f4f3ab6815654e18d123c"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/nt.czs",
+        "bytes": 3456,
+        "sha256": "c0ca35d1028b6bbd5595c7660733bc5058bb816c05fe1285b45c6f0f50c4b8ca"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/nt.czv",
+        "bytes": 82460,
+        "sha256": "bf2a32106f02db192bdedb18480fc01c632578127ff54e93e908f29e22900c65"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/nt.czz",
+        "bytes": 1132534,
+        "sha256": "17acf4c073c117bb6547fcaf3fa975439dcc8559432decdcce262dc9d7039b18"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/ot.czs",
+        "bytes": 11628,
+        "sha256": "79266c6fc2d3a2227410f6166687fe3ef0f511deb9fe4efe08b622c9779f21bb"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/ot.czv",
+        "bytes": 241150,
+        "sha256": "3c26991fcf0beb841176624d3bd794ab8387f5f6e2eeef4016c5d239d47e7f33"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/ot.czz",
+        "bytes": 2867216,
+        "sha256": "cb40ff322f6707c6e534f87cd080705e3e3638321a8480514c5fb31adea43f37"
+      }
+    ],
+    "publication": false
+  },
+  "brnp_findings": 0,
+  "introduction_inventory": {
+    "before": 223,
+    "after": 231,
+    "atypical_before": {
+      "Gen.37": [
+        "Original chapter outline — explicit verse-label corrections"
+      ],
+      "Gen.38": [
+        "Original chapter heading"
+      ],
+      "Exod.1": [
+        "Exodus — Book introduction (Modern English production candidate)",
+        "Original chapter outline — corrected verse references"
+      ],
+      "Exod.22": [
+        "Original heading"
+      ],
+      "Exod.36": [
+        "Original heading"
+      ],
+      "Exod.37": [
+        "Original heading"
+      ],
+      "Lev.11": [
+        "Original chapter heading"
+      ],
+      "Lev.12": [
+        "Original heading"
+      ],
+      "Lev.15": [
+        "Original heading"
+      ],
+      "Lev.18": [
+        "Original heading"
+      ],
+      "Lev.19": [
+        "Original heading"
+      ],
+      "Lev.21": [
+        "Original heading"
+      ],
+      "Lev.22": [
+        "Original heading"
+      ],
+      "Num.2": [
+        "Original heading"
+      ],
+      "Num.31": [
+        "Original chapter outline — explicit verse-label corrections"
+      ],
+      "Deut.23": [
+        "Original chapter outline — explicit verse-label corrections"
+      ],
+      "Deut.32": [
+        "Original chapter outline — explicit verse-label corrections"
+      ],
+      "Josh.7": [
+        "Original chapter outline — explicit verse-label corrections"
+      ],
+      "Josh.16": [
+        "Original heading"
+      ],
+      "Judg.18": [
+        "Original heading"
+      ],
+      "Judg.19": [
+        "Original heading"
+      ],
+      "Judg.20": [
+        "Original heading"
+      ],
+      "Judg.21": [
+        "Original heading"
+      ],
+      "2Sam.2": [
+        "Original chapter outline — explicit verse-label corrections"
+      ],
+      "2Sam.22": [
+        "Original heading"
+      ],
+      "1Chr.2": [
+        "Original heading"
+      ],
+      "1Chr.3": [
+        "Original heading"
+      ],
+      "1Chr.4": [
+        "Original heading"
+      ],
+      "1Chr.5": [
+        "Original heading"
+      ],
+      "1Chr.6": [
+        "Original heading"
+      ],
+      "1Chr.7": [
+        "Original heading"
+      ],
+      "1Chr.8": [
+        "Original heading"
+      ],
+      "1Chr.9": [
+        "Original heading"
+      ],
+      "1Chr.10": [
+        "Original heading"
+      ],
+      "1Chr.14": [
+        "Original heading"
+      ],
+      "1Chr.17": [
+        "Original heading"
+      ],
+      "1Chr.18": [
+        "Original heading"
+      ],
+      "1Chr.19": [
+        "Original heading"
+      ],
+      "1Chr.20": [
+        "Original heading"
+      ],
+      "1Chr.21": [
+        "Original heading"
+      ],
+      "1Chr.24": [
+        "Original heading"
+      ],
+      "1Chr.25": [
+        "Original heading"
+      ],
+      "1Chr.26": [
+        "Original heading"
+      ],
+      "2Chr.1": [
+        "Original heading"
+      ],
+      "2Chr.2": [
+        "Original heading"
+      ],
+      "2Chr.3": [
+        "Original heading"
+      ],
+      "2Chr.4": [
+        "Original heading"
+      ],
+      "2Chr.6": [
+        "Original heading"
+      ],
+      "2Chr.7": [
+        "Original heading"
+      ],
+      "2Chr.8": [
+        "Original heading"
+      ],
+      "2Chr.10": [
+        "Original heading"
+      ],
+      "2Chr.12": [
+        "Original heading"
+      ],
+      "2Chr.13": [
+        "Original heading"
+      ],
+      "2Chr.14": [
+        "Original heading"
+      ],
+      "2Chr.15": [
+        "Original heading"
+      ],
+      "2Chr.16": [
+        "Original heading"
+      ],
+      "2Chr.17": [
+        "Original heading"
+      ],
+      "2Chr.18": [
+        "Original heading"
+      ],
+      "2Chr.19": [
+        "Original heading"
+      ],
+      "2Chr.22": [
+        "Original heading"
+      ],
+      "2Chr.23": [
+        "Original heading"
+      ],
+      "2Chr.27": [
+        "Original heading"
+      ],
+      "2Chr.28": [
+        "Original heading"
+      ],
+      "2Chr.31": [
+        "Original heading"
+      ],
+      "2Chr.34": [
+        "Original heading"
+      ],
+      "Neh.1": [
+        "Nehemiah — Book introduction (Modern English candidate)",
+        "Original heading"
+      ],
+      "Neh.3": [
+        "Original heading"
+      ],
+      "Neh.11": [
+        "Original heading"
+      ],
+      "Esth.10": [
+        "Original heading"
+      ],
+      "Job.25": [
+        "Original heading"
+      ],
+      "Job.39": [
+        "Original heading"
+      ],
+      "Job.41": [
+        "Original heading"
+      ],
+      "Ps.11": [
+        "Original heading"
+      ],
+      "Ps.12": [
+        "Original heading"
+      ],
+      "Ps.13": [
+        "Original heading"
+      ],
+      "Ps.14": [
+        "Original heading"
+      ],
+      "Ps.15": [
+        "Original heading"
+      ],
+      "Ps.16": [
+        "Original heading"
+      ],
+      "Ps.20": [
+        "Original heading"
+      ],
+      "Ps.23": [
+        "Original heading"
+      ],
+      "Ps.26": [
+        "Original heading"
+      ],
+      "Ps.29": [
+        "Original heading"
+      ],
+      "Ps.37": [
+        "Original heading",
+        "Original source divisions"
+      ],
+      "Ps.42": [
+        "Original heading",
+        "Original source divisions"
+      ],
+      "Ps.43": [
+        "Original heading"
+      ],
+      "Ps.44": [
+        "Original heading",
+        "Original source divisions"
+      ],
+      "Ps.45": [
+        "Original heading",
+        "Original source divisions"
+      ],
+      "Ps.47": [
+        "Original heading",
+        "Original source divisions"
+      ],
+      "Ps.48": [
+        "Original heading",
+        "Original source divisions"
+      ],
+      "Ps.53": [
+        "Original heading"
+      ],
+      "Ps.67": [
+        "Original heading"
+      ],
+      "Ps.70": [
+        "Original heading"
+      ],
+      "Ps.93": [
+        "Original heading"
+      ],
+      "Ps.100": [
+        "Original heading"
+      ],
+      "Ps.101": [
+        "Original heading"
+      ],
+      "Ps.108": [
+        "Original source heading"
+      ],
+      "Ps.110": [
+        "Original heading"
+      ],
+      "Ps.111": [
+        "Original heading"
+      ],
+      "Ps.112": [
+        "Original heading"
+      ],
+      "Ps.113": [
+        "Original heading"
+      ],
+      "Ps.114": [
+        "Original heading"
+      ],
+      "Ps.117": [
+        "Original heading"
+      ],
+      "Ps.119": [
+        "Original authorial introduction"
+      ],
+      "Ps.121": [
+        "Original heading"
+      ],
+      "Ps.123": [
+        "Original heading"
+      ],
+      "Ps.127": [
+        "Original heading"
+      ],
+      "Ps.128": [
+        "Original heading"
+      ],
+      "Ps.131": [
+        "Original heading"
+      ],
+      "Ps.133": [
+        "Original heading"
+      ],
+      "Ps.134": [
+        "Original heading"
+      ],
+      "Ps.142": [
+        "Original heading"
+      ],
+      "Ps.150": [
+        "Original heading"
+      ],
+      "Prov.1": [
+        "Proverbs — Separate book introduction (Modern English candidate)"
+      ],
+      "Prov.10": [
+        "Original chapter-level introductory comment"
+      ],
+      "Eccl.5": [
+        "Original chapter outline — explicit verse-label corrections"
+      ],
+      "Isa.12": [
+        "Original heading"
+      ],
+      "Isa.15": [
+        "Original heading"
+      ],
+      "Isa.18": [
+        "Original heading"
+      ],
+      "Isa.20": [
+        "Original heading"
+      ],
+      "Isa.36": [
+        "Original source statement"
+      ],
+      "Isa.37": [
+        "Original source statement"
+      ],
+      "Isa.39": [
+        "Original source statement"
+      ],
+      "Jer.19": [
+        "Original source statement"
+      ],
+      "Jer.24": [
+        "Original source heading"
+      ],
+      "Jer.45": [
+        "Original heading"
+      ],
+      "Jer.47": [
+        "Original heading"
+      ],
+      "Lam.2": [
+        "Original heading"
+      ],
+      "Lam.3": [
+        "Original heading"
+      ],
+      "Lam.4": [
+        "Original heading"
+      ],
+      "Lam.5": [
+        "Original heading"
+      ],
+      "Ezek.3": [
+        "Original chapter outline — explicit verse-label corrections"
+      ],
+      "Ezek.9": [
+        "Original heading"
+      ],
+      "Ezek.15": [
+        "Original heading"
+      ],
+      "Ezek.16": [
+        "Original heading"
+      ],
+      "Ezek.23": [
+        "Original heading"
+      ],
+      "Ezek.26": [
+        "Original heading"
+      ],
+      "Ezek.35": [
+        "Original heading"
+      ],
+      "Ezek.40": [
+        "Original heading"
+      ],
+      "Ezek.41": [
+        "Original source structure"
+      ],
+      "Ezek.42": [
+        "Original source structure"
+      ],
+      "Ezek.43": [
+        "Original source structure"
+      ],
+      "Ezek.44": [
+        "Original source structure"
+      ],
+      "Ezek.45": [
+        "Original source structure"
+      ],
+      "Ezek.46": [
+        "Original source structure"
+      ],
+      "Ezek.47": [
+        "Original source structure"
+      ],
+      "Ezek.48": [
+        "Original source structure"
+      ],
+      "Dan.11": [
+        "Original heading"
+      ],
+      "Hos.3": [
+        "Original heading"
+      ],
+      "Amos.1": [
+        "Amos — Book introduction (Modern English candidate)",
+        "Original heading"
+      ],
+      "Luke.17": [
+        "Original chapter outline — explicit verse-label corrections"
+      ],
+      "John.5": [
+        "Jesus teaches about life and judgment (verses 24–47)"
+      ],
+      "John.6": [
+        "Jesus teaches about the bread of life (verses 28–65)"
+      ],
+      "John.7": [
+        "Jesus teaches publicly at the feast (verses 14–39)"
+      ],
+      "John.8": [
+        "Jesus speaks with the Pharisees (verses 12–59)"
+      ],
+      "John.13": [
+        "Jesus commands the disciples to love one another (verses 31–38)"
+      ],
+      "John.14": [
+        "Christ's further promises of comfort (verses 18–31)"
+      ],
+      "John.17": [
+        "Christ prays for his disciples and all believers (verses 11–26)"
+      ],
+      "John.18": [
+        "Jesus stands before Pilate (verses 28–40)"
+      ],
+      "Acts.2": [
+        "Peter preaches to the people (verses 14–36)"
+      ],
+      "Acts.3": [
+        "Peter addresses the crowd (verses 12–26)"
+      ],
+      "Acts.7": [
+        "Stephen defends himself from Israel's history (verses 1–50)"
+      ],
+      "Acts.13": [
+        "Paul preaches in Pisidian Antioch (verses 14–41)"
+      ]
+    },
+    "new_keys": [
+      "Gal.1",
+      "Hab.1",
+      "Hag.1",
+      "Mal.1",
+      "Matt.1",
+      "Nah.1",
+      "Zech.1",
+      "Zeph.1"
+    ],
+    "additional_case_insensitive_book_titles": [
+      {
+        "chapter": "Prov.1",
+        "label": "Proverbs — Separate book introduction (Modern English candidate)"
+      }
+    ],
+    "book_introductions_before": 56,
+    "book_introductions_after": 64
+  },
+  "reader": "diatheke Luke 5:12 readback",
+  "limitations": "Exact source-bound candidate, same-editor review only; note and reference containment, not independent editorial certification or actual GUI click/style verification. Unresolved contextual and placement decisions retained. No release."
+}

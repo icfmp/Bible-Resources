@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "status": "source_path_relocation_only",
+  "source_edition": "HMCC Modern 1.0.0",
+  "old_path": "sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml",
+  "new_path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/hmcc-modern.osis.xml",
+  "source_git_blob": "5a060fe516d9715e868f27e315be3981ac6eb215",
+  "source_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "source_size_bytes": 5596387,
+  "unchanged_french_source_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+  "original_files": [
+    {
+      "path": "config/commentary-rebuilds/hmcc-french.json",
+      "git_blob": "9f78a1fcacf4286fb9fcbd222b397274647323a5",
+      "occurrences": 1
+    },
+    {
+      "path": "modules/hmcc-french/SOURCE_VALIDATION.json",
+      "git_blob": "f3870d184b13310ca5b6bb2ec4152bd28cea00ad",
+      "occurrences": 1
+    },
+    {
+      "path": "sources/cleaned/commentaries/fr/hmcc-french/CLEANUP_MANIFEST.json",
+      "git_blob": "007dd0faca73f95aa6250909cff256b54e1cc7f2",
+      "occurrences": 1
+    },
+    {
+      "path": "sources/cleaned/commentaries/fr/hmcc-french/editorial/TRANSLATION_HANDOFF.json",
+      "git_blob": "28420722c9d101ee2f300e91b6fe0d868c8d75b4",
+      "occurrences": 1
+    },
+    {
+      "path": "sources/cleaned/commentaries/fr/hmcc-french/editorial/BATCH_WORKFLOW.md",
+      "git_blob": "c419873b9c3603387049da3d95570d5c895e5e7a",
+      "occurrences": 2
+    },
+    {
+      "path": ".github/workflows/commentary-translation-candidate.yml",
+      "git_blob": "d3bd7848504b7f17d8759ed12659ff307aa276a2",
+      "occurrences": 1
+    }
+  ],
+  "original_files_commit": "e34d2d1d940412a59ec1fd2dd16456e6dcdd8a54",
+  "scope": "Relocate exact historical drafting-source pin; no change to translation, package, native or reader receipt, authorization or release plan. Prior files retained in Git history."
+}

@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R001",
+      "issue": 588,
+      "chapter": "Luke.5",
+      "kind": "meaning",
+      "before": "<p>Henry encourages such a person to come to Jesus confidently, yet humbly submitting the matter to his mercy.</p>",
+      "after": "<p>Yes, he will. Speak not with doubt, but humbly entrust the matter to Christ.</p>",
+      "classic_evidence": [
+        "Yes, he will.",
+        "Speak not as doubting, but as humbly referring the matter to Christ."
+      ],
+      "reason": "Restore explicit assurance."
+    },
+    {
+      "id": "R002",
+      "issue": 600,
+      "chapter": "Lev.12",
+      "kind": "meaning",
+      "before": "has become bound up with the transmission of sin and misery throughout the fallen human family.",
+      "after": "has become a dreadful curse to the fallen human race, transmitting sin and misery.",
+      "classic_evidence": [
+        "is become to the fallen race a direful curse, and communicates sin and misery"
+      ],
+      "reason": "Restore the force of the curse; preceding exception unchanged."
+    },
+    {
+      "id": "R003",
+      "issue": 600,
+      "chapter": "Lev.27",
+      "kind": "meaning",
+      "before": "Through them, the gospel was proclaimed to Israel and, in this sense, to us as well",
+      "after": "Through these institutions the gospel is preached to us as well as to Israel",
+      "classic_evidence": [
+        "for unto us, by these institutions, is the gospel preached, as well as unto them"
+      ],
+      "reason": "Remove added qualification."
+    },
+    {
+      "id": "R004",
+      "issue": 600,
+      "chapter": "Num.12",
+      "kind": "meaning",
+      "before": "the least person in the kingdom of heaven enjoys a greater privilege",
+      "after": "the least person in the kingdom of heaven is greater than Moses",
+      "classic_evidence": [
+        "yet he that is least in the kingdom of heaven, is greater than he"
+      ],
+      "reason": "Restore direct comparison."
+    },
+    {
+      "id": "R005",
+      "issue": 600,
+      "chapter": "Deut.12",
+      "kind": "meaning",
+      "before": "Jesus declared that true worshipers are accepted when they worship God <hi type=\"bold\">in spirit and truth</hi>",
+      "after": "Jesus declared that those who worship God <hi type=\"bold\">in sincerity and truth</hi> are accepted as true worshipers",
+      "classic_evidence": [
+        "who worship God in sincerity and truth"
+      ],
+      "reason": "Preserve Henry's paraphrase."
+    },
+    {
+      "id": "R006",
+      "issue": 600,
+      "chapter": "Josh.6",
+      "kind": "meaning",
+      "before": "Her relatives were spared with her. In this Henry sees a picture of the salvation that comes to a household through faith in Christ",
+      "after": "All her relatives were saved with her; thus faith in Christ brings salvation to the household",
+      "classic_evidence": [
+        "All her kindred were saved with her; thus faith in Christ brings salvation to the house"
+      ],
+      "reason": "Restore direct authorial application."
+    },
+    {
+      "id": "R007",
+      "issue": 598,
+      "chapter": "Matt.3",
+      "kind": "restoration",
+      "before": "<p>The secondary witness also includes a reference to <hi type=\"bold\"><reference osisRef=\"Zech.13.1\">Zechariah 13:1</reference></hi> at this point; the exact original-native placement and relevance of that reference require verification, rather than silent correction.</p>",
+      "after": "<p>Those whose work is to call others to mourn for sin and put it to death ought themselves to live serious lives, practicing self-denial and despising the world. By setting this example for others, John prepared the way for Christ.</p><p>Many came to John's baptism, but few remained true to the profession they made. There may be many eager hearers where there are few true believers. Curiosity and a love of novelty and variety may bring many to hear good preaching and move them for a time, though they never submit to its power.</p><p>Those who received John's teaching showed their repentance by confessing their sins. Only those who are brought to acknowledge their guilt with sorrow and shame are ready to receive Jesus Christ as their righteousness.</p><p>The blessings of the kingdom of heaven, now at hand, were then sealed to them by baptism. John washed them with water as a sign that God would cleanse them from all their iniquities. This indicated that all were defiled by nature and practice and could not be admitted among God's people unless they were washed from their sins in the fountain Christ was to open (<hi type=\"bold\"><reference osisRef=\"Zech.13.1\">Zechariah 13:1</reference></hi>).</p>",
+      "classic_evidence": [
+        "Those whose business it is to call others to mourn for sin, and to mortify it",
+        "Many came to John's baptism, but few kept to the profession they made.",
+        "Those who received John's doctrine, testified their repentance by confessing their sins.",
+        "The benefits of the kingdom of heaven, now at hand, were thereupon sealed to them by baptism.",
+        "unless washed from their sins in the fountain Christ was to open"
+      ],
+      "reason": "Restore all omitted closing applications; relocate the same attested Zech.13.1 reference from obsolete editorial caution to its original semantic anchor. Record superseded caution here."
+    },
+    {
+      "id": "R008",
+      "issue": 598,
+      "chapter": "Zech.8",
+      "kind": "restoration",
+      "before": "<p>He expected future events to explain it still more fully.</p>",
+      "after": "<p>He expected future events to explain it still more fully.</p><p>It is good to be with those who have God with them. If we take God as our God, we must take his people as our people and be willing to share their lot.</p><p>But let no one think that mere zeal for either Jews or Gentiles can take the place of personal religion.</p><p>Let us be living letters of Christ, known and read by all, so that others may wish to go with us and share our portion in the realms of blessedness.</p>",
+      "classic_evidence": [
+        "It is good to be with those who have God with them",
+        "mere zeal, either for Jews or Gentiles",
+        "Let us be living epistles of Christ, known and read of all men"
+      ],
+      "reason": "Restore complete omitted conclusion."
+    },
+    {
+      "id": "R009",
+      "issue": 597,
+      "chapter": "Nah.1",
+      "kind": "introduction",
+      "before": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "after": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Nahum — Book introduction</title><p>This prophet announces the certain and approaching destruction of the Assyrian empire, especially of Nineveh, which he describes in great detail. Along with this he offers comfort to his countrymen, encouraging them to trust in God.</p></div><div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "classic_evidence": [
+        "This prophet denounces the certain and approaching destruction of the Assyrian empire, particularly of Nineveh, which is described very minutely. Together with this is consolation for his countrymen, encouraging them to trust in God."
+      ],
+      "reason": "Restore distinct classic introduction before chapter outline; no reference added."
+    },
+    {
+      "id": "R010",
+      "issue": 597,
+      "chapter": "Hab.1",
+      "kind": "introduction",
+      "before": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "after": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Habakkuk — Book introduction</title><p>The subject of this prophecy is the destruction of Judea and Jerusalem because of the people's sins, and the comfort of the faithful amid national calamities.</p></div><div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "classic_evidence": [
+        "The subject of this prophecy is the destruction of Judea and Jerusalem for the sins of the people, and the consolation of the faithful under national calamities."
+      ],
+      "reason": "Restore distinct classic introduction before chapter outline; no reference added."
+    },
+    {
+      "id": "R011",
+      "issue": 597,
+      "chapter": "Zeph.1",
+      "kind": "introduction",
+      "before": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "after": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Zephaniah — Book introduction</title><p>Zephaniah urges repentance, foretells the destruction of the Jews' enemies, and comforts the godly among them with promises of future blessings, the restoration of their nation, and the flourishing of the church in the latter days.</p></div><div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "classic_evidence": [
+        "Zephaniah excites to repentance, foretells the destruction of the enemies of the Jews, and comforts the pious among them with promises of future blessings, the restoration of their nation, and the prosperity of the church in the latter days."
+      ],
+      "reason": "Restore distinct classic introduction before chapter outline; no reference added."
+    },
+    {
+      "id": "R012",
+      "issue": 597,
+      "chapter": "Hag.1",
+      "kind": "introduction",
+      "before": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "after": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Haggai — Book introduction</title><p>After the return from captivity, Haggai was sent to encourage the people to rebuild the temple and to rebuke their neglect. To encourage them in this undertaking, they are assured that the glory of the second temple will far exceed that of the first because Christ, the Desire of all nations, will appear in it.</p></div><div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "classic_evidence": [
+        "After the return from captivity, Haggai was sent to encourage the people to rebuild the temple, and to reprove their neglect. To encourage their undertaking, the people are assured that the glory of the second temple shall far exceed that of the first, by the appearing therein of Christ, the Desire of all nations."
+      ],
+      "reason": "Restore distinct classic introduction before chapter outline; no reference added."
+    },
+    {
+      "id": "R013",
+      "issue": 597,
+      "chapter": "Zech.1",
+      "kind": "introduction",
+      "before": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "after": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Zechariah — Book introduction</title><p>This prophecy is relevant to everyone. Its purpose is to rebuke sin and warn the unrepentant of God's judgments, and to encourage those who feared God by assuring them of the mercy God had in store for his church, especially the coming of the Messiah and the establishment of his kingdom in the world.</p></div><div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "classic_evidence": [
+        "This prophecy is suitable to all, as the scope is to reprove for sin, and threaten God's judgments against the impenitent, and to encourage those that feared God, with assurances of the mercy God had in store for his church, and especially of the coming of the Messiah, and the setting up his kingdom in the world."
+      ],
+      "reason": "Restore distinct classic introduction before chapter outline; no reference added."
+    },
+    {
+      "id": "R014",
+      "issue": 597,
+      "chapter": "Mal.1",
+      "kind": "introduction",
+      "before": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "after": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Malachi — Book introduction</title><p>Malachi was the last of the prophets and is thought to have prophesied in 420 BC. He rebukes the priests and the people for the evil practices into which they had fallen, and calls them to repentance and reformation, promising the blessings to be given at the coming of the Messiah.</p><p>Now that prophecy was about to cease, he speaks clearly of the Messiah as near at hand and directs God's people to remember the law of Moses while awaiting the gospel of Christ.</p></div><div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "classic_evidence": [
+        "Malachi was the last of the prophets, and is supposed to have prophesied B.C. 420.",
+        "He reproves the priests and the people for the evil practices into which they had fallen, and invites them to repentance and reformation, with promises of the blessings to be bestowed at the coming of the Messiah.",
+        "And now that prophecy was to cease, he speaks clearly of the Messiah, as nigh at hand, and directs the people of God to keep in rememberance the law of Moses, while they were in expectation of the gospel of Christ."
+      ],
+      "reason": "Restore distinct classic introduction before chapter outline; no reference added."
+    },
+    {
+      "id": "R015",
+      "issue": 597,
+      "chapter": "Matt.1",
+      "kind": "introduction",
+      "before": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "after": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Matthew — Book introduction</title><p>Matthew, also called Levi, was before his conversion a publican, or tax collector under the Romans at Capernaum. He is generally held to have written his Gospel before the other evangelists. The contents of this Gospel and the testimony of ancient writers show that it was written primarily for the Jewish nation.</p><p>The Jews regarded the fulfillment of prophecy as strong evidence, and so Matthew gives it special attention. He selects particularly those parts of our Savior's history and teaching best suited to awaken the Jewish nation to an awareness of their sins, remove their mistaken expectations of an earthly kingdom, humble their pride and self-conceit, teach them the spiritual nature and extent of the gospel, and prepare them for the admission of the Gentiles into the church.</p></div><div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "classic_evidence": [
+        "Matthew, surnamed Levi, before his conversion was a publican, or tax-gatherer under the Romans at Capernaum.",
+        "He is generally allowed to have written his Gospel before any other of the evangelists.",
+        "The contents of this Gospel, and the evidence of ancient writers, show that it was written primarily for the use of the Jewish nation.",
+        "The fulfilment of prophecy was regarded by the Jews as strong evidence, therefore this is especially dwelt upon by St. Matthew.",
+        "Here are particularly selected such parts of our Saviour's history and discourses as were best suited to awaken the Jewish nation to a sense of their sins; to remove their erroneous expectations of an earthly kingdom; to abate their pride and self-conceit; to teach them the spiritual nature and extent of the gospel; and to prepare them for the admission of the Gentiles into the church."
+      ],
+      "reason": "Restore distinct classic introduction before chapter outline; no reference added."
+    },
+    {
+      "id": "R016",
+      "issue": 597,
+      "chapter": "Gal.1",
+      "kind": "introduction",
+      "before": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "after": "<div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Galatians — Book introduction</title><p>The churches in Galatia were made up partly of Jewish converts and partly of Gentile converts, as was generally the case. Paul affirms his apostleship and the doctrines he taught in order to strengthen the Galatian churches in the faith of Christ, especially on the important point of justification by faith alone.</p><p>The main subject is therefore the same as that discussed in Romans: justification by faith alone. In this letter, however, particular attention is given to the fact that people are justified by faith without the works of the law of Moses.</p><p>Concerning the importance of the doctrines emphasized in this letter, Luther says: “We have to fear as the greatest and nearest danger, lest Satan take from us this doctrine of faith, and bring into the church again the doctrine of works and of men's traditions. Wherefore it is very necessary that this doctrine be kept in continual practice and public exercise, both of reading and hearing. If this doctrine be lost, then is also the doctrine of truth, life and salvation, lost and gone.”</p></div><div type=\"introduction\" resp=\"BibleResourcesModernManuscriptEditorialGrouping\"><title>Original chapter outline</title>",
+      "classic_evidence": [
+        "The churches in Galatia were formed partly of converted Jews, and partly of Gentile converts, as was generally the case.",
+        "St. Paul asserts his apostolic character and the doctrines he taught, that he might confirm the Galatian churches in the faith of Christ, especially with respect to the important point of justification by faith alone.",
+        "Thus the subject is mainly the same as that which is discussed in the epistle to the Romans, that is, justification by faith alone.",
+        "In this epistle, however, attention is particularly directed to the point, that men are justified by faith without the works of the law of Moses.",
+        "Of the importance of the doctrines prominently set forth in this epistle, Luther thus speaks:",
+        "We have to fear as the greatest and nearest danger, lest Satan take from us this doctrine of faith, and bring into the church again the doctrine of works and of men's traditions. Wherefore it is very necessary that this doctrine be kept in continual practice and public exercise, both of reading and hearing. If this doctrine be lost, then is also the doctrine of truth, life and salvation, lost and gone."
+      ],
+      "reason": "Restore distinct classic introduction before chapter outline; no reference added."
+    },
+    {
+      "id": "R017",
+      "issue": 602,
+      "chapter": "Gen.17",
+      "kind": "link",
+      "before": "<reference osisRef=\"Rom.2.28\">28</reference>–29",
+      "after": "<reference osisRef=\"Rom.2.28\">28</reference>–<reference osisRef=\"Rom.2.29\" resp=\"BibleResourcesEditorialVisibleCitationLink\">29</reference>",
+      "classic_evidence": [
+        "Ro 2:28, 29"
+      ],
+      "reason": "Complete visible citation without changing existing occurrence or displayed text."
+    },
+    {
+      "id": "R018",
+      "issue": 602,
+      "chapter": "2Chr.9",
+      "kind": "link",
+      "before": "<reference osisRef=\"Eccl.2.18\">18</reference>–19",
+      "after": "<reference osisRef=\"Eccl.2.18\">18</reference>–<reference osisRef=\"Eccl.2.19\" resp=\"BibleResourcesEditorialVisibleCitationLink\">19</reference>",
+      "classic_evidence": [
+        "Ec 2:18, 19"
+      ],
+      "reason": "Complete visible citation."
+    },
+    {
+      "id": "R019",
+      "issue": 602,
+      "chapter": "Isa.11",
+      "kind": "link",
+      "before": "<reference osisRef=\"Col.1.19\">Colossians 1:19</reference>; 2:9",
+      "after": "<reference osisRef=\"Col.1.19\">Colossians 1:19</reference>; <reference osisRef=\"Col.2.9\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2:9</reference>",
+      "classic_evidence": [
+        "Col. 1:19; 2:9"
+      ],
+      "reason": "Link second visible citation."
+    },
+    {
+      "id": "R020",
+      "issue": 602,
+      "chapter": "Isa.56",
+      "kind": "link",
+      "before": "<reference osisRef=\"Isa.56.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, 2",
+      "after": "<reference osisRef=\"Isa.56.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, <reference osisRef=\"Isa.56.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "classic_evidence": [
+        "Is. 56:1,2"
+      ],
+      "reason": "Add second outline link; preserve existing source-first occurrence."
+    },
+    {
+      "id": "R021",
+      "issue": 602,
+      "chapter": "Isa.57",
+      "kind": "link",
+      "before": "<reference osisRef=\"Isa.57.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, 2",
+      "after": "<reference osisRef=\"Isa.57.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, <reference osisRef=\"Isa.57.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "classic_evidence": [
+        "Is. 57:1,2"
+      ],
+      "reason": "Add second outline link; preserve existing source-first occurrence."
+    },
+    {
+      "id": "R022",
+      "issue": 602,
+      "chapter": "Isa.58",
+      "kind": "link",
+      "before": "<reference osisRef=\"Isa.58.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, 2",
+      "after": "<reference osisRef=\"Isa.58.1\" resp=\"BibleResourcesSourceFirstKOriginalOutlineVerseNavigation\">1</reference>, <reference osisRef=\"Isa.58.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "classic_evidence": [
+        "Is. 58:1,2"
+      ],
+      "reason": "Add second outline link; preserve existing source-first occurrence."
+    },
+    {
+      "id": "R023",
+      "issue": 602,
+      "chapter": "Matt.1",
+      "kind": "link",
+      "before": "<reference osisRef=\"Ps.89.3\">Psalm 89:3</reference> and Psalm 132:11",
+      "after": "<reference osisRef=\"Ps.89.3\">Psalm 89:3</reference> and <reference osisRef=\"Ps.132.11\" resp=\"BibleResourcesEditorialVisibleCitationLink\">Psalm 132:11</reference>",
+      "classic_evidence": [
+        "Psa 89:3, &c.; 132:11"
+      ],
+      "reason": "Link explicit Psalm 132:11 citation."
+    },
+    {
+      "id": "R024",
+      "issue": 602,
+      "chapter": "John.20",
+      "kind": "link",
+      "before": "<reference osisRef=\"Rom.15.1\">1</reference>–2",
+      "after": "<reference osisRef=\"Rom.15.1\">1</reference>–<reference osisRef=\"Rom.15.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "classic_evidence": [
+        "Ro 15:1, 2"
+      ],
+      "reason": "Complete visible citation."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Exact proposed edits from inspected pinned chapter packet anchors; runner must independently bind to both complete OSIS masters and validate. No independent editorial review yet. Source inputs and published payload unchanged."
+}

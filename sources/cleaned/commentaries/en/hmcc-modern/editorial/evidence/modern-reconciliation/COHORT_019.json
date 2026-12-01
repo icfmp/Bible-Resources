@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "publication_approved": false,
+  "limitations": "Targeted comparison of Lev.11–14, Josh.13, 2Sam.21 and 1Kgs.8 against pinned packets. Same-editor review only; not exhaustive. No publication.",
+  "records": [
+    {
+      "id": "R612",
+      "issue": 596,
+      "chapter": "Lev.11",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">First</hi>, they tested Israel's obedience, just as Adam's refusal to eat from the tree of knowledge was a test.",
+      "after": "<hi type=\"bold\">First</hi>, they tested Israel's obedience, just as Adam was forbidden to eat from the tree of knowledge.",
+      "classic_evidence": [
+        "As a test of the people's obedience, as Adam was forbidden to eat of the tree of knowledge;"
+      ],
+      "reason": "Correct reversal from divine prohibition to Adam's refusal."
+    },
+    {
+      "id": "R613",
+      "issue": 596,
+      "chapter": "Lev.13",
+      "kind": "meaning",
+      "before": "Yet some cases were evidently direct judgments from God.",
+      "after": "Yet it was a plague often inflicted directly by God's hand.",
+      "classic_evidence": [
+        "But it was a plague often inflicted immediately by the hand of God."
+      ],
+      "reason": "Restore frequency and divine agency."
+    },
+    {
+      "id": "R614",
+      "issue": 596,
+      "chapter": "Lev.13",
+      "kind": "meaning",
+      "before": "If the <hi type=\"italic\">leprosy of sin</hi> corrupts a person's judgment, leading that person to accept false principles that support wicked behavior, the danger is especially grave.",
+      "after": "If the <hi type=\"italic\">leprosy of sin</hi> has seized the head, corrupting a person's judgment so that wicked principles supporting wicked behavior are embraced, it is utter uncleanness.",
+      "classic_evidence": [
+        "If the leprosy of sin has seized the head; if the judgment be corrupted, and wicked principles, which support wicked practices, are embraced, it is utter uncleanness, from which few are cleansed."
+      ],
+      "reason": "Restore explicit spiritual diagnosis."
+    },
+    {
+      "id": "R615",
+      "issue": 596,
+      "chapter": "Lev.13",
+      "kind": "meaning",
+      "before": "Few people recover easily from deeply corrupt convictions.",
+      "after": "Few are cleansed from this uncleanness.",
+      "classic_evidence": [
+        "from which few are cleansed."
+      ],
+      "reason": "Restore rarity of cleansing rather than ease of recovery."
+    },
+    {
+      "id": "R616",
+      "issue": 596,
+      "chapter": "Lev.13",
+      "kind": "meaning",
+      "before": "Such a person was to humble himself beneath God's mighty hand rather than insisting on a cleanness the priest had denied.",
+      "after": "Such a person was to humble himself beneath God's mighty hand, not insisting on his cleanness after the priest had pronounced him unclean, but accepting the punishment.",
+      "classic_evidence": [
+        "He must humble himself under the mighty hand of God, not insisting upon his cleanness, when the priest had pronounced him unclean, but accepting the punishment."
+      ],
+      "reason": "Restore acceptance of punishment."
+    },
+    {
+      "id": "R617",
+      "issue": 596,
+      "chapter": "Lev.13",
+      "kind": "meaning",
+      "before": "Because of these sins, we deserve to be excluded forever from fellowship with God unless his infinite mercy intervenes.",
+      "after": "Unclean, we deserve to be excluded forever from fellowship with God and all hope of happiness in him; unclean, we are undone unless infinite mercy intervenes.",
+      "classic_evidence": [
+        "unclean, therefore deserving to be for ever shut out from communion with God, and all hope of happiness in him; unclean, therefore undone, if infinite mercy do not interpose."
+      ],
+      "reason": "Restore lost hope and repeated conclusion."
+    },
+    {
+      "id": "R618",
+      "issue": 596,
+      "chapter": "Lev.14",
+      "kind": "meaning",
+      "before": "When God brings such people to repentance, we should welcome them back with tenderness, gladness and genuine love.",
+      "after": "When God by his grace brings such people to repentance, we should welcome them back with tenderness, gladness and genuine love.",
+      "classic_evidence": [
+        "when God by his grace has brought to repentance, they ought with tenderness and joy, and sincere affection, to be received again."
+      ],
+      "reason": "Restore explicit grace."
+    },
+    {
+      "id": "R619",
+      "issue": 596,
+      "chapter": "Lev.14",
+      "kind": "meaning",
+      "before": "Where Christ's blood is applied to bring justification, the oil of the Holy Spirit is also applied for sanctification.",
+      "after": "Wherever Christ's blood is applied for justification, the oil of the Holy Spirit is applied for sanctification; these two cannot be separated.",
+      "classic_evidence": [
+        "Wherever the blood of Christ is applied for justification, the oil of the Spirit is applied for sanctification; these two cannot be separated."
+      ],
+      "reason": "Restore inseparability of justification and sanctification."
+    },
+    {
+      "id": "R620",
+      "issue": 596,
+      "chapter": "Josh.13",
+      "kind": "meaning",
+      "before": "Joshua had grown old.",
+      "after": "This chapter begins the account of the division of Canaan by lot among Israel's tribes, showing the fulfillment of the promise to the fathers that this land would be given to Jacob's descendants. We must not pass over these chapters full of difficult names as useless. Where God has a mouth to speak and a hand to write, we should have an ear to hear and an eye to read; and may God give us a heart to profit from it! Joshua had grown old.",
+      "classic_evidence": [
+        "At this chapter begins the account of the dividing of the land of Canaan among the tribes of Israel by lot; a narrative showing the performance of the promise made to the fathers, that this land should be given to the seed of Jacob. We are not to pass over these chapters of hard names as useless. Where God has a mouth to speak, and a hand to write, we should find an ear to hear, and an eye to read; and may God give us a heart to profit!"
+      ],
+      "reason": "Restore substantial omitted introduction and exhortation."
+    },
+    {
+      "id": "R621",
+      "issue": 596,
+      "chapter": "Josh.13",
+      "kind": "meaning",
+      "before": "His people nevertheless had to exert themselves and act upon what he promised.",
+      "after": "We must work out our salvation, and then God will work in us and with us; we must resist our spiritual enemies, and then God will tread them under our feet; we must go forth to our Christian work and warfare, and then God will go forth before us.",
+      "classic_evidence": [
+        "We must work out our salvation, then God will work in us, and work with us; we must resist our spiritual enemies, then God will tread them under our feet; we must go forth to our Christian work and warfare, then God will go forth before us."
+      ],
+      "reason": "Restore all three paired applications."
+    },
+    {
+      "id": "R622",
+      "issue": 596,
+      "chapter": "Josh.13",
+      "kind": "meaning",
+      "before": "We should accept our own portion with gratitude instead of grasping at what belongs to others.",
+      "after": "Wherever our home is situated and by whatever honest means our portion has been assigned to us, we should regard it as allotted by God, be thankful for it and use it accordingly, while taking every prudent measure to prevent disputes over property, both now and in the future.",
+      "classic_evidence": [
+        "Wherever our habitation is placed, and in whatever honest way our portion is assigned, we should consider them as allotted of God; we should be thankful for, and use them as such, while every prudent method should be used to prevent disputes about property, both at present and in future."
+      ],
+      "reason": "Restore the full practical property exhortation."
+    },
+    {
+      "id": "R623",
+      "issue": 596,
+      "chapter": "Josh.13",
+      "kind": "meaning",
+      "before": "Under the gospel, Joshua pictures Jesus Christ, who obtains the heavenly inheritance for his people and gives them their share in it.",
+      "after": "Under the gospel, Joshua pictures Jesus Christ, who has not only conquered the gates of hell for us but opened to us the gates of heaven; having purchased the eternal inheritance for all believers, he will put them in possession of it.",
+      "classic_evidence": [
+        "Joshua must be herein a type of Christ, who has not only conquered the gates of hell for us, but has opened to us the gates of heaven, and having purchased the eternal inheritance for all believers, will put them in possession of it."
+      ],
+      "reason": "Restore victory, purchase and certainty."
+    },
+    {
+      "id": "R624",
+      "issue": 596,
+      "chapter": "Josh.13",
+      "kind": "meaning",
+      "before": "God himself is a more precious portion than all the possessions we could gain.",
+      "after": "Happy are those who have the Lord God of Israel as their inheritance, though little of this world falls to their lot. His providence will supply their needs and his consolations will support their souls until they gain heavenly joy and everlasting pleasures.",
+      "classic_evidence": [
+        "And happy are those who have the Lord God of Israel for their inheritance, though little of this world falls to their lot. His providences will supply their wants, his consolations will support their souls, till they gain heavenly joy and everlasting pleasures."
+      ],
+      "reason": "Restore full concluding promise."
+    },
+    {
+      "id": "R625",
+      "issue": 596,
+      "chapter": "2Sam.21",
+      "kind": "meaning",
+      "before": "God's judgments may concern wrongdoing committed a long time before.",
+      "after": "God's judgments often look a long way back, requiring us to do the same when we are under his rebukes.",
+      "classic_evidence": [
+        "God's judgments often look a great way back, which requires us to do so, when we are under his rebukes."
+      ],
+      "reason": "Restore frequency and self-examination."
+    },
+    {
+      "id": "R626",
+      "issue": 596,
+      "chapter": "2Sam.21",
+      "kind": "meaning",
+      "before": "The passage does not disclose every reason, and God has not promised to explain every aspect of his providence.",
+      "after": "The passage does not disclose every reason, and God has not promised to explain every aspect of his providence. Even when we cannot understand all the reasons for his providence, we have no right to demand that he explain them to us. It must be right because it is God's will, and in the end it will be proved to be so.",
+      "classic_evidence": [
+        "If we cannot understand all the reasons of Providence in this matter, still we have no right to demand that God should acquaint us with those reasons. It must be right, because it is the will of God, and in the end it will be proved to be so."
+      ],
+      "reason": "Restore omitted conclusion concerning providence."
+    },
+    {
+      "id": "R627",
+      "issue": 596,
+      "chapter": "2Sam.21",
+      "kind": "meaning",
+      "before": "Through him, God is reconciled to us.",
+      "after": "Through Christ, God is appeased and receives intercession for us.",
+      "classic_evidence": [
+        "God is pacified, and is entreated for us through Christ,"
+      ],
+      "reason": "Restore propitiatory and intercessory language."
+    },
+    {
+      "id": "R628",
+      "issue": 596,
+      "chapter": "1Kgs.8",
+      "kind": "meaning",
+      "before": "Whenever we accomplish something good, we should see it as <hi type=\"bold\">God fulfilling his promise to us</hi>, not merely us fulfilling promises we made to him.",
+      "after": "Whenever we accomplish something good, we should see it as <hi type=\"bold\">God fulfilling his promise to us</hi>, not as our fulfilling promises to him.",
+      "classic_evidence": [
+        "Whatever good we do, we must look on it as the performance of God's promise to us, not of our promises to him."
+      ],
+      "reason": "Restore contrast rather than partial contrast."
+    },
+    {
+      "id": "R629",
+      "issue": 596,
+      "chapter": "1Kgs.8",
+      "kind": "meaning",
+      "before": "Whatever we ask in his name according to God's promise may be granted.",
+      "after": "Whatever we ask in his name will be given to us.",
+      "classic_evidence": [
+        "The substance is Christ; whatever we ask in his name, it shall be given us."
+      ],
+      "reason": "Restore explicit promise; preceding classic teaching about guiding desires by God's promises is retained."
+    },
+    {
+      "id": "R630",
+      "issue": 596,
+      "chapter": "1Kgs.8",
+      "kind": "meaning",
+      "before": "Through Christ, God's people are established and sanctified, the wanderer restored, the foreigner welcomed, mourners comforted and God's name glorified.",
+      "after": "In this way the Israel of God is established and sanctified, the backslider is restored and healed, the stranger is brought near, the mourner is comforted and God's name is glorified.",
+      "classic_evidence": [
+        "In this manner the Israel of God is established and sanctified, the backslider is recovered and healed. In this manner the stranger is brought nigh, the mourner is comforted, the name of God is glorified."
+      ],
+      "reason": "Restore specific backsliding and healing."
+    },
+    {
+      "id": "R631",
+      "issue": 596,
+      "chapter": "1Kgs.8",
+      "kind": "meaning",
+      "before": "Sin causes our troubles; repentance and forgiveness lead toward human happiness.",
+      "after": "Sin is the cause of all our troubles; repentance and forgiveness lead to all human happiness.",
+      "classic_evidence": [
+        "Sin is the cause of all our troubles; repentance and forgiveness lead to all human happiness."
+      ],
+      "reason": "Restore universal scope."
+    },
+    {
+      "id": "R632",
+      "issue": 596,
+      "chapter": "1Kgs.8",
+      "kind": "meaning",
+      "before": "We receive sufficient, suitable and timely grace whenever we truly need it.",
+      "after": "We shall receive sufficient, suitable and timely grace in every time of need.",
+      "classic_evidence": [
+        "We shall receive grace sufficient, suitable, and seasonable, in every time of need."
+      ],
+      "reason": "Restore assurance and remove added qualification."
+    },
+    {
+      "id": "R633",
+      "issue": 596,
+      "chapter": "1Kgs.8",
+      "kind": "meaning",
+      "before": "We must obey the law and the gospel's summons.",
+      "after": "It is our duty to obey the command of the law and the call of the gospel, since we have broken the law.",
+      "classic_evidence": [
+        "it is our duty to obey the command of the law and the call of the gospel, seeing we have broken the law."
+      ],
+      "reason": "Restore rationale."
+    },
+    {
+      "id": "R634",
+      "issue": 596,
+      "chapter": "1Kgs.8",
+      "kind": "meaning",
+      "before": "Because we know how sinful and weak we are, we pray for divine help, through which Christ enables us to serve God.",
+      "after": "When our hearts are inclined to this obedience, feeling our sinfulness and weakness, we pray for divine help; in this way we are enabled to serve God through Jesus Christ.",
+      "classic_evidence": [
+        "When our hearts are inclined thereto, feeling our sinfulness and weakness, we pray for Divine assistance; thus are we made able to serve God through Jesus Christ."
+      ],
+      "reason": "Restore prior inclination of the heart and relation of prayer to divine assistance."
+    }
+  ]
+}

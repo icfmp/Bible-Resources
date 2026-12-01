@@ -1,0 +1,47 @@
+{
+  "issue": 596,
+  "scope": "Targeted lexical/section screening of Ezekiel and Daniel (60 chapters); 18 flagged sections inspected.",
+  "records": [
+    "R705",
+    "R706",
+    "R707",
+    "R708",
+    "R709",
+    "R710",
+    "R711",
+    "R712",
+    "R713",
+    "R714",
+    "R715",
+    "R716",
+    "R717",
+    "R718",
+    "R719",
+    "R720",
+    "R721",
+    "R722"
+  ],
+  "modified_chapters": [
+    "Ezek.1",
+    "Ezek.2",
+    "Ezek.3",
+    "Ezek.5",
+    "Ezek.6",
+    "Ezek.7",
+    "Ezek.13",
+    "Ezek.18",
+    "Ezek.19",
+    "Ezek.21",
+    "Ezek.26",
+    "Ezek.35",
+    "Dan.3",
+    "Dan.5",
+    "Dan.7"
+  ],
+  "retained": [
+    "Dan.9 acknowledgment of God's justice preserves sense.",
+    "Ezek.18 existing editorial explanation of justification not altered.",
+    "Historical source issues excluded."
+  ],
+  "limitations": "Not a complete clause-by-clause review; no independent approval. Historical source and editorial additions remain separate."
+}

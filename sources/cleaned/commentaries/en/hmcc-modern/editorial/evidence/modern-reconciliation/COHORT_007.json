@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R176",
+      "issue": 596,
+      "chapter": "Gen.5",
+      "kind": "meaning",
+      "before": "Do we belong to Christ? Do we have heaven ahead of us?",
+      "after": "Is Christ ours? Is heaven ours?",
+      "classic_evidence": [
+        "Is Christ ours?",
+        "Is heaven ours?"
+      ],
+      "reason": "Restore possessive assurance."
+    },
+    {
+      "id": "R177",
+      "issue": 596,
+      "chapter": "Gen.6",
+      "kind": "meaning",
+      "before": "God's particular displeasure has rested on marriages",
+      "after": "a particular curse from God has rested on marriages",
+      "classic_evidence": [
+        "In all ages there has been a peculiar curse of God upon marriages"
+      ],
+      "reason": "Restore curse."
+    },
+    {
+      "id": "R178",
+      "issue": 596,
+      "chapter": "Gen.6",
+      "kind": "meaning",
+      "before": "Let this be our deepest desire: to live in a way that is pleasing to God.",
+      "after": "Let this be our chief desire; let us strive to be accepted by him.",
+      "classic_evidence": [
+        "Let this be our chief desire, let us labour that we may be accepted of him."
+      ],
+      "reason": "Restore desire and endeavor."
+    },
+    {
+      "id": "R179",
+      "issue": 596,
+      "chapter": "Gen.9",
+      "kind": "meaning",
+      "before": "<cell>Noah speaks concerning Canaan, Shem, and Japheth; his death.</cell>",
+      "after": "<cell>Noah curses Canaan, blesses Shem, prays for Japheth; his death.</cell>",
+      "classic_evidence": [
+        "Noah curses Canaan, blesses Shem, prays for Japheth, His death."
+      ],
+      "reason": "Restore explicit original outline."
+    },
+    {
+      "id": "R180",
+      "issue": 596,
+      "chapter": "Gen.9",
+      "kind": "meaning",
+      "before": "Noah speaks about Canaan, Shem, and Japheth (verses 24–29)",
+      "after": "Noah curses Canaan, blesses Shem, and prays for Japheth (verses 24–29)",
+      "classic_evidence": [
+        "Noah curses Canaan, blesses Shem, prays for Japheth"
+      ],
+      "reason": "Align editorial heading with original outline."
+    },
+    {
+      "id": "R181",
+      "issue": 596,
+      "chapter": "Gen.10",
+      "kind": "meaning",
+      "before": "Through some combination of strategy and military force, he established",
+      "after": "Somehow, by strategy or military force, he established",
+      "classic_evidence": [
+        "Some way or other, by arts or arms, he got into power"
+      ],
+      "reason": "Restore alternative rather than definite combination."
+    },
+    {
+      "id": "R182",
+      "issue": 596,
+      "chapter": "Gen.12",
+      "kind": "meaning",
+      "before": "God chose Abram out of the people around him, who worshipped idols.",
+      "after": "God chose Abram and singled him out from among his fellow idolaters.",
+      "classic_evidence": [
+        "God made choice of Abram, and singled him out from among his fellow-idolaters"
+      ],
+      "reason": "Restore Abram's inclusion."
+    },
+    {
+      "id": "R183",
+      "issue": 596,
+      "chapter": "Gen.18",
+      "kind": "meaning",
+      "before": "Do we watch, week after week, to see whether they are making progress or falling behind?",
+      "after": "Do we watch from Sabbath to Sabbath to see whether they are making progress or falling behind?",
+      "classic_evidence": [
+        "Do we watch from sabbath to sabbath whether they go forward or backward?"
+      ],
+      "reason": "Restore Sabbath reference."
+    },
+    {
+      "id": "R184",
+      "issue": 596,
+      "chapter": "Gen.18",
+      "kind": "meaning",
+      "before": "The fervent prayer of a righteous person can accomplish much.",
+      "after": "The effective, fervent prayer of a righteous person accomplishes much.",
+      "classic_evidence": [
+        "the effectual, fervent prayer of a righteous man avails much."
+      ],
+      "reason": "Restore effectiveness and assertion."
+    },
+    {
+      "id": "R185",
+      "issue": 596,
+      "chapter": "Gen.22",
+      "kind": "meaning",
+      "before": "This shows that he expected Isaac to return with him, even if God had to raise him from the dead.",
+      "after": "This shows that Abraham expected Isaac to be raised from the dead and return with him.",
+      "classic_evidence": [
+        "Abraham expected that Isaac, being raised from the dead, would return with him."
+      ],
+      "reason": "Restore expectation of resurrection."
+    },
+    {
+      "id": "R186",
+      "issue": 596,
+      "chapter": "Gen.25",
+      "kind": "meaning",
+      "before": "The question was not who would inherit their father's ordinary possessions. That inheritance was not what Jacob sought in this bargain.",
+      "after": "The inheritance of their father's worldly possessions did not pass to Jacob, nor was it intended in this bargain.",
+      "classic_evidence": [
+        "The inheritance of their father's worldly goods did not descend to Jacob, and was not meant in this proposal."
+      ],
+      "reason": "Restore actual inheritance assertion."
+    },
+    {
+      "id": "R187",
+      "issue": 596,
+      "chapter": "Gen.33",
+      "kind": "meaning",
+      "before": "gently leads those nursing their young",
+      "after": "gently leads those that are with young",
+      "classic_evidence": [
+        "gently leads those that are with young"
+      ],
+      "reason": "Restore source wording without narrowing condition."
+    },
+    {
+      "id": "R188",
+      "issue": 596,
+      "chapter": "Gen.48",
+      "kind": "meaning",
+      "before": "He did not want them chiefly to inherit their father's wealth and influence in Egypt, but to share in the promised inheritance given to Abraham.",
+      "after": "Let them not succeed their father in his power and grandeur in Egypt, but let them inherit the promise made to Abraham.",
+      "classic_evidence": [
+        "Let them not succeed their father, in his power and grandeur in Egypt; but let them succeed in the inheritance of the promise made to Abraham."
+      ],
+      "reason": "Restore contrast without added chiefly."
+    },
+    {
+      "id": "R189",
+      "issue": 596,
+      "chapter": "Exod.3",
+      "kind": "meaning",
+      "before": "the soul is transformed into God's likeness.",
+      "after": "the soul is changed into the divine nature and image.",
+      "classic_evidence": [
+        "the soul changed into the Divine nature and image."
+      ],
+      "reason": "Restore Henry's own theological formulation."
+    },
+    {
+      "id": "R190",
+      "issue": 596,
+      "chapter": "Exod.3",
+      "kind": "meaning",
+      "before": "God himself moves human hearts and opens their ears.",
+      "after": "God, by his grace, inclines the heart and opens the ear.",
+      "classic_evidence": [
+        "God, who, by his grace, inclines the heart, and opens the ear"
+      ],
+      "reason": "Restore grace."
+    },
+    {
+      "id": "R191",
+      "issue": 596,
+      "chapter": "Exod.6",
+      "kind": "meaning",
+      "before": "“I will take you as my own people, and I will be your God.”",
+      "after": "“I will take you as my own people, a people set apart for me, and I will be your God.”",
+      "classic_evidence": [
+        "I will take you to me for a people, a peculiar people, and I will be to you a God."
+      ],
+      "reason": "Restore authorial expansion of peculiar people."
+    },
+    {
+      "id": "R192",
+      "issue": 596,
+      "chapter": "Exod.6",
+      "kind": "meaning",
+      "before": "Prompt obedience usually grows with the strength of our faith.",
+      "after": "Ready obedience is always in proportion to the strength of our faith.",
+      "classic_evidence": [
+        "Ready obedience is always according to the strength of our faith."
+      ],
+      "reason": "Restore proportional assertion."
+    },
+    {
+      "id": "R193",
+      "issue": 596,
+      "chapter": "Exod.9",
+      "kind": "meaning",
+      "before": "If smaller judgments do not move people, greater ones may follow.",
+      "after": "If lesser judgments do not have their effect, God will send greater ones.",
+      "classic_evidence": [
+        "If lesser judgments do not work, God will send greater."
+      ],
+      "reason": "Restore divine agency and certainty."
+    },
+    {
+      "id": "R194",
+      "issue": 596,
+      "chapter": "Exod.10",
+      "kind": "meaning",
+      "before": "<p>Satan is willing to share our worship and obedience with the Savior.</p><p>But the Savior will not accept such divided service.</p>",
+      "after": "<p>Satan is willing to share our duty and service with the Savior.</p><p>He is willing to do so because the Savior will not accept such terms.</p>",
+      "classic_evidence": [
+        "Satan is willing to share our duty and our service with the Saviour, because the Saviour will not accept those terms."
+      ],
+      "reason": "Restore causal link."
+    },
+    {
+      "id": "R195",
+      "issue": 596,
+      "chapter": "Exod.12",
+      "kind": "meaning",
+      "before": "The people's safety was not a reward for their righteousness.",
+      "after": "The people's safety and deliverance were not a reward for their own righteousness.",
+      "classic_evidence": [
+        "Their safety and deliverance were not a reward of their own righteousness"
+      ],
+      "reason": "Restore deliverance."
+    },
+    {
+      "id": "R196",
+      "issue": 596,
+      "chapter": "Exod.12",
+      "kind": "meaning",
+      "before": "Second, the sprinkled blood pointed to the application of Christ's death.",
+      "after": "Second, the sprinkled blood pointed to the application of the merits of Christ's death to our souls.",
+      "classic_evidence": [
+        "denoting the applying of the merits of Christ's death to our souls"
+      ],
+      "reason": "Restore merits and personal application."
+    },
+    {
+      "id": "R197",
+      "issue": 596,
+      "chapter": "Exod.19",
+      "kind": "meaning",
+      "before": "The Lord therefore promised a new covenant in which",
+      "after": "The Lord therefore promised to make a new covenant with Israel in which",
+      "classic_evidence": [
+        "the Lord declared that he would make a new covenant with Israel"
+      ],
+      "reason": "Restore named recipient."
+    },
+    {
+      "id": "R198",
+      "issue": 596,
+      "chapter": "Exod.20",
+      "kind": "meaning",
+      "before": "Henry also condemns fighting for pay, fame, anger or hatred.",
+      "after": "Henry says that all fighting, whether for pay, fame, anger or malice, breaks this commandment, and the bloodshed in it is murder.",
+      "classic_evidence": [
+        "All fighting, whether for wages, for renown, or out of anger and malice, breaks this command, and the bloodshed therein is murder."
+      ],
+      "reason": "Restore explicit moral judgment, attributed."
+    },
+    {
+      "id": "R199",
+      "issue": 596,
+      "chapter": "Exod.21",
+      "kind": "meaning",
+      "before": "In times of poverty, Israelites sometimes sold their own labor or that of their children.",
+      "after": "In times of poverty, Israelites sometimes sold themselves or their children.",
+      "classic_evidence": [
+        "Through poverty the Israelites sometimes sold themselves or their children"
+      ],
+      "reason": "Restore historical description rather than reinterpretation."
+    },
+    {
+      "id": "R200",
+      "issue": 596,
+      "chapter": "Exod.28",
+      "kind": "meaning",
+      "before": "Under the gospel, our own adornment should not consist chiefly of gold and costly clothing.",
+      "after": "Under the gospel, our own adornment is not to be gold and costly clothing.",
+      "classic_evidence": [
+        "But our adorning under the gospel, is not to be of gold and costly array"
+      ],
+      "reason": "Remove unsupported qualification."
+    },
+    {
+      "id": "R201",
+      "issue": 596,
+      "chapter": "Exod.30",
+      "kind": "meaning",
+      "before": "Henry sees this as a picture of the Redeemer's bruising in sacrifice, an offering with a sweet fragrance to God.",
+      "after": "Henry sees this as a picture of how it pleased the Lord to bruise the Redeemer when he offered himself as a sweet-smelling sacrifice.",
+      "classic_evidence": [
+        "thus it pleased the Lord to bruise the Redeemer, when he offered himself for a sacrifice of a sweet-smelling savour."
+      ],
+      "reason": "Restore divine agency."
+    },
+    {
+      "id": "R202",
+      "issue": 596,
+      "chapter": "Lev.1",
+      "kind": "meaning",
+      "before": "Our blessed Lord bore the burden of our guilt in both body and soul when he died.",
+      "after": "Our blessed Lord bore that misery in his body and soul when he died under the burden of our iniquities.",
+      "classic_evidence": [
+        "which our blessed Lord bore in his body and in his soul, when he died under the load of our iniquities."
+      ],
+      "reason": "Restore misery as referent."
+    },
+    {
+      "id": "R203",
+      "issue": 596,
+      "chapter": "Lev.2",
+      "kind": "meaning",
+      "before": "Wisdom and humility make young believers' hearts and service gentler and sweeter.",
+      "after": "Wisdom and humility make the hearts and service of young people gentler and sweeter.",
+      "classic_evidence": [
+        "Wisdom and humility soften and sweeten the spirits and services of young people"
+      ],
+      "reason": "Restore scope."
+    },
+    {
+      "id": "R204",
+      "issue": 596,
+      "chapter": "Lev.4",
+      "kind": "meaning",
+      "before": "<p>But that plea alone cannot secure acquittal.</p><p>The only sufficient plea is that <hi type=\"bold\">Christ has died</hi>.</p>",
+      "after": "<p>But that plea will not secure our acquittal if we have no share in the great plea of Christ's death.</p><p>That great plea is: <hi type=\"bold\">Christ has died</hi>.</p>",
+      "classic_evidence": [
+        "will not bring us off, if we have no interest in that great plea, Christ hath died."
+      ],
+      "reason": "Restore personal interest."
+    },
+    {
+      "id": "R205",
+      "issue": 596,
+      "chapter": "Lev.7",
+      "kind": "meaning",
+      "before": "Some people plan to repent only when they are dying. But they should receive this fellowship offering now, before the time of God's patience has ended.",
+      "after": "Many think to repent and return to God when they are dying and dropping into hell. But they should eat the peace offering, and eat it now, before the time of the Lord's patience has ended.",
+      "classic_evidence": [
+        "Many think to repent and return to God when they are dying and dropping into hell; but they should eat the peace-offering, and eat it now.",
+        "Stay not till the day of the Lord's patience be run out"
+      ],
+      "reason": "Restore warning and image."
+    },
+    {
+      "id": "R206",
+      "issue": 596,
+      "chapter": "Lev.7",
+      "kind": "meaning",
+      "before": "It will be too late to seek Christ after death and judgment.",
+      "after": "Eating on the third day will not be accepted, nor will grasping at Christ when you have gone to hell!",
+      "classic_evidence": [
+        "for eating the third day will not be accepted, nor will catching at Christ when thou art gone to hell!"
+      ],
+      "reason": "Restore full warning."
+    },
+    {
+      "id": "R207",
+      "issue": 596,
+      "chapter": "Lev.10",
+      "kind": "meaning",
+      "before": "Such deliberate defiance was to be punished by death.",
+      "after": "The wages of sin is death.",
+      "classic_evidence": [
+        "The wages of sin is death."
+      ],
+      "reason": "Restore universal scriptural maxim."
+    },
+    {
+      "id": "R208",
+      "issue": 596,
+      "chapter": "Lev.10",
+      "kind": "meaning",
+      "before": "God judges people who treat his sacred name carelessly or make light of his worship.",
+      "after": "God will take vengeance on those who profane his sacred name by trifling with him.",
+      "classic_evidence": [
+        "He will take vengeance on those that profane his sacred name by trifling with him."
+      ],
+      "reason": "Restore vengeance and profanation."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted review of original issue 596 Genesis–Leviticus 10 checklist. Gen.31 peace-offering terminology already correct in English. Exod.20 coveting retained pending full contextual comparison. Subsequent broad follow-up comments remain open. No independent review or release."
+}

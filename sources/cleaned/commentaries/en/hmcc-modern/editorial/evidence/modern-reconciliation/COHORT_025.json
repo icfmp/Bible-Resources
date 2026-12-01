@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "publication_approved": false,
+  "limitations": "Targeted lexical/section screening of twelve minor prophets; not exhaustive editorial certification.",
+  "records": [
+    {
+      "id": "R723",
+      "issue": 596,
+      "chapter": "Amos.1",
+      "kind": "meaning",
+      "before": "these nations had filled up the measure of their wrongdoing and were ripe for judgment.",
+      "after": "these nations had filled up the measure of their sins and were ripe for vengeance.",
+      "classic_evidence": [
+        "they had filled the measure of their sins, and were ripe for vengeance."
+      ],
+      "reason": "Restore vengeance and sin."
+    },
+    {
+      "id": "R724",
+      "issue": 596,
+      "chapter": "Amos.2",
+      "kind": "meaning",
+      "before": "Many promising young professing Christians have been ruined by drunkenness.",
+      "after": "Multitudes of young men who showed promise as professing believers have gone astray through strong drink and been ruined forever.",
+      "classic_evidence": [
+        "Multitudes of young men who bade fair as professors of religion, have erred through strong drink, and have been undone for ever."
+      ],
+      "reason": "Restore subject and eternal outcome."
+    },
+    {
+      "id": "R725",
+      "issue": 596,
+      "chapter": "Amos.3",
+      "kind": "meaning",
+      "before": "A warning given to an indifferent world increases its responsibility before the coming judgment.",
+      "after": "The warning given to a careless world will increase its condemnation on that coming day.",
+      "classic_evidence": [
+        "The warning given to a careless world will increase its condemnation another day."
+      ],
+      "reason": "Restore condemnation."
+    },
+    {
+      "id": "R726",
+      "issue": 596,
+      "chapter": "Amos.5",
+      "kind": "meaning",
+      "before": "If people refuse to come to <hi type=\"bold\">Jesus Christ</hi> and seek mercy in him, the fire of God's judgment will break out against them.",
+      "after": "While people refuse to come to <hi type=\"bold\">Jesus Christ</hi> and seek mercy in and through him so that they may live, the fire of divine wrath breaks out against them.",
+      "classic_evidence": [
+        "While they refuse to come to Christ and to seek mercy in and by him, that they may live, the fire of Divine wrath breaks forth upon them."
+      ],
+      "reason": "Restore purpose, tense and wrath."
+    },
+    {
+      "id": "R727",
+      "issue": 596,
+      "chapter": "Amos.6",
+      "kind": "meaning",
+      "before": "How terrible is the condition of those whose destruction God himself has declared!",
+      "after": "How dreadful and miserable is the condition of those whose eternal ruin the Lord himself has sworn!",
+      "classic_evidence": [
+        "How dreadful, how miserable, is the case of those whose eternal ruin the Lord himself has sworn;"
+      ],
+      "reason": "Restore oath and eternity."
+    },
+    {
+      "id": "R728",
+      "issue": 596,
+      "chapter": "Amos.8",
+      "kind": "meaning",
+      "before": "How bitter will be the grief following sinful and sensual pleasures!",
+      "after": "How bitter will be the grief following sinful and sensual pleasures! The condition of such unjust and merciless people is truly miserable, miserable forever.",
+      "classic_evidence": [
+        "This speaks the case of such unjust, unmerciful men, to be miserable indeed, miserable for ever."
+      ],
+      "reason": "Restore omitted eternal outcome."
+    },
+    {
+      "id": "R729",
+      "issue": 596,
+      "chapter": "Hos.3",
+      "kind": "meaning",
+      "before": "Fear of God may first arise from knowing his holiness and just judgment.",
+      "after": "Fear of God may first arise from seeing his holy majesty and righteous vengeance.",
+      "classic_evidence": [
+        "Though the first fear of God arise from a view of his holy majesty and righteous vengeance,"
+      ],
+      "reason": "Restore majesty and vengeance."
+    },
+    {
+      "id": "R730",
+      "issue": 596,
+      "chapter": "Hos.4",
+      "kind": "meaning",
+      "before": "His judgment, like a powerful storm, will soon carry hardened sinners toward ruin.",
+      "after": "God's wrath, like a powerful storm, will soon sweep unrepentant sinners into ruin.",
+      "classic_evidence": [
+        "for the wrath of God, like a strong tempest, will soon hurry impenitent sinners into ruin."
+      ],
+      "reason": "Restore wrath, impenitence and outcome."
+    },
+    {
+      "id": "R731",
+      "issue": 596,
+      "chapter": "Hos.5",
+      "kind": "meaning",
+      "before": "That we receive timely warning is itself <hi type=\"bold\">a mercy</hi>, allowing us to flee from coming judgment.",
+      "after": "That we receive timely warning is itself <hi type=\"bold\">a mercy</hi>, allowing us to flee from the wrath to come.",
+      "classic_evidence": [
+        "it is a mercy that we have timely warning given us, that we may flee from the wrath to come."
+      ],
+      "reason": "Restore biblical phrase."
+    },
+    {
+      "id": "R732",
+      "issue": 596,
+      "chapter": "Hos.7",
+      "kind": "meaning",
+      "before": "Thus people become instruments of judgment against one another.",
+      "after": "Thus people execute divine vengeance upon one another.",
+      "classic_evidence": [
+        "Thus men execute the Divine vengeance on each other."
+      ],
+      "reason": "Restore agency and vengeance."
+    },
+    {
+      "id": "R733",
+      "issue": 596,
+      "chapter": "Hos.13",
+      "kind": "meaning",
+      "before": "Therefore the Lord would confront them in judgment like <hi type=\"bold\">the fiercest beasts of their forests</hi>.",
+      "after": "Therefore the Lord would confront them in righteous vengeance like <hi type=\"bold\">the most terrible beast of their forests</hi>.",
+      "classic_evidence": [
+        "Therefore the Lord would meet them in just vengeance, as the most terrible beast that inhabited their forests."
+      ],
+      "reason": "Restore source image and vengeance."
+    },
+    {
+      "id": "R734",
+      "issue": 596,
+      "chapter": "Joel.3",
+      "kind": "meaning",
+      "before": "The <hi type=\"bold\">acceptable year of the Lord</hi>, so full of mercy for some, will be a day of extraordinary judgment for others.",
+      "after": "The <hi type=\"bold\">acceptable year of the Lord</hi>, a day of such great favor to some, will be a day of remarkable vengeance to others.",
+      "classic_evidence": [
+        "The acceptable year of the Lord, a day of such great favour to some, will be a day of remarkable vengeance to others:"
+      ],
+      "reason": "Restore favor and vengeance."
+    },
+    {
+      "id": "R735",
+      "issue": 596,
+      "chapter": "Jonah.1",
+      "kind": "meaning",
+      "before": "They would gladly part with the <hi type=\"bold\">wealth, pleasure and honor</hi> they cannot keep without destroying faith, conscience and ultimately salvation.",
+      "after": "They would gladly part with the <hi type=\"bold\">wealth, pleasure and honor</hi> they cannot keep without making shipwreck of faith and a good conscience and ruining their souls forever.",
+      "classic_evidence": [
+        "which they cannot keep without making shipwreck of faith and a good conscience, and ruining their souls for ever!"
+      ],
+      "reason": "Restore shipwreck imagery and eternity."
+    },
+    {
+      "id": "R736",
+      "issue": 596,
+      "chapter": "Jonah.1",
+      "kind": "meaning",
+      "before": "What are sinners thinking when they sleep on despite the warnings of <hi type=\"bold\">Scripture and conscience</hi>?",
+      "after": "What are sinners thinking when they sleep on in sin, while <hi type=\"bold\">Scripture and the convictions of their own consciences</hi> warn them to arise and call on the Lord if they would escape everlasting misery?",
+      "classic_evidence": [
+        "What do men mean by sleeping on in sin, when the word of God and the convictions of their own consciences, warn them to arise and call on the Lord, if they would escape everlasting misery?"
+      ],
+      "reason": "Restore omitted condition and outcome."
+    },
+    {
+      "id": "R737",
+      "issue": 596,
+      "chapter": "Jonah.3",
+      "kind": "meaning",
+      "before": "Even limited knowledge about God can convince people that <hi type=\"bold\">humility, confession, prayer and turning from sin</hi> are necessary in seeking mercy.",
+      "after": "Even a little light can convince people that <hi type=\"bold\">humbling themselves before God, confessing their sins with prayer and turning from sin</hi> are means of escaping wrath and obtaining mercy.",
+      "classic_evidence": [
+        "A very small degree of light may convince men that humbling themselves before God, confessing their sins with prayer, and turning from sin, are means of escaping wrath and obtaining mercy."
+      ],
+      "reason": "Restore both ends and means."
+    },
+    {
+      "id": "R738",
+      "issue": 596,
+      "chapter": "Jonah.4",
+      "kind": "meaning",
+      "before": "We all owe our rescue from judgment to his <hi type=\"bold\">pardoning, sparing mercy</hi>.",
+      "after": "We all owe it to his <hi type=\"bold\">sparing, pardoning mercy</hi> that we are out of hell.",
+      "classic_evidence": [
+        "It is to his sparing, pardoning mercy, we all owe it that we are out of hell."
+      ],
+      "reason": "Restore explicit hell and current condition."
+    },
+    {
+      "id": "R739",
+      "issue": 596,
+      "chapter": "Mal.3",
+      "kind": "meaning",
+      "before": "They are vessels of mercy and honor, while unrepentant people face judgment.",
+      "after": "They shall be vessels of mercy and honor when the rest are made vessels of wrath and dishonor.",
+      "classic_evidence": [
+        "They shall be vessels of mercy and honour, when the rest are made vessels of wrath and dishonour."
+      ],
+      "reason": "Restore Pauline contrast."
+    },
+    {
+      "id": "R740",
+      "issue": 596,
+      "chapter": "Mal.3",
+      "kind": "meaning",
+      "before": "All people finally belong among those who serve God or those who refuse.",
+      "after": "All are righteous or wicked, those who serve God or those who do not: all are going to heaven or to hell.",
+      "classic_evidence": [
+        "All are righteous or wicked, such as serve God, or such as serve him not: all are going to heaven or to hell."
+      ],
+      "reason": "Restore twofold destiny."
+    },
+    {
+      "id": "R741",
+      "issue": 596,
+      "chapter": "Nah.1",
+      "kind": "meaning",
+      "before": "The powers of evil devise many plans against the Lord and his kingdom on earth.",
+      "after": "The gates of hell devise many plots against the Lord and his kingdom in the world.",
+      "classic_evidence": [
+        "There is a great deal plotted against the Lord by the gates of hell, and against his kingdom in the world;"
+      ],
+      "reason": "Restore biblical image."
+    },
+    {
+      "id": "R742",
+      "issue": 596,
+      "chapter": "Obad.1",
+      "kind": "meaning",
+      "before": "Let suffering believers and arrogant oppressors remember that the righteous person's trials will end, while the wicked person's final misery will not.",
+      "after": "Let sorrowful believers and arrogant oppressors know that the troubles of the righteous will soon end, but those of the wicked will be eternal.",
+      "classic_evidence": [
+        "Let sorrowful believers and insolent oppressors know, that the troubles of the righteous will soon end, but those of the wicked will be eternal."
+      ],
+      "reason": "Restore imminence and eternity."
+    },
+    {
+      "id": "R743",
+      "issue": 596,
+      "chapter": "Zech.1",
+      "kind": "meaning",
+      "before": "It is not unusual for God's enemies to enjoy worldly rest while his people undergo discipline, temptation, fear, oppression and persecution.",
+      "after": "It is not unusual for God's enemies to be at rest in sin while his people endure correction, are harassed by temptation, troubled by fears of wrath, or groan under oppression and persecution.",
+      "classic_evidence": [
+        "It is not uncommon for the enemies of God to be at rest in sin, while his people are enduring correction, harassed by temptation, disquieted by fears of wrath, or groaning under oppression and persecution."
+      ],
+      "reason": "Restore omitted qualifications."
+    },
+    {
+      "id": "R744",
+      "issue": 596,
+      "chapter": "Zech.5",
+      "kind": "meaning",
+      "before": "This vision reveals his righteous anger against sin.",
+      "after": "This flying scroll declares God's righteous wrath against sinners.",
+      "classic_evidence": [
+        "This flying roll contains a declaration of the righteous wrath of God against sinners."
+      ],
+      "reason": "Restore object and explicit wrath."
+    },
+    {
+      "id": "R745",
+      "issue": 596,
+      "chapter": "Zech.5",
+      "kind": "meaning",
+      "before": "We therefore have no escape from its judgment except to <hi type=\"bold\">flee for refuge to the hope announced in the gospel</hi>.",
+      "after": "We therefore cannot escape this wrath of God except to <hi type=\"bold\">flee for refuge and take hold of the hope set before us in the gospel</hi>.",
+      "classic_evidence": [
+        "we cannot escape this wrath of God, except we flee for refuge to lay hold on the hope set before us in the gospel."
+      ],
+      "reason": "Restore divine wrath and laying hold."
+    },
+    {
+      "id": "R746",
+      "issue": 596,
+      "chapter": "Zech.5",
+      "kind": "meaning",
+      "before": "The heavy lead cover expresses the guilt weighing upon a sinner, carrying the unrepentant toward judgment.",
+      "after": "Guilt weighs upon the sinner like a weight of lead, sinking the sinner to the lowest hell.",
+      "classic_evidence": [
+        "Guilt is upon the sinner as a weight of lead, to sink him to the lowest hell."
+      ],
+      "reason": "Restore original image and destination."
+    },
+    {
+      "id": "R747",
+      "issue": 596,
+      "chapter": "Zech.7",
+      "kind": "meaning",
+      "before": "Great sins committed against <hi type=\"bold\">the Lord of hosts</hi> meet his great anger, whose power none can resist.",
+      "after": "Great sins against <hi type=\"bold\">the Lord of hosts</hi> bring great wrath from his irresistible power.",
+      "classic_evidence": [
+        "Great sins against the Lord of hosts, bring great wrath from his power, which cannot be resisted."
+      ],
+      "reason": "Restore wrath and causality."
+    },
+    {
+      "id": "R748",
+      "issue": 596,
+      "chapter": "Zeph.1",
+      "kind": "meaning",
+      "before": "The day of the Lord would reveal his anger through the punishment of evil.",
+      "after": "The great day of the Lord would reveal him by his taking vengeance on them.",
+      "classic_evidence": [
+        "it refers to the great day of the Lord, the day in which he will show himself by taking vengeance on them."
+      ],
+      "reason": "Restore object and self-revelation."
+    },
+    {
+      "id": "R749",
+      "issue": 596,
+      "chapter": "Zeph.3",
+      "kind": "meaning",
+      "before": "In Henry's interpretation, the same act of mercy would gather scattered Israel and lead its people back to their land.",
+      "after": "In Henry's interpretation, one act of mercy and grace would both gather Israel from its dispersions and lead its people back to their land.",
+      "classic_evidence": [
+        "One act of mercy and grace shall serve, both to gather Israel out of their dispersions and to lead them to their own land."
+      ],
+      "reason": "Restore grace and preserve attribution."
+    }
+  ]
+}

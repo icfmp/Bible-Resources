@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "status": "validated_unpublished_release_candidate",
+  "publication_approved": false,
+  "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46640717384",
+  "job_id": 142618829822,
+  "artifact_id": 15484018793,
+  "artifact_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46640717384/artifacts/15484018793",
+  "artifact_size_bytes": 8660836,
+  "artifact_digest": "sha256:2e35265cd4799db3e6c6e907758d73daa704d35ea3a87289726057ddd926ba0d",
+  "package": {
+    "status": "private_release_candidate_not_publication_approved",
+    "version": "1.1.0",
+    "module_id": "hmcc-modern",
+    "sword_id": "HMCCModern",
+    "source_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+    "previous_source_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+    "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+    "package_size_bytes": 2782689,
+    "payload_sha256": {
+      "mods.d/hmccmodern.conf": "ff42d8cb260a77e49b33b885deba8739c1f9542e198178f173852d78e65ed675",
+      "modules/comments/zcom/hmccmodern/nt.czs": "54e394b67427ef600c6d7282e62d29defba4e378fa93feae5a9d0057ae42e7f2",
+      "modules/comments/zcom/hmccmodern/nt.czv": "76a57ef77c93da63657003a6873f29aa37ce27f6d891d241d31b99a15b718d43",
+      "modules/comments/zcom/hmccmodern/nt.czz": "dd48c4c0b0971aac5dcd0ddf83777cb7f083d617103d2734fe6942e8b8ef6bc9",
+      "modules/comments/zcom/hmccmodern/ot.czs": "62ffda812c2f838bc3c8509b58f0da85c5bd2c7cba7a36288b438a6c391a49d9",
+      "modules/comments/zcom/hmccmodern/ot.czv": "1e21290191d70950139ade1ba00f61cfad33574355b02d2d5b167311ce0e754f",
+      "modules/comments/zcom/hmccmodern/ot.czz": "492926856bb7a270c63fe59d1a10abe5f32ffd59d679425773315c4fc66d2c10"
+    },
+    "validation_run": "https://github.com/icfmp/Bible-Resources/actions/runs/46639955605",
+    "candidate_commit": "514c46e8372642c0e8a5b9bbf0cfdd3c2a27db74",
+    "publication": false
+  },
+  "reader": {
+    "candidate_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+    "app_commit": "fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a",
+    "samples": [
+      {
+        "reference": "Gen.1.1",
+        "sha256": "211a2b1d606954c974c745c5284e27ff30284336698af2cc70dda66c07f63545",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 10,
+          "hidden": 2,
+          "italic": 1,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "Gen.17.27",
+        "sha256": "d1576810595b7075decf0498f646121da216e8ea18f01f6aae591f5133d54742",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 13,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "1Chr.22.17",
+        "sha256": "d4d3393fc45253343c93395f798ddf5c246dec7885838a38605340c03b1c35e1",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 8,
+          "hidden": 4,
+          "bold": 2,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "Dan.12.1",
+        "sha256": "730d7a135cf02889632e8ac839a3d6ee321af3efbacd1e69ab8b8bb583d6200d",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {}
+      },
+      {
+        "reference": "Matt.3.6",
+        "sha256": "4f60cd61fb864077e3bec346f3765e03b112f275317110619ad818516cecd9bd",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 21,
+          "hidden": 22,
+          "bold": 11,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "Luke.5.12",
+        "sha256": "8dee4e6c841ec6e531d0fab12892f0189f1d0d0ed7be96efe83414731c187d1b",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 7,
+          "hidden": 4,
+          "bold": 2,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "John.8.48",
+        "sha256": "a0250d49ca4a1a89aa253fd3a5c784ae4e7ace4a9e0b5d72577cce619b118d7f",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {}
+      },
+      {
+        "reference": "Rev.22.21",
+        "sha256": "4bb19843f9c1729748f7f5b8576301f2506c5432fcb4e3d7688b047dcae16435",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 15,
+          "hidden": 12,
+          "bold": 6,
+          "heading": 1
+        }
+      }
+    ],
+    "source_build_real_gtk": true,
+    "packaged_flatpak_verified": false,
+    "actual_link_clicks_verified": false,
+    "publication": false
+  },
+  "previous_source_archive": {
+    "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/hmcc-modern.osis.xml",
+    "git_blob": "5a060fe516d9715e868f27e315be3981ac6eb215",
+    "sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+    "bytes": 5596387
+  },
+  "limitations": "Source-build GTK only; eight samples, no packaged Flatpak or actual link clicks verified. No publication authorization inferred."
+}

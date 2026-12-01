@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "status": "preparing_private_release_candidate",
+  "version": "1.1.0",
+  "module_id": "hmcc-modern",
+  "sword_id": "HMCCModern",
+  "publication_approved": false,
+  "source_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "previous_version": "1.0.0",
+  "previous_source_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "edits": 761,
+  "annotations": 46,
+  "changed_chapters": 395,
+  "validation": "https://github.com/icfmp/Bible-Resources/actions/runs/46639955605",
+  "remaining": [
+    "Retain exact OSIS and deterministic zCom package after real reader test.",
+    "Archive 1.0.0 exact source and repoint pinned historical French drafting-source dependency without changing the French module payload; preserve existing immutable release proofs.",
+    "Implement a source-bound same-language revision proof compatible with the existing reviewed commentary gate; do not reuse header-only proof or pretend this is a translation.",
+    "Integrate onto current main in reviewed PR with complete repository validation; obtain explicit release authorization and use sole Pages publication route."
+  ],
+  "known_limitations": [
+    "24 historical dossiers retain accepted provisional readings.",
+    "Targeted same-editor review; not independent exhaustive historical certification.",
+    "Packaged Flatpak and actual link click testing separate from source-build reader check."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R084",
+      "issue": 603,
+      "chapter": "Matt.3",
+      "kind": "restoration",
+      "before": "<p>The secondary witness prints a reference to <hi type=\"bold\"><reference osisRef=\"Isa.21.10\">Isaiah 21:10</reference></hi> near this statement; its original source context should be checked separately, without altering the pinned module.</p>",
+      "after": "<p>Observe that the outward church is Christ's threshing floor (<hi type=\"bold\"><reference osisRef=\"Isa.21.10\">Isaiah 21:10</reference></hi>).</p>",
+      "classic_evidence": [
+        "Observe here, the outward church is Christ's floor"
+      ],
+      "reason": "Restore the attested clause before the wheat/chaff imagery, retaining the exact existing reference occurrence and recording the superseded caution."
+    },
+    {
+      "id": "R085",
+      "issue": 604,
+      "chapter": "2Kgs.24",
+      "kind": "meaning",
+      "before": "<cell>Jehoiachim captive in Babylon.</cell>",
+      "after": "<cell>Jehoiachin captive in Babylon.</cell>",
+      "classic_evidence": [
+        "Jehoiachim captive in Babylon.",
+        "Jehoiachin reigned but three months"
+      ],
+      "reason": "Correct the inherited outline spelling to agree with its own exposition and 2 Kings 24:8–20; keep prior wording in the reversible evidence. Candidate correction only."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Exact proposed edits from inspected pinned chapter packet anchors; runner must independently bind to both complete OSIS masters and validate. No independent editorial review yet. Source inputs and published payload unchanged."
+}

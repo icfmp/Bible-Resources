@@ -1,0 +1,19 @@
+{
+  "canonical_edition_id": "matthew-henry-concise-modern-english-2026",
+  "category": "commentary",
+  "download": {
+    "sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+    "size_bytes": 2782689,
+    "url": "https://icfmp.github.io/Bible-Resources/sword/packages/HMCCModern.zip"
+  },
+  "edition": "reader_optimized",
+  "id": "hmcc-modern",
+  "language": "en",
+  "sword_id": "HMCCModern",
+  "title": {
+    "en": "Matthew Henry's Modern Concise Commentary",
+    "fr": "Commentaire concis de Matthew Henry en anglais moderne"
+  },
+  "versification": "KJV",
+  "version": "1.1.0"
+}

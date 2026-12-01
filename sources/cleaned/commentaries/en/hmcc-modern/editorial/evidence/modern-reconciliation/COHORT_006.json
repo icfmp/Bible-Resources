@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R138",
+      "issue": 592,
+      "chapter": "John.9",
+      "kind": "meaning",
+      "before": "Whoever waits until no possible objection can be raised may accomplish nothing",
+      "after": "Whoever will never do a good work until no objection can be raised will leave many good works forever undone",
+      "classic_evidence": [
+        "will leave many a good work for ever undone"
+      ],
+      "reason": "Restore certainty and lasting omission."
+    },
+    {
+      "id": "R139",
+      "issue": 592,
+      "chapter": "John.9",
+      "kind": "meaning",
+      "before": "It may lead us to deny Christ, abandon his ways or violate our conscience.",
+      "after": "It often leads people to deny and disown Christ and his truths and ways, and to act against their consciences.",
+      "classic_evidence": [
+        "and often makes people deny and disown Christ and his truths and ways, and act against their consciences."
+      ],
+      "reason": "Restore frequency and all objects of denial."
+    },
+    {
+      "id": "R140",
+      "issue": 592,
+      "chapter": "John.20",
+      "kind": "meaning",
+      "before": "All who hear or read the gospel are called to receive the testimony God has given concerning his Son",
+      "after": "It is the duty of all who hear or read the gospel to believe, to embrace Christ's teaching and the testimony concerning him",
+      "classic_evidence": [
+        "It is the duty of those who read and hear the gospel, to believe, to embrace the doctrine of Christ, and that record concerning him"
+      ],
+      "reason": "Restore duty, belief and doctrine."
+    },
+    {
+      "id": "R141",
+      "issue": 592,
+      "chapter": "Acts.12",
+      "kind": "meaning",
+      "before": "James was a son of Zebedee.",
+      "after": "James was one of the sons of Zebedee.",
+      "classic_evidence": [
+        "James was one of the sons of Zebedee"
+      ],
+      "reason": "Restore relation to both sons."
+    },
+    {
+      "id": "R142",
+      "issue": 592,
+      "chapter": "Acts.12",
+      "kind": "meaning",
+      "before": "Jesus had told him that he would drink his Master's cup and share his baptism of suffering",
+      "after": "Jesus had told them that they would drink his cup and be baptized with the baptism he would undergo",
+      "classic_evidence": [
+        "whom Christ told that they should drink of the cup that he was to drink of, and be baptized with the baptism that he was to be baptized with"
+      ],
+      "reason": "Restore plural address."
+    },
+    {
+      "id": "R143",
+      "issue": 592,
+      "chapter": "Acts.12",
+      "kind": "meaning",
+      "before": "That prediction was now fulfilled.",
+      "after": "Those words were now fulfilled in James.",
+      "classic_evidence": [
+        "James was one of the sons of Zebedee",
+        "Thus James finished his course."
+      ],
+      "reason": "Specify fulfillment in James."
+    },
+    {
+      "id": "R144",
+      "issue": 593,
+      "chapter": "Rom.4",
+      "kind": "meaning",
+      "before": "he paid the debt",
+      "after": "he paid our debt",
+      "classic_evidence": [
+        "By his death he paid our debt"
+      ],
+      "reason": "Restore personal participation."
+    },
+    {
+      "id": "R145",
+      "issue": 593,
+      "chapter": "Rom.4",
+      "kind": "meaning",
+      "before": "he received the acquittal",
+      "after": "he received our acquittal",
+      "classic_evidence": [
+        "in his resurrection he received our acquittance"
+      ],
+      "reason": "Restore personal participation."
+    },
+    {
+      "id": "R146",
+      "issue": 593,
+      "chapter": "Rom.8",
+      "kind": "meaning",
+      "before": "Someone living only for pleasure is spiritually dead",
+      "after": "Those who live in pleasure are dead",
+      "classic_evidence": [
+        "Those that live in pleasure are dead"
+      ],
+      "reason": "Remove unsupported only."
+    },
+    {
+      "id": "R147",
+      "issue": 593,
+      "chapter": "Rom.11",
+      "kind": "meaning",
+      "before": "His counsel has depth and height,",
+      "after": "The divine counsels are complete; they have not only depth and height, but",
+      "classic_evidence": [
+        "The Divine counsels are complete; they have not only depth and height, but breadth and length"
+      ],
+      "reason": "Restore plural and completeness."
+    },
+    {
+      "id": "R148",
+      "issue": 593,
+      "chapter": "1Cor.12",
+      "kind": "meaning",
+      "before": "and is associated with the washing of regeneration",
+      "after": "and is therefore called the washing of regeneration",
+      "classic_evidence": [
+        "it is a sign of the new birth, and is called therefore the washing of regeneration"
+      ],
+      "reason": "Restore explicit terminology; following Spirit-only qualification unchanged."
+    },
+    {
+      "id": "R149",
+      "issue": 593,
+      "chapter": "Gal.5",
+      "kind": "meaning",
+      "before": "Sin must no longer reign in their mortal bodies",
+      "after": "Sin no longer reigns in their mortal bodies so that they obey it",
+      "classic_evidence": [
+        "Sin does not now reign in their mortal bodies, so that they obey it"
+      ],
+      "reason": "Restore indicative and qualification."
+    },
+    {
+      "id": "R150",
+      "issue": 594,
+      "chapter": "2Tim.2",
+      "kind": "meaning",
+      "before": "To enjoy the comfort of God's promises, we must seriously perform the duty that accompanies them.",
+      "after": "Those who would have the comfort of the privilege must conscientiously fulfill the duty.",
+      "classic_evidence": [
+        "Those who would have the comfort of the privilege, must make conscience of the duty"
+      ],
+      "reason": "Restore privilege and conscience."
+    },
+    {
+      "id": "R151",
+      "issue": 594,
+      "chapter": "Heb.11",
+      "kind": "meaning",
+      "before": "Abraham's offering of Isaac was an extraordinary test",
+      "after": "The greatest recorded trial and act of faith is Abraham's offering of Isaac",
+      "classic_evidence": [
+        "The greatest trial and act of faith upon record is, Abraham's offering up Isaac"
+      ],
+      "reason": "Restore superlative and act of faith."
+    },
+    {
+      "id": "R152",
+      "issue": 594,
+      "chapter": "1Pet.4",
+      "kind": "meaning",
+      "before": "a time of great calamity",
+      "after": "a time of universal calamity",
+      "classic_evidence": [
+        "A time of universal calamity was at hand"
+      ],
+      "reason": "Restore scope."
+    },
+    {
+      "id": "R153",
+      "issue": 594,
+      "chapter": "2Pet.1",
+      "kind": "meaning",
+      "before": "That message has the power to make believing hearts burn and to move even opponents, like <hi type=\"bold\">Agrippa</hi>, toward recognizing its truth",
+      "after": "This is the powerful pleading that makes good people confess that their hearts burn within them and wicked people, even an <hi type=\"bold\">Agrippa</hi>, say that they are almost persuaded to be Christians",
+      "classic_evidence": [
+        "this is that powerful pleading which makes good men confess that their hearts burn within them, and bad men, even an Agrippa, to say they are almost persuaded to be Christians"
+      ],
+      "reason": "Restore both effects and confession."
+    },
+    {
+      "id": "R154",
+      "issue": 595,
+      "chapter": "2Pet.2",
+      "kind": "meaning",
+      "before": "can use the same elements in judgment.",
+      "after": "can make either element destroy his enemies; they are never safe.",
+      "classic_evidence": [
+        "can make either destroy his enemies; they are never safe."
+      ],
+      "reason": "Restore explicit warning."
+    },
+    {
+      "id": "R155",
+      "issue": 595,
+      "chapter": "2Pet.2",
+      "kind": "meaning",
+      "before": "When judgment falls upon the wicked, the Lord can preserve the righteous.",
+      "after": "When God sends destruction upon the ungodly, he commands deliverance for the righteous.",
+      "classic_evidence": [
+        "When God sends destruction on the ungodly, he commands deliverance for the righteous."
+      ],
+      "reason": "Restore divine action and certainty."
+    },
+    {
+      "id": "R156",
+      "issue": 595,
+      "chapter": "2Pet.3",
+      "kind": "meaning",
+      "before": "Scoffers will keep attacking that promise until Christ returns.",
+      "after": "Scoffers will keep attacking that promise until Christ returns. They will not believe that he will come.",
+      "classic_evidence": [
+        "and scoffers will attack it till our Lord is come.",
+        "They will not believe that he will come."
+      ],
+      "reason": "Restore explicit refusal."
+    },
+    {
+      "id": "R157",
+      "issue": 595,
+      "chapter": "Rev.6",
+      "kind": "meaning",
+      "before": "God invites thirsty souls to receive what sustains spiritual life",
+      "after": "In prophetic language, these things signify the food of religious knowledge that sustains people's souls to everlasting life; we are invited to buy it",
+      "classic_evidence": [
+        "these articles signified that food of religious knowledge, by which the souls of men are sustained unto everlasting life; such we are invited to buy"
+      ],
+      "reason": "Restore full symbolism and invitation."
+    },
+    {
+      "id": "R158",
+      "issue": 599,
+      "chapter": "Deut.32",
+      "kind": "meaning",
+      "before": "Israel acted foolishly in abandoning divine mercy for worthless idols.",
+      "after": "Israel acted foolishly in abandoning divine mercies for lying vanities. All willful sinners, especially sinners in Israel, are unwise and ungrateful.",
+      "classic_evidence": [
+        "They were fools to forsake their mercies for lying vanities. All wilful sinners, especially sinners in Israel, are unwise and ungrateful."
+      ],
+      "reason": "Restore intact closing application; no change to disputed negation."
+    },
+    {
+      "id": "R159",
+      "issue": 599,
+      "chapter": "Deut.32",
+      "kind": "meaning",
+      "before": "Proud and self-indulgent people effectively make gods of themselves and their appetites.",
+      "after": "Proud and self-indulgent people make gods of themselves and their appetites and cannot bear to be told of it.",
+      "classic_evidence": [
+        "Those who make a god of themselves, and a god of their bellies, in pride and wantonness, and cannot bear to be told of it"
+      ],
+      "reason": "Restore refusal of rebuke."
+    },
+    {
+      "id": "R160",
+      "issue": 599,
+      "chapter": "Deut.32",
+      "kind": "meaning",
+      "before": "Israel's idolatry and rebellion deserved destruction.",
+      "after": "Israel's idolatry and rebellion deserved to be rooted out, and God's justice seemed to demand it.",
+      "classic_evidence": [
+        "The idolatry and rebellions of Israel deserved, and the justice of God seemed to demand, that they should be rooted out."
+      ],
+      "reason": "Restore divine justice and qualification."
+    },
+    {
+      "id": "R161",
+      "issue": 599,
+      "chapter": "Deut.32",
+      "kind": "meaning",
+      "before": "What happiness will sinners lose, and what misery will they encounter, if they continue rebelling against God?",
+      "after": "May people consider the happiness they will lose and the misery into which they will certainly plunge if they continue in their trespasses!",
+      "classic_evidence": [
+        "Oh that men would consider the happiness they will lose, and the misery they will certainly plunge into, if they go on in their trespasses!"
+      ],
+      "reason": "Restore prayer and certainty."
+    },
+    {
+      "id": "R162",
+      "issue": 599,
+      "chapter": "Deut.32",
+      "kind": "meaning",
+      "before": "God will bring down his church's enemies at the time he chooses.",
+      "after": "The Lord will in due time bring down the church's enemies in displeasure at their wickedness.",
+      "classic_evidence": [
+        "For the Lord will in due time bring down the enemies of the church, in displeasure against their wickedness."
+      ],
+      "reason": "Restore divine displeasure."
+    },
+    {
+      "id": "R163",
+      "issue": 599,
+      "chapter": "Deut.32",
+      "kind": "meaning",
+      "before": "People who imagine themselves completely secure may suddenly be destroyed.",
+      "after": "When sinners think themselves most secure, they suddenly fall into destruction.",
+      "classic_evidence": [
+        "When sinners deem themselves most secure, they suddenly fall into destruction."
+      ],
+      "reason": "Restore certainty and subject."
+    },
+    {
+      "id": "R164",
+      "issue": 599,
+      "chapter": "Deut.32",
+      "kind": "meaning",
+      "before": "God's judgment comes against those who hate him.",
+      "after": "Terror indeed to those who hate him! God's wrath is here revealed from heaven against them.",
+      "classic_evidence": [
+        "Terror indeed to those who hate him. The wrath of God is here revealed from heaven against them."
+      ],
+      "reason": "Restore exact force and wrath."
+    },
+    {
+      "id": "R165",
+      "issue": 599,
+      "chapter": "Josh.9",
+      "kind": "meaning",
+      "before": "Now their rulers planned to attack Israel together.",
+      "after": "Now their rulers planned to attack Israel. Their minds were blinded and their hearts hardened to their destruction.",
+      "classic_evidence": [
+        "Their minds were blinded, and their hearts hardened to their destruction."
+      ],
+      "reason": "Restore intact opening omission."
+    },
+    {
+      "id": "R166",
+      "issue": 599,
+      "chapter": "Josh.9",
+      "kind": "meaning",
+      "before": "The gospel likewise has different effects on different people.",
+      "after": "Likewise the revelation of God's glory and grace in the gospel has different effects on different people.",
+      "classic_evidence": [
+        "Thus the discovery of the glory and the grace of God in the gospel"
+      ],
+      "reason": "Restore glory and grace; no repair of corrupt clauses."
+    },
+    {
+      "id": "R167",
+      "issue": 599,
+      "chapter": "Josh.9",
+      "kind": "meaning",
+      "before": "For some it is the fragrance of life; for others, the fragrance of death",
+      "after": "For some it is the fragrance of life leading to life; for others, the fragrance of death leading to death",
+      "classic_evidence": [
+        "a savour of life unto life, but to others a savour of death unto death"
+      ],
+      "reason": "Restore full antithesis."
+    },
+    {
+      "id": "R168",
+      "issue": 599,
+      "chapter": "Josh.9",
+      "kind": "meaning",
+      "before": "Let us follow the Gibeonites by seeking peace with God, humbled over sin.",
+      "after": "Let us follow the Gibeonites by seeking peace with God in the rags of humiliation and godly sorrow; then our sin will not be our ruin.",
+      "classic_evidence": [
+        "seek peace with God in the rags of abasement, and godly sorrow; so our sin shall not be our ruin."
+      ],
+      "reason": "Restore imagery and consequence."
+    },
+    {
+      "id": "R169",
+      "issue": 599,
+      "chapter": "Josh.9",
+      "kind": "meaning",
+      "before": "Yet sparing Canaanites who sincerely submitted and abandoned idolatry was <hi type=\"bold\">not</hi> unlawful.",
+      "after": "Yet sparing Canaanites who submitted, abandoned idolatry and desired only that their lives be spared was <hi type=\"bold\">not</hi> unlawful.",
+      "classic_evidence": [
+        "it was not unlawful to spare the Canaanites who submitted, and left idolatry, desiring only that their lives might be spared."
+      ],
+      "reason": "Restore condition of sparing life."
+    },
+    {
+      "id": "R170",
+      "issue": 599,
+      "chapter": "Josh.9",
+      "kind": "meaning",
+      "before": "The lie was soon discovered.",
+      "after": "The lie was soon discovered. A lying tongue lasts only for a moment.",
+      "classic_evidence": [
+        "The fraud was soon found out. A lying tongue is but for a moment."
+      ],
+      "reason": "Restore proverb."
+    },
+    {
+      "id": "R171",
+      "issue": 599,
+      "chapter": "Josh.9",
+      "kind": "meaning",
+      "before": "Their fear was not simply of Israel's military strength; it was of God's power, which they knew was acting against them.",
+      "after": "Their fear was not merely of human power, from which they might flee to divine protection, but of God's own power, which they saw engaged against them.",
+      "classic_evidence": [
+        "And the fear was not merely of the power of man; one might flee from that to the Divine protection; but of the power of God himself, which they saw engaged against them."
+      ],
+      "reason": "Restore contrast with divine protection."
+    },
+    {
+      "id": "R172",
+      "issue": 599,
+      "chapter": "Josh.9",
+      "kind": "meaning",
+      "before": "Joshua assigned them permanent service connected with God's house.",
+      "after": "Joshua sentenced them to perpetual bondage.",
+      "classic_evidence": [
+        "Joshua sentences them to perpetual bondage."
+      ],
+      "reason": "Restore nature of sentence; following sentence preserves honor of service."
+    },
+    {
+      "id": "R173",
+      "issue": 599,
+      "chapter": "Josh.9",
+      "kind": "meaning",
+      "before": "If he appoints us to carry a cross and serve him, the work will not be shameful or cause us lasting grief.",
+      "after": "If he appoints us to bear his cross and serve him, that will be neither shame nor grief to us.",
+      "classic_evidence": [
+        "If He appoints us to bear his cross, and serve him, that shall be neither shame nor grief to us"
+      ],
+      "reason": "Restore his cross and unqualified statement."
+    },
+    {
+      "id": "R174",
+      "issue": 599,
+      "chapter": "Josh.9",
+      "kind": "meaning",
+      "before": "The humblest service in his house comes with the promise of dwelling with him.",
+      "after": "The humblest office in God's service will entitle us to dwell in the house of the Lord all the days of our life.",
+      "classic_evidence": [
+        "the meanest office in God's service will entitle us to a dwelling in the house of the Lord all the days of our life."
+      ],
+      "reason": "Restore scope."
+    },
+    {
+      "id": "R175",
+      "issue": 594,
+      "chapter": "Eph.2",
+      "kind": "restoration",
+      "before": "<p>Through the power and presence of <hi type=\"bold\">the Holy Spirit</hi>, God's people become <hi type=\"bold\">his holy temple</hi>.</p>",
+      "after": "<p>Through the power and presence of <hi type=\"bold\">the Holy Spirit</hi>, God's people become <hi type=\"bold\">his holy temple</hi>.</p><p>Let us then ask whether our hopes are fixed on Christ, according to the teaching of his word. Have we devoted ourselves as holy temples to God through him? Are we dwelling places of God by the Spirit? Are we spiritually minded, and do we bring forth the fruits of the Spirit?</p><p>Let us take care not to grieve the holy Comforter. Let us desire his gracious presence and his influences upon our hearts. Let us seek to fulfill the duties assigned to us, to the glory of God.</p>",
+      "classic_evidence": [
+        "Let us then ask if our hopes are fixed on Christ, according to the doctrine of his word?",
+        "Have we devoted ourselves as holy temples to God through him?",
+        "Let us take heed not to grieve the holy Comforter.",
+        "Let us seek to discharge the duties allotted to us, to the glory of God."
+      ],
+      "reason": "Restore the complete omitted conclusion without adding or relocating references."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted exact edits against inspected paired packets; full master checks pending. Issues 592–595 and 599 remain partially reviewed; corrupt Deut.32 and Josh.9 clauses not changed. No claim of exhaustive issue coverage."
+}

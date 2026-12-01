@@ -1,0 +1,15 @@
+{
+  "issue": 596,
+  "scope": "Transfer remaining contextual clauses identified in existing French residual ledger, with explicit carry-forward dispositions for 95 source records and 24 historical dossiers.",
+  "records": [
+    "R759",
+    "R760",
+    "R761"
+  ],
+  "modified_chapters": [
+    "Ps.18",
+    "2Cor.12",
+    "Luke.1"
+  ],
+  "limitations": "This is a carry-forward decision ledger using already recorded French reviews and exact candidate edit IDs. Retained items are not a fresh independent comparison; no new printed evidence or approval of publication."
+}

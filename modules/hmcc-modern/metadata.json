@@ -9,21 +9,21 @@
   "language": "en",
   "origin": {
     "publisher": "Bible Resources (modern English); original Matthew Henry text via CrossWire",
-    "source_revision": "Matthew Henry's Concise Commentary; curated MHCC 0.1.1 primary witness; separately attested historical passages",
+    "source_revision": "HMCC Modern 1.0.0 reconciled against MHCC classic 1.0.0; exact source-bound editorial revision, with inherited secondary-witness provenance",
     "url": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC"
   },
   "quality": {
     "edition": "reader_optimized",
-    "reviewed_by": "Bible Resources project owner — previously approved modern English translation and 15+2 editorial decisions; explicit publication instruction 2026-11-20; Xiphos note-marker manual QA deliberately deferred",
+    "reviewed_by": "Bible Resources project owner — 2026-12-01; exact reviewed revision and disclosed limitations authorized",
     "smoke_key": "Gen 12:6",
     "status": "approved"
   },
   "rights": {
     "derivatives_allowed": true,
-    "evidence_url": "https://github.com/icfmp/Bible-Resources/pull/272",
+    "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785",
     "license": "Copyrighted; Permission to distribute granted by copyright holder",
     "redistribution_allowed": true,
-    "reviewed_by": "Bible Resources project owner — direct publication instruction 2026-11-20; primary Matthew Henry text public domain; distinct modern derivative not relicensed as the source"
+    "reviewed_by": "Bible Resources project owner — 2026-12-01; prior public-domain witness and derivative distribution rights retained"
   },
   "schema_version": 1,
   "sword_id": "HMCCModern",
@@ -32,5 +32,5 @@
     "fr": "Commentaire concis de Matthew Henry en anglais moderne"
   },
   "versification": "KJV",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

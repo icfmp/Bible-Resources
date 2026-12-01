@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "publication_approved": false,
+  "limitations": "Targeted lexical/section screening of Isaiah 32–66; not exhaustive editorial certification.",
+  "records": [
+    {
+      "id": "R664",
+      "issue": 596,
+      "chapter": "Isa.33",
+      "kind": "meaning",
+      "before": "The blessings of salvation are freely given to all who seek God in <hi type=\"bold\">humble, believing prayer</hi>.",
+      "after": "Every blessing of salvation is freely given to all who ask in <hi type=\"bold\">humble, believing prayer</hi>, and the believer is safe in time and forever.",
+      "classic_evidence": [
+        "Every blessing of salvation is freely bestowed on all that ask with humble, believing prayer; and the believer is safe in time and for ever."
+      ],
+      "reason": "Restore omitted assurance."
+    },
+    {
+      "id": "R665",
+      "issue": 596,
+      "chapter": "Isa.34",
+      "kind": "meaning",
+      "before": "God has appointed the time when his church will be delivered and its enemies brought down.",
+      "after": "God has appointed the time when his church will be delivered and its enemies destroyed.",
+      "classic_evidence": [
+        "There is a time fixed in the Divine counsels for the deliverance of the church, and the destruction of her enemies."
+      ],
+      "reason": "Restore destruction."
+    },
+    {
+      "id": "R666",
+      "issue": 596,
+      "chapter": "Isa.35",
+      "kind": "meaning",
+      "before": "The Messiah would come to confront the powers of darkness and bring generous consolation to those who mourn in Zion.",
+      "after": "The Messiah would come to take vengeance on the powers of darkness and repay those who mourn in Zion with abundant consolation.",
+      "classic_evidence": [
+        "to take vengeance on the powers of darkness, to recompense with abundant comforts those that mourn in Zion;"
+      ],
+      "reason": "Restore vengeance and recompense."
+    },
+    {
+      "id": "R667",
+      "issue": 596,
+      "chapter": "Isa.40",
+      "kind": "meaning",
+      "before": "But that event is small compared with the fulfillment identified in the New Testament: <hi type=\"bold\">John the Baptist announcing the arrival of Jesus Christ</hi>.",
+      "after": "But that event is small compared with the fulfillment pointed out by the Holy Spirit in the New Testament: <hi type=\"bold\">John the Baptist announcing the arrival of Jesus Christ</hi>.",
+      "classic_evidence": [
+        "But this is a small event, compared with that pointed out by the Holy Ghost in the New Testament, when John the Baptist proclaimed the approach of Christ."
+      ],
+      "reason": "Restore Spirit's agency."
+    },
+    {
+      "id": "R668",
+      "issue": 596,
+      "chapter": "Isa.42",
+      "kind": "meaning",
+      "before": "Because God once poured out judgment on a people he had specially favored, we should fear lest we, while a promise of entering his rest remains, <hi type=\"bold\">fail to receive it</hi>.",
+      "after": "Because God has poured out his wrath on his once-favored people on account of their sins, we should fear lest any of us, while a promise of entering his rest remains, <hi type=\"bold\">fall short of it</hi>.",
+      "classic_evidence": [
+        "Seeing God has poured out his wrath on his once-favoured people, because of their sins, let us fear, lest a promise being left us of entering into his rest, any of us should be found to come short of it."
+      ],
+      "reason": "Restore wrath, cause and individual scope."
+    },
+    {
+      "id": "R669",
+      "issue": 596,
+      "chapter": "Isa.44",
+      "kind": "meaning",
+      "before": "Sin separates us from God and threatens a storm of divine judgment.",
+      "after": "Sin separates us from God and threatens a storm of wrath.",
+      "classic_evidence": [
+        "sins separate between us and God; they threaten a storm of wrath."
+      ],
+      "reason": "Restore wrath imagery."
+    },
+    {
+      "id": "R670",
+      "issue": 596,
+      "chapter": "Isa.46",
+      "kind": "meaning",
+      "before": "The things ungodly people expect to give them security and happiness will eventually prove unable to rescue them from <hi type=\"bold\">death and judgment</hi>.",
+      "after": "The things ungodly people expect to give them security and happiness will prove unable to save them from <hi type=\"bold\">death and hell</hi>.",
+      "classic_evidence": [
+        "Those things from which ungodly men expect safety and happiness, will be found unable to save them from death and hell."
+      ],
+      "reason": "Restore hell."
+    },
+    {
+      "id": "R671",
+      "issue": 596,
+      "chapter": "Isa.47",
+      "kind": "meaning",
+      "before": "God was righteous in bringing this judgment, and no one could prevent it.",
+      "after": "God was righteous in his vengeance, and no one was to intervene.",
+      "classic_evidence": [
+        "God was righteous in his vengeance, and none should interpose."
+      ],
+      "reason": "Restore vengeance and modal force."
+    },
+    {
+      "id": "R672",
+      "issue": 596,
+      "chapter": "Isa.47",
+      "kind": "meaning",
+      "before": "It teaches us how to escape the judgment to come, glorify God, experience peace during life, receive hope at death and enter everlasting happiness.",
+      "after": "It teaches us how to escape the wrath to come, glorify God, experience peace during life, receive hope at death and enter everlasting happiness.",
+      "classic_evidence": [
+        "We may learn how to escape the wrath to come, to glorify God, to have peace through life, hope in death, and everlasting happiness."
+      ],
+      "reason": "Restore wrath."
+    },
+    {
+      "id": "R673",
+      "issue": 596,
+      "chapter": "Isa.48",
+      "kind": "meaning",
+      "before": "Guilt and divine judgment bring inward anguish and outward misery to those who continue without repentance.",
+      "after": "Inward anguish and outward trouble, arising from guilt and divine wrath, must be the portion of unrepentant sinners forever.",
+      "classic_evidence": [
+        "that inward anguish and outward trouble, which spring from guilt and from the Divine wrath, must be their portion for ever."
+      ],
+      "reason": "Restore eternal duration and wrath."
+    },
+    {
+      "id": "R674",
+      "issue": 596,
+      "chapter": "Isa.57",
+      "kind": "meaning",
+      "before": "He cares tenderly for people who see their condition honestly, fear his judgment and are humbled before him.",
+      "after": "He cares tenderly for those who humble their minds to their condition and dread his wrath.",
+      "classic_evidence": [
+        "He will have tender regard to those who bring their mind to their condition, and dread his wrath."
+      ],
+      "reason": "Restore wrath and humility."
+    },
+    {
+      "id": "R675",
+      "issue": 596,
+      "chapter": "Isa.58",
+      "kind": "meaning",
+      "before": "They may even go toward eternal destruction <hi type=\"bold\">while enjoying an excellent reputation</hi>.",
+      "after": "They may even go to hell <hi type=\"bold\">while enjoying a good reputation</hi>.",
+      "classic_evidence": [
+        "they may go to hell with a good reputation."
+      ],
+      "reason": "Restore explicit hell and destination."
+    },
+    {
+      "id": "R676",
+      "issue": 596,
+      "chapter": "Isa.59",
+      "kind": "meaning",
+      "before": "No one was able to intercede with God and turn aside his judgment.",
+      "after": "No one was there to intercede with God and turn away his wrath.",
+      "classic_evidence": [
+        "There was none to intercede with God to turn away his wrath;"
+      ],
+      "reason": "Restore wrath and absence rather than inability."
+    },
+    {
+      "id": "R677",
+      "issue": 596,
+      "chapter": "Isa.63",
+      "kind": "meaning",
+      "before": "The Messiah declares that he has been treading <hi type=\"bold\">the winepress of God's judgment</hi> (<hi type=\"bold\">Revelation 14:19; 19:13</hi>).",
+      "after": "The Messiah declares that he has been treading <hi type=\"bold\">the winepress of God's wrath</hi> (<hi type=\"bold\">Revelation 14:19; 19:13</hi>).",
+      "classic_evidence": [
+        "Messiah declares that he had been treading the wine-press of the wrath of God,"
+      ],
+      "reason": "Restore biblical wrath imagery."
+    },
+    {
+      "id": "R678",
+      "issue": 596,
+      "chapter": "Isa.63",
+      "kind": "meaning",
+      "before": "The appointed day of judgment has come as <hi type=\"bold\">the time for rescuing his church</hi>.",
+      "after": "The day of vengeance had been determined as <hi type=\"bold\">the appointed time for rescuing his church</hi>.",
+      "classic_evidence": [
+        "for the day of vengeance was determined on, being the appointed season for rescuing his church."
+      ],
+      "reason": "Restore vengeance and determination."
+    },
+    {
+      "id": "R679",
+      "issue": 596,
+      "chapter": "Isa.63",
+      "kind": "meaning",
+      "before": "The harvest is rapidly ripening, and the day determined for judgment approaches.",
+      "after": "The grape harvest is rapidly ripening, and the fixed and determined day of vengeance is rapidly approaching.",
+      "classic_evidence": [
+        "The vintage ripens apace; the day of vengeance, fixed and determined on, approaches apace;"
+      ],
+      "reason": "Restore wine imagery and vengeance."
+    },
+    {
+      "id": "R680",
+      "issue": 596,
+      "chapter": "Isa.64",
+      "kind": "meaning",
+      "before": "The anger they endured was the correction of <hi type=\"bold\">a Father who could be reconciled to them</hi>.",
+      "after": "They were under the wrath of <hi type=\"bold\">a Father who would be reconciled to them</hi>.",
+      "classic_evidence": [
+        "It is the wrath of a Father we are under, who will be reconciled;"
+      ],
+      "reason": "Restore assurance rather than possibility."
+    },
+    {
+      "id": "R681",
+      "issue": 596,
+      "chapter": "Isa.66",
+      "kind": "meaning",
+      "before": "This is a prophetic announcement of the Lord's judgment upon those who oppose his church.",
+      "after": "This is a prophetic announcement of the Lord's vengeance upon all the enemies of his church.",
+      "classic_evidence": [
+        "A prophetic declaration is given of the Lord's vengeance on all enemies of his church,"
+      ],
+      "reason": "Restore vengeance and universal scope."
+    },
+    {
+      "id": "R682",
+      "issue": 596,
+      "chapter": "Isa.66",
+      "kind": "meaning",
+      "before": "These expressions are <hi type=\"bold\">figurative</hi>, pointing to the many gracious helps God provides for bringing his chosen people home to Christ.",
+      "after": "These expressions are <hi type=\"bold\">figurative</hi>, pointing to the abundant and gracious helps provided to bring God's elect home to Christ.",
+      "classic_evidence": [
+        "These expressions are figurative, and express the plentiful and gracious helps for bringing God's elect home to Christ."
+      ],
+      "reason": "Restore explicit election terminology."
+    }
+  ]
+}

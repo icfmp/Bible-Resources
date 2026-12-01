@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "publication_approved": false,
+  "limitations": "Targeted comparison of Judges 8–16, Ruth and five listed 1 Samuel chapters against pinned packets. Same-editor review, not exhaustive; whole-master verification pending. No publication.",
+  "records": [
+    {
+      "id": "R599",
+      "issue": 596,
+      "chapter": "Judg.8",
+      "kind": "meaning",
+      "before": "The less help people offer—and the more they try to hinder—the more God's assistance may become evident.",
+      "after": "The less people help and the more they try to hinder, the more the Lord will assist.",
+      "classic_evidence": [
+        "The less men help, and the more they seek to hinder, the more will the Lord assist."
+      ],
+      "reason": "Restore assurance of divine aid rather than possible perception."
+    },
+    {
+      "id": "R600",
+      "issue": 596,
+      "chapter": "Judg.10",
+      "kind": "meaning",
+      "before": "True repentance requires recognizing that whatever we have placed alongside God as an object of trust <hi type=\"bold\">cannot save us</hi>.",
+      "after": "True repentance requires full conviction that whatever we have set in competition with God <hi type=\"bold\">cannot help us</hi>.",
+      "classic_evidence": [
+        "It is necessary, in true repentance, that there be a full conviction that those things cannot help us which we have set in competition with God."
+      ],
+      "reason": "Restore full conviction and wider sense of help."
+    },
+    {
+      "id": "R601",
+      "issue": 596,
+      "chapter": "Judg.11",
+      "kind": "meaning",
+      "before": "Those who remember Christ's promise about the teaching of the Holy Spirit and submit to that heavenly Teacher will receive the truth they need to understand.",
+      "after": "Those who remember Christ's promise about the teaching of the Holy Spirit and place themselves under that heavenly Teacher will be guided by the Holy Spirit into all truth in every passage, so far as it needs to be understood.",
+      "classic_evidence": [
+        "If the reader recollects the promise of Christ concerning the teaching of the Holy Spirit, and places himself under this heavenly Teacher, the Holy Ghost will guide to all truth in every passage, so far as it is needful to be understood."
+      ],
+      "reason": "Restore Spirit's explicit agency, scope and qualification."
+    },
+    {
+      "id": "R602",
+      "issue": 596,
+      "chapter": "Judg.15",
+      "kind": "meaning",
+      "before": "In considering Samson's unusual methods, we should recognize God's power in making them successful.",
+      "after": "In considering the means Samson used, we must recognize God's power in providing them and making them successful.",
+      "classic_evidence": [
+        "In the means which Samson employed, we must look at the power of God supplying them, and making them successful,"
+      ],
+      "reason": "Restore provision and not only success."
+    },
+    {
+      "id": "R603",
+      "issue": 596,
+      "chapter": "Judg.16",
+      "kind": "meaning",
+      "before": "Samson's suffering became the occasion for deep repentance.",
+      "after": "Samson's sufferings were the means of bringing him to deep repentance.",
+      "classic_evidence": [
+        "Samson's afflictions were the means of bringing him to deep repentance."
+      ],
+      "reason": "Restore instrumental relation."
+    },
+    {
+      "id": "R604",
+      "issue": 596,
+      "chapter": "Judg.16",
+      "kind": "meaning",
+      "before": "If they do fall, they should not despair of his mercy.",
+      "after": "And if they fall, they will be kept from sinking into despair.",
+      "classic_evidence": [
+        "and, if they fall, they will be kept from sinking into despair."
+      ],
+      "reason": "Restore indicative preservation rather than exhortation."
+    },
+    {
+      "id": "R605",
+      "issue": 596,
+      "chapter": "Ruth.1",
+      "kind": "meaning",
+      "before": "It is foolish to imagine we can escape a hardship that God has placed in our path and calls us to bear.",
+      "after": "It is foolish to think we can escape the cross laid in our path that we ought to take up.",
+      "classic_evidence": [
+        "It is folly to think of escaping that cross, which, being laid in our way, we ought to take up."
+      ],
+      "reason": "Restore cross imagery."
+    },
+    {
+      "id": "R606",
+      "issue": 596,
+      "chapter": "Ruth.4",
+      "kind": "meaning",
+      "before": "Ruth bore a son, through whose descendants thousands upon thousands would belong to God.",
+      "after": "Ruth bore a son, through whom thousands upon thousands would be born to God.",
+      "classic_evidence": [
+        "Ruth bore a son, through whom thousands and myriads were born to God;"
+      ],
+      "reason": "Restore spiritual birth imagery."
+    },
+    {
+      "id": "R607",
+      "issue": 596,
+      "chapter": "1Sam.2",
+      "kind": "meaning",
+      "before": "The Anointed One, the Lord Jesus Christ, has power both to save and to judge.",
+      "after": "The Anointed One, the Lord Jesus Christ, has power both to save and to destroy.",
+      "classic_evidence": [
+        "for the Anointed, the Lord Christ, is able to save, and to destroy."
+      ],
+      "reason": "Restore direct destruction language."
+    },
+    {
+      "id": "R608",
+      "issue": 596,
+      "chapter": "1Sam.8",
+      "kind": "meaning",
+      "before": "At other times, he gives us what we demand <hi type=\"bold\">as an act of judgment</hi>.",
+      "after": "At other times, he grants what we desire <hi type=\"bold\">in wrath</hi>.",
+      "classic_evidence": [
+        "as sometimes he opposes us from loving-kindness, so at other times he gratifies us in wrath;"
+      ],
+      "reason": "Restore wrath and parallel with desires."
+    },
+    {
+      "id": "R609",
+      "issue": 596,
+      "chapter": "1Sam.11",
+      "kind": "meaning",
+      "before": "Would it not be wiser to surrender a cherished sin, however dear to us—like our right eye—rather than be cast into the fire of judgment?",
+      "after": "Would it not be wiser to surrender a cherished sin, however dear to us—like our right eye—rather than be cast into hellfire?",
+      "classic_evidence": [
+        "is it then no wisdom to part with that sin which is as dear to us as our right eye, rather than to be cast into hell-fire?"
+      ],
+      "reason": "Restore explicit hell."
+    },
+    {
+      "id": "R610",
+      "issue": 596,
+      "chapter": "1Sam.13",
+      "kind": "meaning",
+      "before": "You alone have made peace for us through <hi type=\"bold\">the blood of your cross</hi>.",
+      "after": "You alone, Lord, can make peace for us, or have made it, through <hi type=\"bold\">the blood of your cross</hi>.",
+      "classic_evidence": [
+        "Thou only, O Lord, canst make, or hast made, our peace in the blood of the cross."
+      ],
+      "reason": "Preserve modal alternative in classic prayer."
+    },
+    {
+      "id": "R611",
+      "issue": 596,
+      "chapter": "1Sam.16",
+      "kind": "meaning",
+      "before": "In the same way, the best evidence of being appointed to the kingdom of glory is the <hi type=\"bold\">Spirit of promise sealing us</hi>, and the work of grace experienced within our hearts.",
+      "after": "In the same way, the best evidence that we are predestined to the kingdom of glory is the <hi type=\"bold\">Spirit of promise sealing us</hi> and the experience of a work of grace within our hearts.",
+      "classic_evidence": [
+        "The best evidence of our being predestinated to the kingdom of glory, is, our being sealed with the Spirit of promise, and experience of a work of grace in our hearts."
+      ],
+      "reason": "Restore explicit predestination."
+    }
+  ]
+}

@@ -1,29 +1,39 @@
 {
-  "approved_link_cases": 15,
-  "approved_link_destinations": 28,
-  "compiled_zcom_members_identical_to_accepted_QA": true,
-  "curated_module_id": "HMCCModern",
-  "curated_version": "1.0.0",
-  "header_revision": {
-    "candidate_source_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
-    "new_display_name": "Matthew Henry's Modern Concise Commentary",
-    "old_text_source": "https://github.com/icfmp/Bible-Resources/tree/main/work/mhcc-modern/production/accepted",
-    "previous_artifact_sha256": "f24019af1cdfe8b04dd8769bb0652ef60003b3e27a859db61c87b0af9673cbca",
-    "previous_conf_sha256": "6140453b6b8eea4c7bcb594cf5f0d9f7cfe4d65e1342ee785a157229811e2ec2",
-    "previous_metadata_sha256": "2165e89c07423ff1c8915805f22104b5adf763a2bca366ccbc43b3025f696ae8",
-    "previous_proof_sha256": "017400e90ee24c8c1241c0b046aeb349583fb3909b7b62ec7bda4f9d6a1b441d",
-    "previous_review_sha256": "3b88ab329beaf0d32b972fd400c18c247312566d5d5e363c4c29438e61b71026",
-    "previous_version": "0.1.0",
-    "receipt_name": "2026-11-24-header-revision-trial.json",
-    "receipt_sha256": "100e266983ad6582a97acdef2ed20e96d08d07636817939d2e6a65fa1f9c691b"
+  "candidate_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "editorial_approval_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785",
+  "native_raw_corpus_sha256": "011ab875e5e6bc1b3751074dd5bf6d653233c57708628da833ba13ecd9454798",
+  "package_receipt_sha256": "0550ba7a0421b333271e24173b6ff13e343e7db599f1db43b82648071b7ba01a",
+  "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+  "package_size_bytes": 2782689,
+  "previous_release": {
+    "artifact_proof": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/RELEASE_ARTIFACT_PROOF.json",
+      "sha256": "7279740413c6842c6c885594a1f1d4c160e011a33f91fbde13cb674d13bdd636"
+    },
+    "configuration": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/module.conf",
+      "sha256": "d76a68c39cb3137b0334bebbde358b3089078a5349b269f7bce5097847d61e6d"
+    },
+    "metadata": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/metadata.json",
+      "sha256": "8fbd79094203ddc5fd0ab964501d49a22d92b90f2f2391fc9ae14764674d5108"
+    },
+    "release_plan": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/release-plan.json",
+      "sha256": "3a7d163a2f5a9014b7c2d15d01acc6dee24f26180be637e69f0876c27f19dc01"
+    },
+    "review_manifest": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/review-manifest.json",
+      "sha256": "72ab4e0516f3b0593937923251ed556bda925d173a38abd8e6008ba758885b1f"
+    },
+    "source_validation": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/SOURCE_VALIDATION.json",
+      "sha256": "bef1491084f748b6452ba429419f66c8790e2f216182fc98a090eab6e683542e"
+    }
   },
-  "historical_authorial_restorations": 2,
-  "modern_manuscripts_unchanged": true,
-  "original_native_sha256": "2d85930f0a69efaf30dbde195e5f9779eaaf849cf0221e85ed46d6ec8bcb025e",
-  "original_source_unchanged": true,
   "schema_version": 1,
-  "source_approved_osis_sha256": "23f0872a67086d9f659bd96936ab63db63c8c7b8c10eb92e59537c3e6cf16189",
-  "source_kind": "reviewed_modern_commentary_rebuild",
-  "source_reader_run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/44695710957",
-  "status": "validated"
+  "source_approved_osis_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "source_kind": "reviewed_commentary_editorial_revision",
+  "status": "validated",
+  "validation_sha256": "98181d53e319428fcf245042bb5789fd0541e571fccef7e7525eec9f99914430"
 }

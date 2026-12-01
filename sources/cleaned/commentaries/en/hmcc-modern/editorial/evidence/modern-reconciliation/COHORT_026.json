@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "publication_approved": false,
+  "limitations": "Transfer accepted French contextual corrections and intact classic restorations. No claim of independent historical reconstruction.",
+  "records": [
+    {
+      "id": "R750",
+      "issue": 596,
+      "chapter": "1Chr.22",
+      "kind": "meaning",
+      "before": "The prices commanded to assist.",
+      "after": "The princes commanded to assist.",
+      "classic_evidence": [
+        "The prices commanded to assist."
+      ],
+      "reason": "Transfer French contextual typo correction; not a certified printed reading."
+    },
+    {
+      "id": "R751",
+      "issue": 596,
+      "chapter": "Job.5",
+      "kind": "meaning",
+      "before": "Eliphaz urges that the sin of sinners in their ruin.",
+      "after": "Eliphaz urges that the sin of sinners leads to their ruin.",
+      "classic_evidence": [
+        "Eliphaz doubts not that the sin of sinners directly tends to their ruin."
+      ],
+      "reason": "Transfer French outline repair supported by intact classic exposition."
+    },
+    {
+      "id": "R752",
+      "issue": 596,
+      "chapter": "Rev.11",
+      "kind": "meaning",
+      "before": "Two witnesses prophesy is sackcloth.",
+      "after": "Two witnesses prophesy in sackcloth.",
+      "classic_evidence": [
+        "They prophesy in sackcloth."
+      ],
+      "reason": "Transfer French correction, supported by intact prose."
+    },
+    {
+      "id": "R753",
+      "issue": 596,
+      "chapter": "Rev.11",
+      "kind": "meaning",
+      "before": "He believed the witnesses' final suffering and restoration were <hi type=\"bold\">probably still future in his own time</hi>.",
+      "after": "He believed the witnesses' final suffering and restoration were <hi type=\"bold\">probably still future in his own time</hi>. He noted that the witnesses were not then enduring the terrible outward sufferings of former times, but these might happen again, and the state of religion gave abundant cause to prophesy in sackcloth.",
+      "classic_evidence": [
+        "the witnesses are not a present exposed to endure such terrible outward sufferings as in former times; but such things may again happen, and there is abundant cause to prophesy in sackcloth, on account of the state of religion."
+      ],
+      "reason": "Transfer restored temporal contrast from French."
+    },
+    {
+      "id": "R754",
+      "issue": 596,
+      "chapter": "Num.6",
+      "kind": "meaning",
+      "before": "This is Henry's historical and confessional criticism; it should not be treated as an editorial claim independently established for the modern world.",
+      "after": "Such is the thorough difference between rules invented by human beings and those directed in Scripture.",
+      "classic_evidence": [
+        "Such a thorough difference there is between rules of man's invention and those directed in Scripture,"
+      ],
+      "reason": "Transfer French restoration of classic conclusion; retain existing attribution."
+    },
+    {
+      "id": "R755",
+      "issue": 596,
+      "chapter": "Num.24",
+      "kind": "meaning",
+      "before": "This is Henry's historical Protestant polemic and is preserved as his interpretation, not adopted as an independent modern editorial judgment.",
+      "after": "Thus, in Henry's interpretation, instead of cursing the church, Balaam curses its enemies.",
+      "classic_evidence": [
+        "Thus Balaam, instead of cursing the church, curses Amalek the first, and Rome the last enemy of the church."
+      ],
+      "reason": "Transfer French restoration, keeping existing preceding historical attribution."
+    },
+    {
+      "id": "R756",
+      "issue": 596,
+      "chapter": "Num.31",
+      "kind": "meaning",
+      "before": "This is his explanation of the historical account—not permission for private vengeance or contemporary religious warfare.",
+      "after": "Human beings make light of the evil of sin, but God abhors it.",
+      "classic_evidence": [
+        "Man makes light of the evil of sin, but God abhors it."
+      ],
+      "reason": "Transfer French restoration; preceding express restriction against private vengeance and modern claim of commission remains."
+    },
+    {
+      "id": "R757",
+      "issue": 596,
+      "chapter": "Num.31",
+      "kind": "meaning",
+      "before": "He also distinguishes the ancient custom of keeping war captives as slaves from the intention to use them for sexual immorality. This reflects his description of a historical practice, not a new endorsement of slavery.",
+      "after": "He also distinguishes the ancient custom of keeping war captives as slaves from the intention to use them for sexual immorality. This was, according to Henry, the custom formerly practiced everywhere with respect to captives.",
+      "classic_evidence": [
+        "The women and children were not kept for sinful purposes, but for slaves, a custom every where practised in former times, as to captives."
+      ],
+      "reason": "Transfer French historical wording, retain attribution rather than asserting present endorsement."
+    },
+    {
+      "id": "R758",
+      "issue": 596,
+      "chapter": "Col.2",
+      "kind": "meaning",
+      "before": "Their appearance of wisdom is extremely shallow, and they do not provide true spiritual benefit or overcome sinful desires.",
+      "after": "They have at most a faint appearance of wisdom, do the soul no good, and make no provision for satisfying the flesh.",
+      "classic_evidence": [
+        "or so faint a show that they do the soul no good, and provide not for the satisfying of the flesh."
+      ],
+      "reason": "Transfer already-reviewed French meaning without harmonizing Henry's reading."
+    }
+  ]
+}

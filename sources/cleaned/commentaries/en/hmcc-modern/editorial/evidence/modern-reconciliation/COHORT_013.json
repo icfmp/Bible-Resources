@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R416",
+      "issue": 594,
+      "chapter": "Phil.1",
+      "kind": "meaning",
+      "before": "relatively little immediate fruit from his efforts",
+      "after": "little fruit from his labor",
+      "classic_evidence": [
+        "saw little fruit of his labour"
+      ],
+      "reason": "Remove added temporal qualification."
+    },
+    {
+      "id": "R417",
+      "issue": 594,
+      "chapter": "Phil.1",
+      "kind": "meaning",
+      "before": "That confidence must not rest upon <hi type=\"bold\">outward appearances</hi>, but upon evidence of <hi type=\"bold\">a new creation leading to holiness</hi>.",
+      "after": "We must not trust in <hi type=\"bold\">outward appearances</hi>, or in anything but <hi type=\"bold\">a new creation to holiness</hi>.",
+      "classic_evidence": [
+        "we must not trust in outward appearances, nor in any thing but a new creation to holiness."
+      ],
+      "reason": "Restore the explicit exclusive qualification."
+    },
+    {
+      "id": "R418",
+      "issue": 594,
+      "chapter": "Phil.1",
+      "kind": "meaning",
+      "before": "is an ornament to all Christian graces",
+      "after": "is the glory of all our graces",
+      "classic_evidence": [
+        "it is the glory of all our graces"
+      ],
+      "reason": "Restore strength of expression."
+    },
+    {
+      "id": "R419",
+      "issue": 594,
+      "chapter": "Phil.1",
+      "kind": "meaning",
+      "before": "People may drift carelessly toward destruction.",
+      "after": "A person may sleep and go to hell.",
+      "classic_evidence": [
+        "A man may sleep and go to hell"
+      ],
+      "reason": "Restore explicit warning and image."
+    },
+    {
+      "id": "R420",
+      "issue": 594,
+      "chapter": "Phil.1",
+      "kind": "meaning",
+      "before": "even when they differ in judgment on many lesser matters",
+      "after": "even when they differ in judgment about many things",
+      "classic_evidence": [
+        "where there is diversity of judgment about many things"
+      ],
+      "reason": "Remove the added restriction in this passage."
+    },
+    {
+      "id": "R421",
+      "issue": 594,
+      "chapter": "Phil.2",
+      "kind": "meaning",
+      "before": "Christ humbled himself for our sake.",
+      "after": "Christ came to humble us.",
+      "classic_evidence": [
+        "Christ came to humble us"
+      ],
+      "reason": "Restore the stated purpose, distinct from Christ's own humiliation."
+    },
+    {
+      "id": "R422",
+      "issue": 594,
+      "chapter": "Phil.2",
+      "kind": "meaning",
+      "before": "If we would receive the blessings of his death, we should seek to resemble him in life.",
+      "after": "We must resemble him in life if we would receive the benefit of his death.",
+      "classic_evidence": [
+        "We must resemble him in his life, if we would have the benefit of his death."
+      ],
+      "reason": "Restore necessity."
+    },
+    {
+      "id": "R423",
+      "issue": 594,
+      "chapter": "Phil.2",
+      "kind": "meaning",
+      "before": "His life was marked by poverty and suffering.",
+      "after": "His whole life was a life of poverty and suffering.",
+      "classic_evidence": [
+        "His whole life was a life of poverty and suffering."
+      ],
+      "reason": "Restore scope."
+    },
+    {
+      "id": "R424",
+      "issue": 594,
+      "chapter": "Phil.2",
+      "kind": "meaning",
+      "before": "The teaching and example of consistent believers can <hi type=\"bold\">light the way for others</hi>, like a lighthouse warning sailors away from rocks and guiding them safely into a harbor.",
+      "after": "The teaching and example of consistent believers will <hi type=\"bold\">light the way for others</hi> and direct them to Christ and holiness, like a lighthouse warning sailors away from rocks and guiding them into a harbor.",
+      "classic_evidence": [
+        "The doctrine and example of consistent believers will enlighten others, and direct their way to Christ and holiness"
+      ],
+      "reason": "Restore destination and authorial certainty."
+    },
+    {
+      "id": "R425",
+      "issue": 594,
+      "chapter": "Phil.2",
+      "kind": "meaning",
+      "before": "pictures energetic, determined effort",
+      "after": "pictures earnest, vigorous effort and continual pressing forward",
+      "classic_evidence": [
+        "Running, denotes earnestness and vigour, continual pressing forward"
+      ],
+      "reason": "Restore ongoing effort."
+    },
+    {
+      "id": "R426",
+      "issue": 594,
+      "chapter": "Phil.2",
+      "kind": "meaning",
+      "before": "not primarily to enjoy himself but",
+      "after": "not to enjoy himself but",
+      "classic_evidence": [
+        "Paul desired liberty, not that he might take pleasure, but that he might do good."
+      ],
+      "reason": "Restore contrast without qualification."
+    },
+    {
+      "id": "R427",
+      "issue": 594,
+      "chapter": "Phil.2",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Epaphroditus</hi> wanted to return to Philippi to comfort the believers who had been distressed over his illness.",
+      "after": "<hi type=\"bold\">Epaphroditus</hi> was willing to go to Philippi so that he might be comforted with those who had grieved for him during his illness.",
+      "classic_evidence": [
+        "Epaphroditus was willing to go to the Philippians, that he might be comforted with those who had sorrowed for him when he was sick."
+      ],
+      "reason": "Restore recipient and shared nature of consolation."
+    },
+    {
+      "id": "R428",
+      "issue": 594,
+      "chapter": "Phil.2",
+      "kind": "meaning",
+      "before": "That is a reason to value recovered health, friendship or service more deeply.",
+      "after": "That should make us value those restored mercies more deeply.",
+      "classic_evidence": [
+        "and this should make them more valued."
+      ],
+      "reason": "Remove invented examples."
+    },
+    {
+      "id": "R429",
+      "issue": 594,
+      "chapter": "Phil.3",
+      "kind": "meaning",
+      "before": "he had more reason than almost anyone to do so",
+      "after": "he had as much reason as anyone to do so",
+      "classic_evidence": [
+        "he had as much cause as any man"
+      ],
+      "reason": "Restore comparison."
+    },
+    {
+      "id": "R430",
+      "issue": 594,
+      "chapter": "Phil.3",
+      "kind": "meaning",
+      "before": "he counted as <hi type=\"bold\">the foulest refuse</hi>, something thrown away.",
+      "after": "he counted as <hi type=\"bold\">the foulest refuse</hi>, scraps thrown to dogs—not merely less valuable than Christ, but utterly contemptible when set against him.",
+      "classic_evidence": [
+        "the vilest refuse, offals thrown to dogs; not only less valuable than Christ, but in the highest degree contemptible, when set up as against him."
+      ],
+      "reason": "Restore image and explicit comparison."
+    },
+    {
+      "id": "R431",
+      "issue": 594,
+      "chapter": "Phil.3",
+      "kind": "meaning",
+      "before": "Eternal life is <hi type=\"bold\">God's gift in Jesus Christ</hi>. We cannot enter heaven as our home except <hi type=\"bold\">through Christ, who is the Way</hi>.",
+      "after": "Eternal life is <hi type=\"bold\">God's gift in Jesus Christ</hi>; it must come to us through his hand, for he has secured it for us. We cannot enter heaven as our home except <hi type=\"bold\">through Christ, who is the Way</hi>.",
+      "classic_evidence": [
+        "through his hand it must come to us, as it is procured for us by him."
+      ],
+      "reason": "Restore procurement and mediation."
+    },
+    {
+      "id": "R432",
+      "issue": 594,
+      "chapter": "Phil.3",
+      "kind": "meaning",
+      "before": "Believers seek to become increasingly like him, including in suffering and death: they <hi type=\"bold\">die to sin and crucify sinful desires</hi>.",
+      "after": "True believers, seeking this assurance and also seeking to glorify him, strive to resemble his sufferings and death more closely: they <hi type=\"bold\">die to sin and crucify the flesh with its affections and desires</hi>.",
+      "classic_evidence": [
+        "True believers, in seeking this assurance, as well as to glorify him, will seek more nearly to resemble his sufferings and death, by dying to sin, and by crucifying the flesh with its affections and lusts."
+      ],
+      "reason": "Restore motives and mortification language."
+    },
+    {
+      "id": "R433",
+      "issue": 594,
+      "chapter": "Phil.3",
+      "kind": "meaning",
+      "before": "it ends in <hi type=\"bold\">death and judgment</hi>",
+      "after": "it ends in <hi type=\"bold\">death and hell</hi>",
+      "classic_evidence": [
+        "death and hell are at the end of it"
+      ],
+      "reason": "Restore explicit consequence."
+    },
+    {
+      "id": "R434",
+      "issue": 594,
+      "chapter": "Phil.3",
+      "kind": "meaning",
+      "before": "Our citizenship and deepest affections should therefore be directed there.",
+      "after": "The Christian sets their affections on things above, and where their heart is, there their conduct will be also.",
+      "classic_evidence": [
+        "he sets his affections upon things above; and where his heart is, there will his conversation be."
+      ],
+      "reason": "Restore link between affections and conduct."
+    },
+    {
+      "id": "R435",
+      "issue": 594,
+      "chapter": "Phil.4",
+      "kind": "meaning",
+      "before": "The day of judgment is coming.",
+      "after": "The day of judgment will soon come.",
+      "classic_evidence": [
+        "The day of judgment will soon arrive"
+      ],
+      "reason": "Restore imminence in Henry's exhortation."
+    },
+    {
+      "id": "R436",
+      "issue": 594,
+      "chapter": "Phil.4",
+      "kind": "meaning",
+      "before": "We should remain faithful to every kind of virtue whether or not other people praise us.",
+      "after": "We should walk in every way of virtue and continue in it; then, whether people praise us or not, our praise will be from God.",
+      "classic_evidence": [
+        "then, whether our praise is of men or not, it will be of God."
+      ],
+      "reason": "Restore divine commendation."
+    },
+    {
+      "id": "R437",
+      "issue": 594,
+      "chapter": "Phil.4",
+      "kind": "meaning",
+      "before": "the enjoyment of those blessings is associated with",
+      "after": "the enjoyment of those blessings depends on",
+      "classic_evidence": [
+        "the enjoyment of them depends on our sincere and holy conduct"
+      ],
+      "reason": "Restore stated relation while preserving free mercy."
+    },
+    {
+      "id": "R438",
+      "issue": 594,
+      "chapter": "Col.1",
+      "kind": "meaning",
+      "before": "Both forms of affection are easily mixed with selfishness and other corrupt motives.",
+      "after": "Something corrupt, selfish and base always clings to both forms of affection.",
+      "classic_evidence": [
+        "To these, something corrupt, selfish, and base always cleaves."
+      ],
+      "reason": "Restore categorical qualification."
+    },
+    {
+      "id": "R439",
+      "issue": 594,
+      "chapter": "Col.1",
+      "kind": "meaning",
+      "before": "Everyone destined for heaven must be <hi type=\"bold\">prepared for heaven while still here</hi>.",
+      "after": "Everyone destined for heaven hereafter is <hi type=\"bold\">prepared for heaven now</hi>.",
+      "classic_evidence": [
+        "All who are designed for heaven hereafter, are prepared for heaven now."
+      ],
+      "reason": "Restore indicative of divine preparation."
+    },
+    {
+      "id": "R440",
+      "issue": 594,
+      "chapter": "Col.1",
+      "kind": "meaning",
+      "before": "Those who receive the inheritance of God's children must also receive <hi type=\"bold\">the training and character of his children</hi>.",
+      "after": "Those who have the inheritance of God's children also have <hi type=\"bold\">the training and disposition of his children</hi>.",
+      "classic_evidence": [
+        "Those who have the inheritance of sons, have the education of sons, and the disposition of sons."
+      ],
+      "reason": "Restore indicative."
+    },
+    {
+      "id": "R441",
+      "issue": 594,
+      "chapter": "Col.1",
+      "kind": "meaning",
+      "before": "Scripture describes the Son as born or begotten <hi type=\"bold\">before any creature existed</hi>, representing his <hi type=\"bold\">eternity</hi> in language we can understand.",
+      "after": "The Son was born or begotten <hi type=\"bold\">before all creation, before any creature existed</hi>; this is Scripture's way of representing <hi type=\"bold\">eternity</hi>, by which God's eternity is represented to us.",
+      "classic_evidence": [
+        "He was born or begotten before all the creation, before any creature was made; which is the Scripture way of representing eternity, and by which the eternity of God is represented to us."
+      ],
+      "reason": "Restore full claim of preexistence and explicit divine eternity."
+    },
+    {
+      "id": "R442",
+      "issue": 594,
+      "chapter": "Col.1",
+      "kind": "meaning",
+      "before": "The sufferings of <hi type=\"bold\">Christ the Head</hi> and of <hi type=\"bold\">his church as the members of his body</hi> are spoken of together.",
+      "after": "The sufferings of <hi type=\"bold\">Christ the Head</hi> and of <hi type=\"bold\">his church as the members of his body</hi> are both called Christ's sufferings and make up, as it were, one body of sufferings.",
+      "classic_evidence": [
+        "Both the sufferings of the Head and of the members are called the sufferings of Christ, and make up, as it were, one body of sufferings."
+      ],
+      "reason": "Restore metaphor; retain following distinction from redemption."
+    },
+    {
+      "id": "R443",
+      "issue": 594,
+      "chapter": "Col.1",
+      "kind": "meaning",
+      "before": "Only Christ's indwelling provides a firm ground for <hi type=\"bold\">the hope of his glory</hi>.",
+      "after": "Only this can warrant our assured <hi type=\"bold\">hope of his glory</hi>.",
+      "classic_evidence": [
+        "for this alone can warrant our assured hope of his glory."
+      ],
+      "reason": "Restore assurance; antecedent includes dwelling and reigning."
+    },
+    {
+      "id": "R444",
+      "issue": 594,
+      "chapter": "Col.2",
+      "kind": "meaning",
+      "before": "God justly withholds some blessings when people receive his gifts without grateful hearts.",
+      "after": "God justly withdraws this benefit from those who do not receive it with thanksgiving, and he rightly requires gratitude for his mercies.",
+      "classic_evidence": [
+        "God justly withdraws this benefit from those who do not receive it with thanksgiving; and gratitude for his mercies is justly required by God."
+      ],
+      "reason": "Restore specific benefit and duty."
+    },
+    {
+      "id": "R445",
+      "issue": 594,
+      "chapter": "Col.2",
+      "kind": "meaning",
+      "before": "These show that God forgives sins and frees believers from the law's curse.",
+      "after": "These prove that our sins are forgiven and that we are fully delivered from the law's curse.",
+      "classic_evidence": [
+        "prove that our sins are forgiven, and that we are fully delivered from the curse of the law."
+      ],
+      "reason": "Restore assurance and completeness."
+    },
+    {
+      "id": "R446",
+      "issue": 594,
+      "chapter": "Col.2",
+      "kind": "meaning",
+      "before": "Christians keep <hi type=\"bold\">the first day, the Lord's Day</hi>, in remembrance of his resurrection.",
+      "after": "Christians keep <hi type=\"bold\">the first day of the week, the Lord's Day</hi>, holy in remembrance of Christ's resurrection.",
+      "classic_evidence": [
+        "The first day of the week, or the Lord's day, is the time kept holy by Christians, in remembrance of Christ's resurrection."
+      ],
+      "reason": "Restore explicit holiness of the day."
+    },
+    {
+      "id": "R447",
+      "issue": 594,
+      "chapter": "Col.2",
+      "kind": "meaning",
+      "before": "Worshiping angels means failing to honor <hi type=\"bold\">Christ, the only Mediator between God and humanity</hi>.",
+      "after": "Those who worship angels disown <hi type=\"bold\">Christ, the only Mediator between God and humanity</hi>.",
+      "classic_evidence": [
+        "Those who worship angels, disclaim Christ, who is the only Mediator between God and man."
+      ],
+      "reason": "Restore force of repudiation."
+    },
+    {
+      "id": "R448",
+      "issue": 594,
+      "chapter": "Col.3",
+      "kind": "meaning",
+      "before": "Country of origin, social position and the circumstances of life do not establish different standards of holiness.",
+      "after": "Differences of country, social condition and circumstances of life no longer make a distinction.",
+      "classic_evidence": [
+        "There is now no difference from country, or conditions and circumstances of life."
+      ],
+      "reason": "Restore broader statement of unity rather than restricting it to standards."
+    },
+    {
+      "id": "R449",
+      "issue": 594,
+      "chapter": "Col.3",
+      "kind": "meaning",
+      "before": "Those chosen and loved by God ought to be",
+      "after": "Those who are God's elect, holy and beloved, ought to be",
+      "classic_evidence": [
+        "Those who are the elect of God, holy and beloved, ought to be"
+      ],
+      "reason": "Restore threefold designation."
+    },
+    {
+      "id": "R450",
+      "issue": 594,
+      "chapter": "Col.3",
+      "kind": "meaning",
+      "before": "It has little authority over their lives.",
+      "after": "It has no power over them.",
+      "classic_evidence": [
+        "it has no power over them."
+      ],
+      "reason": "Restore categorical warning."
+    },
+    {
+      "id": "R451",
+      "issue": 594,
+      "chapter": "Col.3",
+      "kind": "meaning",
+      "before": "But those who do wrong will be held accountable for the wrong.",
+      "after": "But those who do wrong will receive payment for the wrong they have done. God will punish the unjust as well as reward the faithful servant.",
+      "classic_evidence": [
+        "he who doeth wrong, shall receive for the wrong which he hath done. God will punish the unjust, as well as reward the faithful servant"
+      ],
+      "reason": "Restore explicit divine punishment and reward."
+    },
+    {
+      "id": "R452",
+      "issue": 594,
+      "chapter": "Col.4",
+      "kind": "meaning",
+      "before": "Use your time diligently.",
+      "after": "Diligence in redeeming the time commends the faith to the good opinion of others.",
+      "classic_evidence": [
+        "Diligence in redeeming time, commends religion to the good opinion of others."
+      ],
+      "reason": "Restore evangelistic purpose."
+    },
+    {
+      "id": "R453",
+      "issue": 594,
+      "chapter": "Col.4",
+      "kind": "meaning",
+      "before": "When someone has sincerely turned from a fault, we should not hold it against that person forever.",
+      "after": "When people have been guilty of a fault, we must not always hold it against them.",
+      "classic_evidence": [
+        "If men have been guilty of a fault, it must not always be remembered against them."
+      ],
+      "reason": "Remove added explicit condition not stated by Henry here."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted comparison of both Corinthian epistles against pinned source packets. Exact whole-master verification pending. Same-editor review only; not exhaustive verse-by-verse review. No publication."
+}

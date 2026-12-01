@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "publication_approved": false,
+  "limitations": "Targeted comparison of explicit Isaiah 22–31 source queue; not exhaustive editorial certification.",
+  "records": [
+    {
+      "id": "R645",
+      "issue": 596,
+      "chapter": "Isa.22",
+      "kind": "meaning",
+      "before": "The people were contemptuous of divine justice even as God corrected them.",
+      "after": "The people showed great contempt for God's wrath and justice even as he contended with them.",
+      "classic_evidence": [
+        "There was great contempt of God's wrath and justice, in contending with them."
+      ],
+      "reason": "Restore explicit wrath."
+    },
+    {
+      "id": "R646",
+      "issue": 596,
+      "chapter": "Isa.22",
+      "kind": "meaning",
+      "before": "Such disbelief dishonors God and rejects his appointed remedy.",
+      "after": "God was displeased at this. It is a sin against the remedy, and they are unlikely ever to repent of it.",
+      "classic_evidence": [
+        "God was displeased at this. It is a sin against the remedy, and it is not likely they should ever repent of it."
+      ],
+      "reason": "Restore omitted impenitence clause."
+    },
+    {
+      "id": "R647",
+      "issue": 596,
+      "chapter": "Isa.22",
+      "kind": "meaning",
+      "before": "But those who reject his salvation will discover that when he closes the door, no one can open it—whether they are excluded from heaven or confined under final judgment.",
+      "after": "But those who neglect so great a salvation will discover that when he shuts the door, no one can open it—whether he shuts them out of heaven or shuts them up in hell forever.",
+      "classic_evidence": [
+        "But those who neglect so great salvation will find, that when he shutteth none can open, whether it be shutting out from heaven, or shutting up in hell for ever."
+      ],
+      "reason": "Restore neglect and explicit eternity in hell."
+    },
+    {
+      "id": "R648",
+      "issue": 596,
+      "chapter": "Isa.24",
+      "kind": "meaning",
+      "before": "When worldly people's laughter stops, the saints can still rejoice, because <hi type=\"bold\">the covenant of grace never fails</hi>.",
+      "after": "When the laughter of worldly people ceases, the saints' joy is as lively as ever, because <hi type=\"bold\">the covenant of grace never fails</hi>.",
+      "classic_evidence": [
+        "When the mirth of carnal worldlings ceases, the joy of the saints is as lively as ever, because the covenant of grace, the fountain of their comforts, and the foundation of their hopes, never fails."
+      ],
+      "reason": "Restore force of assurance."
+    },
+    {
+      "id": "R649",
+      "issue": 596,
+      "chapter": "Isa.25",
+      "kind": "meaning",
+      "before": "Those long dead in trespasses and sins receive <hi type=\"bold\">spiritual life</hi>.",
+      "after": "He will raise those long dead in trespasses and sins to <hi type=\"bold\">spiritual life</hi>.",
+      "classic_evidence": [
+        "He will raise those to spiritual life who were long dead in trespasses and sins."
+      ],
+      "reason": "Restore divine agency."
+    },
+    {
+      "id": "R650",
+      "issue": 596,
+      "chapter": "Isa.25",
+      "kind": "meaning",
+      "before": "The hands once extended upon <hi type=\"bold\">the cross to accomplish salvation</hi> will finally be raised in judgment against those who persistently refuse him.",
+      "after": "The hands once stretched out upon <hi type=\"bold\">the cross to make way for our salvation</hi> will finally be stretched out to destroy all unrepentant sinners.",
+      "classic_evidence": [
+        "The hands once stretched out upon the cross, to make way for our salvation, will at length be stretched forth to destroy all impenitent sinners."
+      ],
+      "reason": "Restore original scope and destruction."
+    },
+    {
+      "id": "R651",
+      "issue": 596,
+      "chapter": "Isa.26",
+      "kind": "meaning",
+      "before": "Suffering reveals our need of prayer.",
+      "after": "See our need of afflictions.",
+      "classic_evidence": [
+        "See our need of afflictions."
+      ],
+      "reason": "Restore the object of need."
+    },
+    {
+      "id": "R652",
+      "issue": 596,
+      "chapter": "Isa.26",
+      "kind": "meaning",
+      "before": "Yet no truth is more frequently taught in Scripture than his settled purpose to judge those who continue in wrongdoing.",
+      "after": "Yet hardly any truth is repeated more often in Scripture than God's determined purpose to punish evildoers.",
+      "classic_evidence": [
+        "But there is hardly any truth more frequently repeated in Scripture, than God's determined purpose to punish the workers of iniquity."
+      ],
+      "reason": "Restore punishment and original scope."
+    },
+    {
+      "id": "R653",
+      "issue": 596,
+      "chapter": "Isa.27",
+      "kind": "meaning",
+      "before": "Through the power of <hi type=\"bold\">his death</hi>, and by the preaching of his gospel, <hi type=\"bold\">Jesus Christ</hi> overcomes and will finally destroy the one who has the power of death—<hi type=\"bold\">the devil, the ancient serpent</hi>.",
+      "after": "With his mighty sword, through the power of <hi type=\"bold\">his death</hi>, and by the preaching of his gospel, <hi type=\"bold\">Jesus Christ</hi> destroys and will destroy the one who had the power of death—<hi type=\"bold\">the devil, the ancient serpent</hi>.",
+      "classic_evidence": [
+        "The Lord Jesus with his strong sword, the virtue of his death, and the preaching of his gospel, does and will destroy him that had the power of death, that is, the devil, that old serpent."
+      ],
+      "reason": "Restore sword, tense and destruction."
+    },
+    {
+      "id": "R654",
+      "issue": 596,
+      "chapter": "Isa.27",
+      "kind": "meaning",
+      "before": "Cling to Christ crucified, the power of God, as a drowning person grasps a rope, branch or board within reach.",
+      "after": "Christ crucified is the power of God. Let us by living faith take hold of his strength, for he is strength to the needy, as a drowning person grasps a rope, branch or board within reach.",
+      "classic_evidence": [
+        "Christ crucified is the power of God. Let us by lively faith take hold on his strength who is a strength to the needy, believing there is no other name by which we can be saved, as a man that is sinking catches hold of a bough, or cord, or plank, that is in his reach."
+      ],
+      "reason": "Restore faith and strength to the needy."
+    },
+    {
+      "id": "R655",
+      "issue": 596,
+      "chapter": "Isa.27",
+      "kind": "meaning",
+      "before": "He permits afflictions for his people's ultimate spiritual good.",
+      "after": "Although God afflicts his people, he will make their afflictions work for the good of their souls.",
+      "classic_evidence": [
+        "And though God will afflict his people, yet he will make their afflictions to work for the good of their souls."
+      ],
+      "reason": "Restore divine agency and assurance."
+    },
+    {
+      "id": "R656",
+      "issue": 596,
+      "chapter": "Isa.27",
+      "kind": "meaning",
+      "before": "Henry understands <hi type=\"bold\">verses 12–13</hi> as pointing both toward the Jews' recovery after Babylon and <hi type=\"bold\">their eventual return from later dispersion</hi>.",
+      "after": "Henry understands <hi type=\"bold\">verses 12–13</hi> as seeming to predict both the Jews' restoration after the Babylonian captivity and <hi type=\"bold\">their recovery from the dispersion of his own time</hi>.",
+      "classic_evidence": [
+        "Verses 12,13, seem to predict the restoration of the Jews after the Babylonish captivity, and their recovery from their present dispersion."
+      ],
+      "reason": "Restore historical standpoint and tentative interpretation."
+    },
+    {
+      "id": "R657",
+      "issue": 596,
+      "chapter": "Isa.28",
+      "kind": "meaning",
+      "before": "A believer at peace with God can, in a figurative sense, be at peace even with death: it cannot do ultimate harm to someone belonging to Christ.",
+      "after": "If we are at peace with God, we have in effect made a covenant with death: whenever it comes, it can do us no real harm if we belong to Christ.",
+      "classic_evidence": [
+        "If we are at peace with God, we have, in effect, made a covenant with death; whenever it comes, it cannot do us any real damage, if we are Christ's."
+      ],
+      "reason": "Restore covenant imagery and assurance."
+    },
+    {
+      "id": "R658",
+      "issue": 596,
+      "chapter": "Isa.28",
+      "kind": "meaning",
+      "before": "God has laid in Zion <hi type=\"bold\">the only reliable foundation</hi> for escaping coming judgment: <hi type=\"bold\">Jesus Christ</hi>.",
+      "after": "God has laid in Zion <hi type=\"bold\">the only foundation of hope</hi> for escaping the wrath to come: <hi type=\"bold\">Jesus Christ</hi>.",
+      "classic_evidence": [
+        "Here is a promise of Christ, as the only foundation of hope for escaping the wrath to come."
+      ],
+      "reason": "Restore sole foundation and wrath."
+    },
+    {
+      "id": "R659",
+      "issue": 596,
+      "chapter": "Isa.29",
+      "kind": "meaning",
+      "before": "Sinful people who lull themselves with comforting fantasies will awaken to a dreadful reality after death.",
+      "after": "Sinners will soon awake from their soothing dreams in the pains of hell.",
+      "classic_evidence": [
+        "Speedily will sinners awake from their soothing dreams in the pains of hell."
+      ],
+      "reason": "Restore explicit hell and imminence."
+    },
+    {
+      "id": "R660",
+      "issue": 596,
+      "chapter": "Isa.29",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Meekness strengthens holy happiness</hi>.",
+      "after": "<hi type=\"bold\">The grace of meekness increases our holy joy</hi>.",
+      "classic_evidence": [
+        "The grace of meekness contributes to the increase of our holy joy."
+      ],
+      "reason": "Restore grace."
+    },
+    {
+      "id": "R661",
+      "issue": 596,
+      "chapter": "Isa.29",
+      "kind": "meaning",
+      "before": "The <hi type=\"bold\">Spirit of truth</hi> can correct their errors and lead them into truth.",
+      "after": "The <hi type=\"bold\">Spirit of truth</hi> will correct their errors and lead them into all truth.",
+      "classic_evidence": [
+        "The Spirit of truth shall set right their mistakes, and lead them into all truth."
+      ],
+      "reason": "Restore assurance and scope."
+    },
+    {
+      "id": "R662",
+      "issue": 596,
+      "chapter": "Isa.30",
+      "kind": "meaning",
+      "before": "The destruction of Sennacherib's army is also a picture of the future, everlasting judgment of those who persist in sin.",
+      "after": "In threatening the ruin of Sennacherib's army, the prophet points to the final and everlasting destruction of all unrepentant sinners.",
+      "classic_evidence": [
+        "Here, in threatening the ruin of Sennacherib's army, the prophet points at the final and everlasting destruction of all impenitent sinners."
+      ],
+      "reason": "Restore final destruction and scope."
+    },
+    {
+      "id": "R663",
+      "issue": 596,
+      "chapter": "Isa.31",
+      "kind": "meaning",
+      "before": "Let them turn back, and the Lord will heal their backsliding, however deeply sin has brought them into misery.",
+      "after": "Let them return, and their backsliding will be healed, though they have sunk deep into misery and cannot easily recover.",
+      "classic_evidence": [
+        "let them return, and their backslidings shall be healed, though they have sunk deep into misery, and cannot easily recover."
+      ],
+      "reason": "Restore omitted difficulty of recovery."
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R544",
+      "issue": 595,
+      "chapter": "2Pet.2",
+      "kind": "meaning",
+      "before": "Even creatures dwelling in heaven will suffer judgment if they sin.",
+      "after": "Even creatures dwelling in heaven must suffer in hell if they sin.",
+      "classic_evidence": [
+        "If creatures sin, even in heaven, they must suffer in hell."
+      ],
+      "reason": "Restore explicit consequence."
+    },
+    {
+      "id": "R545",
+      "issue": 595,
+      "chapter": "2Pet.2",
+      "kind": "meaning",
+      "before": "Speaking falsely against God's good way of salvation exposes a person to severe judgment.",
+      "after": "Speaking falsely against God's good way and falsely accusing the way of truth exposes a person to the heaviest condemnation.",
+      "classic_evidence": [
+        "To bring an evil report upon the good way of God, and a false charge against the way of truth, must expose to the heaviest condemnation."
+      ],
+      "reason": "Restore force and object."
+    },
+    {
+      "id": "R546",
+      "issue": 595,
+      "chapter": "2Pet.3",
+      "kind": "meaning",
+      "before": "Such knowledge leads to thanksgiving and to praise that begins now and will continue forever.",
+      "after": "Those who experience this effect of knowing the Lord and Savior Jesus Christ give thanks and praise for his grace, in full assurance that they will glorify him forever.",
+      "classic_evidence": [
+        "those who taste this effect of the knowledge of the Lord and Saviour Jesus Christ, will, upon receiving such grace from him, give thanks and praise him, and join in ascribing glory to him now, in the full assurance of doing the same hereafter, for ever."
+      ],
+      "reason": "Restore assurance and grace."
+    },
+    {
+      "id": "R547",
+      "issue": 595,
+      "chapter": "1John.1",
+      "kind": "meaning",
+      "before": "The atoning sacrifice God has provided demonstrates the sinfulness of humanity and the continuing need of believers for pardon.",
+      "after": "God has testified to the world's sinfulness by providing a sufficient, effective sacrifice for sin, needed in every age. The sinfulness of believers themselves is shown by their need continually to confess their sins and apply by faith to the blood of that sacrifice.",
+      "classic_evidence": [
+        "God has given testimony to the sinfulness of the world, by providing a sufficient, effectual Sacrifice for sin, needed in all ages; and the sinfulness of believers themselves is shown, by requiring them continually to confess their sins, and to apply by faith to the blood of that Sacrifice."
+      ],
+      "reason": "Restore sufficiency, efficacy and continual application."
+    },
+    {
+      "id": "R548",
+      "issue": 595,
+      "chapter": "1John.1",
+      "kind": "meaning",
+      "before": "for complete forgiveness and deliverance from sin's power and practice.",
+      "after": "for free and complete forgiveness and deliverance from sin's power and practice.",
+      "classic_evidence": [
+        "for a free and full forgiveness, and our deliverance from the power and practice of sin."
+      ],
+      "reason": "Restore freeness."
+    },
+    {
+      "id": "R549",
+      "issue": 595,
+      "chapter": "1John.2",
+      "kind": "meaning",
+      "before": "who willingly and completely pleads for everyone seeking forgiveness and salvation through him.",
+      "after": "who has undertaken and is fully able to plead for everyone seeking pardon and salvation in his name and relying on his intercession.",
+      "classic_evidence": [
+        "one who has undertaken, and is fully able, to plead in behalf of every one who applies for pardon and salvation in his name, depending on his pleading for them."
+      ],
+      "reason": "Restore ability and reliance."
+    },
+    {
+      "id": "R550",
+      "issue": 595,
+      "chapter": "1John.3",
+      "kind": "meaning",
+      "before": "Abandoning sinful behavior is a principal evidence of genuine union with Jesus and saving knowledge of him.",
+      "after": "Renouncing sin is the great evidence of spiritual union with Jesus, abiding in him and saving knowledge of him.",
+      "classic_evidence": [
+        "Renouncing sin is the great proof of spiritual union with, continuance in, and saving knowledge of the Lord Christ."
+      ],
+      "reason": "Restore abiding."
+    },
+    {
+      "id": "R551",
+      "issue": 595,
+      "chapter": "1John.4",
+      "kind": "meaning",
+      "before": "His law requires love.",
+      "after": "God's law is love.",
+      "classic_evidence": [
+        "The law of God is love;"
+      ],
+      "reason": "Restore identification."
+    },
+    {
+      "id": "R552",
+      "issue": 595,
+      "chapter": "1John.4",
+      "kind": "meaning",
+      "before": "We cannot adequately express the greatness of God's free, astonishing love for people who deserved judgment and who could neither increase nor diminish his greatness.",
+      "after": "No words or thoughts can do justice to the free, astonishing love of a holy God toward sinners, who could neither benefit nor harm him, whom he might justly crush in a moment, and whose deserving of his vengeance was shown by the way they were saved. By his almighty Word he could have created other worlds with more perfect beings, had he chosen.",
+      "classic_evidence": [
+        "None of our words or thoughts can do justice to the free, astonishing love of a holy God towards sinners, who could not profit or harm him, whom he might justly crush in a moment, and whose deserving of his vengeance was shown in the method by which they were saved, though he could by his almighty Word have created other worlds, with more perfect beings, if he had seen fit."
+      ],
+      "reason": "Restore omitted qualifications and comparison."
+    },
+    {
+      "id": "R553",
+      "issue": 595,
+      "chapter": "1John.5",
+      "kind": "meaning",
+      "before": "Christ's blood satisfies the law's curse, so that the Holy Spirit's cleansing work may be given.",
+      "after": "Through Christ's blood the curse of the law is satisfied, and the purifying Spirit is obtained for the inward cleansing of our natures.",
+      "classic_evidence": [
+        "By the blood, the curse of the law being satisfied, the purifying Spirit is obtained for the internal cleansing of our natures."
+      ],
+      "reason": "Restore efficacy and inward cleansing."
+    },
+    {
+      "id": "R554",
+      "issue": 595,
+      "chapter": "2John.1",
+      "kind": "meaning",
+      "before": "Children may be loved also for the faithful example of their parents.",
+      "after": "Children may also be loved for their parents' sake.",
+      "classic_evidence": [
+        "children may be beloved for their parents' sake."
+      ],
+      "reason": "Restore reason without added qualification."
+    },
+    {
+      "id": "R555",
+      "issue": 595,
+      "chapter": "3John.1",
+      "kind": "meaning",
+      "before": "providing further opportunities for service.",
+      "after": "so that their grace may shine where there is still more room for activity.",
+      "classic_evidence": [
+        "that their grace may shine where there is still more room for activity."
+      ],
+      "reason": "Restore manifestation of grace."
+    },
+    {
+      "id": "R556",
+      "issue": 595,
+      "chapter": "Jude.1",
+      "kind": "meaning",
+      "before": "Our joy then will exceed everything earth could give, and God's delight in his people will be complete.",
+      "after": "Our joy then will exceed everything earth could give; God will rejoice over us, and the joy of our compassionate Savior will be complete.",
+      "classic_evidence": [
+        "then shall God also rejoice over us, and the joy of our compassionate Saviour be completed."
+      ],
+      "reason": "Restore Savior's joy."
+    },
+    {
+      "id": "R557",
+      "issue": 595,
+      "chapter": "Rev.1",
+      "kind": "meaning",
+      "before": "must willingly receive and honor him now as <hi type=\"bold\">Savior</hi>",
+      "after": "must willingly submit to him, receive and honor him now as <hi type=\"bold\">Savior</hi>",
+      "classic_evidence": [
+        "we must now willing submit to him receive him, and honour him as a saviour"
+      ],
+      "reason": "Restore submission."
+    },
+    {
+      "id": "R558",
+      "issue": 595,
+      "chapter": "Rev.3",
+      "kind": "meaning",
+      "before": "He promises to preserve faithful believers in their hardest trials.",
+      "after": "Christ promises preserving grace in the hardest trials as the reward of past faithfulness: to the one who has, more will be given.",
+      "classic_evidence": [
+        "Christ promises preserving grace in the most trying times, as the reward of past faithfulness; To him that hath shall be given."
+      ],
+      "reason": "Restore grace and allusion."
+    },
+    {
+      "id": "R559",
+      "issue": 595,
+      "chapter": "Rev.5",
+      "kind": "meaning",
+      "before": "who set them apart for himself by his blood.",
+      "after": "who delivered them and set them apart for himself by his blood.",
+      "classic_evidence": [
+        "who delivered and set them apart for himself by his blood."
+      ],
+      "reason": "Restore deliverance."
+    },
+    {
+      "id": "R560",
+      "issue": 595,
+      "chapter": "Rev.6",
+      "kind": "meaning",
+      "before": "Every instrument of judgment remains subject to God's command.",
+      "after": "Every public calamity remains at God's command; these instruments of his anger go forth only when he sends them and no further than he permits.",
+      "classic_evidence": [
+        "all public calamities are at his command; they only go forth when God sends them, and no further than he permits."
+      ],
+      "reason": "Restore explicit limits and agency."
+    },
+    {
+      "id": "R561",
+      "issue": 595,
+      "chapter": "Rev.8",
+      "kind": "meaning",
+      "before": "When a people receive the gospel without allowing it to transform their hearts and lives, terrible judgments may follow.",
+      "after": "When the gospel comes to a people without producing its proper effects on their hearts and lives, terrible judgments follow.",
+      "classic_evidence": [
+        "Where the gospel comes to a people, and has not proper effects on their hearts and lives, it is followed with dreadful judgments."
+      ],
+      "reason": "Restore certainty."
+    },
+    {
+      "id": "R562",
+      "issue": 595,
+      "chapter": "Rev.9",
+      "kind": "meaning",
+      "before": "until divine judgment finally overtakes them.",
+      "after": "until wrath comes upon them to the utmost.",
+      "classic_evidence": [
+        "till wrath comes upon them to the utmost."
+      ],
+      "reason": "Restore extent of warning."
+    },
+    {
+      "id": "R563",
+      "issue": 595,
+      "chapter": "Rev.11",
+      "kind": "meaning",
+      "before": "would eventually attack the witnesses with force.",
+      "after": "would wage war against the witnesses with force and violence for a time after the greater part of that period.",
+      "classic_evidence": [
+        "When they had prophesied in sackcloth the greatest part of 1260 years, antichrist, the great instrument of the devil, would war against them, with force and violence for a time."
+      ],
+      "reason": "Restore temporal details of attributed interpretation."
+    },
+    {
+      "id": "R564",
+      "issue": 595,
+      "chapter": "Rev.13",
+      "kind": "meaning",
+      "before": "What the believer can understand is that every enemy of God is known and numbered.",
+      "after": "What the believer can understand is that every enemy of God is numbered and marked out for destruction; the term of their power will soon expire, and all nations will submit to our King of righteousness and peace.",
+      "classic_evidence": [
+        "all the enemies of God are numbered and marked out for destruction; that the term of their power will soon expire, and that all nations shall submit to our King of righteousness and peace."
+      ],
+      "reason": "Restore explicit conclusion without identifying 666."
+    },
+    {
+      "id": "R565",
+      "issue": 595,
+      "chapter": "Rev.15",
+      "kind": "meaning",
+      "before": "the glory of his holiness should worship <hi type=\"bold\">him alone</hi> with deep reverence.",
+      "after": "the glory of his holiness should fear and honor <hi type=\"bold\">him alone</hi>.",
+      "classic_evidence": [
+        "Who that considers the power of God's wrath, the value of his favour, or the glory of his holiness, would refuse to fear and honour him alone?"
+      ],
+      "reason": "Restore fear and honor."
+    },
+    {
+      "id": "R566",
+      "issue": 595,
+      "chapter": "Rev.16",
+      "kind": "meaning",
+      "before": "The human heart is so deeply corrupted that even the most severe misery does not by itself bring a sinner to repentance.",
+      "after": "The human heart is so desperately wicked that even the most severe misery will never bring anyone to repent without the special grace of God.",
+      "classic_evidence": [
+        "The heart of man is so desperately wicked, that the most severe miseries never will bring any to repent, without the special grace of God."
+      ],
+      "reason": "Restore necessity of special grace."
+    },
+    {
+      "id": "R567",
+      "issue": 595,
+      "chapter": "Rev.18",
+      "kind": "meaning",
+      "before": "But his people must answer his call and separate from its wrongdoing.",
+      "after": "But God's people will be called out of Babylon, and called effectively.",
+      "classic_evidence": [
+        "But God's people shall be called out of Babylon, and called effectually,"
+      ],
+      "reason": "Restore effective calling."
+    },
+    {
+      "id": "R568",
+      "issue": 595,
+      "chapter": "Rev.18",
+      "kind": "meaning",
+      "before": "Those who knowingly participate in the sins of the wicked expose themselves to <hi type=\"bold\">the same judgments</hi>.",
+      "after": "Those who participate in the sins of the wicked must receive <hi type=\"bold\">the same plagues</hi>.",
+      "classic_evidence": [
+        "those that partake with wicked men in their sins, must receive of their plagues."
+      ],
+      "reason": "Restore certainty and remove additional condition."
+    },
+    {
+      "id": "R569",
+      "issue": 595,
+      "chapter": "Rev.20",
+      "kind": "meaning",
+      "before": "People will be judged <hi type=\"bold\">according to their works</hi>, because their conduct reveals the principles that governed them.",
+      "after": "People will be acquitted or condemned <hi type=\"bold\">according to their works</hi>, for God will test their principles by their practices.",
+      "classic_evidence": [
+        "By their works men shall be justified or condemned; he will try their principles by their practices."
+      ],
+      "reason": "Restore contrasted verdicts while retaining evidential role."
+    },
+    {
+      "id": "R570",
+      "issue": 595,
+      "chapter": "Rev.22",
+      "kind": "meaning",
+      "before": "applying salvation to our souls through his renewing love and power.",
+      "after": "applying salvation to our souls through his new-creating love and power.",
+      "classic_evidence": [
+        "applies this salvation to our souls by his new-creating love and power."
+      ],
+      "reason": "Restore new creation."
+    },
+    {
+      "id": "R571",
+      "issue": 595,
+      "chapter": "Rev.22",
+      "kind": "meaning",
+      "before": "Only by <hi type=\"bold\">Christ's grace</hi> can we continue expecting his glory with joy, be prepared for it and be preserved until we receive it.",
+      "after": "By <hi type=\"bold\">Christ's grace</hi> we must be kept in joyful expectation of his glory, fitted for it and preserved to it; his glorious appearing will be joyful to those who share his grace and favor here.",
+      "classic_evidence": [
+        "By the grace of Christ we must be kept in joyful expectation of his glory, fitted for it, and preserved to it; and his glorious appearance will be joyful to those who partake of his grace and favour here."
+      ],
+      "reason": "Restore preservation and omitted conclusion."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted comparison of both Corinthian epistles against pinned source packets. Exact whole-master verification pending. Same-editor review only; not exhaustive verse-by-verse review. No publication."
+}

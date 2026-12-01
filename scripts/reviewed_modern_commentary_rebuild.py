@@ -300,6 +300,247 @@ def verify_translation_release(directory, root, metadata, conf, plan, proof, art
                 "Translation payload SHA256 differs: " + name)
 
 
+
+def verify_editorial_revision_candidate(directory, root, metadata, conf, plan, proof, artifact):
+    """Check a same-language commentary revision against pinned source and real QA.
+
+    This technical check is also usable on unpublished staging trees. It grants
+    no publication permission. The release dispatcher requires the separate
+    owner authorization below. All other review routes retain their own gates.
+    """
+    import collections
+    from commentary_translation_packets import chapters, OSIS
+    from source_osis_inventory import _source_tree
+
+    def require(ok, message):
+        if not ok:
+            raise ValueError(message)
+
+    def digest(raw):
+        return hashlib.sha256(raw).hexdigest()
+
+    def pin(spec, prefix, limit=128 * 1024 * 1024):
+        name = spec["path"]
+        rel = Path(name)
+        require(not rel.is_absolute() and ".." not in rel.parts
+                and rel.as_posix() == name and name.startswith(prefix)
+                and not any((root / Path(*rel.parts[:i])).is_symlink()
+                            for i in range(1, len(rel.parts)+1)),
+                "Unsafe revision evidence path")
+        path = root / rel
+        require(path.is_file() and path.stat().st_size <= limit,
+                "Missing revision evidence")
+        raw = path.read_bytes()
+        require(digest(raw) == spec["sha256"], "Revision evidence SHA256 differs: " + name)
+        return raw
+
+    def run_url(value):
+        return isinstance(value, str) and re.fullmatch(
+            r"https://github\.com/[^/]+/[^/]+/actions/runs/[1-9][0-9]*", value)
+
+    ident, sid, lang = metadata["id"], metadata["sword_id"], metadata["language"]
+    require(re.fullmatch(r"[a-z][a-z0-9-]+", ident)
+            and re.fullmatch(r"[A-Za-z][A-Za-z0-9_-]*", sid)
+            and re.fullmatch(r"[a-z]{2,3}", lang)
+            and directory.name == ident, "Unsafe revision identity")
+    edition = "sources/cleaned/commentaries/" + lang + "/" + ident + "/"
+    require(plan["schema_version"] == 1
+            and plan["source_kind"] == "reviewed_commentary_editorial_revision"
+            and plan["module_id"] == ident and plan["sword_id"] == sid
+            and plan["version"] == metadata["version"] and plan["language"] == lang
+            and metadata["category"] == "commentary"
+            and metadata["quality"]["edition"] == "reader_optimized",
+            "Revision metadata identity mismatch")
+    old_version = plan["previous_version"]
+    current = plan["version"]
+    require(all(re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", v) for v in (old_version,current))
+            and tuple(map(int,old_version.split("."))) < tuple(map(int,current.split("."))),
+            "Invalid revision version sequence")
+    require(conf.get("Version") == current and conf.get("Lang") == lang
+            and conf.get("Versification") == metadata["versification"]
+            and conf.get("ModDrv") == "zCom" and conf.get("CompressType") == "ZIP"
+            and conf.get("BlockType") in ("BOOK","CHAPTER","VERSE")
+            and conf.get("SourceType") == "OSIS" and conf.get("Encoding") == "UTF-8"
+            and conf.get("DataPath") == "./modules/comments/zcom/" + sid.lower() + "/",
+            "Revision native metadata mismatch")
+    previous = plan["previous_source"]
+    candidate = plan["candidate"]
+    classic = plan["authorial_witness"]
+    require(previous["path"] != candidate["path"]
+            and previous["sha256"] != candidate["sha256"]
+            and previous["language"] == lang and classic["language"] == lang,
+            "Revision source roles differ")
+    archive = edition + "editorial/releases/" + old_version + "/"
+    old = pin(previous, archive)
+    new = pin(candidate, edition)
+    witness = pin(classic, "sources/cleaned/commentaries/")
+    prior = plan["previous_release"]
+    require(set(prior)=={"metadata","review_manifest","source_validation","artifact_proof","release_plan","configuration"},
+            "Incomplete previous release archive")
+    prev = {k:json.loads(pin(v,archive,2_000_000)) for k,v in prior.items() if k!="configuration"}
+    old_conf = pin(prior["configuration"],archive,1_000_000)
+    def approved_source(obj):
+        return (obj.get("header_revision",{}).get("candidate_source_sha256")
+                or obj.get("candidate_sha256") or obj.get("candidate",{}).get("sha256")
+                or obj.get("source_approved_osis_sha256"))
+    pm, pp, pv, pa, pl = (prev[k] for k in ("metadata","review_manifest","source_validation","artifact_proof","release_plan"))
+    require(pm["id"]==pp["module_id"]==pl["module_id"]==ident
+            and pm["sword_id"]==pp["sword_id"]==pl["sword_id"]==sid
+            and pm["version"]==pp["version"]==pl["version"]==old_version
+            and pm["language"]==lang and pm["quality"]["status"]=="approved"
+            and pm["rights"]["redistribution_allowed"] is True
+            and pm["rights"]["derivatives_allowed"] is True
+            and pp["status"]=="owner_authorized_for_release" and pv["status"]=="validated"
+            and approved_source(pp)==approved_source(pv)==digest(old)
+            and SHA.fullmatch(pl["package_sha256"])
+            and digest(old_conf)==pa["payload_sha256"]["mods.d/"+sid.lower()+".conf"],
+            "Previous approved release archive does not bind source and identity")
+    require(plan["source_approved_osis_sha256"]==digest(new)
+            and proof["previous_release"]==prior,
+            "Revision previous release or source binding differs")
+    old_ch, new_ch, classic_ch = (chapters(_source_tree(raw)) for raw in (old,new,witness))
+    require(list(old_ch) == list(new_ch) == list(classic_ch), "Revision chapter inventory differs")
+    review = json.loads(pin(plan["validation"], edition + "editorial/", 2_000_000))
+    rc = json.loads(pin(plan["package_receipt"], edition + "editorial/", 2_000_000))
+    c, n = review["candidate"], review["native"]
+    require(review["status"] == "success" and run_url(review["run_url"])
+            and review["brnp_findings"] == 0
+            and c["source_sha256"] == digest(old) and c["classic_sha256"] == digest(witness)
+            and c["candidate_sha256"] == digest(new)
+            and c["chapters"] == len(old_ch)
+            and c["exact_reversible_anchors"] is True
+            and c["unchanged_scopes_and_inherited_notes"] is True,
+            "Revision source validation differs")
+    # Replay every pinned, ordered operation on the previous released bytes.
+    # The retained CI additionally verifies exact classic evidence and markup.
+    grouped = collections.defaultdict(list)
+    ids = set()
+    counts = collections.Counter()
+    for spec in plan["ledgers"]:
+        ledger = json.loads(pin(spec, edition + "editorial/", 4_000_000))
+        require(ledger["schema_version"] == 1 and ledger["modern_sha256"] == digest(old),
+                "Revision ledger baseline differs")
+        if spec["kind"] == "source":
+            require(ledger["classic_sha256"] == digest(witness), "Revision witness differs")
+        require(spec["kind"] in ("source","annotation"), "Unknown revision ledger role")
+        for record in ledger["records"]:
+            require(record["id"] not in ids and record["chapter"] in old_ch
+                    and record["before"] and record["after"]
+                    and record["before"] != record["after"], "Invalid revision operation")
+            ids.add(record["id"])
+            counts[spec["kind"]] += 1
+            if spec["kind"] == "source":
+                compact = lambda value: re.sub(r"\s+", "", value)
+                actual = compact("".join(classic_ch[record["chapter"]].itertext()))
+                require(record["classic_evidence"] and all(compact(p) in actual
+                        for p in record["classic_evidence"]), "Revision classic evidence differs")
+            grouped[record["chapter"]].append(record)
+    require(counts["source"] == c["edits"] and counts["annotation"] == c["editorial_annotations"]
+            and len(grouped) == c["changed_chapters"] and len(ids) > 0,
+            "Revision operation inventory differs")
+    chunks, cursor, ranges = [], 0, []
+    for key, edits in grouped.items():
+        opening = ('<chapter osisID="' + key + '">').encode()
+        require(old.count(opening)==1, "Revision chapter anchor differs")
+        start = old.index(opening)
+        end = old.index(b"</chapter>",start)+len(b"</chapter>")
+        raw = old[start:end]
+        for record in edits:
+            before, after = record["before"].encode(), record["after"].encode()
+            require(raw.count(before)==1, "Revision operation anchor differs: "+record["id"])
+            raw=raw.replace(before,after,1)
+        restored=raw
+        for record in reversed(edits):
+            before, after=record["before"].encode(),record["after"].encode()
+            require(restored.count(after)==1, "Non-reversible revision operation")
+            restored=restored.replace(after,before,1)
+        require(restored==old[start:end], "Non-reversible revision chapter")
+        ranges.append((start,end,raw))
+    for start,end,raw in sorted(ranges):
+        require(cursor<=start<end, "Overlapping revision chapters")
+        chunks.extend((old[cursor:start],raw))
+        cursor=end
+    chunks.append(old[cursor:])
+    require(b"".join(chunks)==new, "Revision replay does not equal candidate")
+    require(type(n["expected_verse_keys"]) is int and n["expected_verse_keys"]>0
+            and n["actual_verse_keys"]==n["expected_verse_keys"]
+            and n["missing_keys"]==n["extra_keys"]==n["native_adjacent_range_links_missing"]
+                ==n["unparseable_unique_raw_bodies"]==0 and not n["failure_counts"]
+            and SHA.fullmatch(n["native_raw_corpus_sha256"]), "Incomplete revision native corpus")
+    for scope,total in (("section",n["sections"]),("intro",n["intro_and_outline_blocks"])):
+        require(type(total) is int and total>=0 and (scope!="section" or total>0)
+                and all(n["checks"][scope+"_"+kind+"_pass"]==total
+                        for kind in ("text","reference","note")), "Incomplete revision native comparison")
+    package, reader = rc["package"], rc["reader"]
+    require(rc["status"]=="validated_unpublished_release_candidate" and run_url(rc["run_url"])
+            and package["source_sha256"]==digest(new)
+            and package["previous_source_sha256"]==digest(old)
+            and package["validation_run"]==review["run_url"]
+            and package["version"]==current and package["module_id"]==ident and package["sword_id"]==sid
+            and reader["candidate_sha256"]==digest(new)
+            and reader["source_build_real_gtk"] is True
+            and type(reader["samples"]) is list and len(reader["samples"])>0
+            and len({sample["reference"] for sample in reader["samples"]})==len(reader["samples"])
+            and all(sample["gtk_buffer_nonempty"] is True and sample["gtk_section_matches_document"] is True
+                    and SHA.fullmatch(sample["sha256"]) for sample in reader["samples"]),
+            "Incomplete revision package or actual reader receipt")
+    require(review["compiler"]["compiled"] is True, "Revision compiler evidence missing")
+    compiled = {Path(m["path"]).name:m["sha256"] for m in review["compiler"]["members"]
+                if not m["path"].startswith("mods.d/")}
+    # Re-read the exact retained configuration rather than trusting a
+    # caller-provided driver/version dictionary that can drift from payload.
+    from validate import parse_conf
+    conf_path=directory/"payload/mods.d"/(sid.lower()+".conf")
+    actual_sid, actual_conf=parse_conf(conf_path)
+    require(actual_sid==sid and actual_conf==conf, "Revision native metadata differs from retained configuration")
+    actual=checked_zcom_payload_files(directory/"payload",sid,conf["BlockType"])
+    require(set(actual)==set(package["payload_sha256"])==set(artifact["payload_sha256"])
+            and len(compiled)==len(actual)-1
+            and proof["schema_version"]==artifact["schema_version"]==1
+            and proof["source_kind"]==plan["source_kind"]
+            and proof["candidate_sha256"]==artifact["candidate_sha256"]==digest(new)
+            and proof["source_approved_osis_sha256"]==digest(new)
+            and proof["package_sha256"]==package["package_sha256"]
+            and SHA.fullmatch(package["package_sha256"])
+            and proof["package_size_bytes"]==package["package_size_bytes"]
+            and type(package["package_size_bytes"]) is int and package["package_size_bytes"]>0
+            and proof["native_raw_corpus_sha256"]==artifact["native_raw_corpus_sha256"]==n["native_raw_corpus_sha256"]
+            and proof["validation_sha256"]==plan["validation"]["sha256"]
+            and proof["package_receipt_sha256"]==artifact["package_receipt_sha256"]==plan["package_receipt"]["sha256"],
+            "Revision payload or receipt binding differs")
+    for name,path in actual.items():
+        sha=digest(path.read_bytes())
+        require(sha==artifact["payload_sha256"][name]==package["payload_sha256"][name]
+                and (name.startswith("mods.d/") or compiled[Path(name).name]==sha),
+                "Revision payload SHA256 differs: "+name)
+
+
+def verify_editorial_revision_release(directory, root, metadata, conf, plan, proof, artifact):
+    """Release authorization is deliberately separate from candidate validation."""
+    auth=plan["authorization"]
+    rights=metadata["rights"]
+    def approval_url(value):
+        return isinstance(value,str) and re.fullmatch(
+            r"https://github\.com/[^/]+/[^/]+/(?:issues|pull)/[1-9][0-9]*(?:#issuecomment-[1-9][0-9]*)?",value)
+    if (plan["status"]!="owner_authorized_for_release"
+            or metadata["quality"]["status"]!="approved" or proof["status"]!="validated"
+            or auth["approved_by"]!="Bible Resources project owner"
+            or any(auth.get(k) is not True for k in ("editorial_approved","publication_approved","known_limitations_accepted"))
+            or not approval_url(auth["evidence_url"])
+            or proof["editorial_approval_url"]!=auth["evidence_url"]
+            or plan["candidate"]["path"]!="sources/cleaned/commentaries/"+metadata["language"]+"/"+metadata["id"]+"/"+metadata["id"]+".osis.xml"):
+        raise ValueError("Explicit revision editorial/publication authorization missing")
+    if (rights.get("redistribution_allowed") is not True or rights.get("derivatives_allowed") is not True
+            or rights["license"]!=conf.get("DistributionLicense")
+            or rights["evidence_url"]!=auth["rights_evidence_url"]
+            or not approval_url(auth["rights_evidence_url"])
+            or set(plan["rights_components"])!={"previous_edition","authorial_witness","revision","secondary_material"}
+            or any(v.get("cleared") is not True or not v.get("evidence_url","").startswith("https://")
+                   for v in plan["rights_components"].values())):
+        raise ValueError("Revision rights not cleared")
+    verify_editorial_revision_candidate(directory,root,metadata,conf,plan,proof,artifact)
+
+
 def reviewed_modern_commentary_errors(directory: Path, root: Path,
                                      metadata: dict, conf: dict) -> list[str]:
     prefix = f"{directory.name}: [MODERN_COMMENTARY_PROOF_INVALID] "
@@ -325,6 +566,9 @@ def reviewed_modern_commentary_errors(directory: Path, root: Path,
         plan = load(root / "config/commentary-rebuilds" / (ident + ".json"))
         proof = load(directory / "SOURCE_VALIDATION.json")
         artifact = load(directory / "RELEASE_ARTIFACT_PROOF.json")
+        if plan.get("source_kind") == "reviewed_commentary_editorial_revision":
+            verify_editorial_revision_release(directory, root, metadata, conf, plan, proof, artifact)
+            return []
         if plan.get("source_kind") == "reviewed_commentary_translation":
             verify_translation_release(directory, root, metadata, conf, plan, proof, artifact)
             return []

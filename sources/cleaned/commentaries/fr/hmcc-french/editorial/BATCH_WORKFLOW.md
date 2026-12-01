@@ -18,7 +18,7 @@ Run from the repository root (the output directory must not yet exist):
 
 ```sh
 python scripts/commentary_translation_packets.py extract \
-  --modern sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml \
+  --modern sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/hmcc-modern.osis.xml \
   --modern-sha 784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38 \
   --classic sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml \
   --classic-sha 6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e \
@@ -70,7 +70,7 @@ From the repository root:
 
 ```sh
 E=sources/cleaned/commentaries/fr/hmcc-french/editorial
-M=sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml
+M=sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/hmcc-modern.osis.xml
 S=784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38
 python -m unittest discover -s tests -p test_commentary_translation_packets.py -v
 python scripts/commentary_translation_packets.py check --modern "$M" --modern-sha "$S" --manuscripts "$E/manuscripts" --restorations "$E/FINAL_REVIEW.json" --revisions "$E/STRUCTURAL_REVISIONS.json"

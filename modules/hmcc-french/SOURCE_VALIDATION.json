@@ -25,7 +25,7 @@
     "drafting_source": {
       "edition": "HMCC Modern 1.0.0",
       "language": "en",
-      "path": "sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/hmcc-modern.osis.xml",
       "sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38"
     }
   },

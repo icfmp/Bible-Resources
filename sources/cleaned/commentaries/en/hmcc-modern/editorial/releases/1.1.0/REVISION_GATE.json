@@ -1,0 +1,23 @@
+{
+  "source_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "native_raw_corpus_sha256": "011ab875e5e6bc1b3751074dd5bf6d653233c57708628da833ba13ecd9454798",
+  "previous_source_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "exact_replay": true,
+  "source_edits": 761,
+  "annotation_edits": 46,
+  "negative_cases": [
+    "unapproved release",
+    "altered previous digest",
+    "altered previous release proof",
+    "missing annotation ledger",
+    "altered ledger digest",
+    "altered candidate digest",
+    "unbound native proof",
+    "incomplete payload proof",
+    "wrong native version",
+    "tampered binary"
+  ],
+  "publication": false,
+  "run_id": "46683468305",
+  "commit": "b589cb2d4fbe54e2434275ed2a99212a96e92709"
+}

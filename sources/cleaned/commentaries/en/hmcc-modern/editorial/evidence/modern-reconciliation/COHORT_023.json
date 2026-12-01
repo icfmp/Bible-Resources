@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "publication_approved": false,
+  "limitations": "Targeted lexical/section screening of Jeremiah and Lamentations; not exhaustive editorial certification.",
+  "records": [
+    {
+      "id": "R683",
+      "issue": 596,
+      "chapter": "Jer.2",
+      "kind": "meaning",
+      "before": "We should tremble at the anger and curse toward which people run when they reject God's favor and grace.",
+      "after": "We should tremble to think of the wrath and curse that will be the portion of those who cast themselves out of God's grace and favor.",
+      "classic_evidence": [
+        "Be afraid to think of the wrath and curse which will be the portion of those who throw themselves out of God's grace and favour."
+      ],
+      "reason": "Restore outcome and explicit wrath."
+    },
+    {
+      "id": "R684",
+      "issue": 596,
+      "chapter": "Jer.6",
+      "kind": "meaning",
+      "before": "When the Lord rises to judge, sinners of every <hi type=\"bold\">age, social rank and sex</hi> are accountable to him.",
+      "after": "When the Lord rises to take vengeance, no sinners of any <hi type=\"bold\">age, social rank or sex</hi> will escape.",
+      "classic_evidence": [
+        "When the Lord arises to take vengeance, no sinners of any age or rank, or of either sex escape."
+      ],
+      "reason": "Restore certainty of judgment rather than accountability alone."
+    },
+    {
+      "id": "R685",
+      "issue": 596,
+      "chapter": "Jer.9",
+      "kind": "meaning",
+      "before": "How foolish it is to boast of our knowledge, health, strength or wealth when these things do not free us from <hi type=\"bold\">sin's dominion and God's judgment</hi>!",
+      "after": "How foolish it is to boast of our knowledge, health, strength, wealth or anything that leaves us under <hi type=\"bold\">sin's dominion and God's wrath</hi>!",
+      "classic_evidence": [
+        "how foolish for men to glory in their knowledge, health, strength, riches, or in any thing which leaves them under the dominion of sin and the wrath of God!"
+      ],
+      "reason": "Restore scope and wrath."
+    },
+    {
+      "id": "R686",
+      "issue": 596,
+      "chapter": "Jer.9",
+      "kind": "meaning",
+      "before": "Indeed, we will have to account for the way we used those advantages, and they may increase our guilt.",
+      "after": "We will have to give an account of these things hereafter; they will only increase our misery.",
+      "classic_evidence": [
+        "and of which an account must hereafter be rendered; it will but increase their misery."
+      ],
+      "reason": "Restore consequence and certainty."
+    },
+    {
+      "id": "R687",
+      "issue": 596,
+      "chapter": "Jer.10",
+      "kind": "meaning",
+      "before": "But what can make the burden of <hi type=\"bold\">his judgment</hi> bearable for someone who meets it with stubborn despair?",
+      "after": "But what can make the burden of <hi type=\"bold\">divine vengeance</hi> easy to bear for those who fall under it in sullen despair?",
+      "classic_evidence": [
+        "but what can render the load of Divine vengeance easy to be borne by those who fall under it in sullen despair?"
+      ],
+      "reason": "Restore vengeance and original question."
+    },
+    {
+      "id": "R688",
+      "issue": 596,
+      "chapter": "Jer.14",
+      "kind": "meaning",
+      "before": "The false prophets were <hi type=\"bold\">most guilty</hi>, and the Lord pronounced judgment upon them.",
+      "after": "The false prophets were <hi type=\"bold\">most guilty</hi>, and the Lord pronounced condemnation upon them.",
+      "classic_evidence": [
+        "The Lord pronounces condemnation on them;"
+      ],
+      "reason": "Restore condemnation."
+    },
+    {
+      "id": "R689",
+      "issue": 596,
+      "chapter": "Jer.16",
+      "kind": "meaning",
+      "before": "He can send instruments of judgment <hi type=\"bold\">like fishermen who use deception</hi> or <hi type=\"bold\">hunters who pursue with force</hi>.",
+      "after": "He will find and raise up instruments of his wrath that will destroy the Jews, <hi type=\"bold\">by deception like fishermen</hi> and <hi type=\"bold\">by force like hunters</hi>.",
+      "classic_evidence": [
+        "He will find out and raise up instruments of his wrath, that shall destroy the Jews, by fraud like fishers, by force like hunters."
+      ],
+      "reason": "Restore future action and historical object."
+    },
+    {
+      "id": "R690",
+      "issue": 596,
+      "chapter": "Jer.17",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">The wealth cannot follow into eternity, but its guilt can</hi>.",
+      "after": "<hi type=\"bold\">The wealth will not follow into the next world, but guilt and everlasting torment will</hi>.",
+      "classic_evidence": [
+        "but though the wealth will not follow to another world, guilt will, and everlasting torment."
+      ],
+      "reason": "Restore omitted eternal torment."
+    },
+    {
+      "id": "R691",
+      "issue": 596,
+      "chapter": "Jer.20",
+      "kind": "meaning",
+      "before": "Whatever wrongs others do to us, we must entrust judgment to <hi type=\"bold\">the God who says, “I will repay.”</hi>",
+      "after": "Whatever wrongs others do to us, we must leave them to <hi type=\"bold\">the God to whom vengeance belongs and who says, “I will repay.”</hi>",
+      "classic_evidence": [
+        "Whatever injuries are done to us, we must leave them to that God to whom vengeance belongs, and who has said, I will repay."
+      ],
+      "reason": "Restore exclusive divine vengeance."
+    },
+    {
+      "id": "R692",
+      "issue": 596,
+      "chapter": "Jer.26",
+      "kind": "meaning",
+      "before": "It is deeply unjust to blame a minister simply for preaching <hi type=\"bold\">judgment and condemnation</hi>, when the purpose is to lead hearers toward <hi type=\"bold\">heaven and salvation</hi>.",
+      "after": "It is deeply unjust to complain of ministers for preaching <hi type=\"bold\">hell and damnation</hi>, when they do so out of a desire to bring their hearers to <hi type=\"bold\">heaven and salvation</hi>.",
+      "classic_evidence": [
+        "And those are very unjust who complain of ministers for preaching of hell and damnation; for it is from a desire to bring them to heaven and salvation."
+      ],
+      "reason": "Restore explicit contrast."
+    },
+    {
+      "id": "R693",
+      "issue": 596,
+      "chapter": "Jer.29",
+      "kind": "meaning",
+      "before": "The reason repeatedly stated also explains the final ruin of impenitent sinners:",
+      "after": "The reason repeatedly stated also justifies the eternal ruin of impenitent sinners:",
+      "classic_evidence": [
+        "The reason has often been given, and it justifies the eternal ruin of impenitent sinners;"
+      ],
+      "reason": "Restore eternal duration and moral justification."
+    },
+    {
+      "id": "R694",
+      "issue": 596,
+      "chapter": "Jer.32",
+      "kind": "meaning",
+      "before": "The Lord's answer revealed both <hi type=\"bold\">his purposes of judgment against that generation</hi> and <hi type=\"bold\">his purposes of mercy toward generations still to come</hi>.",
+      "after": "The Lord's answer revealed both <hi type=\"bold\">his purposes of wrath against that generation of the Jews</hi> and <hi type=\"bold\">his purposes of grace concerning future generations</hi>.",
+      "classic_evidence": [
+        "God's answer discovers the purposes of his wrath against that generation of the Jews, and the purposes of his grace concerning future generations."
+      ],
+      "reason": "Restore contrasting wrath and grace."
+    },
+    {
+      "id": "R695",
+      "issue": 596,
+      "chapter": "Jer.33",
+      "kind": "meaning",
+      "before": "Many observers then recognize the difference between God's people and the surrounding world, and they come to fear his righteous judgment.",
+      "after": "Many are then led to recognize the real difference between God's people and the surrounding world, and to fear divine wrath.",
+      "classic_evidence": [
+        "Many are led to perceive the real difference between the people of God and the world around them, and to fear the Divine wrath."
+      ],
+      "reason": "Restore divine agency implied by passive and wrath."
+    },
+    {
+      "id": "R696",
+      "issue": 596,
+      "chapter": "Jer.40",
+      "kind": "meaning",
+      "before": "Even if those imprisoned for final judgment were allowed to return to earth, their hearts would still be wicked unless their nature was renewed.",
+      "after": "Even if those miserable people held in everlasting chains for the judgment of the great day were permitted to return to earth, the sin and evil of their nature would remain unchanged.",
+      "classic_evidence": [
+        "And if the miserable, who are kept in everlasting chains for the judgment of the great day, were again permitted to come on earth, the sin and evil of their nature would be unchanged."
+      ],
+      "reason": "Restore everlasting chains and original assertion."
+    },
+    {
+      "id": "R697",
+      "issue": 596,
+      "chapter": "Jer.44",
+      "kind": "meaning",
+      "before": "It is terrible when people who ought to encourage one another toward God and heaven instead encourage one another in sin and thereby prepare one another for judgment.",
+      "after": "It is sad when people who ought to stir one another to what is good and help one another toward heaven instead harden one another in sin and so ripen one another for hell.",
+      "classic_evidence": [
+        "It is sad when those who should quicken each other to what is good, and so help one another to heaven, harden each other in sin, and so ripen one another for hell."
+      ],
+      "reason": "Restore hardening and destination."
+    },
+    {
+      "id": "R698",
+      "issue": 596,
+      "chapter": "Jer.48",
+      "kind": "meaning",
+      "before": "As we read this long list of threats and the terrifying figures used to express them, it is more profitable to reflect on <hi type=\"bold\">the power of God's anger and the justice of his judgments</hi> than to become preoccupied with explaining every image.",
+      "after": "As we read this long list of threats, it is more profitable to keep in view <hi type=\"bold\">the power of God's anger and the terror of his judgments</hi>, and to have our hearts filled with holy awe of God and his wrath, than to examine every figure and expression used here.",
+      "classic_evidence": [
+        "the power of God's anger and the terror of his judgments, and to have our hearts possessed with a holy awe of God and of his wrath, than to search into all the figures and expressions here used."
+      ],
+      "reason": "Restore omitted holy awe and terror; do not resolve suspect source word."
+    },
+    {
+      "id": "R699",
+      "issue": 596,
+      "chapter": "Jer.49",
+      "kind": "meaning",
+      "before": "The earth is full of upheaval, and no one can escape the agents God appoints to execute his just purposes.",
+      "after": "The earth is full of upheaval, and nothing can escape the agents of divine vengeance.",
+      "classic_evidence": [
+        "the earth is full of commotion, and nothing can escape the ministers of Divine vengeance."
+      ],
+      "reason": "Restore vengeance and scope."
+    },
+    {
+      "id": "R700",
+      "issue": 596,
+      "chapter": "Lam.1",
+      "kind": "meaning",
+      "before": "God's just anger against human transgression has filled the world with <hi type=\"bold\">sorrow, lamentation, sickness and death</hi>.",
+      "after": "God's just anger against human transgression has filled the world with <hi type=\"bold\">sorrow, lamentation, sickness and death</hi>. May we be led to consider sin as the cause of all our calamities and, under trials, exercise submission, repentance, faith and prayer, hoping for the promised deliverance through God's mercy.",
+      "classic_evidence": [
+        "May we be led to consider sin as the cause of all our calamities, and under trials exercise submission, repentance, faith, and prayer, with the hope of promised deliverance through God's mercy."
+      ],
+      "reason": "Restore omitted concluding prayer."
+    },
+    {
+      "id": "R701",
+      "issue": 596,
+      "chapter": "Lam.1",
+      "kind": "meaning",
+      "before": "This scene shows sin's dreadful character and calls us to flee from coming judgment.",
+      "after": "Here we see the evil of sin and may take warning to flee from the wrath to come.",
+      "classic_evidence": [
+        "Here we see the evil of sin, and may take warning to flee from the wrath to come."
+      ],
+      "reason": "Restore biblical wrath language."
+    },
+    {
+      "id": "R702",
+      "issue": 596,
+      "chapter": "Lam.4",
+      "kind": "meaning",
+      "before": "Even the king could not escape, for God's justice pursued him.",
+      "after": "Even the king cannot escape, for divine vengeance pursues him.",
+      "classic_evidence": [
+        "The king himself cannot escape, for Divine vengeance pursues him."
+      ],
+      "reason": "Restore tense and vengeance."
+    },
+    {
+      "id": "R703",
+      "issue": 596,
+      "chapter": "Lam.4",
+      "kind": "meaning",
+      "before": "The Lord will expose their sins, and they will lie down in lasting sorrow.",
+      "after": "The Lord will expose their sins, and they will lie down in eternal sorrow.",
+      "classic_evidence": [
+        "The Lord will bring their sins to light, and they shall lie down in eternal sorrow."
+      ],
+      "reason": "Restore explicit eternity."
+    },
+    {
+      "id": "R704",
+      "issue": 596,
+      "chapter": "Lam.5",
+      "kind": "meaning",
+      "before": "Yet the guilt accumulated through a lifetime of sin will finally be judged unless a person receives an interest in <hi type=\"bold\">the Savior who bore our sins in his own body on the tree</hi>.",
+      "after": "Yet the sins of a person's whole life will finally be punished with vengeance unless that person obtains an interest in <hi type=\"bold\">the Savior who bore our sins in his own body on the tree</hi>.",
+      "classic_evidence": [
+        "But the sins of a man's whole life will be punished with vengeance at last, unless he obtains an interest in Him who bare our sins in his own body on the tree."
+      ],
+      "reason": "Restore punishment and vengeance."
+    }
+  ]
+}

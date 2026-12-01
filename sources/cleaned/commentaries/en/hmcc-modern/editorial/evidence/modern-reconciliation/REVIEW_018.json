@@ -1,0 +1,39 @@
+{
+  "issue": 596,
+  "status": "targeted_comparison_continued",
+  "chapters_inspected": [
+    "Judg.8",
+    "Judg.9",
+    "Judg.10",
+    "Judg.11",
+    "Judg.12",
+    "Judg.13",
+    "Judg.14",
+    "Judg.15",
+    "Judg.16",
+    "Ruth.1",
+    "Ruth.2",
+    "Ruth.3",
+    "Ruth.4",
+    "1Sam.2",
+    "1Sam.8",
+    "1Sam.11",
+    "1Sam.13",
+    "1Sam.16"
+  ],
+  "records": 13,
+  "skipped": [],
+  "retained": [
+    "Judg.9 direct divine punishment retained; Judg.12 communion and peace with God retained.",
+    "Judg.13 offensive smoke/acceptable flame contrast and wrath preserved; Judg.14 victory through Christ's humiliation and death retained.",
+    "Judg.16 earthly consequences distinct from eternal ruin, warnings against presumption retained.",
+    "Ruth.2 Christ's kindness retained; Ruth.3 redeemer image retained and prior #605 waiting-strength correction not duplicated.",
+    "Ruth.4 Jewish and Gentile salvation retained.",
+    "1Sam.2 hell cannot prevail, 1Sam.8 loving opposition, 1Sam.13 lack of grace, 1Sam.16 Christ's blood and Spirit's sealing retained."
+  ],
+  "remaining": [
+    "Later #596 follow-up ranges from 1 Samuel 17 onward; earlier Lev.11–14 and Josh.13 specific queue.",
+    "Independent editorial comparison and GUI/native reference placement remain separate."
+  ],
+  "limitations": "Targeted same-editor packet comparison, not exhaustive issue completion. No release authorization."
+}

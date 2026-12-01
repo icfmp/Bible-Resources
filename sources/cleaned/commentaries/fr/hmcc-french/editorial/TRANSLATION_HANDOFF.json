@@ -6,7 +6,7 @@
   "baseline_commit": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
   "translation_source": {
     "edition": "HMCC Modern 1.0.0",
-    "path": "sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml",
+    "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/hmcc-modern.osis.xml",
     "git_blob": "5a060fe516d9715e868f27e315be3981ac6eb215",
     "sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
     "bytes": 5596387

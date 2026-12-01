@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R572",
+      "issue": 596,
+      "chapter": "Josh.17",
+      "kind": "meaning",
+      "before": "Many of the things we claim we “cannot” do are really things our laziness has made us reluctant to attempt.",
+      "after": "Many of the things we claim we “cannot” do are simply the language of laziness, which magnifies every difficulty and danger.",
+      "classic_evidence": [
+        "many of our \"cannots\" are only the language of idleness, which magnifies every difficulty and danger."
+      ],
+      "reason": "Restore the mechanism of magnifying difficulty and danger."
+    },
+    {
+      "id": "R573",
+      "issue": 596,
+      "chapter": "Josh.21",
+      "kind": "meaning",
+      "before": "They based the request not on their own excellence or service but on <hi type=\"bold\">God's command</hi>.",
+      "after": "They based the request not on their own merits or services but on <hi type=\"bold\">God's command</hi>.",
+      "classic_evidence": [
+        "not their own merits or services, but the Divine precept."
+      ],
+      "reason": "Retain merit rather than general excellence."
+    },
+    {
+      "id": "R574",
+      "issue": 596,
+      "chapter": "Josh.21",
+      "kind": "meaning",
+      "before": "The Canaanites' later successes resulted from Israel's failure to act diligently and from its sinful willingness to tolerate the surrounding people's idolatry and wickedness.",
+      "after": "The Canaanites' later successes were the result of Israel's laziness and the punishment of its sinful inclination toward the idolatry and abominations of the peoples it sheltered and indulged.",
+      "classic_evidence": [
+        "The after-prevalence of the Canaanites was the effect of Israel's slothfulness, and the punishment of their sinful inclination to the idolatries and abominations of the heathen whom they harboured and indulged."
+      ],
+      "reason": "Restore punishment, sinful inclination and deliberate indulgence."
+    },
+    {
+      "id": "R575",
+      "issue": 596,
+      "chapter": "Josh.22",
+      "kind": "meaning",
+      "before": "God is jealous for the worship he has appointed, and we should be concerned about anything that resembles or leads to idolatry.",
+      "after": "God is jealous for the worship he has appointed, and we should be jealous for it too, fearing anything that resembles or leads to idolatry.",
+      "classic_evidence": [
+        "God is jealous for his own institutions; we should be so too, and afraid of every thing that looks like, or leads to idolatry."
+      ],
+      "reason": "Restore shared zeal and fear."
+    },
+    {
+      "id": "R576",
+      "issue": 596,
+      "chapter": "Josh.22",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Christ is the great Altar</hi> who makes every gift acceptable.",
+      "after": "<hi type=\"bold\">Christ is the great Altar</hi> who sanctifies every gift.",
+      "classic_evidence": [
+        "Christ is the great Altar that sanctifies every gift;"
+      ],
+      "reason": "Restore sanctification language."
+    },
+    {
+      "id": "R577",
+      "issue": 596,
+      "chapter": "Josh.22",
+      "kind": "meaning",
+      "before": "We should be glad when fears about another Christian's faithfulness prove unfounded and we discover that the person genuinely loves God and seeks holiness.",
+      "after": "Even when we have feared that our fellow Christians might break the unity of the church, we should be very glad to be assured of their zeal for the power of godliness, their faith and their love.",
+      "classic_evidence": [
+        "Our brethren's zeal for the power of godliness, and faith and love, notwithstanding the fears of their breaking the unity of the church, are things of which we should be very glad to be satisfied."
+      ],
+      "reason": "Restore unity of church and the three explicit qualities."
+    },
+    {
+      "id": "R578",
+      "issue": 596,
+      "chapter": "Josh.24",
+      "kind": "meaning",
+      "before": "The Father seeks worshipers who worship in spirit and truth.",
+      "after": "The Father seeks only those who worship him in spirit and truth.",
+      "classic_evidence": [
+        "The Father seeks only such to worship him, as worship him in spirit and in truth."
+      ],
+      "reason": "Restore exclusivity of spiritual worship."
+    },
+    {
+      "id": "R579",
+      "issue": 596,
+      "chapter": "Josh.24",
+      "kind": "meaning",
+      "before": "Our natural, fleshly minds are hostile to God and cannot perform such spiritual worship.",
+      "after": "The fleshly human mind is hostility itself toward God and therefore is incapable of such spiritual worship.",
+      "classic_evidence": [
+        "The carnal mind of man is enmity against God, therefore, is not capable of such spiritual worship."
+      ],
+      "reason": "Retain emphatic predicate and causal relation."
+    },
+    {
+      "id": "R580",
+      "issue": 596,
+      "chapter": "Josh.24",
+      "kind": "meaning",
+      "before": "Only God can grant saving grace.",
+      "after": "Only God can grant grace.",
+      "classic_evidence": [
+        "God alone can give grace"
+      ],
+      "reason": "Remove narrowing qualification absent in classic."
+    },
+    {
+      "id": "R581",
+      "issue": 596,
+      "chapter": "Judg.2",
+      "kind": "meaning",
+      "before": "God often allows people to experience their sin as its own punishment.",
+      "after": "God often makes people's sin their punishment.",
+      "classic_evidence": [
+        "God often makes men's sin their punishment;"
+      ],
+      "reason": "Restore direct divine agency."
+    },
+    {
+      "id": "R582",
+      "issue": 596,
+      "chapter": "Judg.3",
+      "kind": "meaning",
+      "before": "Yet because God corrects his own people in this life, Israel grew weaker and Moab stronger against it.",
+      "after": "Yet because God punishes the sins of his own people in this life, Israel grew weaker and Moab stronger against it.",
+      "classic_evidence": [
+        "because God punishes the sins of his own people in this world, Israel is weakened, and Moab strengthened against them."
+      ],
+      "reason": "Restore punishment of sins, with temporal limit."
+    },
+    {
+      "id": "R583",
+      "issue": 596,
+      "chapter": "Judg.3",
+      "kind": "meaning",
+      "before": "Ehud's words to Eglon remind us that a proud rebel can expect a message of judgment from God.",
+      "after": "Ehud's words to Eglon remind us that a proud rebel can expect nothing but a message of vengeance from God.",
+      "classic_evidence": [
+        "What message from God but a message of vengeance can a proud rebel expect?"
+      ],
+      "reason": "Restore exclusivity and vengeance."
+    },
+    {
+      "id": "R584",
+      "issue": 596,
+      "chapter": "Judg.3",
+      "kind": "meaning",
+      "before": "The warning of judgment is for people who reject God's gracious offer.",
+      "after": "The message of vengeance belongs only to those who neglect the offers of grace.",
+      "classic_evidence": [
+        "the message of vengeance belongs only to those who neglect the offers of grace."
+      ],
+      "reason": "Restore exact force of limitation and neglect."
+    },
+    {
+      "id": "R585",
+      "issue": 596,
+      "chapter": "Judg.4",
+      "kind": "meaning",
+      "before": "And when he graciously grants success over the enemies of our souls, we should use that victory as encouragement to remain watchful and resolute.",
+      "after": "And when he graciously grants success over the enemies of our souls, we must build upon that success by remaining watchful and resolute.",
+      "classic_evidence": [
+        "when, by his grace, he gives us some success against the enemies of our souls, we must improve it by watchfulness and resolution."
+      ],
+      "reason": "Restore obligation and use of success, not merely encouragement."
+    },
+    {
+      "id": "R586",
+      "issue": 596,
+      "chapter": "Judg.5",
+      "kind": "meaning",
+      "before": "Deborah had been a mother to Israel by diligently seeking the people's spiritual welfare.",
+      "after": "Deborah had been a mother to Israel by diligently promoting the salvation of their souls.",
+      "classic_evidence": [
+        "Deborah was a mother to Israel, by diligently promoting the salvation of their souls."
+      ],
+      "reason": "Restore explicit salvation of souls."
+    },
+    {
+      "id": "R587",
+      "issue": 596,
+      "chapter": "Judg.5",
+      "kind": "meaning",
+      "before": "During persecution, attending the worship God has appointed may place a believer's life in danger.",
+      "after": "In times of persecution, God's appointed ordinances, the walls of salvation from which the waters of life are drawn, are attended at the risk of believers' lives.",
+      "classic_evidence": [
+        "In times of persecution, God's ordinances, the walls of salvation, whence the waters of life are drawn, are resorted to at the hazard of the lives of those who attend them."
+      ],
+      "reason": "Restore original image and referent of waters of life."
+    },
+    {
+      "id": "R588",
+      "issue": 596,
+      "chapter": "Judg.5",
+      "kind": "meaning",
+      "before": "Satan always tries to keep believers from approaching the throne of grace, the fountain of life's water.",
+      "after": "Satan always tries to keep believers from approaching the throne of grace.",
+      "classic_evidence": [
+        "At all times Satan will endeavour to hinder the believer from drawing near to the throne of grace."
+      ],
+      "reason": "Keep the restored image in the preceding sentence rather than transferring it."
+    },
+    {
+      "id": "R589",
+      "issue": 596,
+      "chapter": "Judg.5",
+      "kind": "meaning",
+      "before": "When our souls become deeply involved in worship and holy duties, God's grace helps us overcome spiritual enemies.",
+      "after": "When our souls are engaged in holy exercises and we put our hearts into them, through God's grace the strength of our spiritual enemies will be trampled down and fall before us.",
+      "classic_evidence": [
+        "When the soul is employed in holy exercises, and heart-work is made of them, through the grace of God, the strength of our spiritual enemies will be trodden down, and will fall before us."
+      ],
+      "reason": "Restore strength of enemies and definite outcome."
+    },
+    {
+      "id": "R590",
+      "issue": 596,
+      "chapter": "Judg.5",
+      "kind": "meaning",
+      "before": "Selfish people scarcely care what happens to the church so long as they can earn, keep and save money.",
+      "after": "Narrow, selfish people do not care what happens to God's church so long as they can earn, keep and save money.",
+      "classic_evidence": [
+        "Narrow, selfish spirits care not what becomes of God's church, so that they can but get, keep, and save money."
+      ],
+      "reason": "Restore unqualified indifference and God's church."
+    },
+    {
+      "id": "R591",
+      "issue": 596,
+      "chapter": "Judg.5",
+      "kind": "meaning",
+      "before": "Those who sincerely love the Lord will finally shine like the sun in all its brightness.",
+      "after": "Such will be the honor and joy of all who sincerely love God: they will shine forever like the sun in the heavens.",
+      "classic_evidence": [
+        "Such shall be the honour, and joy of all who love God in sincerity, they shall shine for ever as the sun in the firmament."
+      ],
+      "reason": "Restore honor, joy and eternity."
+    },
+    {
+      "id": "R592",
+      "issue": 596,
+      "chapter": "Judg.6",
+      "kind": "meaning",
+      "before": "Everyone who persists in sin should expect painful consequences.",
+      "after": "Everyone who sins should expect to suffer.",
+      "classic_evidence": [
+        "Let all that sin expect to suffer."
+      ],
+      "reason": "Remove added persistence condition."
+    },
+    {
+      "id": "R593",
+      "issue": 596,
+      "chapter": "Judg.6",
+      "kind": "meaning",
+      "before": "The Lord therefore justly allowed an enemy to take their produce away at harvest time.",
+      "after": "The Lord therefore justly sent an enemy to take their produce away at harvest time.",
+      "classic_evidence": [
+        "now God justly sends an enemy to take it away in the season thereof."
+      ],
+      "reason": "Restore divine agency."
+    },
+    {
+      "id": "R594",
+      "issue": 596,
+      "chapter": "Judg.6",
+      "kind": "meaning",
+      "before": "Instead, we should pray for God to show us the inward evidence of his grace through the powerful work of the Holy Spirit in our hearts.",
+      "after": "Instead, we must pray earnestly to God that, if we have found grace in his sight, he would show us a sign in our hearts through the powerful work of his Spirit there.",
+      "classic_evidence": [
+        "but must earnestly pray to God, that if we have found grace in his sight, he would show us a sign in our heart, by the powerful working of his Spirit there"
+      ],
+      "reason": "Restore necessity, earnestness and conditional wording."
+    },
+    {
+      "id": "R595",
+      "issue": 596,
+      "chapter": "Judg.6",
+      "kind": "meaning",
+      "before": "Since human sin brought guilt and the divine curse, a heavenly message often terrifies sinful people.",
+      "after": "Ever since humanity by sin exposed itself to God's wrath and curse, a message from heaven has been terrifying, because sinners scarcely dare expect good news from there.",
+      "classic_evidence": [
+        "Ever since man has by sin exposed himself to God's wrath and curse, a message from heaven has been a terror to him, as he scarcely dares to expect good tidings thence."
+      ],
+      "reason": "Restore divine wrath and reason for terror."
+    },
+    {
+      "id": "R596",
+      "issue": 596,
+      "chapter": "Judg.7",
+      "kind": "meaning",
+      "before": "But when the Lord sees people tempted to forget him, to shrink from danger through unbelief or to boast proudly of their abilities, he may set them aside and accomplish his work through others.",
+      "after": "But when the Lord sees that people would overlook him, shrink from dangerous service through unbelief or proudly boast against him, he will set them aside and accomplish his work through others.",
+      "classic_evidence": [
+        "When the Lord sees that men would overlook him, and through unbelief, would shrink from perilous services, or that through pride they would vaunt themselves against him, he will set them aside, and do his work by other instruments."
+      ],
+      "reason": "Restore definite action and boasting against God."
+    },
+    {
+      "id": "R597",
+      "issue": 596,
+      "chapter": "Judg.7",
+      "kind": "meaning",
+      "before": "Many people find excuses for abandoning God's cause or avoiding the cost of discipleship.",
+      "after": "Many people find excuses for abandoning God's cause and escaping the cross.",
+      "classic_evidence": [
+        "Pretences will be found by many, for deserting the cause and escaping the cross."
+      ],
+      "reason": "Restore cross imagery."
+    },
+    {
+      "id": "R598",
+      "issue": 596,
+      "chapter": "Judg.7",
+      "kind": "meaning",
+      "before": "God often allows wicked people to turn against and destroy one another, driven by delusion and uncontrolled passion.",
+      "after": "Wicked people are often led to avenge God's cause upon one another, driven by their delusions and the fury of their passions. See also how God often makes the enemies of the church instruments of one another's destruction.",
+      "classic_evidence": [
+        "The wicked are often led to avenge the cause of God upon each other, under the power of their delusions, and the fury of their passions. See also how God often makes the enemies of the church instruments to destroy one another;"
+      ],
+      "reason": "Restore both assertions and agency."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted comparison of Joshua and Judges 2–7 against pinned packets. Same-editor review only; not exhaustive. Exact whole-master verification pending. No publication."
+}

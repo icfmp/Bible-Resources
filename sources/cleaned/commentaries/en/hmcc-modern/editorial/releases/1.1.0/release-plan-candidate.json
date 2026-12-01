@@ -1,0 +1,20 @@
+{
+  "authorization": {
+    "decision": "Not authorized for publication",
+    "evidence_url": "",
+    "reviewed_by": "PENDING",
+    "source_rights": "Pending explicit owner approval of derivative revision and retained source rights"
+  },
+  "editorial_path": "modules/hmcc-modern/EDITORIAL.md",
+  "evidence_path": "modules/hmcc-modern/SOURCE_VALIDATION.json",
+  "module_id": "hmcc-modern",
+  "notes_path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/HMCC-Modern-1.1.0.md",
+  "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+  "package_size_bytes": 2782689,
+  "schema_version": 1,
+  "sword_id": "HMCCModern",
+  "tag": "hmcc-modern-1.1.0",
+  "title": "Matthew Henry's Modern Concise Commentary \u2014 1.1.0",
+  "version": "1.1.0",
+  "zip_name": "HMCCModern-1.1.0.zip"
+}

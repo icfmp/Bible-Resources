@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R025",
+      "issue": 605,
+      "chapter": "Josh.15",
+      "kind": "meaning",
+      "before": "Even at its greatest, Bethlehem was a little place among Judah's towns",
+      "after": "Even at its greatest, apart from the honor of Christ's birth there, Bethlehem was a little place among the thousands of Judah",
+      "classic_evidence": [
+        "at the best, was but little among the thousands of Judah",
+        "except that it was thus honoured"
+      ],
+      "reason": "Restore the exception and biblical expression; existing city-status sentence unchanged."
+    },
+    {
+      "id": "R026",
+      "issue": 605,
+      "chapter": "Ruth.3",
+      "kind": "meaning",
+      "before": "Our strength may sometimes be to <hi type=\"bold\">remain quiet and wait</hi>",
+      "after": "Our strength is to <hi type=\"bold\">sit still and wait</hi>",
+      "classic_evidence": [
+        "Our strength is to sit still"
+      ],
+      "reason": "Restore direct assertion."
+    },
+    {
+      "id": "R027",
+      "issue": 605,
+      "chapter": "1Sam.3",
+      "kind": "meaning",
+      "before": "We should not withhold help even from people who may soon be given a higher position than our own",
+      "after": "Let us never fail to teach those who are coming after us, even those who will soon be preferred before us",
+      "classic_evidence": [
+        "Let us never fail to teach those who are coming after us, even such as will soon be preferred before us"
+      ],
+      "reason": "Restore teaching successors."
+    },
+    {
+      "id": "R028",
+      "issue": 605,
+      "chapter": "1Sam.19",
+      "kind": "meaning",
+      "before": "This shows how deeply rooted the serpent's hatred is against the woman's offspring",
+      "after": "This shows how incurable the hatred of the serpent's offspring is against the woman's offspring",
+      "classic_evidence": [
+        "So incurable is the hatred of the seed of the serpent against that of the woman"
+      ],
+      "reason": "Restore incurable hatred and both offspring."
+    },
+    {
+      "id": "R029",
+      "issue": 605,
+      "chapter": "2Sam.10",
+      "kind": "meaning",
+      "before": "God has forces at his disposal to answer those who defy his judgment",
+      "after": "God has forces to send against those who defy his wrath",
+      "classic_evidence": [
+        "God has forces to send against those that set his wrath at defiance"
+      ],
+      "reason": "Restore wrath and divine agency."
+    },
+    {
+      "id": "R030",
+      "issue": 605,
+      "chapter": "Neh.13",
+      "kind": "meaning",
+      "before": "Those who remained stubborn were punished. Henry explains the physical punishment as <hi type=\"bold\">ordered through the lawful officers under the civil law then in effect</hi>",
+      "after": "Nehemiah struck some who were more stubborn than the rest; that is, he <hi type=\"bold\">ordered them to be beaten by the lawful officers according to the law then in effect</hi>",
+      "classic_evidence": [
+        "Some, more obstinate than the rest, he smote, that is, ordered them to be beaten by the officers according to the law"
+      ],
+      "reason": "Restore agency and comparative stubbornness."
+    },
+    {
+      "id": "R031",
+      "issue": 605,
+      "chapter": "Job.4",
+      "kind": "meaning",
+      "before": "Quiet reflection on our hearts can be a fitting occasion for the Holy Spirit to speak to us",
+      "after": "When we commune with our own hearts and are still, it is a time for the Holy Spirit to commune with us",
+      "classic_evidence": [
+        "When we are communing with our own hearts, and are still",
+        "then is a time for the Holy Spirit to commune with us"
+      ],
+      "reason": "Restore direct affirmation."
+    },
+    {
+      "id": "R032",
+      "issue": 605,
+      "chapter": "Job.25",
+      "kind": "meaning",
+      "before": "We must continually turn to <hi type=\"bold\">the blood of Jesus Christ</hi>",
+      "after": "We need to be washed again and again in <hi type=\"bold\">the blood of Jesus Christ</hi>",
+      "classic_evidence": [
+        "to be bathed again and again in the blood of Christ"
+      ],
+      "reason": "Restore repeated washing."
+    },
+    {
+      "id": "R033",
+      "issue": 605,
+      "chapter": "Job.26",
+      "kind": "meaning",
+      "before": "Through <hi type=\"bold\">his eternal Spirit</hi>, who moved over the waters, and through the breath of his word",
+      "after": "Through <hi type=\"bold\">his eternal Spirit</hi>, who moved over the waters, the breath of his mouth",
+      "classic_evidence": [
+        "By his Spirit, the eternal Spirit that moved upon the face of the waters, the breath of his mouth"
+      ],
+      "reason": "Restore apposition."
+    },
+    {
+      "id": "R034",
+      "issue": 605,
+      "chapter": "Job.34",
+      "kind": "meaning",
+      "before": "offends God's children and speaks in agreement with God's enemies rather than his friends",
+      "after": "not only offends God's children but also gratifies God's enemies and speaks as they do",
+      "classic_evidence": [
+        "does not only offend against God's children",
+        "but gratifies his enemies, and says as they say"
+      ],
+      "reason": "Restore both actions."
+    },
+    {
+      "id": "R035",
+      "issue": 605,
+      "chapter": "Job.39",
+      "kind": "meaning",
+      "before": "They may refuse to fear <hi type=\"bold\">the wrath of God</hi> and the fatal consequences of sin, however recklessly their desires drive them.",
+      "after": "There is no making them fear <hi type=\"bold\">the wrath of God</hi> and the fatal consequences of sin.",
+      "classic_evidence": [
+        "there is no making him fear the wrath of God, and the fatal consequences of sin"
+      ],
+      "reason": "Restore strength of warning; previous sentence retains passions."
+    },
+    {
+      "id": "R036",
+      "issue": 605,
+      "chapter": "Job.39",
+      "kind": "meaning",
+      "before": "But the Lord declares that even from such a height he can bring the proud down",
+      "after": "But the Lord says, “I will bring you down from there”",
+      "classic_evidence": [
+        "but I will bring thee down from thence, saith the Lord"
+      ],
+      "reason": "Restore direct quotation."
+    },
+    {
+      "id": "R037",
+      "issue": 605,
+      "chapter": "Ps.2",
+      "kind": "meaning",
+      "before": "Love him sincerely and deeply, as the woman who had been forgiven much showed her love by",
+      "after": "Love him above all, love him sincerely and deeply, as the woman who had been forgiven much showed her love by",
+      "classic_evidence": [
+        "love him above all, love him in sincerity, love him much"
+      ],
+      "reason": "Restore love above all."
+    },
+    {
+      "id": "R038",
+      "issue": 605,
+      "chapter": "Prov.23",
+      "kind": "meaning",
+      "before": "Do not make yourself dependent upon people whose welcome is insincere.",
+      "after": "Do not make yourself burdensome to anyone, especially to those who are insincere.",
+      "classic_evidence": [
+        "Do not make thyself burdensome to any, especially those not sincere"
+      ],
+      "reason": "Restore general scope."
+    },
+    {
+      "id": "R039",
+      "issue": 605,
+      "chapter": "Hos.14",
+      "kind": "meaning",
+      "before": "Even suffering can be sanctified for that purpose.",
+      "after": "See the benefit of sanctified afflictions.",
+      "classic_evidence": [
+        "See the benefit of sanctified afflictions"
+      ],
+      "reason": "Restore direct exhortation."
+    },
+    {
+      "id": "R040",
+      "issue": 605,
+      "chapter": "Hos.14",
+      "kind": "meaning",
+      "before": "Ephraim suffered because of idolatry, and the intended fruit was <hi type=\"bold\">the removal of sin</hi>",
+      "after": "Ephraim suffered because of idolatry, and this is the fruit: <hi type=\"bold\">the removal of his sin</hi>",
+      "classic_evidence": [
+        "Ephraim smarted for his idolatry, and this is the fruit, even the taking away his sin"
+      ],
+      "reason": "Restore actual fruit."
+    },
+    {
+      "id": "R041",
+      "issue": 605,
+      "chapter": "Jonah.3",
+      "kind": "meaning",
+      "before": "If we cherish evil inwardly, our prayers cannot be sincere",
+      "after": "For our prayers to succeed, we must no longer cherish iniquity in our hearts",
+      "classic_evidence": [
+        "in order to the success of our prayers, we must no more regard iniquity in our hearts"
+      ],
+      "reason": "Restore success of prayer."
+    },
+    {
+      "id": "R042",
+      "issue": 605,
+      "chapter": "Mic.5",
+      "kind": "meaning",
+      "before": "The Jews understood that location as the Messiah's birthplace",
+      "after": "This was universally known among the Jews",
+      "classic_evidence": [
+        "Hence it was universally known among the Jews"
+      ],
+      "reason": "Restore universal historical assertion."
+    },
+    {
+      "id": "R043",
+      "issue": 605,
+      "chapter": "Nah.1",
+      "kind": "meaning",
+      "before": "and to the lasting good news of the gospel",
+      "after": "and to the everlasting gospel",
+      "classic_evidence": [
+        "and the everlasting gospel"
+      ],
+      "reason": "Restore everlasting gospel."
+    },
+    {
+      "id": "R044",
+      "issue": 605,
+      "chapter": "Hag.1",
+      "kind": "meaning",
+      "before": "If we want to enjoy earthly blessings for as long as they are good for us",
+      "after": "If we would have the comfort and continuance of earthly blessings",
+      "classic_evidence": [
+        "If we would have the comfort and continuance of temporal enjoyments"
+      ],
+      "reason": "Restore without added qualification."
+    },
+    {
+      "id": "R045",
+      "issue": 605,
+      "chapter": "Matt.22",
+      "kind": "meaning",
+      "before": "The gospel gathers souls to Christ from across the world",
+      "after": "The purpose of the gospel is to gather souls to Christ, all the children of God scattered abroad",
+      "classic_evidence": [
+        "The design of the gospel is to gather souls to Christ; all the children of God scattered abroad"
+      ],
+      "reason": "Restore purpose and specific identity."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Exact proposed edits from inspected pinned chapter packet anchors; runner must independently bind to both complete OSIS masters and validate. No independent editorial review yet. Source inputs and published payload unchanged."
+}
