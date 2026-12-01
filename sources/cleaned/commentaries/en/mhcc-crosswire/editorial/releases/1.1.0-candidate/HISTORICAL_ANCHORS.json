@@ -1,0 +1,120 @@
+{
+  "source_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "matched": 14,
+  "checks": [
+    {
+      "id": "H001",
+      "section": "1Chr.16.7-1Chr.16.36",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "ea04d50fc028c9f883e5dd9bd6c4416db4e4fde942b0233a2990717542d657d7",
+      "after_sha256": "8a9531e7a4e90ba947e08a8104d673249740ad7a841a02eb81c8f132bfc1d80a"
+    },
+    {
+      "id": "H002",
+      "section": "Ps.137.5-Ps.137.9",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "df633a15426310bd8b2da63aa48b57d65aef176a0708030a8c41fb77b31788d3",
+      "after_sha256": "b074b012e215ca58f68fcafb79b03bb3f4784666d66252c80492c198ae49c165"
+    },
+    {
+      "id": "H003",
+      "section": "1Kgs.2.5-1Kgs.2.11",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "dc25ec1c5b6e70ee5e87cb9152a60d5061188034776cec9ad9c80aad79d8b05d",
+      "after_sha256": "4b5bfc31b33fbfa3e2132577dbde25d73a913aeb27374c7cf9b505050851840b"
+    },
+    {
+      "id": "H004",
+      "section": "Josh.9.3-Josh.9.13",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "425df0392a56249303d8d4f6f5cd66ac2646251f46717b019d91fcf08b62449f",
+      "after_sha256": "c8d5db48f112938f5eb63bfac6ba80a3c060fe28f6683bcb1a81da9e2bac6753"
+    },
+    {
+      "id": "H005",
+      "section": "Josh.9.3-Josh.9.13",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "afa492a23d1d2c67b597eb1adbdc0b0a4c889da77c2d3aab05ec6cd2a42a923e",
+      "after_sha256": "c5a902052532089db8e021abe3dd491f56982517896651d5f95d2122feab2629"
+    },
+    {
+      "id": "H006",
+      "section": "Job.2.11-Job.2.13",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "beac774e30d91f4d2b2011acacf87f8c7cc0caafe85cbd98c56666431d541a1a",
+      "after_sha256": "e08a02ffc96616ce83e6a4388080d245e1ca5ab03081f6fc33439e0d81e0958c"
+    },
+    {
+      "id": "H007",
+      "section": "Job.32.15-Job.32.22",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "013350d5bb1856f61aa6f48459ec16bd3c38ac2de6d98e0d9971ac53bdbf0dcb",
+      "after_sha256": "9a818b2a1f57e802b02247b509bc5a8110b69921a97e822067c7f829e095af46"
+    },
+    {
+      "id": "H008",
+      "section": "Job.33.29-Job.33.33",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "caef021c203725e25bb88801dac9f3042c2f9f17e7ebe9c05a630bd0c31b3e01",
+      "after_sha256": "d16a16ab18e3e5909d6c608526a5e7500310bd3a040e34a4e28a24120e0582c5"
+    },
+    {
+      "id": "H009",
+      "section": "Job.36.1-Job.36.4",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "7928fc0662c6694d8660f9b3956136e16b4ec3f92b7ffff0370d736953c27c8c",
+      "after_sha256": "8a0948f791cdf2b054d817315a6f867e2410035376d35b8ff309c35d9c22fc24"
+    },
+    {
+      "id": "H010",
+      "section": "Job.36.24-Job.36.33",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "fd15e72e3c53ac9a340a3fe071f8962f96d7523755c47277385fc5404eef5d81",
+      "after_sha256": "4608d81b9284439d801bde79164f53e2d7686d6d5f0a5e545176a9e9663b6a10"
+    },
+    {
+      "id": "H011",
+      "section": "Ps.4.1-Ps.4.5",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "0898ba6ac379300f3095458334a064862c9ff202599c216b089fe0955bac60b7",
+      "after_sha256": "38875f71f507599b56279dfcda703e631fea2917e93042895f1a0305d9ffdcf2"
+    },
+    {
+      "id": "H012",
+      "section": "Ps.18.29-Ps.18.50",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "24693a1e4cfe01b62a2a6dbf52c186df25f35f670cf23342c07cb7600ece51c1",
+      "after_sha256": "7175525ae18fcaae4f4db0f4999abb493320f5a1324c9f559918ad2fec76e245"
+    },
+    {
+      "id": "H013",
+      "section": "John.15.1-John.15.8",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "aebfa77a186a09846a8b1d5b403cfd1c3ad75e2443399775a838946ceecb8857",
+      "after_sha256": "7092123b55cbb455346b7427dd14e8f27fc0911b8d5c33b5ca30403176c04616"
+    },
+    {
+      "id": "H014",
+      "section": "Eccl.10.11-Eccl.10.15",
+      "count": 1,
+      "matched": true,
+      "before_sha256": "0bf04a41255be9ceca3212f1f7b7382baf0850a8cbb811198dde38de0924e28f",
+      "after_sha256": "8d5502743bc049793f371b3129f1ca0d2beb48ee116162d5a93c19c71fa911ca"
+    }
+  ],
+  "editorial_approved": false,
+  "applied": false
+}

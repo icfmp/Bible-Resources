@@ -1,0 +1,10 @@
+.github/workflows/mhcc-classic-reconciliation.yml
+config/commentary-rebuilds/hmcc-french.json
+config/commentary-rebuilds/hmcc-modern.json
+modules/hmcc-french/SOURCE_VALIDATION.json
+sources/cleaned/commentaries/en/hmcc-modern/CLEANUP_MANIFEST.json
+sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.1.0/review-manifest-candidate.json
+sources/cleaned/commentaries/fr/hmcc-french/CLEANUP_MANIFEST.json
+sources/cleaned/commentaries/fr/hmcc-french/editorial/BATCH_WORKFLOW.md
+sources/cleaned/commentaries/fr/hmcc-french/editorial/TRANSLATION_HANDOFF.json
+tests/test_recovered_cleaned_source_integrity.py
