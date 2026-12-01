@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Independent reviewer executes A001–A060 from pinned candidate and source packets. Owner decisions, 24 historical witnesses and French rights remain unresolved. No publication.",
+  "next": "Resolve or document remaining source uncertainties and outline/note decisions, obtain French edition licensing and explicit release approval. Existing completed two-pass review retained; no redundant independent full audit scheduled. No publication.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2769,7 +2769,7 @@
       "final_workflow_conclusion": "success"
     },
     "independent_audit_handoff": {
-      "status": "ready_for_independent_reviewer_not_started",
+      "status": "deferred_owner_declined_repeating_completed_editorial_work",
       "candidate_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
       "requirements": [
         "Independent reviewer must not treat the translator's same-editor chapter review, green CI, or recorded decisions as semantic evidence. Verify both frozen masters and candidate hash; review source/target directly before reading earlier dispositions where possible.",
@@ -4538,7 +4538,13 @@
         "proposed_reversible_change",
         "independent_disposition"
       ],
-      "next": "Independent reviewer starts A001, Gen.1–Gen.20; do not mark as completed based on prior same-editor work or technical CI."
+      "next": "No additional corpus-wide review scheduled; retain the prepared cohort plan only for optional future independent review.",
+      "owner_direction": {
+        "date": "2026-12-01",
+        "decision": "Do not restart a full 1,189-chapter audit: translation and direct classic-source editorial pass are already complete. Proceed with residual editorial and release prerequisites.",
+        "independent_audit_performed": false,
+        "scope": "No additional full audit requested; existing two-pass review remains same-editor evidence. This does not resolve historical uncertainties, authorize editorial changes, grant French rights or approve publication."
+      }
     }
   }
 }
