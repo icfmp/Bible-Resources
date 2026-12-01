@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R046",
+      "issue": 589,
+      "chapter": "Luke.6",
+      "kind": "meaning",
+      "before": "Few people have been granted greater privileges.",
+      "after": "No people had ever been granted such privileges.",
+      "classic_evidence": [
+        "never were men so privileged"
+      ],
+      "reason": "Restore the unique privilege of the Twelve."
+    },
+    {
+      "id": "R047",
+      "issue": 589,
+      "chapter": "Luke.6",
+      "kind": "meaning",
+      "before": "Christ has <hi type=\"bold\">more than enough grace and healing power for all, and enough for each individual</hi>.",
+      "after": "Christ has <hi type=\"bold\">a fullness of grace and healing power ready to go out from him, enough for all and enough for each individual</hi>.",
+      "classic_evidence": [
+        "There is a fulness of grace in Christ, and healing virtue in him, ready to go out from him"
+      ],
+      "reason": "Restore fullness and readiness to heal."
+    },
+    {
+      "id": "R048",
+      "issue": 589,
+      "chapter": "Luke.6",
+      "kind": "meaning",
+      "before": "People usually regard physical disease as a worse evil than spiritual corruption.",
+      "after": "People regard diseases of the body as greater evils than diseases of the soul.",
+      "classic_evidence": [
+        "Men regard the diseases of the body as greater evils than those of their souls"
+      ],
+      "reason": "Restore the direct contrast."
+    },
+    {
+      "id": "R049",
+      "issue": 589,
+      "chapter": "Luke.6",
+      "kind": "meaning",
+      "before": "Those against whom he pronounces judgment are in dreadful danger.",
+      "after": "Those who fall under his woe and curse must be dreadfully miserable.",
+      "classic_evidence": [
+        "those must be dreadfully miserable who fall under his woe and curse"
+      ],
+      "reason": "Restore actual misery and curse, not only danger."
+    },
+    {
+      "id": "R050",
+      "issue": 589,
+      "chapter": "Luke.6",
+      "kind": "meaning",
+      "before": "his commands become easier to accept.",
+      "after": "his commands become easy for us.",
+      "classic_evidence": [
+        "this will make his commands easy to us"
+      ],
+      "reason": "Restore effect of faith on obedience."
+    },
+    {
+      "id": "R051",
+      "issue": 589,
+      "chapter": "Luke.6",
+      "kind": "meaning",
+      "before": "understands his great mercy may sincerely ask:",
+      "after": "knows the greatness of his mercy and love may sincerely ask:",
+      "classic_evidence": [
+        "knows the greatness of the mercy and the love there is in him"
+      ],
+      "reason": "Restore love as well as mercy."
+    },
+    {
+      "id": "R052",
+      "issue": 589,
+      "chapter": "Luke.6",
+      "kind": "meaning",
+      "before": "Only those who <hi type=\"bold\">think, speak and act according to Christ's words</hi> are preparing wisely for the trials of life and eternity.",
+      "after": "Only those who <hi type=\"bold\">think, speak and act according to Christ's words</hi> make secure provision for their souls and eternity and take the course that will profit them in a time of trial.",
+      "classic_evidence": [
+        "Those only make sure work for their souls and eternity",
+        "take the course that will profit in a trying time"
+      ],
+      "reason": "Restore security for the soul and eternity."
+    },
+    {
+      "id": "R053",
+      "issue": 589,
+      "chapter": "Luke.6",
+      "kind": "meaning",
+      "before": "They build their hope on <hi type=\"bold\">Jesus Christ, the Rock of Ages</hi>.",
+      "after": "Those who take pains in their religious life build their hope on <hi type=\"bold\">Jesus Christ, the Rock of Ages</hi>.",
+      "classic_evidence": [
+        "Those who take pains in religion, found their hope upon Christ"
+      ],
+      "reason": "Restore effort in religion."
+    },
+    {
+      "id": "R054",
+      "issue": 589,
+      "chapter": "Luke.7",
+      "kind": "meaning",
+      "before": "reverencing the truths and good news that unbelieving people and Pharisees ridicule.",
+      "after": "adoring the mysteries and good news that unbelieving people and Pharisees ridicule and blaspheme.",
+      "classic_evidence": [
+        "adoring those mysteries and glad tidings which infidels and Pharisees deride and blaspheme"
+      ],
+      "reason": "Restore adoration and both kinds of opposition."
+    },
+    {
+      "id": "R055",
+      "issue": 589,
+      "chapter": "Luke.7",
+      "kind": "meaning",
+      "before": "Only a broken heart can understand how precious Christ is and how glorious the gospel's mercy is.",
+      "after": "Only the brokenhearted can truly perceive how precious Christ is and how glorious the gospel is.",
+      "classic_evidence": [
+        "None can truly perceive how precious Christ is, and the glory of the gospel, except the broken-hearted"
+      ],
+      "reason": "Restore the glory of the gospel without narrowing it."
+    },
+    {
+      "id": "R056",
+      "issue": 589,
+      "chapter": "Luke.7",
+      "kind": "meaning",
+      "before": "Repentant sinners feel they can never express enough sorrow over their sins or enough gratitude for his kindness.",
+      "after": "Repentant sinners feel they can never express enough abhorrence of themselves because of their sin or enough admiration of his mercy.",
+      "classic_evidence": [
+        "they cannot enough express self-abhorrence on account of sin, and admiration of his mercy"
+      ],
+      "reason": "Restore self-abhorrence on account of sin and admiration of mercy."
+    },
+    {
+      "id": "R057",
+      "issue": 589,
+      "chapter": "Luke.7",
+      "kind": "meaning",
+      "before": "No one can escape the coming judgment without",
+      "after": "No one can escape the wrath to come without",
+      "classic_evidence": [
+        "without free forgiveness none of us can escape the wrath to come"
+      ],
+      "reason": "Restore wrath."
+    },
+    {
+      "id": "R058",
+      "issue": 589,
+      "chapter": "Luke.7",
+      "kind": "meaning",
+      "before": "Jesus purchased that forgiveness with his blood and gives it to everyone who believes in him.",
+      "after": "Our gracious Savior purchased that forgiveness with his blood so that he might freely bestow it on everyone who believes in him.",
+      "classic_evidence": [
+        "this our gracious Saviour has purchased with his blood, that he may freely bestow it on every one that believes in him"
+      ],
+      "reason": "Restore free bestowal."
+    },
+    {
+      "id": "R059",
+      "issue": 589,
+      "chapter": "Luke.7",
+      "kind": "meaning",
+      "before": "Through the parable of two debtors, Jesus led Simon to admit that someone forgiven a larger debt has reason for greater love.",
+      "after": "Through the parable of two debtors, Jesus compelled Simon to acknowledge that the greater sinner this woman had been, the greater love she ought to show Christ when her sins were forgiven.",
+      "classic_evidence": [
+        "Christ, by a parable, forced Simon to acknowledge that the greater sinner this woman had been, the greater love she ought to show to Him when her sins were pardoned"
+      ],
+      "reason": "Restore application to this woman and Christ."
+    },
+    {
+      "id": "R060",
+      "issue": 589,
+      "chapter": "Luke.7",
+      "kind": "meaning",
+      "before": "his Spirit assures repentant sinners of it and gives comfort.",
+      "after": "his Spirit seals it to repentant sinners and gives them comfort.",
+      "classic_evidence": [
+        "his Spirit seals it to repenting sinners, and gives them the comfort"
+      ],
+      "reason": "Restore sealing."
+    },
+    {
+      "id": "R061",
+      "issue": 589,
+      "chapter": "Luke.7",
+      "kind": "meaning",
+      "before": "Relying on Christ alone, we should love and obey him more deeply and recommend him more earnestly to others.",
+      "after": "Depending simply on Christ and rejoicing in him alone, we should thus be prepared to obey him more zealously and recommend him more earnestly to others.",
+      "classic_evidence": [
+        "simply depending upon and rejoicing in Christ alone",
+        "be prepared to obey him more zealously"
+      ],
+      "reason": "Restore rejoicing and resulting obedience."
+    },
+    {
+      "id": "R062",
+      "issue": 589,
+      "chapter": "Luke.7",
+      "kind": "meaning",
+      "before": "Grace transforms both the sinner's <hi type=\"bold\">standing before God through the complete forgiveness of sins</hi> and the sinner's <hi type=\"bold\">heart and conduct through faith in Christ</hi>.",
+      "after": "What a wonderful change grace makes in a sinner's <hi type=\"bold\">heart and life, as well as in their standing before God</hi>, through the <hi type=\"bold\">full forgiveness of all their sins through faith in the Lord Jesus</hi>!",
+      "classic_evidence": [
+        "What a wonderful change does grace make upon a sinner's heart and life",
+        "by the full remission of all his sins through faith in the Lord Jesus"
+      ],
+      "reason": "Restore the complete final application without separating forgiveness and faith into distinct causes."
+    },
+    {
+      "id": "R063",
+      "issue": 590,
+      "chapter": "Luke.8",
+      "kind": "meaning",
+      "before": "how completely indebted to free grace",
+      "after": "how forever indebted to free grace",
+      "classic_evidence": [
+        "for ever indebted to free grace"
+      ],
+      "reason": "Restore perpetual indebtedness."
+    },
+    {
+      "id": "R064",
+      "issue": 590,
+      "chapter": "Luke.8",
+      "kind": "meaning",
+      "before": "Faithful listeners demonstrate their faith by <hi type=\"bold\">doing what Christ says</hi>.",
+      "after": "Great encouragement is given to those who prove themselves faithful hearers of the word by <hi type=\"bold\">doing what it requires</hi>.",
+      "classic_evidence": [
+        "Great encouragement is given to those who prove themselves faithful hearers of the word, by being doers of the work"
+      ],
+      "reason": "Restore the encouragement to doers."
+    },
+    {
+      "id": "R065",
+      "issue": 590,
+      "chapter": "Luke.8",
+      "kind": "meaning",
+      "before": "Those who embark upon a journey <hi type=\"bold\">at Christ's own command</hi> should nevertheless be ready for storms and even serious danger.",
+      "after": "Those who put to sea in calm weather, even <hi type=\"bold\">at Christ's own command</hi>, must still prepare for a storm and for great danger in that storm.",
+      "classic_evidence": [
+        "Those that put to sea in a calm, even at Christ's word, must yet prepare for a storm"
+      ],
+      "reason": "Restore calm at departure and necessity of preparation."
+    },
+    {
+      "id": "R066",
+      "issue": 590,
+      "chapter": "Luke.8",
+      "kind": "meaning",
+      "before": "fear of judgment overwhelm the soul",
+      "after": "fear of wrath overwhelm the soul",
+      "classic_evidence": [
+        "a sense of guilt, and fear of wrath"
+      ],
+      "reason": "Restore wrath."
+    },
+    {
+      "id": "R067",
+      "issue": 590,
+      "chapter": "Luke.8",
+      "kind": "meaning",
+      "before": "Christ leads those under his rule <hi type=\"bold\">through loving guidance</hi>.",
+      "after": "Those under Christ's rule are gently led <hi type=\"bold\">with the bonds of love</hi>.",
+      "classic_evidence": [
+        "Those under Christ's government are sweetly led with the bands of love"
+      ],
+      "reason": "Restore bonds-of-love imagery."
+    },
+    {
+      "id": "R068",
+      "issue": 590,
+      "chapter": "Luke.8",
+      "kind": "meaning",
+      "before": "It is an act of mercy when someone under Satan's influence is rescued rather than destroyed.",
+      "after": "It is a miracle of mercy if those whom Satan possesses are not brought to destruction and eternal ruin.",
+      "classic_evidence": [
+        "It is a miracle of mercy, if those whom Satan possesses, are not brought to destruction and eternal ruin"
+      ],
+      "reason": "Restore possession, miracle and eternal ruin."
+    },
+    {
+      "id": "R069",
+      "issue": 590,
+      "chapter": "Luke.8",
+      "kind": "meaning",
+      "before": "The woman approached trembling, but she possessed saving faith.",
+      "after": "The woman came trembling, yet her faith saved her.",
+      "classic_evidence": [
+        "This woman came trembling, yet her faith saved her"
+      ],
+      "reason": "Restore actual saving result."
+    },
+    {
+      "id": "R070",
+      "issue": 590,
+      "chapter": "Luke.8",
+      "kind": "meaning",
+      "before": "Perfect faith overcomes fear; as fear increases, faith is often weakened.",
+      "after": "In perfect faith there is no fear; the more we fear, the less we believe.",
+      "classic_evidence": [
+        "in perfect faith there is no fear; the more we fear, the less we believe"
+      ],
+      "reason": "Restore direct assertion without qualification."
+    },
+    {
+      "id": "R071",
+      "issue": 590,
+      "chapter": "Luke.8",
+      "kind": "meaning",
+      "before": "People newly raised from spiritual death likewise need <hi type=\"bold\">spiritual nourishment</hi>, so they may grow as newborn children do.",
+      "after": "Like newborn children, those newly raised from sin desire <hi type=\"bold\">spiritual nourishment</hi>, so that they may grow by it.",
+      "classic_evidence": [
+        "As babes new born, so those newly raised from sin, desire spiritual food, that they may grow thereby"
+      ],
+      "reason": "Restore desire and the analogy."
+    },
+    {
+      "id": "R072",
+      "issue": 590,
+      "chapter": "Luke.9",
+      "kind": "meaning",
+      "before": "The twelve disciples had an unusually strong reason to expect other believers to identify with their group.",
+      "after": "If any group of Christians in the world ever had reason to silence those outside their own fellowship, the twelve disciples had such reason at this time.",
+      "classic_evidence": [
+        "If ever any society of Christians in this world, had reason to silence those not of their own communion, the twelve disciples at this time had"
+      ],
+      "reason": "Restore exceptional grounds for silencing, rather than expecting affiliation."
+    },
+    {
+      "id": "R073",
+      "issue": 590,
+      "chapter": "Luke.9",
+      "kind": "meaning",
+      "before": "rather than the kind of opposition to God's worship involved in the judgment of Ahaziah and Elijah.",
+      "after": "rather than enmity toward the word and worship of God.",
+      "classic_evidence": [
+        "than of enmity to the word and worship of God"
+      ],
+      "reason": "Restore both word and worship; Ahaziah and Elijah comparison restored in next edit."
+    },
+    {
+      "id": "R074",
+      "issue": 590,
+      "chapter": "Luke.9",
+      "kind": "meaning",
+      "before": "The cases were therefore very different.",
+      "after": "Their case was therefore very different from that of Ahaziah and Elijah.",
+      "classic_evidence": [
+        "the case was widely different from that of Ahaziah and Elijah"
+      ],
+      "reason": "Retain the historical comparison in its original place."
+    },
+    {
+      "id": "R075",
+      "issue": 590,
+      "chapter": "Luke.9",
+      "kind": "meaning",
+      "before": "One person eagerly offered to follow Jesus, but seems not to have considered the cost.",
+      "after": "One person eagerly offered to follow Christ, but seems to have been hasty and rash and not to have counted the cost.",
+      "classic_evidence": [
+        "seems to have been hasty and rash, and not to have counted the cost"
+      ],
+      "reason": "Restore rashness."
+    },
+    {
+      "id": "R076",
+      "issue": 590,
+      "chapter": "Luke.9",
+      "kind": "meaning",
+      "before": "Jesus himself had called this person.",
+      "after": "Jesus himself had first called this person, saying, “Follow me.”",
+      "classic_evidence": [
+        "To this man Christ first gave the call; he said to him, Follow me."
+      ],
+      "reason": "Restore explicit call."
+    },
+    {
+      "id": "R077",
+      "issue": 590,
+      "chapter": "Luke.9",
+      "kind": "meaning",
+      "before": "True religion teaches kindness, family responsibility and honoring our parents.",
+      "after": "Religion teaches us to be kind and good, to show godliness at home and to repay our parents for their care.",
+      "classic_evidence": [
+        "Religion teaches us to be kind and good, to show piety at home, and to requite our parents"
+      ],
+      "reason": "Restore piety and repayment."
+    },
+    {
+      "id": "R078",
+      "issue": 590,
+      "chapter": "Luke.9",
+      "kind": "meaning",
+      "before": "Those who begin God's work must determine to continue.",
+      "after": "Those who begin God's work must resolve to continue, or they will accomplish nothing by it.",
+      "classic_evidence": [
+        "Those who begin with the work of God, must resolve to go on, or they will make nothing of it"
+      ],
+      "reason": "Restore consequence of failure to continue."
+    },
+    {
+      "id": "R079",
+      "issue": 590,
+      "chapter": "Luke.10",
+      "kind": "meaning",
+      "before": "Such careless speech dishonors God.",
+      "after": "If we speak this way, we take God's name in vain.",
+      "classic_evidence": [
+        "If we speak of eternal life, and the way to it, in a careless manner, we take the name of God in vain"
+      ],
+      "reason": "Restore the express moral category."
+    },
+    {
+      "id": "R080",
+      "issue": 590,
+      "chapter": "Luke.10",
+      "kind": "meaning",
+      "before": "someone belonging to a nation Jews deeply despised.",
+      "after": "someone belonging to the nation the Jews most despised and detested and with which they would have no dealings.",
+      "classic_evidence": [
+        "of the nation which the Jews most despised and detested, and would have no dealings with"
+      ],
+      "reason": "Restore the refusal of dealings and force."
+    },
+    {
+      "id": "R081",
+      "issue": 590,
+      "chapter": "Luke.10",
+      "kind": "meaning",
+      "before": "the kindness of God our Savior toward sinful and miserable people",
+      "after": "the kindness and love of God our Savior toward sinful and miserable people",
+      "classic_evidence": [
+        "the kindness and love of God our Saviour toward sinful, miserable men"
+      ],
+      "reason": "Restore love."
+    },
+    {
+      "id": "R082",
+      "issue": 590,
+      "chapter": "Luke.10",
+      "kind": "meaning",
+      "before": "Henry does not claim that her ordinary life neglected the one essential thing.",
+      "after": "In her ordinary conduct she did not neglect the one essential thing.",
+      "classic_evidence": [
+        "in her general conduct did not neglect the one thing needful"
+      ],
+      "reason": "Restore positive authorial affirmation."
+    },
+    {
+      "id": "R083",
+      "issue": 590,
+      "chapter": "Luke.10",
+      "kind": "meaning",
+      "before": "Mary chose the good portion by submitting herself to Christ's instruction.",
+      "after": "Christ declared, “Mary has chosen the good portion.” The one thing necessary was what she had done: giving herself up to Christ's guidance.",
+      "classic_evidence": [
+        "Christ declared, Mary hath chosen the good part.",
+        "For one thing is needful, this one thing that she has done, to give up herself to the guidance of Christ."
+      ],
+      "reason": "Restore the declaration and its explanation."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Exact proposed edits from inspected pinned chapter packet anchors; runner must independently bind to both complete OSIS masters and validate. No independent editorial review yet. Source inputs and published payload unchanged."
+}
