@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "status": "source_context_review_recorded_candidate_pending_validation_and_owner_dispositions",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "prior_approval": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/OWNER_EDITORIAL_DECISIONS_2026-11-19.json",
+  "publication_approved": false,
+  "scope": "13 cases from #603 and #604; exact paired packet context inspected. New edits are separately reversible; unchanged decisions are not certified historical readings.",
+  "cases": [
+    {
+      "issue": 603,
+      "chapter": "1Kgs.6",
+      "scope": "image of quiet growth of God's kingdom",
+      "target": "Mark.5.27",
+      "classic": "Thus the kingdom of God in the heart of man grows up in silence, [Mark.5.27] Mr 5:27.",
+      "modern": "Henry attaches the reference Mark 5:27 to this image.",
+      "classification": "inherited_contextual_uncertainty",
+      "disposition": "Retain existing attributed association and target; no historical print confirmation; do not guess an alternative."
+    },
+    {
+      "issue": 603,
+      "chapter": "Song.1",
+      "scope": "Song.1.1",
+      "note": "6",
+      "classic": "The outline displays Song 1:7,8 but linked target 1Cor.7.8.",
+      "targets": [
+        "Song.1.7",
+        "Song.1.8"
+      ],
+      "classification": "prior_approved_section_navigation",
+      "disposition": "Both destinations match the approved source_first_key Song.1.1 ordinal 6. The outline is chapter-level but was encoded with the first source unit. Retain the approved note scope and quarantined original target until explicit placement change is approved."
+    },
+    {
+      "issue": 603,
+      "chapter": "Jer.50",
+      "scope": "Jer.50.1-Jer.50.7",
+      "notes": [
+        "1",
+        "2"
+      ],
+      "classic": "The ruin of Babylon. ( [Jer.50.1-Jer.3.8] Jr 50:1-3,8-16,21-32,35-46;) The redemption of God's people. ( [Jer.50.4-Jer.7.17] Jr 50:4-7,17-20,33,34)",
+      "targets": [
+        "Jer.50.1-Jer.50.3",
+        "Jer.50.8-Jer.50.16",
+        "Jer.50.21-Jer.50.32",
+        "Jer.50.35-Jer.50.46",
+        "Jer.50.4-Jer.50.7",
+        "Jer.50.17-Jer.50.20",
+        "Jer.50.33",
+        "Jer.50.34"
+      ],
+      "classification": "prior_approved_disjoint_composite_outline",
+      "disposition": "All eight destinations match visible composite outline and approved source-first ordinals 1 and 2. Retain both chapter-outline-derived notes in their approved first-section scope; no relocation without decision."
+    },
+    {
+      "issue": 603,
+      "chapter": "Matt.3",
+      "scope": "Matt.3.1-Matt.3.6",
+      "target": "Zech.13.1",
+      "classification": "already_implemented_in_cohort_001",
+      "disposition": "R007, issue #598, previously validated; existing occurrence moved to the attested fountain clause. No duplicate edit."
+    },
+    {
+      "issue": 603,
+      "chapter": "Matt.3",
+      "scope": "Matt.3.7-Matt.3.12",
+      "target": "Isa.21.10",
+      "classic": "Observe here, the outward church is Christ's floor, [Isa.21.10] Is 21:10.",
+      "classification": "confirmed_omitted_clause",
+      "disposition": "R084 restores the clause and anchor; exact reference attributes and label retained."
+    },
+    {
+      "issue": 603,
+      "chapter": "Matt.4",
+      "scope": "Matt.4.1-Matt.4.11",
+      "target": "Deut.8.3",
+      "classic": "This passage, [Deut.8.3] De 8:3, made against the tempter, therefore he left out part.",
+      "classification": "inherited_contextual_uncertainty",
+      "disposition": "The classic actually places this reference in the second-temptation exposition, which does not establish a correct biblical target. Retain explicit modern caution and reference; seek print witness, do not move or correct conjecturally."
+    },
+    {
+      "issue": 603,
+      "chapter": "Matt.12",
+      "scope": "Matt.12.9-Matt.12.13",
+      "target": "Gen.4.7",
+      "classic": "these must be done from love and charity, with humility and self-denial, and shall be accepted, [Gen.4.7] Ge 4:7.",
+      "classification": "attested_source_association",
+      "disposition": "Current reference at the acceptance of charitable works is directly supported by classic; retain attributed reference and wording."
+    },
+    {
+      "issue": 603,
+      "chapter": "Matt.23",
+      "scope": "Matt.23.1-Matt.23.12",
+      "target": "Deut.11.13-Deut.11.21",
+      "notes": [
+        "2",
+        "1"
+      ],
+      "classification": "two_distinct_approved_corrections",
+      "disposition": "Not an accidental duplicate: prior approved ordinal 2 corrects malformed Deut.9.13–21 to Deut.11.13–21; prior ordinal 1 supplies four destinations for the visible composite phylactery citation, including the same range. Retain distinct note identities and quarantined original. Deduplication would erase provenance."
+    },
+    {
+      "issue": 603,
+      "chapter": "John.8",
+      "scope": "John.8.48-John.8.53",
+      "target": "Exod.14.13",
+      "classic": "they shall shortly be where it will be no more forever, [Exod.14.13] Ex 14:13.",
+      "classification": "attested_source_association",
+      "disposition": "The reference is explicitly attached to death being no more in the classic. Retain source attribution; no conjectural target."
+    },
+    {
+      "issue": 603,
+      "chapter": "Heb.2",
+      "scope": "Heb.2.10-Heb.2.13",
+      "target": "Ps.18.2",
+      "classic": "This is shown from three texts of Scripture. See [Ps.22.22] Psa 22:22; [Ps.18.2] 18:2; [Isa.8.18] Is 8:18.",
+      "classification": "inherited_contextual_uncertainty",
+      "disposition": "Explicitly attested among three references; precise intended reading remains uncertain. Preserve existing source attribution and target until better historical evidence."
+    },
+    {
+      "issue": 604,
+      "chapter": "2Kgs.24",
+      "scope": "2Kgs.24.8-2Kgs.24.20",
+      "classic_outline": "Jehoiachim captive in Babylon.",
+      "classic_prose": "Jehoiachin reigned but three months",
+      "classification": "confirmed_inherited_outline_spelling_error",
+      "disposition": "R085 proposes the internally supported spelling Jehoiachin, preserving range and original in reversible ledger. No classic source change."
+    },
+    {
+      "issue": 604,
+      "chapter": "Jer.22",
+      "scope": "Jer.22.10-Jer.22.19",
+      "classic_outline": "The captivity of Jehoiakim, and the end of Jeconiah.",
+      "classic_prose": "his son Shallum, who is likely to live and die a wretched captive. ... Here also is the doom of Jehoiakim.",
+      "classification": "inherited_outline_content_conflict",
+      "disposition": "Retain current outline as in published French owner-accepted scope. Candidate suggestion 'The captivity of Shallum, and the end of Jehoiakim.' requires explicit editorial approval; not applied."
+    },
+    {
+      "issue": 604,
+      "chapter": "Ezek.19",
+      "scope": "Ezek.19.1-Ezek.19.9",
+      "classic_outline": "A parable lamenting the ruin of Jehoahaz and Jehoiakim.",
+      "classification": "attested_historical_interpretation_not_established_error",
+      "disposition": "Retain exact historical identification; generic prose does not establish a typo. No inferred authorial replacement."
+    }
+  ]
+}

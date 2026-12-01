@@ -122,6 +122,19 @@ jobs:
           assert [exact_content(n) for n in original.iter(OSIS+"note")]==[exact_content(n) for n in result.iter(OSIS+"note")]
           intros=lambda root:sum("Book introduction" in (n.text or "") for n in root.iter(OSIS+"title"))
           assert intros(result)-intros(original)==sum(r["kind"]=="introduction" for r in records)
+          def intro_inventory(root):
+              result={}
+              for key,ch in chapters(root).items():
+                  for node in ch:
+                      if node.get("type")!="introduction":continue
+                      title=node.find(OSIS+"title")
+                      if title is None:continue
+                      label="".join(title.itertext())
+                      if label=="Original chapter outline":continue
+                      result.setdefault(key,[]).append(label)
+              return result
+          original_intros=intro_inventory(original);new_intros=intro_inventory(result)
+          print("HMCC_INTRO_INVENTORY",json.dumps({"before":sum(map(len,original_intros.values())),"after":sum(map(len,new_intros.values())),"atypical_before":{k:v for k,v in original_intros.items() if any("Book introduction" not in label for label in v)},"new_keys":sorted(set(new_intros)-set(original_intros))},ensure_ascii=False))
           (t/"hmcc-qa-candidate.osis.xml").write_bytes(candidate)
           print("HMCC_RECONCILIATION",json.dumps({"source_sha256":sha(modern),"classic_sha256":sha(classic),"candidate_sha256":sha(candidate),"chapters":len(target),"changed_chapters":len(changed),"edits":len(records),"issues":dict(collections.Counter(r["issue"] for r in records)),"kinds":dict(collections.Counter(r["kind"] for r in records)),"book_intros_before":intros(original),"book_intros_after":intros(result),"references_before":len(oldrefs),"references_after":len(newrefs),"exact_reversible_anchors":True,"unchanged_scopes_and_notes":True,"publication":False}))
           PY
