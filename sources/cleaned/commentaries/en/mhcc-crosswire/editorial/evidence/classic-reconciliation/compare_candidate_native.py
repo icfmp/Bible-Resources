@@ -67,15 +67,20 @@ def scope_hosts(op):
     return direct
 scopes={op["id"]:scope_hosts(op) for op in ledger["operations"]}
 for key in a:
-    body=a[key];expected=body
+    body=a[key];expected=body;patches=[]
     for op in ledger["operations"]:
         before=op["before_xml"].encode();after=op["after_xml"].encode()
         # Exact byte anchors are required in native output. The same section
         # can intentionally be shared by multiple native keys.
-        if key in scopes[op["id"]] and before in expected:
-            assert expected.count(before)==1,(key,op["id"])
-            expected=expected.replace(before,after,1)
+        if key in scopes[op["id"]] and before in body:
+            assert body.count(before)==1,(key,op["id"])
+            patches.append((body.index(before),before,after))
             hosts[op["id"]].append(list(key))
+    previous=len(body)
+    for pos,before,after in sorted(patches,reverse=True):
+        assert pos+len(before)<=previous and expected[pos:pos+len(before)]==before
+        expected=expected[:pos]+after+expected[pos+len(before):]
+        previous=pos
     if expected!=body:
         changed.append(list(key))
     if expected!=b[key]:

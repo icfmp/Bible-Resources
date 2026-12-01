@@ -17,6 +17,9 @@ plan=json.loads((ev/"COHORT_001_PLAN.json").read_text())
 second=json.loads((ev/"COHORT_002_PLAN.json").read_text())
 assert second["base_sha256"]==plan["base_sha256"] and not second["publication_approved"]
 plan["operations"]+=second["operations"]
+third=json.loads((ev/"COHORT_003_PLAN.json").read_text())
+assert third["base_sha256"]==plan["base_sha256"] and not third["publication_approved"]
+plan["operations"]+=third["operations"]
 raw=(edition/"mhcc.osis.xml").read_bytes()
 sha=lambda x:hashlib.sha256(x).hexdigest()
 assert sha(raw)==plan["base_sha256"] and not plan["publication_approved"]
@@ -125,6 +128,7 @@ _,new_sections=inventory(new)
 assert sections.keys()==new_sections.keys()
 old_text={k:fragment_visible(raw[s:e]) for k,(s,e) in sections.items()}
 new_text={k:fragment_visible(new[s:e]) for k,(s,e) in new_sections.items()}
+visible_edits={}
 for op in edits:
     before=fragment_visible(op["before_xml"].encode())
     after=fragment_visible(op["after_xml"].encode())
@@ -132,9 +136,17 @@ for op in edits:
         assert before==op.get("before",op.get("label")) and after==op.get("after",op.get("new_label")),(op["id"],before,after)
         scope=op["section"]
         assert old_text[scope].count(before)==1,(op["id"],scope,"visible text anchor")
-        old_text[scope]=old_text[scope].replace(before,after,1)
+        visible_edits.setdefault(scope,[]).append((old_text[scope].index(before),before,after))
     else:
         assert before==after,(op["id"],"link edit altered visible wording")
+for scope,changes in visible_edits.items():
+    text=old_text[scope]
+    previous=len(text)
+    for pos,before,after in sorted(changes,reverse=True):
+        assert pos+len(before)<=previous and text[pos:pos+len(before)]==before
+        text=text[:pos]+after+text[pos+len(before):]
+        previous=pos
+    old_text[scope]=text
 assert old_text==new_text
 assert len(visible(b))-len(visible(a))==sum(len(op.get("after",op.get("new_label","")))-len(op.get("before",op.get("label",""))) for op in edits if op["kind"] in ("outline_spelling","text_erratum","visible_reference_erratum"))
 # Preserve every non-reference element and attribute, including ownership.

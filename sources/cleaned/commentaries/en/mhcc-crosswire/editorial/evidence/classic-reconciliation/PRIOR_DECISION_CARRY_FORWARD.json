@@ -1,0 +1,857 @@
+{
+  "schema_version": 1,
+  "status": "prior_decisions_carried_forward_candidate_pending_final_validation",
+  "source_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "prior_decision_path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/FRENCH_DECISION_CARRY_FORWARD.json",
+  "prior_decision_git_blob": "8cac6a9790ef354c4628f052ccedebafe535dbf8",
+  "records": [
+    {
+      "id": "R-1Kgs.6",
+      "chapter": "1Kgs.6",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic projection and both current editions retain Mark 5:27. Keep linked destination until primary concise witness establishes a correction.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-2Kgs.5",
+      "chapter": "2Kgs.5",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic switches Elisha to Elijah; modern and French avoid the apparent mistaken name by using 'the prophet' / 'le prophète'. Context identifies Elisha; no new correction or certification.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C026"
+      ]
+    },
+    {
+      "id": "R-1Chr.1",
+      "chapter": "1Chr.1",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic repeats an incomplete phrase about national descent; modern and French give the complete statement once, without loss of meaning. Retain.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C050"
+      ]
+    },
+    {
+      "id": "R-1Chr.16",
+      "chapter": "1Chr.16",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic broken clause 'the great matter of our joy his people of old'; existing French remembers the covenant thankfully as earlier believers did. Plausible but exact missing connective not certified.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-1Chr.22",
+      "chapter": "1Chr.22",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Classic and modern 'prices commanded to assist'; French princes correctly conveys the immediate chapter context. Actual section anchors agree. Retain contextual reading.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C027"
+      ]
+    },
+    {
+      "id": "R-Ps.104",
+      "chapter": "Ps.104",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic isolated 'the earth, varying in different lands' after Creator's kindness is absent from both modern and French. The intact surrounding material is present. Establish the missing clause from historical concise witness before restoring.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Ps.86",
+      "chapter": "Ps.86",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic repeats the opening of the sentence about being taught God's way and truth; modern and French convey the complete sentence once. Retain.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C051"
+      ]
+    },
+    {
+      "id": "R-Ps.119",
+      "chapter": "Ps.119",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic duplicates the tail of the preceding sentence and beginning of the tempter sentence. Existing modern/French convey the continuous sense without repetition. Retain.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C052"
+      ]
+    },
+    {
+      "id": "R-Ps.137",
+      "chapter": "Ps.137",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic malformed 'If temporal advantages ever render a profession, the worst calamity has befallen him' is omitted from modern and French. Do not invent missing wording; seek historical concise witness. The earlier compiled/complied apparent typo is contextually rendered correctly in French.",
+      "classic_disposition": "partial_minimal_erratum_remaining_lacuna_preserved",
+      "candidate_operations": [
+        "C049"
+      ]
+    },
+    {
+      "id": "R-Prov.14",
+      "chapter": "Prov.14",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Classic projection, modern and French anchors match exactly (33 each); no separate section 13; 26–27 grouped. No French-specific structural difference. Preserve pending occurrence inventory.",
+      "classic_disposition": "preserve_attested_classic_scope_or_historical_interpretation",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Prov.16",
+      "chapter": "Prov.16",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Classic projection, modern and French anchors match exactly (28 each); no separate 10 or 20; ranges 14–15, 27–28 and 29–30 grouped. Preserve source grouping pending occurrence inventory.",
+      "classic_disposition": "preserve_attested_classic_scope_or_historical_interpretation",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Prov.22",
+      "chapter": "Prov.22",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Classic projection, modern and French anchors match exactly (21 each), ending at 28. No later commentary invented; preserve pending occurrence inventory.",
+      "classic_disposition": "preserve_attested_classic_scope_or_historical_interpretation",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Eccl.5",
+      "chapter": "Eccl.5",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Classic visible range 9–7; modern/French 9–17 matches actual commentary section. Preserve previous correction and account for it in occurrence inventory.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C057"
+      ]
+    },
+    {
+      "id": "R-Eccl.10",
+      "chapter": "Eccl.10",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic Isa.25.8; both modern/French preserve explicit note about source and linked Isa.35.8. The note says verification required; no destination changed. Historical witness and occurrence reconciliation remain necessary.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C025"
+      ]
+    },
+    {
+      "id": "R-Song.1",
+      "chapter": "Song.1",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Modern/French linked destinations match exactly (9 each). Classic projection contains 2Cor.3.1, 1Cor.7.8, 1Cor.10.11 where modern/French use Jer.3.1, Song.1.7–8, Song.1.10–11. Preserve existing explicit source correction decisions; verify occurrence-level provenance separately.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C010",
+        "C021",
+        "C023"
+      ]
+    },
+    {
+      "id": "R-Isa.63",
+      "chapter": "Isa.63",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic conversation versus modern/French conversion. Existing reading plausible but not historically certified; retain provisionally.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Jer.22",
+      "chapter": "Jer.22",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic and modern identify Jehoiakim and Jeconiah; French Jojakim and Jéconias faithfully preserve that historical identification. No silent harmonization. Historical accuracy is distinct from fidelity.",
+      "classic_disposition": "preserve_attested_classic_scope_or_historical_interpretation",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Jer.50",
+      "chapter": "Jer.50",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Classic malformed linked range endpoints Jer.3.8 and Jer.7.17; modern/French preserve visible composite ranges and identical actual four commentary sections. Reconcile linked occurrence provenance separately.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C011",
+        "C012"
+      ]
+    },
+    {
+      "id": "R-Dan.1",
+      "chapter": "Dan.1",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic fourth year of Jehoiachin, 606 BC is explicitly attributed to Henry in modern and French. French preserves Jojakin and date; independent historical review remains distinct. No repeat introduction audit claimed.",
+      "classic_disposition": "preserve_attested_classic_scope_or_historical_interpretation",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Ezek.19",
+      "chapter": "Ezek.19",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic and modern identify Jehoahaz and Jehoiakim; French Joachaz and Jojakim faithfully preserve source identification. No historical harmonization; historical review remains distinct.",
+      "classic_disposition": "preserve_attested_classic_scope_or_historical_interpretation",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Dan.12",
+      "chapter": "Dan.12",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic heathenism of Judaism; French explicitly marks conjectural paganism or Judaism. Preserve note pending witness.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Matt.10",
+      "chapter": "Matt.10",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic slave for every sore; existing French remedy for spiritual wound and disease conveys the contextual sense without perpetuating the apparent typo.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C028"
+      ]
+    },
+    {
+      "id": "R-Matt.12",
+      "chapter": "Matt.12",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic to froward, not to hinder; existing French favoriser le culte, non l'empêcher conveys context.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C029"
+      ]
+    },
+    {
+      "id": "R-Mark.16",
+      "chapter": "Mark.16",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic The men ran; modern/French women went quickly, consistent with the immediate narrative. Retain existing contextual reading; historical witness still unverified.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C030"
+      ]
+    },
+    {
+      "id": "R-Luke.1",
+      "chapter": "Luke.1",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Gentile origin rendered more precisely as origine non juive, without altering emphasis or the attributed historical tension. Existing Il crut, et c'est pourquoi il parla correctly conveys the second apparent typo he believers.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C031"
+      ]
+    },
+    {
+      "id": "R-Luke.17",
+      "chapter": "Luke.17",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Classic visible outline swaps 11–19 and 1–10; modern/French correct the two ranges to match the commentary anchors. Preserve prior correction pending occurrence inventory.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C058",
+        "C059"
+      ]
+    },
+    {
+      "id": "R-John.3",
+      "chapter": "John.3",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic Something is wrong; modern/French state a new life begins and lasts forever. Existing contextual sense retained, not a certified repair of the English witness.",
+      "classic_disposition": "retain_classic_uncertain_wording_no_certified_exact_english_replacement",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-John.15",
+      "chapter": "John.15",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic and modern outline contain only 'foretold'; French 'Prédit.' preserves the incomplete source. Historical concise witness required before restoring missing subject.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Rom.11",
+      "chapter": "Rom.11",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic incomplete 'Christ, the true become one sheep-fold'; modern/French preserve the intelligible substance of faith in Christ and one flock under the great Shepherd. Missing wording not certified; retain provisionally.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-2Cor.11",
+      "chapter": "2Cor.11",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Original outline 1–14 overlaps 5–15; both editions retain it, while actual first section is 1–4. Preserve source outline and assess annotation in occurrence inventory.",
+      "classic_disposition": "preserve_attested_classic_scope_or_historical_interpretation",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-John.10",
+      "chapter": "John.10",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Two classic 'our of' apparent typos are correctly rendered 'out of' in modern and by French délivrer de/chasser de. Retain.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C032",
+        "C033"
+      ]
+    },
+    {
+      "id": "R-John.12",
+      "chapter": "John.12",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic the troubled of Christ's soul; French le péché de nos âmes troubla l'âme de Christ, retains contextual meaning.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C034"
+      ]
+    },
+    {
+      "id": "R-John.20",
+      "chapter": "John.20",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic broken 'they Christ must rise' and 'his bodily presence look further' clauses. French conveys resurrection necessity and looking beyond present bodily presence. Exact historical wording not established; retain provisionally.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Acts.4",
+      "chapter": "Acts.4",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic Is 17; both editions explicitly flag unresolved abbreviated Isaiah reference. No destination invented.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Acts.8",
+      "chapter": "Acts.8",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic coverts; modern converts, French convertis. No new change.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C035"
+      ]
+    },
+    {
+      "id": "R-Acts.19",
+      "chapter": "Acts.19",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic never design and coverts; modern/French convey John's intention and Gentile converts. Existing rendering retained.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C036",
+        "C037"
+      ]
+    },
+    {
+      "id": "R-Acts.12",
+      "chapter": "Acts.12",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic range of persecutors; modern rage, French fureur. Context supports existing rendering; no historical emendation certified.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C038"
+      ]
+    },
+    {
+      "id": "R-Rom.2",
+      "chapter": "Rom.2",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic repeats the fragment on conscience bearing witness. Modern and French retain the complete sense without repetition.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C053"
+      ]
+    },
+    {
+      "id": "R-Rom.5",
+      "chapter": "Rom.5",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic power of the enemy versus modern divine power/French puissance divine; meaningful divergent reading, retain provisionally pending primary witness.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Rom.13",
+      "chapter": "Rom.13",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic linked 2Cor.2.2 while visible sequence 1Ti 2:1, 2 suggests 1 Timothy 2:2. Modern and French linked 1Tim.2.1 and 1Tim.2.2 exactly match each other. Preserve previous correction pending primary witness and occurrence inventory.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C009"
+      ]
+    },
+    {
+      "id": "R-1Cor.3",
+      "chapter": "1Cor.3",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic day of trail; modern coming test, French épreuve à venir, retains contextual meaning.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C039"
+      ]
+    },
+    {
+      "id": "R-1Cor.12",
+      "chapter": "1Cor.12",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Modern/French linked destinations agree (1Cor.12.12-26 and Titus.3.5), both present in classic projection. Exact displaced occurrence anchor still requires inventory.",
+      "classic_disposition": "preserve_attested_classic_scope_or_historical_interpretation",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-1Cor.15",
+      "chapter": "1Cor.15",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic broken sentence 'if it proposed advantage to themselves by their faithfulness to God; and to have our fruit to holiness' has no complete grammatical sense. Modern/French preserve the contextual reward argument, but missing clause requires historical concise witness. Duplicated resurrection-body phrase is represented once, as previously checked.",
+      "classic_disposition": "partial_minimal_erratum_remaining_lacuna_preserved",
+      "candidate_operations": [
+        "C056"
+      ]
+    },
+    {
+      "id": "R-2Cor.10",
+      "chapter": "2Cor.10",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic malformed 'We must not think that none outward appearance'; French preserves intelligible warning against judging Christian faith or ministry by worldly appearance. Exact missing wording awaits historical witness.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-2Cor.12",
+      "chapter": "2Cor.12",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Classic vast verses; French behavior showed the excesses caused by false teachers. Existing sense retained; no historical emendation certified.",
+      "classic_disposition": "retain_classic_uncertain_wording_no_certified_exact_english_replacement",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Col.2",
+      "chapter": "Col.2",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Classic 'provide not for the satisfying of the flesh'; French retains this exact sense, rather than modern interpretive 'overcome sinful desires'. No new change.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Heb.10",
+      "chapter": "Heb.10",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic 'great trails' apparent typo; French grandes épreuves correctly preserves contextual meaning and following conclusion.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C040"
+      ]
+    },
+    {
+      "id": "R-1John.2",
+      "chapter": "1John.2",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic 'When have an Advocate'; French Nous avons un avocat preserves contextual meaning. No conjectural historical English correction claimed.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C041"
+      ]
+    },
+    {
+      "id": "R-2John.1",
+      "chapter": "2John.1",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic 'And old disciple' apparent typo; modern and French render an older disciple/un disciple âgé, preserving sense.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C042"
+      ]
+    },
+    {
+      "id": "R-Rev.11",
+      "chapter": "Rev.11",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "French outline correctly reads deux témoins prophétisent, vêtus de sacs despite classic/modern 'is sackcloth'. French body explicitly preserves the classic temporal contrast (witnesses not then enduring former outward suffering, recurrence possible), even where modern omits that contrast. Apparent typo 'not a present' contextually resolved; no historical emendation certified.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C043",
+        "C044"
+      ]
+    },
+    {
+      "id": "R-Rev.12",
+      "chapter": "Rev.12",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Original outline ranges 1–6, 7–12, 13–14, 14–17 are preserved in both editions; modern and French section anchors agree (1–6, 7–11, 12–17). Resolve in occurrence inventory, not by silently changing original outline.",
+      "classic_disposition": "preserve_attested_classic_scope_or_historical_interpretation",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Jude.1",
+      "chapter": "Jude.1",
+      "prior_disposition": "retain_existing_scope_and_inherited_occurrence_decisions",
+      "prior_review": "Classic projection has Judg.1.17-23 alongside Jude.1.17-23; modern and French linked occurrence inventories agree (five each, including Jude not Judges). Exact inherited annotation/provenance needs occurrence-level check.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C015"
+      ]
+    },
+    {
+      "id": "Q-Gen.5",
+      "chapter": "Gen.5",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Classic asks 'Is Christ ours? Is heaven ours?'; French restores Christ as ours and expresses the second question idiomatically as heavenly inheritance. This is a semantic rendering, not an explicit inheritance noun in classic.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Gen.6",
+      "chapter": "Gen.6",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Particular curse and chief desire plus endeavor to be accepted are present.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Gen.9",
+      "chapter": "Gen.9",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Cursing Canaan, blessing Shem and praying for Japheth retained in both outline and heading.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Gen.10",
+      "chapter": "Gen.10",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Alternative 'par des manœuvres ou par les armes' retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Gen.12",
+      "chapter": "Gen.12",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Abram chosen among fellow idolaters retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Gen.18",
+      "chapter": "Gen.18",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Sabbath-to-Sabbath observation and effective fervent prayer retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Gen.22",
+      "chapter": "Gen.22",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Expected resurrection of Isaac rather than merely a conditional possibility retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Gen.25",
+      "chapter": "Gen.25",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Actual non-descent of father's material goods to Jacob retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Gen.31",
+      "chapter": "Gen.31",
+      "prior_disposition": "french_language_only_no_english_change",
+      "prior_review": "Sacrifice de communion is an appropriate French equivalent of peace offering; French-only correction.",
+      "classic_disposition": "french_language_only",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Gen.33",
+      "chapter": "Gen.33",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "French 'les brebis qui portent leurs petits' follows classic 'those that are with young' rather than modern nursing wording.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Gen.48",
+      "chapter": "Gen.48",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Contrast without modern chiefly qualifier retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Exod.3",
+      "chapter": "Exod.3",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Divine nature and image and grace disposing hearts and opening ears retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Exod.6",
+      "chapter": "Exod.6",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "People set apart and obedience always proportional to faith retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Exod.9",
+      "chapter": "Exod.9",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "God explicitly sends greater judgments if lesser ones fail.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Exod.10",
+      "chapter": "Exod.10",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Causal relation preserved by 'Car le Sauveur n’acceptera pas un service ainsi partagé'.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Exod.12",
+      "chapter": "Exod.12",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Safety and deliverance and application of merits of Christ's death to souls retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Exod.19",
+      "chapter": "Exod.19",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "New covenant explicitly with Israel retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Exod.20",
+      "chapter": "Exod.20",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Fighting as breach and bloodshed as murder retained; all wrong desire to possess for self-gratification retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Exod.21",
+      "chapter": "Exod.21",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Sale of persons (self and children), not merely labor, retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Exod.28",
+      "chapter": "Exod.28",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Adornment contrast without chiefly qualifier retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Exod.30",
+      "chapter": "Exod.30",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Lord explicitly willing to bruise the Redeemer in his self-offering retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Lev.1",
+      "chapter": "Lev.1",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Christ bore the misery deserved by us in body and soul retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Lev.2",
+      "chapter": "Lev.2",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Young people, not restricted to young believers, retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Lev.4",
+      "chapter": "Lev.4",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Personal participation in the great plea Christ has died retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Lev.7",
+      "chapter": "Lev.7",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Both explicit hell warnings retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "Q-Lev.10",
+      "chapter": "Lev.10",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Wages of sin as death and divine vengeance retained.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Matt.3",
+      "chapter": "Matt.3",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Recorded completed French review; existing restored section or linked candidate edits.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Zech.8",
+      "chapter": "Zech.8",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Recorded completed French review; existing restored section or linked candidate edits.",
+      "classic_disposition": "classic_source_already_authoritative_no_derivative_wording_to_backport",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-1Sam.25",
+      "chapter": "1Sam.25",
+      "prior_disposition": "already_present_in_published_modern_with_secondary_witness_provenance",
+      "prior_review": "Recorded completed French review; existing restored section or linked candidate edits.",
+      "classic_disposition": "derivative_secondary_witness_not_automatically_inserted_into_classic",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Ps.95",
+      "chapter": "Ps.95",
+      "prior_disposition": "already_present_in_published_modern_with_secondary_witness_provenance",
+      "prior_review": "Recorded completed French review; existing restored section or linked candidate edits.",
+      "classic_disposition": "derivative_secondary_witness_not_automatically_inserted_into_classic",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-1Kgs.2",
+      "chapter": "1Kgs.2",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "FINAL_REVIEW.json residual_reconciliation record 4: pinned classic and cited Biblia digital witness share incomplete wording. Existing modern/French reconstruction retained provisionally.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Deut.32",
+      "chapter": "Deut.32",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Issue #599 and FINAL_REVIEW.json residual_reconciliation record 5: intact classic clauses restored; the defective negation remains provisional.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Josh.9",
+      "chapter": "Josh.9",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Issue #599 and FINAL_REVIEW.json residual_reconciliation record 6: intact classic clauses restored; the two broken clauses remain provisional.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Job.2",
+      "chapter": "Job.2",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic projection ends the visit exhortation with 'we must look life'. Modern/French convey a duty of genuine compassion; exact missing wording not established.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Job.3",
+      "chapter": "Job.3",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic projection reads 'without offering consolidation'; modern comfort and French consolation fit the immediate context of the friends' silence. Retain without certifying the original print spelling.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C045"
+      ]
+    },
+    {
+      "id": "R-Job.5",
+      "chapter": "Job.5",
+      "prior_disposition": "transferred_or_already_implemented_in_candidate",
+      "prior_review": "Classic and modern outline are grammatically incomplete. Intact classic section says sin directly tends to their ruin; French outline expresses this same relationship.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C046"
+      ]
+    },
+    {
+      "id": "R-Job.32",
+      "chapter": "Job.32",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic projection 'Could we set the wrath Lord always before us' is malformed. Modern/French refer to the Lord's mercy and terrors of his wrath; retain provisionally, exact wording unresolved.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Job.33",
+      "chapter": "Job.33",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic projection 'By whatever means we are kept back from the we shall bless the Lord' lacks text. Modern/French refer to being turned away from ruin and gratitude even for painful means. Exact missing object and transition not attested.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Job.34",
+      "chapter": "Job.34",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic projection 'Let will only oblige him' is malformed; paragraph and section explicitly concern Elihu's correction. Modern/French identify Elihu as subject and retain the contrast with Job's friends. No print reading certified.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C047"
+      ]
+    },
+    {
+      "id": "R-Job.36",
+      "chapter": "Job.36",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "First section repeats the statement about the true reason for Job's trials; modern/French convey the intelligible statement once. Last section has 'cause the Lord to his face'; French describes sins coming between us and his face, but the missing verb remains unverified.",
+      "classic_disposition": "partial_minimal_erratum_remaining_lacuna_preserved",
+      "candidate_operations": [
+        "C055"
+      ]
+    },
+    {
+      "id": "R-Ps.4",
+      "chapter": "Ps.4",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic repeats part of the exhortation to await conscience's answer and not excuse sin; the intervening confidence sentence is damaged. Modern/French retain coherent exhortation and confidence in God alone, supported by the closing biblical quotation. Exact missing wording is not attested.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    },
+    {
+      "id": "R-Ps.17",
+      "chapter": "Ps.17",
+      "prior_disposition": "retain_existing_contextual_disposition_recorded_in_french_review",
+      "prior_review": "Classic repeats the end of the destructive-path sentence and opening of the next sentence; the complete statement about comfort from avoiding sin is preserved in modern/French. 'by faith prayer' rendered as faith and prayer. No printed wording certified.",
+      "classic_disposition": "carry_forward_exact_candidate_erratum",
+      "candidate_operations": [
+        "C048",
+        "C054"
+      ]
+    },
+    {
+      "id": "R-Ps.18",
+      "chapter": "Ps.18",
+      "prior_disposition": "retain_existing_accepted_provisional_reading_no_new_historical_emendation",
+      "prior_review": "Classic projection interleaves seeking release, prayer without reconciliation, and David as a type of Jesus. Modern/French express these coherent themes; exact ordering and missing wording not established. French retains the later classic reconciliation-or-subjection expression.",
+      "classic_disposition": "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration",
+      "candidate_operations": []
+    }
+  ],
+  "summary": {
+    "preserve_classic_historical_reading_derivative_contextual_decision_not_authorial_restoration": 19,
+    "carry_forward_exact_candidate_erratum": 31,
+    "partial_minimal_erratum_remaining_lacuna_preserved": 3,
+    "preserve_attested_classic_scope_or_historical_interpretation": 9,
+    "retain_classic_uncertain_wording_no_certified_exact_english_replacement": 2,
+    "classic_source_already_authoritative_no_derivative_wording_to_backport": 28,
+    "french_language_only": 1,
+    "derivative_secondary_witness_not_automatically_inserted_into_classic": 2
+  },
+  "publication_approved": false,
+  "notes": "No new whole-corpus review or new printed witness certification. The 46 derivative-specific editorial annotations are not authorial classic prose and are not copied wholesale. Remaining unapproved secondary-witness proposals are retained as research, not applied. Prior derivative acceptance of contextual reconstructions is not an exact historical English witness."
+}

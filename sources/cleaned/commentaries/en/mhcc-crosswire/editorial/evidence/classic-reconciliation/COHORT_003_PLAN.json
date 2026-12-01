@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "status": "unpublished_candidate_prior_decisions_only",
+  "base_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "publication_approved": false,
+  "operations": [
+    {
+      "id": "C057",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "Eccl.5.1-Eccl.5.3",
+      "before": "Eccl. 5:9-7",
+      "after": "Eccl. 5:9-17",
+      "decision": "R-Eccl.5: carry forward the previous explicit range correction; match the actual section."
+    },
+    {
+      "id": "C058",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "Luke.17.1-Luke.17.10",
+      "before": "(11-19)",
+      "after": "(1-10)",
+      "decision": "R-Luke.17: first outline entry belongs to 1–10; preserve its text and formatting."
+    },
+    {
+      "id": "C059",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "Luke.17.1-Luke.17.10",
+      "before": "(1-10)",
+      "after": "(11-19)",
+      "decision": "R-Luke.17: second outline entry belongs to 11–19; preserve its text and formatting."
+    }
+  ]
+}
