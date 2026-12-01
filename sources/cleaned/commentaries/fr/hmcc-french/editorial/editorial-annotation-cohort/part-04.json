@@ -1,0 +1,105 @@
+{
+  "baseline": "01721768d2d7a427ad4351627185975a6f99635d",
+  "changes": [
+    {
+      "id": "John.8:p80",
+      "chapter": "John.8",
+      "paragraph_in_french": 80,
+      "classification": "mixed_authorial_and_editorial",
+      "original_blob": "de635ccc3f56b4c4c197388463ca83bdca4bede1",
+      "before": "Mais bientôt ils seront dans un lieu où elle n'existera plus jamais (<hi type=\"bold\"><reference osisRef=\"Exod.14.13\">Exode 14.13</reference></hi>, référence associée dans la source).",
+      "after": "Mais bientôt ils seront dans un lieu où elle n'existera plus jamais (<hi type=\"bold\"><reference osisRef=\"Exod.14.13\">Exode 14.13</reference></hi>). <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : Cette référence est associée à ce passage dans la source.</note>",
+      "source_evidence": "Classic asserts believers will be where death is no more and cites Ex 14:13. Modern/French add source-provenance label to the attested prose/citation; preserve both pending reference and note policy."
+    },
+    {
+      "id": "Acts.4:p36",
+      "chapter": "Acts.4",
+      "paragraph_in_french": 36,
+      "classification": "retained_source_provenance",
+      "original_blob": "d2b0ee6abef9d003125efe981687196bce877cc4",
+      "before": "Lorsqu'ils trouvent le secours du Seigneur Dieu par son Esprit, ils savent qu'ils ne seront pas confondus (<hi type=\"bold\">référence à Ésaïe abrégée « Is 17 » dans la source, à vérifier dans l'édition originale native</hi>).",
+      "after": "Lorsqu'ils trouvent le secours du Seigneur Dieu par son Esprit, ils savent qu'ils ne seront pas confondus. <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : <hi type=\"bold\">référence à Ésaïe abrégée « Is 17 » dans la source, à vérifier dans l'édition originale native</hi>.</note>",
+      "source_evidence": "Classic ends with ambiguous Is 17. French translates classic sentence and retains parenthetical source caution. Existing historical block remains."
+    },
+    {
+      "id": "Acts.28:p59",
+      "chapter": "Acts.28",
+      "paragraph_in_french": 59,
+      "classification": "retained_editorial_context",
+      "original_blob": "60077077b1318e90537924f7eae399c66b56046a",
+      "before": "Il s'agit de l'interprétation historique de Henry, <hi type=\"bold\">non d'une affirmation vérifiée quant à l'attribution contestée de l'épître aux Hébreux</hi>.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit de l'interprétation historique de Henry, <hi type=\"bold\">non d'une affirmation vérifiée quant à l'attribution contestée de l'épître aux Hébreux</hi>.</note>",
+      "source_evidence": "Classic attributes Hebrews to Paul along with other prison epistles; French retains modern caution about disputed authorship."
+    },
+    {
+      "id": "2Thess.2:p35",
+      "chapter": "2Thess.2",
+      "paragraph_in_french": 35,
+      "classification": "retained_editorial_context",
+      "original_blob": "59cea47d282a237108ab5fd764c9feb1aac3bb77",
+      "before": "Cette identification est conservée <hi type=\"bold\">comme l'interprétation historique de Henry</hi>, non comme un fait établi indépendamment ni comme un remplacement du texte biblique.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Cette identification est conservée <hi type=\"bold\">comme l'interprétation historique de Henry</hi>, non comme un fait établi indépendamment ni comme un remplacement du texte biblique.</note>",
+      "source_evidence": "Classic identifies papal system with antichristian pattern; French retains explicit historical attribution and modern disclaimer."
+    },
+    {
+      "id": "Heb.2:p21",
+      "chapter": "Heb.2",
+      "paragraph_in_french": 21,
+      "classification": "mixed_authorial_and_editorial",
+      "original_blob": "1b2e42c6e5fd35711a7d5c62b57ce8a2eb600ba5",
+      "before": "L'auteur illustre cette relation à partir de <hi type=\"bold\"><reference osisRef=\"Ps.22.22\">Psaume 22.22</reference>, <reference osisRef=\"Ps.18.2\">Psaume 18.2</reference> et <reference osisRef=\"Isa.8.18\">Ésaïe 8.18</reference></hi>, tels qu'ils sont cités dans le commentaire source.",
+      "after": "L'auteur illustre cette relation à partir de <hi type=\"bold\"><reference osisRef=\"Ps.22.22\">Psaume 22.22</reference>, <reference osisRef=\"Ps.18.2\">Psaume 18.2</reference> et <reference osisRef=\"Isa.8.18\">Ésaïe 8.18</reference></hi>. <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de provenance éditoriale : Ces références sont citées ainsi dans le commentaire source.</note>",
+      "source_evidence": "Classic gives the three visible references exactly as stated. Modern/French append source-attribution wording to authorial passage; preserve distinction and do not infer correct biblical destinations from visible labels."
+    },
+    {
+      "id": "Rev.6:p44",
+      "chapter": "Rev.6",
+      "paragraph_in_french": 44,
+      "classification": "mixed_authorial_and_editorial",
+      "original_blob": "becdfc460cc1163705698d4419775b8df589b574",
+      "before": "<hi type=\"bold\">Henry estime que ce passage semble désigner le renversement du paganisme dans l'Empire romain.</hi> Il s'agit de son interprétation historique du symbole, et non d'une certitude établie par le texte.",
+      "after": "<hi type=\"bold\">Henry estime que ce passage semble désigner le renversement du paganisme dans l'Empire romain.</hi> <note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit de son interprétation historique du symbole, et non d'une certitude établie par le texte.</note>",
+      "source_evidence": "Classic tentatively identifies overthrow of Roman paganism. French first sentence preserves tentative interpretation; second is modern disclaimer."
+    },
+    {
+      "id": "Rev.9:p19",
+      "chapter": "Rev.9",
+      "paragraph_in_french": 19,
+      "classification": "retained_editorial_context",
+      "original_blob": "55580eaed0cff1fe955b793441dd089ab1ff5a9a",
+      "before": "Il s'agit de <hi type=\"bold\">l'interprétation historique et polémique de Henry</hi>, non d'une identification établie par le texte de l'Apocalypse ni d'un jugement sur les personnes d'aujourd'hui.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit de <hi type=\"bold\">l'interprétation historique et polémique de Henry</hi>, non d'une identification établie par le texte de l'Apocalypse ni d'un jugement sur les personnes d'aujourd'hui.</note>",
+      "source_evidence": "Classic identifies Turkish power and polemical religious interpretation; French retains modern contextual disclaimer about historical attribution and individual people."
+    },
+    {
+      "id": "Rev.13:p8",
+      "chapter": "Rev.13",
+      "paragraph_in_french": 8,
+      "classification": "retained_editorial_context",
+      "original_blob": "bc5d8c06f6717e1f7e3dee95669eded217ffd93c",
+      "before": "Il s'agit de <hi type=\"bold\">l'interprétation protestante historique de Henry</hi>, non d'une identification démontrée de manière incontestable par Apocalypse 13.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit de <hi type=\"bold\">l'interprétation protestante historique de Henry</hi>, non d'une identification démontrée de manière incontestable par Apocalypse 13.</note>",
+      "source_evidence": "Classic interprets wound/healing in terms of pagan and papal idolatry with initial 'may'. Separate disclaimer of disputability is editorial and retained in French."
+    },
+    {
+      "id": "Rev.14:p15",
+      "chapter": "Rev.14",
+      "paragraph_in_french": 15,
+      "classification": "retained_editorial_context",
+      "original_blob": "4b846560e42c5ab2424f62ffdee7c8fac115acae",
+      "before": "Il s'agit de son interprétation historique, non d'une date ou d'une identification prophétique établie indépendamment.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit de son interprétation historique, non d'une date ou d'une identification prophétique établie indépendamment.</note>",
+      "source_evidence": "Classic says progress of Reformation appears set forth; separate disclaimer about independent date/identification is editorial, retained in French."
+    },
+    {
+      "id": "Rev.17:p4",
+      "chapter": "Rev.17",
+      "paragraph_in_french": 4,
+      "classification": "retained_editorial_context",
+      "original_blob": "ce04e7628c027020e6acb95419fd0ad55c2e6337",
+      "before": "Il s'agit de <hi type=\"bold\">l'interprétation protestante historique et polémique de Henry</hi>, non d'une identification établie de manière concluante par le texte de l'Apocalypse ni d'une affirmation au sujet de chaque croyant catholique romain.",
+      "after": "<note type=\"x-editorial\" resp=\"BibleResourcesEditorialAnnotation\">Note de l’éditeur : Il s'agit de <hi type=\"bold\">l'interprétation protestante historique et polémique de Henry</hi>, non d'une identification établie de manière concluante par le texte de l'Apocalypse ni d'une affirmation au sujet de chaque croyant catholique romain.</note>",
+      "source_evidence": "Classic directly contrasts pagan and papal Rome; separate qualification on inconclusive identification and individual Catholic believers is editorial, retained in French."
+    }
+  ]
+}

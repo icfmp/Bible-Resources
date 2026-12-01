@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osisText xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" osisIDWork="CCMH" osisRefWork="Bible" xml:lang="fr" canonical="false">
+  <header>
+    <work osisWork="CCMH">
+      <title>Commentaire Concis de Matthew Henry</title>
+      <description>Traduction française contemporaine du commentaire concis de Matthew Henry, réalisée à partir de HMCC Modern 1.0.0 et comparée à MHCC classique 1.0.0 (CrossWire). Édition de travail de Bible Resources, en cours de validation éditoriale et technique ; diffusion non autorisée à ce stade.</description>
+      <identifier type="OSIS">CCMH</identifier>
+      <language type="IETF">fr</language>
+    </work>
+  </header>
+</osisText>

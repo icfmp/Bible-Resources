@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "purpose": "Use the existing exact editorial receipts in chronological stages. Reverse changes only for the strict source-structure projection; retain the actual manuscript in assembly. This is not editorial approval or schema/native validation.",
+  "stages": [
+    {
+      "evidence_files": [
+        {
+          "path": "editorial-annotation-cohort/part-01.json",
+          "records_key": "changes"
+        },
+        {
+          "path": "editorial-annotation-cohort/part-02.json",
+          "records_key": "changes"
+        },
+        {
+          "path": "editorial-annotation-cohort/part-03.json",
+          "records_key": "changes"
+        },
+        {
+          "path": "editorial-annotation-cohort/part-04.json",
+          "records_key": "changes"
+        }
+      ]
+    },
+    {
+      "evidence_files": [
+        {
+          "path": "REFERENCE_LINK_RECONCILIATION.json",
+          "records_key": "receipts"
+        }
+      ]
+    }
+  ]
+}

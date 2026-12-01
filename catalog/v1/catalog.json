@@ -20,6 +20,25 @@
       "version": "1.0.0"
     },
     {
+      "canonical_edition_id": "matthew-henry-concise-modern-french-2026",
+      "category": "commentary",
+      "download": {
+        "sha256": "79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8",
+        "size_bytes": 3095541,
+        "url": "https://icfmp.github.io/Bible-Resources/sword/packages/CCMH.zip"
+      },
+      "edition": "reader_optimized",
+      "id": "hmcc-french",
+      "language": "fr",
+      "sword_id": "CCMH",
+      "title": {
+        "en": "Matthew Henry's Concise Commentary (French)",
+        "fr": "Commentaire Concis de Matthew Henry"
+      },
+      "versification": "KJV",
+      "version": "1.0.0"
+    },
+    {
       "canonical_edition_id": "matthew-henry-concise-modern-english-2026",
       "category": "commentary",
       "download": {

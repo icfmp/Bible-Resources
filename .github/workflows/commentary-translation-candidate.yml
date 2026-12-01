@@ -1,0 +1,666 @@
+name: Check French commentary OSIS and SWORD candidate (read-only)
+on:
+  push:
+    branches: [feature/hmcc-french-translation]
+    paths:
+      - '.github/workflows/commentary-translation-candidate.yml'
+      - 'scripts/commentary_translation_packets.py'
+      - 'scripts/tool_registry.py'
+      - 'reports/tooling/**'
+      - 'tests/test_commentary_translation_packets.py'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/manuscripts/**'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/CCMH_HEADER.xml'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/hmcc-french.osis.xml'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/FINAL_REVIEW.json'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/STRUCTURAL_REVISIONS.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  osis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      EDITORIAL: sources/cleaned/commentaries/fr/hmcc-french/editorial
+      MODERN: sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml
+      MODERN_SHA: 784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install existing XML and test dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Verify translation release gate regression tests
+        run: python -m unittest discover -s tests -p test_reviewed_modern_commentary_rebuild.py -v
+      - name: Verify tracked source-bound tool registry (read-only)
+        run: |
+          python scripts/tool_registry.py --check || {
+            python scripts/tool_registry.py --write
+            python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          for name in ("TOOL_REGISTRY.json","TOOL_REGISTRY.md"):
+              body=(Path("reports/tooling")/name).read_text(encoding="utf-8")
+              print("REGISTRY_RECEIPT",json.dumps({"file":name,"sha256":hashlib.sha256(body.encode()).hexdigest(),"characters":len(body)}))
+              for offset in range(0,len(body),3000):
+                  print("REGISTRY_CHUNK",json.dumps({"file":name,"offset":offset,"text":body[offset:offset+3000]},ensure_ascii=False))
+          PY
+            exit 1
+          }
+      - name: Run existing and new translation regression tests
+        run: python -m unittest discover -s tests -p test_commentary_translation_packets.py -v
+      - name: Verify all manuscript structures and exact revision receipts
+        run: |
+          python scripts/commentary_translation_packets.py check \
+            --modern "$MODERN" --modern-sha "$MODERN_SHA" \
+            --manuscripts "$EDITORIAL/manuscripts" \
+            --restorations "$EDITORIAL/FINAL_REVIEW.json" \
+            --revisions "$EDITORIAL/STRUCTURAL_REVISIONS.json"
+      - name: Reconstruct complete French OSIS in disposable runner
+        run: |
+          python scripts/commentary_translation_packets.py assemble \
+            --modern "$MODERN" --modern-sha "$MODERN_SHA" \
+            --manuscripts "$EDITORIAL/manuscripts" \
+            --restorations "$EDITORIAL/FINAL_REVIEW.json" \
+            --revisions "$EDITORIAL/STRUCTURAL_REVISIONS.json" \
+            --header "$EDITORIAL/CCMH_HEADER.xml" --language fr \
+            --output "$RUNNER_TEMP/ccmh-candidate.osis.xml"
+          PYTHONPATH=scripts python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          from lxml import etree
+          from commentary_translation_packets import chapters, read, OSIS, exact_content
+          from source_osis_inventory import _source_tree
+          output = Path(os.environ["RUNNER_TEMP"]) / "ccmh-candidate.osis.xml"
+          raw = output.read_bytes()
+          root = _source_tree(raw)
+          source = read(os.environ["MODERN"], os.environ["MODERN_SHA"])
+          target = chapters(root)
+          assert list(target) == list(chapters(source))
+          editorial = Path(os.environ["EDITORIAL"])
+          for key, node in target.items():
+              expected = etree.parse(str(editorial / "manuscripts" / (key + ".xml"))).getroot()
+              assert exact_content(expected) == exact_content(node), key
+          text = root.find(OSIS + "osisText")
+          assert text.get("osisIDWork") == "CCMH"
+          assert text.get("{http://www.w3.org/XML/1998/namespace}lang") == "fr"
+          result = {
+              "status": "assembled_not_release_approved",
+              "commit": os.environ["GITHUB_SHA"],
+              "chapter_count": len(target),
+              "chapter_content_readback_matches": len(target),
+              "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest(),
+              "osis_work": text.get("osisIDWork"),
+              "commentary_sections": sum(n.get("annotateType") == "commentary" for n in root.iter(OSIS + "div")),
+              "active_reference_elements": sum(1 for _ in root.iter(OSIS + "reference")),
+              "notes": sum(1 for _ in root.iter(OSIS + "note")),
+              "publication": False,
+          }
+          print(json.dumps(result))
+          PY
+      - name: Fetch and verify official pinned OSIS schema
+        run: python scripts/fetch_reviewed_schema.py --directory "$RUNNER_TEMP/reviewed-osis"
+      - name: Check official XSD without transforming the candidate
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json, os
+          from collections import Counter
+          from pathlib import Path
+          from lxml import etree
+          from guard_osis import _schema, POLICY_PATH
+          temp = Path(os.environ["RUNNER_TEMP"])
+          policy = json.loads(POLICY_PATH.read_text())
+          schema, digest = _schema(policy, temp / "reviewed-osis/osisCore.2.1.1-cw-latest.xsd")
+          doc = etree.parse(str(temp / "ccmh-candidate.osis.xml"), etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False))
+          ok = schema.validate(doc)
+          receipt = {
+              "official_xsd_valid": ok, "schema_sha256": digest,
+              "error_count": len(schema.error_log),
+              "error_types": dict(Counter(e.type_name for e in schema.error_log)),
+              "first_error_lines": [e.line for e in list(schema.error_log)[:20]],
+              "publication": False,
+          }
+          print(json.dumps(receipt))
+          raise SystemExit(0 if ok else 1)
+          PY
+      - name: Independently inventory every French reference and editorial note occurrence
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import collections, hashlib, json, os
+          from pathlib import Path
+          from lxml import etree
+          from commentary_translation_packets import chapters, OSIS
+          from source_osis_inventory import _source_tree
+          t=Path(os.environ["RUNNER_TEMP"])
+          editorial=Path(os.environ["EDITORIAL"])
+          source=Path(os.environ["MODERN"]).read_bytes()
+          assert hashlib.sha256(source).hexdigest()==os.environ["MODERN_SHA"]
+          fr=(t/"ccmh-candidate.osis.xml").read_bytes()
+          modern=chapters(_source_tree(source))
+          french=chapters(_source_tree(fr))
+          assert list(modern)==list(french)
+          added_link_resp="BibleResourcesEditorialVisibleCitationLink"
+          added_note_resp="BibleResourcesEditorialAnnotation"
+          quarantine_resp="BibleResourcesOriginalLinkTargetUnapproved"
+          def scope(n):
+              return next((a.get("annotateRef") for a in n.iterancestors() if a.get("annotateType")=="commentary"),None)
+          def signature(n):
+              return scope(n),tuple(sorted(n.attrib.items()))
+          def note_parent(n):
+              return next((a.get("resp") or a.get("type") for a in n.iterancestors(OSIS+"note")),None)
+          def local(n):
+              return etree.QName(n).localname
+          link_receipts=json.loads((editorial/"REFERENCE_LINK_RECONCILIATION.json").read_text())["receipts"]
+          links=collections.Counter((x["chapter"],x["target"],None if x["anchor"]=="original outline" else x["anchor"]) for x in link_receipts)
+          manifest=json.loads((editorial/"STRUCTURAL_REVISIONS.json").read_text())
+          annotations=collections.Counter()
+          for stage in manifest["stages"]:
+              for evidence in stage["evidence_files"]:
+                  for record in json.loads((editorial/evidence["path"]).read_text())[evidence["records_key"]]:
+                      if "<note " in record.get("after","") and added_note_resp in record.get("after","") and added_note_resp not in record.get("before",""):
+                          annotations[record["chapter"]]+=1
+          actual_links=collections.Counter();actual_annotations=collections.Counter()
+          totals=collections.Counter();mismatches=[];role_changes=[]
+          for chapter,a in modern.items():
+              b=french[chapter]
+              old_refs=list(a.iter(OSIS+"reference"));new_refs=list(b.iter(OSIS+"reference"))
+              inherited=[n for n in new_refs if n.get("resp")!=added_link_resp]
+              totals["modern_refs"]+=len(old_refs);totals["french_refs"]+=len(new_refs)
+              if [signature(n) for n in old_refs]!=[signature(n) for n in inherited]:
+                  mismatches.append([chapter,"inherited_reference_scope_attributes_or_order"])
+              else:
+                  totals["inherited_reference_occurrences_matched"]+=len(old_refs)
+                  for ordinal,(x,y) in enumerate(zip(old_refs,inherited),1):
+                      if (local(x.getparent()),note_parent(x))!=(local(y.getparent()),note_parent(y)):
+                          role_changes.append({"chapter":chapter,"ordinal":ordinal,"target":y.get("osisRef"),"source_note_role":note_parent(x),"french_note_role":note_parent(y)})
+              for n in new_refs:
+                  if n.get("resp")==added_link_resp:
+                      actual_links[chapter,n.get("osisRef"),scope(n)]+=1
+              old_notes=list(a.iter(OSIS+"note"));new_notes=list(b.iter(OSIS+"note"))
+              totals["modern_notes"]+=len(old_notes);totals["french_notes"]+=len(new_notes)
+              if [signature(n) for n in old_notes]!=[signature(n) for n in new_notes if n.get("resp")!=added_note_resp]:
+                  mismatches.append([chapter,"inherited_note_scope_attributes_or_order"])
+              else: totals["inherited_note_occurrences_matched"]+=len(old_notes)
+              for n in new_notes:
+                  if n.get("resp")==added_note_resp:actual_annotations[chapter]+=1
+              qa=[signature(n) for n in a.iter(OSIS+"seg") if n.get("resp")==quarantine_resp]
+              qb=[signature(n) for n in b.iter(OSIS+"seg") if n.get("resp")==quarantine_resp]
+              totals["modern_quarantine"]+=len(qa);totals["french_quarantine"]+=len(qb)
+              if qa!=qb:mismatches.append([chapter,"quarantine_scope_attributes_or_order"])
+              else:totals["quarantine_occurrences_matched"]+=len(qa)
+          # Retain exact occurrence identity, not merely a set of destinations.
+          assert not any(n.get("resp")==added_link_resp for c in modern.values() for n in c.iter(OSIS+"reference"))
+          assert not any(n.get("resp")==added_note_resp for c in modern.values() for n in c.iter(OSIS+"note"))
+          report={"source_sha256":hashlib.sha256(source).hexdigest(),"french_sha256":hashlib.sha256(fr).hexdigest(),
+                  "chapters_checked":len(modern),"counts":dict(totals),"approved_added_link_receipts":sum(links.values()),
+                  "actual_added_links":sum(actual_links.values()),"added_link_receipt_parity":links==actual_links,
+                  "editorial_annotation_receipts":sum(annotations.values()),"actual_editorial_annotations":sum(actual_annotations.values()),
+                  "annotation_chapter_count_parity":annotations==actual_annotations,"scope_attribute_order_mismatches":mismatches[:40],
+                  "mismatch_count":len(mismatches),"reference_parent_or_note_role_changes":role_changes[:40],
+                  "role_change_count":len(role_changes),"publication":False,
+                  "limitation":"Mechanical occurrence transfer against frozen Modern, not verification of historic citation accuracy, translated labels, all semantic paragraph anchors, note scope editorial correctness or independent translation audit."}
+          print("CCMH_OCCURRENCE_AUDIT",json.dumps(report))
+          assert not mismatches and links==actual_links and annotations==actual_annotations
+          PY
+      - name: Install stock SWORD compiler and native inspectors
+        run: |
+          set -euo pipefail
+          timeout 90s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 update
+          timeout 120s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 install -y libsword-utils libsword-dev diatheke
+          g++ -std=c++17 -O2 -I/usr/include/sword scripts/sword_native_commentary_index.cpp -o "$RUNNER_TEMP/ccmh-index" -lsword
+          g++ -std=c++17 -O2 -I/usr/include/sword scripts/sword_native_commentary_raw_corpus.cpp -o "$RUNNER_TEMP/ccmh-raw" -lsword
+      - name: Compile the unchanged validated candidate into isolated zCom
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/ccmh-sword"
+          mkdir -p "$root/mods.d" "$root/modules/comments/zcom/ccmh"
+          cmp "$RUNNER_TEMP/ccmh-candidate.osis.xml" "$EDITORIAL/../hmcc-french.osis.xml"
+          timeout 240s osis2mod "$root/modules/comments/zcom/ccmh" "$RUNNER_TEMP/ccmh-candidate.osis.xml" -z z -b 3 > "$RUNNER_TEMP/ccmh-compiler.log" 2>&1
+          cat > "$root/mods.d/ccmh.conf" <<'EOF'
+          [CCMH]
+          Description=Commentaire Concis de Matthew Henry
+          Abbreviation=CCMH
+          Version=0.0.0
+          DataPath=./modules/comments/zcom/ccmh/
+          ModDrv=zCom
+          CompressType=ZIP
+          BlockType=CHAPTER
+          Lang=fr
+          Versification=KJV
+          SourceType=OSIS
+          Encoding=UTF-8
+          DistributionLicense=Private
+          EOF
+          dpkg-query -W libsword-utils libsword-dev diatheke
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          root = Path(os.environ["RUNNER_TEMP"]) / "ccmh-sword"
+          files = sorted(p for p in root.rglob("*") if p.is_file())
+          assert len(files) == 7
+          print(json.dumps({"compiled": True, "module_id": "CCMH", "members": [
+              {"path": p.relative_to(root).as_posix(), "bytes": p.stat().st_size,
+               "sha256": hashlib.sha256(p.read_bytes()).hexdigest()} for p in files],
+              "publication": False}))
+          PY
+      - name: Compare the full native commentary with its OSIS source
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import collections, hashlib, json, os, re, subprocess
+          from pathlib import Path
+          from lxml import etree
+          from commentary_translation_packets import chapters, OSIS
+          from source_osis_inventory import _source_tree
+          from sword_native_raw_corpus_inventory import parse_native_raw_corpus
+          temp = Path(os.environ["RUNNER_TEMP"])
+          root = _source_tree((temp / "ccmh-candidate.osis.xml").read_bytes())
+          env = dict(os.environ, SWORD_PATH=str(temp / "ccmh-sword"))
+          index = subprocess.check_output([str(temp / "ccmh-index"), "CCMH"], env=env, text=True)
+          native_keys = {line.split("\t")[1] for line in index.splitlines() if line.startswith("K\t")}
+          registry = subprocess.check_output([str(temp / "ccmh-index"), "CCMH", "--chapter-registry"], env=env, text=True)
+          limits = {r.split("\t")[1]: int(r.split("\t")[2]) for r in registry.splitlines() if r.startswith("R\t")}
+          def normalized(node):
+              return re.sub(r"\s+", "", "".join(node.itertext()))
+          def local(n):
+              return etree.QName(n).localname
+          def refs(n):
+              return [(e.get("osisRef"), normalized(e)) for e in n.iter() if local(e) == "reference"]
+          def notes(n):
+              return [(e.get("type"), normalized(e)) for e in n.iter() if local(e) == "note"]
+          def subseq(want, actual):
+              it = iter(actual)
+              return all(any(x == y for y in it) for x in want)
+          wanted, sections, intros = set(), [], []
+          for chapter, element in chapters(root).items():
+              for pos, part in enumerate(element):
+                  if part.get("annotateType") == "commentary":
+                      keys = []
+                      for token in part.get("annotateRef").split():
+                          endpoints = token.split("-")
+                          first, last = endpoints[0], endpoints[-1]
+                          c1, v1 = first.rsplit(".", 1)
+                          c2, v2 = last.rsplit(".", 1)
+                          assert c1 == c2 == chapter and 1 <= int(v1) <= int(v2) <= limits[chapter]
+                          keys.extend(f"{chapter}.{v}" for v in range(int(v1), int(v2) + 1))
+                      wanted.update(keys)
+                      sections.append((chapter, pos, keys, normalized(part), refs(part), notes(part)))
+                  else:
+                      intros.append((chapter, pos, normalized(part), refs(part), notes(part)))
+          records, groups, parsed, failures = {}, collections.defaultdict(set), {}, []
+          def capture(kind, key, raw):
+              sha = hashlib.sha256(raw).hexdigest()
+              if sha not in parsed:
+                  try:
+                      node = etree.fromstring(b"<doc>" + raw + b"</doc>",
+                            etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False))
+                      parsed[sha] = (normalized(node), refs(node), notes(node))
+                  except (etree.XMLSyntaxError, ValueError):
+                      parsed[sha] = None
+              records[(kind, key)] = sha
+              if kind == "K":
+                  groups[key.rsplit(".", 1)[0]].add(sha)
+              elif kind == "I":
+                  chapter = key[:-2] if key.endswith(".0") else key
+                  groups[chapter].add(sha)
+                  if "." not in chapter:
+                      groups[chapter + ".1"].add(sha)
+          with subprocess.Popen([str(temp / "ccmh-raw"), "CCMH"], env=env, stdout=subprocess.PIPE,
+                                stderr=subprocess.DEVNULL) as proc:
+              report, keys, native_intros, top = parse_native_raw_corpus(proc.stdout, on_entry=capture)
+              assert proc.wait(timeout=240) == 0
+          assert set(keys) == native_keys
+          counts = collections.Counter()
+          for chapter, pos, keys, text, links, nn in sections:
+              results = [parsed.get(records.get(("K", k))) for k in keys]
+              checks = [all(x is not None and text in x[0] for x in results),
+                        all(x is not None and subseq(links, x[1]) for x in results),
+                        all(x is not None and subseq(nn, x[2]) for x in results)]
+              for label, good in zip(("section_text", "section_reference", "section_note"), checks):
+                  counts[label + "_pass"] += good
+                  if not good: failures.append((label, chapter, pos))
+          for chapter, pos, text, links, nn in intros:
+              results = [parsed[h] for h in groups[chapter] if parsed[h] is not None]
+              checks = [any(text in x[0] for x in results),
+                        not links or any(text in x[0] and subseq(links, x[1]) for x in results),
+                        not nn or any(text in x[0] and subseq(nn, x[2]) for x in results)]
+              for label, good in zip(("intro_text", "intro_reference", "intro_note"), checks):
+                  counts[label + "_pass"] += good
+                  if not good: failures.append((label, chapter, pos))
+          adjacency = subprocess.check_output([str(temp / "ccmh-index"), "CCMH", "--adjacent-links"], env=env, text=True)
+          adjacent = {tuple(x.split("\t")[1:3]): x.split("\t")[3] == "1"
+                      for x in adjacency.splitlines() if x.startswith("L\t")}
+          expected_pairs = {(a,b) for _,_,kk,_,_,_ in sections for a,b in zip(kk,kk[1:])
+                            if a.rsplit(".",1)[0] == b.rsplit(".",1)[0] and
+                            int(b.rsplit(".",1)[1]) == int(a.rsplit(".",1)[1])+1}
+          missing_aliases = sorted(x for x in expected_pairs if not adjacent.get(x, False))
+          result = {"expected_verse_keys": len(wanted), "actual_verse_keys": len(native_keys),
+                    "missing_keys": len(wanted-native_keys), "extra_keys": len(native_keys-wanted),
+                    "missing_key_samples": sorted(wanted-native_keys)[:20],
+                    "extra_key_samples": sorted(native_keys-wanted)[:20],
+                    "native_intro_keys": len(native_intros), "native_top_keys": len(top),
+                    "native_raw_corpus_sha256": report["all_native_raw_entries_ordered_sha256"],
+                    "unique_raw_bodies": len(parsed),
+                    "unparseable_unique_raw_bodies": sum(x is None for x in parsed.values()),
+                    "sections": len(sections), "intro_and_outline_blocks": len(intros),
+                    "expected_adjacent_range_links": len(expected_pairs),
+                    "native_adjacent_range_links_missing": len(missing_aliases),
+                    "missing_alias_samples": missing_aliases[:10],
+                    "checks": dict(counts), "failure_counts": dict(collections.Counter(x[0] for x in failures)),
+                    "failure_samples": failures[:25], "publication": False,
+                    "whitespace_insensitive_substring_and_ordered_reference_note_containment_only": True}
+          print(json.dumps(result))
+          (temp / "ccmh-native-receipt.json").write_text(json.dumps(result, indent=2) + "\n")
+          PY
+      - name: Independent diatheke reader smoke and gate on native comparison
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json, os, subprocess, hashlib
+          from pathlib import Path
+          temp = Path(os.environ["RUNNER_TEMP"])
+          env = dict(os.environ, SWORD_PATH=str(temp / "ccmh-sword"))
+          from lxml import etree
+          samples = []
+          for key in ["Genesis 1:1", "Genesis 17:27", "Leviticus 19:37", "Psalms 108:13",
+                      "Matthew 13:24", "Matthew 13:36", "John 20:30", "Revelation 22:21"]:
+              raw = subprocess.check_output(["diatheke","-b","CCMH","-f","OSIS","-k",key], env=env, timeout=35)
+              samples.append({"key":key,"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest(),"nontrivial":len(raw)>100})
+          print(json.dumps({"diatheke_samples":samples,"gui_reader_verified":False,"publication":False}))
+          r = json.loads((temp / "ccmh-native-receipt.json").read_text())
+          ok = (all(x["nontrivial"] for x in samples) and not r["missing_keys"] and not r["extra_keys"]
+                and not r["failure_counts"] and not r["native_adjacent_range_links_missing"]
+                and not r["unparseable_unique_raw_bodies"])
+          raise SystemExit(0 if ok else 1)
+          PY
+      - name: Screen exact text and descendant markup at native commentary scopes
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import collections, hashlib, json, os, subprocess
+          from pathlib import Path
+          from lxml import etree
+          from commentary_translation_packets import chapters
+          from source_osis_inventory import _source_tree
+          from sword_native_raw_corpus_inventory import parse_native_raw_corpus
+          t = Path(os.environ["RUNNER_TEMP"])
+          src = _source_tree((t/"ccmh-candidate.osis.xml").read_bytes())
+          env = dict(os.environ, SWORD_PATH=str(t/"ccmh-sword"))
+          def sig(n):
+              return (etree.QName(n).localname, tuple(sorted(n.attrib.items())), n.text or "",
+                      tuple((sig(c), c.tail or "") for c in n if isinstance(c.tag,str)))
+          def visible(n):
+              return "".join(n.itertext()).strip()
+          def sequence(n):
+              return tuple(sig(c) for c in n.iterdescendants() if isinstance(c.tag,str))
+          def ordered(need, have):
+              it = iter(have)
+              return all(any(a == b for b in it) for a in need)
+          assert ordered([1,1],[1,2,1]) and not ordered([1,1],[1])
+          assert sig(etree.XML(b'<hi type="bold">a</hi>')) != sig(etree.XML(b'<hi type="bold">a </hi>'))
+          assert sig(etree.XML(b'<hi type="bold">a</hi>')) != sig(etree.XML(b'<hi type="italic">a</hi>'))
+          cache, records, groups = {}, {}, collections.defaultdict(set)
+          def capture(kind, key, raw):
+              digest = hashlib.sha256(raw).hexdigest()
+              if digest not in cache:
+                  n = etree.fromstring(b"<doc>"+raw+b"</doc>", etree.XMLParser(resolve_entities=False,no_network=True,load_dtd=False))
+                  cache[digest] = (visible(n), sequence(n))
+              records[kind,key] = digest
+              if kind == "K":
+                  groups[key.rsplit(".",1)[0]].add(digest)
+              elif kind == "I":
+                  chapter = key[:-2] if key.endswith(".0") else key
+                  groups[chapter].add(digest)
+                  if "." not in chapter:
+                      groups[chapter+".1"].add(digest)
+          with subprocess.Popen([str(t/"ccmh-raw"),"CCMH"],env=env,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL) as p:
+              stats,*_ = parse_native_raw_corpus(p.stdout,on_entry=capture)
+              assert p.wait(timeout=240)==0
+          previous = json.loads((t/"ccmh-native-receipt.json").read_text())
+          assert stats["all_native_raw_entries_ordered_sha256"] == previous["native_raw_corpus_sha256"]
+          counts, failures, tag_counts, tag_misses = (collections.Counter() for _ in range(4))
+          samples = []
+          for chapter, element in chapters(src).items():
+              for pos, part in enumerate(element):
+                  if not isinstance(part.tag,str):
+                      continue
+                  section = part.get("annotateType")=="commentary"
+                  scope = "section" if section else "intro"
+                  if section:
+                      hashes = set()
+                      for token in part.get("annotateRef").split():
+                          first,last = token.split("-")[0],token.split("-")[-1]
+                          c1,v1 = first.rsplit(".",1); c2,v2 = last.rsplit(".",1)
+                          assert c1==c2==chapter
+                          for v in range(int(v1),int(v2)+1):
+                              hashes.add(records["K",f"{chapter}.{v}"])
+                  else:
+                      hashes = groups[chapter]
+                  assert hashes
+                  actual = [cache[h] for h in hashes]
+                  text, seq = visible(part), sequence(part)
+                  counts[scope+"_units"] += 1
+                  def scoped(test):
+                      return (all if section else any)(test(x) for x in actual)
+                  checks = {
+                      "exact_text_containment": scoped(lambda x:text in x[0]),
+                      "exact_inner_markup_order": scoped(lambda x:ordered(seq,x[1])),
+                      "same_body_text_no_prefix_suffix": scoped(lambda x:text==x[0]),
+                  }
+                  for tag in {s[0] for s in seq}:
+                      need = [s for s in seq if s[0]==tag]
+                      tag_counts[tag] += len(need)
+                      if not scoped(lambda x:ordered(need,[s for s in x[1] if s[0]==tag])):
+                          tag_misses[tag] += 1
+                  for metric, ok in checks.items():
+                      counts[scope+"_"+metric+"_pass"] += int(ok)
+                      if not ok:
+                          failures[scope+"_"+metric] += 1
+                          if len(samples)<60:
+                              samples.append({"chapter":chapter,"source_child":pos,"check":metric})
+          assert counts["section_units"]==previous["sections"]
+          assert counts["intro_units"]==previous["intro_and_outline_blocks"]
+          receipt = {"source_sha256":hashlib.sha256((t/"ccmh-candidate.osis.xml").read_bytes()).hexdigest(),
+                     "native_sha256":stats["all_native_raw_entries_ordered_sha256"],
+                     "counts":dict(counts),"failed_screen_counts":dict(failures),
+                     "source_descendant_occurrences_by_tag":dict(tag_counts),
+                     "units_with_exact_tag_subsequence_difference":dict(tag_misses),
+                     "samples":samples,"publication":False,
+                     "limitations":"Strict interior text and ordered descendant containment; strips only outer text whitespace. Native serialization differences and milestone conversion can cause mismatches. Does not prove exact introduction ownership, absence of extra markup, HTML or GUI appearance. Diagnostic, not release approval."}
+          (t/"ccmh-markup-screen.json").write_text(json.dumps(receipt,indent=2)+"\n")
+          print("CCMH_MARKUP_SCREEN",json.dumps(receipt))
+          PY
+      - name: Diagnose paragraph boundary and whitespace transformations
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import collections, json, os, re, subprocess, hashlib
+          from pathlib import Path
+          from lxml import etree
+          from commentary_translation_packets import chapters
+          from source_osis_inventory import _source_tree
+          from sword_native_raw_corpus_inventory import parse_native_raw_corpus
+          t=Path(os.environ["RUNNER_TEMP"])
+          env=dict(os.environ,SWORD_PATH=str(t/"ccmh-sword"))
+          def scan(n):
+              pieces=[]; marks=[]; inline=set(); layout=set(); offset=0
+              def append(s):
+                  nonlocal offset
+                  if s:
+                      pieces.append(s); offset+=len(re.sub(r"\s","",s))
+              def walk(e):
+                  if not isinstance(e.tag,str): return
+                  tag=etree.QName(e).localname
+                  if tag in {"hi","reference","note","seg"}: inline.add(offset)
+                  if tag in {"title","lb","l","lg","list","item"}: layout.add(offset)
+                  if tag=="p": marks.append(("p_start",offset))
+                  if tag in {"div","milestone"} and e.get("type")=="x-p":
+                      if e.get("sID"): marks.append(("p_start",offset))
+                      elif e.get("eID"): marks.append(("p_end",offset))
+                      else: marks.append(("p_unclassified",offset))
+                  if tag in {"table","row","cell"}: marks.append((tag+"_start",offset))
+                  append(e.text)
+                  for child in e:
+                      walk(child); append(child.tail)
+                  if tag in {"hi","reference","note","seg"}: inline.add(offset)
+                  if tag in {"title","lb","l","lg","list","item"}: layout.add(offset)
+                  if tag=="p": marks.append(("p_end",offset))
+                  if tag in {"table","row","cell"}: marks.append((tag+"_end",offset))
+              walk(n)
+              s="".join(pieces)
+              return s,re.sub(r"\s","",s),marks,inline,layout
+          assert scan(etree.XML(b"<p>A <hi>B</hi>.</p>"))[1:]==scan(etree.XML(b'<x><div type="x-p" sID="a"/>A<hi>B</hi>.<div type="x-p" eID="a"/></x>'))[1:]
+          cache={};records={};groups=collections.defaultdict(set)
+          def capture(k,key,raw):
+              h=hashlib.sha256(raw).hexdigest()
+              if h not in cache:
+                  cache[h]=scan(etree.fromstring(b"<doc>"+raw+b"</doc>",etree.XMLParser(resolve_entities=False,no_network=True,load_dtd=False)))
+              records[k,key]=h
+              if k=="K": groups[key.rsplit(".",1)[0]].add(h)
+              elif k=="I":
+                  chapter=key[:-2] if key.endswith(".0") else key
+                  groups[chapter].add(h)
+                  if "." not in chapter: groups[chapter+".1"].add(h)
+          with subprocess.Popen([str(t/"ccmh-raw"),"CCMH"],env=env,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL) as p:
+              stats,*_=parse_native_raw_corpus(p.stdout,on_entry=capture)
+              assert p.wait(timeout=240)==0
+          prev=json.loads((t/"ccmh-native-receipt.json").read_text())
+          assert stats["all_native_raw_entries_ordered_sha256"]==prev["native_raw_corpus_sha256"]
+          def assess(source,actual):
+              st,sc,sm,si,sl=source; at,ac,am,ai,al=actual
+              # Match only uniquely located non-whitespace content, then compare
+              # structural positions in that precise occurrence. Whitespace-only
+              # differences remain separately counted, not accepted as fidelity.
+              start=ac.find(sc)
+              if not sc or start<0 or ac.find(sc,start+1)>=0: return (False,False,False,False,False),{},{}
+              expected=collections.Counter((kind,pos+start) for kind,pos in sm)
+              found=collections.Counter(am)
+              para=all(found[k]>=v for k,v in expected.items() if k[0].startswith("p_"))
+              table=all(found[k]>=v for k,v in expected.items() if not k[0].startswith("p_"))
+              # Extract whitespace gaps between corresponding nonspace characters,
+              # excluding the outer edges; distinguish layout and ordinary space.
+              def gaps(s):
+                  return re.split(r"\S",s)
+              sg=gaps(st);ag=gaps(at)
+              layout=sl|{pos for _,pos in sm}
+              differences=collections.Counter();changes=collections.Counter()
+              for pos,(a,b) in enumerate(zip(sg[1:-1],ag[start+1:start+len(sc)]),1):
+                  if a==b: continue
+                  kind="structural" if pos in layout else "inline" if pos in si else "ordinary_text"
+                  differences[kind]+=1
+                  def ws(x):
+                      if not x:return "empty"
+                      if x==" ":return "space"
+                      if "\n" in x or "\r" in x or "\t" in x:return "line_or_tab"
+                      if any(ch not in " " for ch in x):return "unicode_space"
+                      return "multiple_spaces"
+                  changes[kind+":"+ws(a)+"->"+ws(b)]+=1
+              # Strictly interior boundaries only: adjacent units may share endpoint offsets.
+              interior=lambda c:collections.Counter({k:v for k,v in c.items() if start<k[1]<start+len(sc)})
+              return (True,para,table,not differences,interior(expected)==interior(found)),differences,changes
+          counts=collections.Counter();samples=[];gap_counts=collections.Counter();gap_changes=collections.Counter();gap_units=collections.Counter();gap_samples=[]
+          for chapter,element in chapters(_source_tree((t/"ccmh-candidate.osis.xml").read_bytes())).items():
+              for pos,part in enumerate(element):
+                  section=part.get("annotateType")=="commentary"
+                  scope="section" if section else "intro"
+                  hh=set()
+                  if section:
+                      for token in part.get("annotateRef").split():
+                          first,last=token.split("-")[0],token.split("-")[-1]
+                          c1,v1=first.rsplit(".",1);c2,v2=last.rsplit(".",1)
+                          assert c1==c2==chapter
+                          hh.update(records["K",f"{chapter}.{v}"] for v in range(int(v1),int(v2)+1))
+                  else: hh=groups[chapter]
+                  assert hh
+                  source=scan(part)
+                  comparisons=[assess(source,cache[h]) for h in sorted(hh)]
+                  # Count each distinct native body comparison once, including all candidates for numbered sections.
+                  matched=[x for x in comparisons if x[0][0]]
+                  for result,diff,changes in matched:
+                      gap_counts.update(diff);gap_changes.update(changes)
+                  for kind in {k for _,diff,_ in matched for k in diff}:
+                      gap_units[scope+":"+kind]+=1
+                      if kind!="structural" and len(gap_samples)<40:gap_samples.append([chapter,pos,kind])
+                  counts[scope+"_units"]+=1
+                  for i,name in enumerate(("unique_compact_text","paragraph_boundary_containment","table_boundary_containment","exact_internal_whitespace","exact_interior_boundaries")):
+                      ok=(all if section else any)(x[0][0] and x[0][i] for x in comparisons)
+                      counts[scope+"_"+name+"_pass"]+=int(ok)
+                      if not ok and len(samples)<30:samples.append([chapter,pos,name])
+          assert counts["section_units"]==4049 and counts["intro_units"]==1250
+          report={"native_sha256":stats["all_native_raw_entries_ordered_sha256"],"counts":dict(counts),"samples":samples,"whitespace_gaps_by_source_location":dict(gap_counts),"whitespace_transitions":dict(gap_changes),"units_with_whitespace_differences_by_location":dict(gap_units),"nonstructural_gap_samples":gap_samples,
+                  "limitation":"Matched unique compact text and source boundary occurrence containment only; interior boundary equality excludes shared endpoint positions. Gap counts are over distinct matched native bodies per unit, not verse aliases. No ownership guarantee. Exact interior whitespace is a separate check. No source modification or publication."}
+          print("CCMH_BOUNDARY_SCREEN",json.dumps(report))
+          PY
+      - name: Real Bible source-build GTK candidate check in a disposable profile
+        run: |
+          set -euo pipefail
+          git clone --quiet --no-checkout https://github.com/icfmp/Bible.git "$RUNNER_TEMP/bible-app"
+          git -C "$RUNNER_TEMP/bible-app" checkout --quiet --detach fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a
+          test "$(git -C "$RUNNER_TEMP/bible-app" rev-parse HEAD)" = fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a
+          timeout 90s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 update -qq
+          timeout 180s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=12 install -y --no-install-recommends adwaita-icon-theme librsvg2-common python3-yaml python3-gi python3-cairo python3-gi-cairo gir1.2-gtk-4.0 gir1.2-adw-1 python3-sword python3-babel iso-codes fonts-dejavu-core xvfb xauth dbus-x11
+          cd "$RUNNER_TEMP/bible-app"
+          export GSK_RENDERER=cairo GTK_A11Y=none
+          export HOME="$RUNNER_TEMP/bible-home" XDG_CONFIG_HOME="$RUNNER_TEMP/bible-home/config" XDG_CACHE_HOME="$RUNNER_TEMP/bible-home/cache" XDG_DATA_HOME="$RUNNER_TEMP/bible-home/data"
+          mkdir -p "$HOME" "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME" "$XDG_DATA_HOME"
+          dbus-run-session -- xvfb-run -a /usr/bin/python3 - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          from unittest.mock import patch
+          from bible.library import Library
+          from bible.providers import identity
+          from bible.sword_provider import CommentaryReader
+          from bible.ui import Application,Window
+          from bible.session import Session,SessionStore,TabState
+          from tests.test_ui import spin
+          from bible.paged_sources import CommentaryPages
+          t=Path(os.environ["RUNNER_TEMP"])
+          profile=t/"ccmh-bible-profile";profile.mkdir()
+          lib=Library(profile/"translations")
+          module=identity("bible-resources","CCMH")
+          dest=lib.root/module
+          shutil.copytree(t/"ccmh-sword",dest)
+          (dest/".complete").touch()
+          (dest/".source.json").write_text(json.dumps({"provider_id":"bible-resources","module_name":"CCMH","source":"Bible Resources — private test candidate"}))
+          # Use a released French Bible already present in the resource repo.
+          source=Path(os.environ["GITHUB_WORKSPACE"])/"modules/lsg-1910/payload"
+          bible_id=identity("bible-resources","BRLSG1910")
+          b=lib.root/bible_id;shutil.copytree(source,b)
+          (b/".complete").touch()
+          (b/".source.json").write_text(json.dumps({"provider_id":"bible-resources","module_name":"BRLSG1910"}))
+          assert module in lib.installed("commentary") and bible_id in lib.installed("bible")
+          SessionStore(profile/"session.json").save(Session([TabState(bible_id,"Gen.1.1",study_visible=True,commentary=module)]))
+          results=[]
+          with patch("urllib.request.urlopen",side_effect=AssertionError("Offline test")):
+              app=Application();app.register()
+              w=Window(app,lib);w.set_default_size(1200,800);w.present()
+              try:
+                  reader=CommentaryReader(dest,"CCMH")
+                  for ref in ["Gen.1.1","Gen.17.27","Lev.19.37","Ps.108.13","Matt.13.24","Matt.13.36","John.20.30","Rev.22.21"]:
+                      assert w.active_tab.navigate(bible_id,ref),ref
+                      w.active_tab.state.commentary=module
+                      w.study_button.set_active(True);w.study.refresh(force=True)
+                      spin(lambda:not w.active_tab._restoring_scroll and not w.study._positioning,timeout=30)
+                      expected=reader.entry(ref,w.active_tab.reader.versification)
+                      assert expected and w.study.entry_text==expected,ref
+                      assert w.study.current_position is not None,ref
+                      buffer=w.study.text.get_buffer()
+                      assert buffer.get_char_count()>0,ref
+                      assert w.study.reader.module.getName()=="CCMH"
+                      pos=w.study.current_position
+                      doc=CommentaryPages(w.study.reader,lib.resource(module)).document(pos,w.preferences.value)
+                      start,body,end=w.study.ranges[pos]
+                      actual=buffer.get_text(buffer.get_iter_at_offset(start),buffer.get_iter_at_offset(end),True)
+                      assert actual==doc.text,ref
+                      checked={}
+                      for style in doc.styles:
+                          if style.kind not in {"bold","italic","heading","hidden","native-decoration","paragraph-space"}:continue
+                          tag=buffer.get_tag_table().lookup("source-"+style.kind)
+                          assert tag is not None, (ref,style.kind)
+                          assert all(buffer.get_iter_at_offset(start+k).has_tag(tag) for k in range(style.start,style.end)),(ref,style.kind)
+                          checked[style.kind]=checked.get(style.kind,0)+1
+                      results.append({"reference":ref,"sha256":hashlib.sha256(expected.encode()).hexdigest(),"gtk_buffer_nonempty":True,"gtk_section_matches_document":True,"gtk_style_spans_verified":checked})
+                  assert any(x["gtk_style_spans_verified"].get("bold") or x["gtk_style_spans_verified"].get("italic") for x in results)
+              finally:w.close()
+          print("CCMH_BIBLE_READER",json.dumps({"app_commit":"fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a","samples":results,"source_build_real_gtk":True,"packaged_flatpak_verified":False,"actual_link_clicks_verified":False,"publication":False}))
+          PY
+

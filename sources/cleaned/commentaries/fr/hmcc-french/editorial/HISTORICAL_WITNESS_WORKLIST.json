@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "issue": 587,
+  "baseline": "bfd8ffa6d4c8fe6581c271f3df7b1b85cf60ef9c",
+  "classic_blob": "7ee8dc3fc0bb52dce4853e70170954a4fc4c8354",
+  "method": "Read actual pinned classic OSIS; extract bounded chapter by its exact div type=chapter and osisID; strip literal XML tags and collapse whitespace for normalized lookup only. Each marker is unique in its chapter. The normalized snippets are locators for printed comparison, not transcriptions of a new edition. Existing French manuscripts and sources are unchanged.",
+  "summary": {
+    "historical_dossiers": 24,
+    "exact_normalized_classic_loci": 28,
+    "missing_locator_records_completed": 3,
+    "already_corrected_reference_verified": 1,
+    "full_commentary_diagnostic_cases": 4,
+    "digital_duplicate_checked": 1,
+    "printed_witnesses_certified": 0,
+    "historical_certifications_open": 24,
+    "reference_context_overlap_open": [
+      "1Kgs.6"
+    ],
+    "reference_context_overlap_including_corrected": [
+      "1Kgs.6",
+      "John.20"
+    ]
+  },
+  "source_research": [
+    {
+      "url": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC",
+      "result": "CrossWire identifies Moody Press 28th printing, ISBN 0-8024-5190-X, and credits an earlier corrected electronic copy. This is a provenance claim, not direct facsimile evidence."
+    },
+    {
+      "url": "https://www.uecf.net/books/matthew-henry-the-bible-prayer-and-piety/chapter19.html",
+      "result": "Annotated bibliography lists the Moody Press Henry/Scott concise edition in 1963; possible edition lineage. Exact 28th printing still needed."
+    },
+    {
+      "url": "https://archive.org/details/matthewhenryscon00henr",
+      "result": "Inspected catalogue entry for scanned Thomas Nelson 1997 edition. Access-restricted item; no relevant printed page examined and relation to Moody printing not established."
+    },
+    {
+      "url": "https://www.specenvoy.com/faith/ruth/sources/",
+      "result": "Search index describes Bible Foundation Mark Fuller 1993 electronic text archived in 1998. Page and archive capture inaccessible in this session. Potential earlier electronic comparator, not an independent printed witness."
+    },
+    {
+      "url": "https://www.uecf.net/matthew-henry-commentary/about.html",
+      "result": "Describes source as a typeset digital PDF, not a scan of printed pages. Do not treat it as a new independent printed witness."
+    }
+  ],
+  "records": [
+    {
+      "id": "R-1Kgs.6",
+      "chapter": "1Kgs.6",
+      "anchor": "1Kgs.6.1-1Kgs.6.10",
+      "locator": "unexpected Mark 5.27 reference",
+      "previous_review": "Classic projection and both current editions retain Mark 5:27. Keep linked destination until primary concise witness establishes a correction.",
+      "classic_projected_loci": [
+        {
+          "marker": "Mr 5:27",
+          "normalized_chapter_offset": 742,
+          "normalized_context": "n hinder, but never further the work of God. Thus the kingdom of God in the heart of man grows up in silence, Mr 5:27 . Verses 11-14 None employ themselves for God, without having his eye upon them. But God plainly let Solomon know that "
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-1Chr.16",
+      "chapter": "1Chr.16",
+      "anchor": "1Chr.16.7-1Chr.16.36",
+      "locator": "incomplete clause",
+      "previous_review": "Classic broken clause 'the great matter of our joy his people of old'; existing French remembers the covenant thankfully as earlier believers did. Plausible but exact missing connective not certified.",
+      "classic_projected_loci": [
+        {
+          "marker": "the great matter of our joy",
+          "normalized_chapter_offset": 846,
+          "normalized_context": "trust in God. Those that give glory to God's name are allowed to glory in it. Let the everlasting covenant be the great matter of our joy his people of old, be remembered by us with thankfulness to him. Show forth from day to day his salvation, his promised"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": {
+        "source": "https://concordy.org/1ch/henry/36",
+        "edition": "Complete commentary, not the concise edition",
+        "finding": "The complete commentary explicitly associates the everlasting covenant with joy and praise. This corroborates the beginning of the damaged concise sentence but does not establish its missing connective or exact restoration.",
+        "secondary_digital": "https://www.kingjamesbibleonline.org/1-Chronicles-16_Commentary-Henry/"
+      }
+    },
+    {
+      "id": "R-Ps.104",
+      "chapter": "Ps.104",
+      "anchor": "Ps.104.10-Ps.104.18",
+      "locator": "corrupt isolated phrase",
+      "previous_review": "Classic isolated 'the earth, varying in different lands' after Creator's kindness is absent from both modern and French. The intact surrounding material is present. Establish the missing clause from historical concise witness before restoring.",
+      "classic_projected_loci": [
+        {
+          "marker": "the earth, varying in different lands",
+          "normalized_chapter_offset": 797,
+          "normalized_context": " they render to God. Yet man, forgetful ungrateful man, enjoys the largest measure of his Creator's kindness. the earth, varying in different lands. Nor let us forget spiritual blessings; the fruitfulness of the church through grace, the bread of everlasting life, th"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Ps.137",
+      "chapter": "Ps.137",
+      "anchor": "Ps.137.5-Ps.137.9",
+      "locator": "incomplete/corrupt clause",
+      "previous_review": "Classic malformed 'If temporal advantages ever render a profession, the worst calamity has befallen him' is omitted from modern and French. Do not invent missing wording; seek historical concise witness. The earlier compiled/complied apparent typo is contextually rendered correctly in French.",
+      "classic_projected_loci": [
+        {
+          "marker": "If temporal advantages ever render",
+          "normalized_chapter_offset": 812,
+          "normalized_context": "n suffering, we should recollect with godly sorrow our forfeited mercies, and our sins by which we lost them. If temporal advantages ever render a profession, the worst calamity has befallen him. Far be it from us to avenge ourselves; we will leave it to Him who h"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Eccl.10",
+      "chapter": "Eccl.10",
+      "anchor": "Eccl.10.11-Eccl.10.15",
+      "locator": "previous reference correction",
+      "previous_review": "Classic Isa.25.8; both modern/French preserve explicit note about source and linked Isa.35.8. The note says verification required; no destination changed. Historical witness and occurrence reconciliation remain necessary.",
+      "classic_projected_loci": [
+        {
+          "marker": "Is. 25:8",
+          "normalized_chapter_offset": 1692,
+          "normalized_context": "cy of the way to the heavenly city, that it is a high-way, in which the simplest wayfaring men shall not err, Is. 25:8 . But sinful folly makes men miss that only way to happiness. Verses 16-20 The happiness of a land depends on the chara"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Isa.63",
+      "chapter": "Isa.63",
+      "anchor": "Isa.63.7-Isa.63.14",
+      "locator": "conversation/conversion",
+      "previous_review": "Classic conversation versus modern/French conversion. Existing reading plausible but not historically certified; retain provisionally.",
+      "classic_projected_loci": [
+        {
+          "marker": "on their conversation",
+          "normalized_chapter_offset": 1282,
+          "normalized_context": "rses 7-14 The latter part of this chapter, and the whole of the next, seem to express the prayers of the Jews on their conversation. They acknowledge God's great mercies and favours to their nation. They confess their wickedness and hardness of heart;"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Dan.12",
+      "chapter": "Dan.12",
+      "anchor": "Dan.12.1-Dan.12.4",
+      "locator": "heathenism of Judaism",
+      "previous_review": "Classic heathenism of Judaism; French explicitly marks conjectural paganism or Judaism. Preserve note pending witness.",
+      "classic_projected_loci": [
+        {
+          "marker": "heathenism of Judaism",
+          "normalized_chapter_offset": 833,
+          "normalized_context": " gospel is preached, many who sleep in the dust, both Jews and Gentiles, shall be awakened by it out of their heathenism of Judaism. And in the end the multitude that sleep in the dust shall awake; many shall arise to life, and many to shame. There is"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": {
+        "source": "https://biblehub.com/commentaries/mhcw/daniel/12.htm",
+        "edition": "Complete commentary, not the concise edition",
+        "finding": "Full commentary distinguishes heathenism and Judaism as alternatives. Existing conjecture is now explicitly labeled in French; exact printed concise witness still needed.",
+        "secondary_digital": "https://m.egwwritings.org/en/book/14168.6962"
+      }
+    },
+    {
+      "id": "R-John.15",
+      "chapter": "John.15",
+      "anchor": "chapter outline, 18–25",
+      "locator": "outline fragment",
+      "previous_review": "Classic and modern outline contain only 'foretold'; French 'Prédit.' preserves the incomplete source. Historical concise witness required before restoring missing subject.",
+      "classic_projected_loci": [
+        {
+          "marker": "foretold. (18-25)",
+          "normalized_chapter_offset": 89,
+          "normalized_context": "Chapter 15 Chapter Outline Christ the true Vine. (1-8) His love to his disciples. (9-17) foretold. (18-25) The Comforter promised. (26-27) Verses 1-8 Jesus Christ is the Vine, the true Vine. The union of the human and Divine n"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Rom.11",
+      "chapter": "Rom.11",
+      "anchor": "Rom.11.22-Rom.11.32",
+      "locator": "incomplete clause",
+      "previous_review": "Classic incomplete 'Christ, the true become one sheep-fold'; modern/French preserve the intelligible substance of faith in Christ and one flock under the great Shepherd. Missing wording not certified; retain provisionally.",
+      "classic_projected_loci": [
+        {
+          "marker": "Christ, the true become one sheep-fold",
+          "normalized_chapter_offset": 4440,
+          "normalized_context": "thood, and temple, and ceremonies again; an end is put to all these; but they are to be brought to believe in Christ, the true become one sheep-fold with the Gentiles, under Christ the Great Shepherd. The captivities of Israel, their dispersion, and their being shut o"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-John.20",
+      "chapter": "John.20",
+      "anchor": "John.20.1-John.20.10; John.20.11-John.20.18",
+      "locator": "malformed clauses",
+      "previous_review": "Classic broken 'they Christ must rise' and 'his bodily presence look further' clauses. French conveys resurrection necessity and looking beyond present bodily presence. Exact historical wording not established; retain provisionally.",
+      "classic_projected_loci": [
+        {
+          "marker": "they Christ must rise",
+          "normalized_chapter_offset": 1182,
+          "normalized_context": "enied Christ. A sense of guilt hinders us in the service of God. As yet the disciples knew not the Scripture; they Christ must rise again from the dead. Verses 11-18 We are likely to seek and find, when we seek with affection, and seek in tears. But m"
+        },
+        {
+          "marker": "his bodily presence look further",
+          "normalized_chapter_offset": 2257,
+          "normalized_context": "? See with what pleasure those who love Jesus speak of his authority over them. He forbids her to expect that his bodily presence look further, than the present state of things. Observe the relation to God, from union with Christ. We, partaking of a Divine natur"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": {
+        "source": "https://biblehub.com/commentaries/mhcw/john/20.htm",
+        "edition": "Complete commentary, not the concise edition",
+        "finding": "The full commentary distinguishes looking higher than Christ's bodily presence and looking beyond the present state of things. This supports the existing contextual reconstruction of the second malformed clause, not the missing words of the concise printing.",
+        "secondary_digital": "https://ccel.org/ccel/henry/mhcc/mhcc.xxxv.xx.html"
+      }
+    },
+    {
+      "id": "R-Acts.4",
+      "chapter": "Acts.4",
+      "anchor": "Acts.4.23-Acts.4.31",
+      "locator": "Is 17",
+      "previous_review": "Classic Is 17; both editions explicitly flag unresolved abbreviated Isaiah reference. No destination invented.",
+      "classic_projected_loci": [
+        {
+          "marker": "Is 17",
+          "normalized_chapter_offset": 4235,
+          "normalized_context": "d with boldness. When they find the Lord God help them by his Spirit, they know they shall not be confounded, Is 17. Verses 32-37 The disciples loved one another. This was the blessed fruit of Christ's dying precept to his disciples, a"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Rom.5",
+      "chapter": "Rom.5",
+      "anchor": "Rom.5.1-Rom.5.5",
+      "locator": "power of the enemy",
+      "previous_review": "Classic power of the enemy versus modern divine power/French puissance divine; meaningful divergent reading, retain provisionally pending primary witness.",
+      "classic_projected_loci": [
+        {
+          "marker": "upheld by the power of the enemy",
+          "normalized_chapter_offset": 1119,
+          "normalized_context": "nto it, as pardoned offenders. Therein we stand, a posture that denotes perseverance; we stand firm and safe, upheld by the power of the enemy. And those who have hope for the glory of God hereafter, have enough to rejoice in now. Tribulation worketh patience, n"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": {
+        "source": "https://biblehub.com/commentaries/mhcw/romans/5.htm",
+        "edition": "Complete commentary, not the concise edition",
+        "finding": "The full commentary distinctly attributes support to God's power and resistance to the enemy's power. The concise electronic sentence appears to conflate these phrases. This supports the existing French meaning, but does not prove the exact wording of the printed concise edition.",
+        "secondary_digital": "https://biblehub.com/commentaries/mhc/romans/5.htm"
+      }
+    },
+    {
+      "id": "R-Rom.13",
+      "chapter": "Rom.13",
+      "anchor": "Rom.13.1-Rom.13.7",
+      "locator": "2Cor.2.2 versus 1Tim.2.2",
+      "previous_review": "Classic linked 2Cor.2.2 while visible sequence 1Ti 2:1, 2 suggests 1 Timothy 2:2. Modern and French linked 1Tim.2.1 and 1Tim.2.2 exactly match each other. Preserve previous correction pending primary witness and occurrence inventory.",
+      "classic_projected_loci": [
+        {
+          "marker": "1Ti 2:1 , 2",
+          "normalized_chapter_offset": 843,
+          "normalized_context": "d nothing to disturb it. This directs private persons to behave quietly and peaceably where God has set them, 1Ti 2:1 , 2 . Christians must not use any trick or fraud. All smuggling, dealing in contraband goods, withholding or evading duties"
+        }
+      ],
+      "status": "existing_french_link_correction_verified_from_visible_source_label",
+      "diagnostic": null,
+      "exact_classic_xml": "<reference osisRef=\"1Tim.2.1\">1Ti 2:1</reference>, <reference osisRef=\"2Cor.2.2\">2</reference>",
+      "current_french_xml": "<reference osisRef=\"1Tim.2.1\">1 Timothée 2.1</reference>–<reference osisRef=\"1Tim.2.2\">2</reference>",
+      "decision": "Already corrected active target matches explicit visible source label. Historical provenance remains unverified, but no additional French markup correction is needed."
+    },
+    {
+      "id": "R-1Cor.15",
+      "chapter": "1Cor.15",
+      "anchor": "1Cor.15.20-1Cor.15.34; 1Cor.15.35-1Cor.15.50",
+      "locator": "malformed sentence and duplicated resurrection clause",
+      "previous_review": "Classic broken sentence 'if it proposed advantage to themselves by their faithfulness to God; and to have our fruit to holiness' has no complete grammatical sense. Modern/French preserve the contextual reward argument, but missing clause requires historical concise witness. Duplicated resurrection-body phrase is represented once, as previously checked.",
+      "classic_projected_loci": [
+        {
+          "marker": "if it proposed advantage",
+          "normalized_chapter_offset": 4174,
+          "normalized_context": " was understood by the Corinthians. And it is as plain to us that Christianity would be a foolish profession, if it proposed advantage to themselves by their faithfulness to God; and to have our fruit to holiness, that our end may be everlasting life. Bu"
+        },
+        {
+          "marker": "fitted for the heavenly bodies",
+          "normalized_chapter_offset": 5994,
+          "normalized_context": "ng plants. There is a variety of glory among heavenly bodies. The bodies of the dead, when they rise, will be fitted for the heavenly bodies. The bodies of the dead, when they rise, will be fitted for the heavenly state; and there will be a variety of glories "
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-2Cor.10",
+      "chapter": "2Cor.10",
+      "anchor": "2Cor.10.7-2Cor.10.11",
+      "locator": "malformed appearance sentence",
+      "previous_review": "Classic malformed 'We must not think that none outward appearance'; French preserves intelligible warning against judging Christian faith or ministry by worldly appearance. Exact missing wording awaits historical witness.",
+      "classic_projected_loci": [
+        {
+          "marker": "We must not think that none outward appearance",
+          "normalized_chapter_offset": 1311,
+          "normalized_context": "In outward appearance, Paul was mean and despised in the eyes of some, but this was a false rule to judge by. We must not think that none outward appearance, as if the want of such things proved a man not to be a real Christian, or an able, faithful minister of the lowly Savi"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-1Kgs.2",
+      "chapter": "1Kgs.2",
+      "anchor": "1Kgs.2.5-1Kgs.2.11",
+      "locator": "malformed clause about Solomon's throne and Joab's murders",
+      "previous_review": "FINAL_REVIEW.json residual_reconciliation record 4: pinned classic and cited Biblia digital witness share incomplete wording. Existing modern/French reconstruction retained provisionally.",
+      "classic_projected_loci": [
+        {
+          "marker": "Solomon's throne, which was the murders",
+          "normalized_chapter_offset": 859,
+          "normalized_context": "11 These dying counsels concerning Joab and Shimei, did not come from personal anger, but for the security of Solomon's throne, which was the murders he had committed, but would readily repeat them to carry any purpose; though long reprieved, he shall be reckoned with "
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Deut.32",
+      "chapter": "Deut.32",
+      "anchor": "Deut.32.3-Deut.32.6",
+      "locator": "defective negation of habitual, notorious and unrepented sin",
+      "previous_review": "Issue #599 and FINAL_REVIEW.json residual_reconciliation record 5: intact classic clauses restored; the defective negation remains provisional.",
+      "classic_projected_loci": [
+        {
+          "marker": "the sin of Israel was not habitual",
+          "normalized_chapter_offset": 1714,
+          "normalized_context": " their spots, while in this imperfect state; for if we say we have no sin, no spot, we deceive ourselves. But the sin of Israel was not habitual, notorious, unrepented sin; which is a certain mark of the children of Satan. They were fools to forsake their mercies "
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Josh.9",
+      "chapter": "Josh.9",
+      "anchor": "Josh.9.3-Josh.9.13",
+      "locator": "two lacunae in the warning about lying and the Gibeonites' story",
+      "previous_review": "Issue #599 and FINAL_REVIEW.json residual_reconciliation record 6: intact classic clauses restored; the two broken clauses remain provisional.",
+      "classic_projected_loci": [
+        {
+          "marker": "We must not do evil that good may themselves",
+          "normalized_chapter_offset": 1066,
+          "normalized_context": "h, 2Co 2:16 . The same sun softens wax and hardens clay. The falsehood of the Gibeonites cannot be justified. We must not do evil that good may themselves to the God of Israel, we have reason to think Joshua would have been directed by the oracle of God to spare their lives"
+        },
+        {
+          "marker": "they were led to say it made of skins",
+          "normalized_chapter_offset": 1295,
+          "normalized_context": "ted by the oracle of God to spare their lives. But when they had once said, \"We are come from a far country,\" they were led to say it made of skins, and their clothes: one lie brings on another, and that a third, and so on. The way of that sin is especially down-hill"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Job.2",
+      "chapter": "Job.2",
+      "anchor": "Job.2.11-Job.2.13",
+      "locator": "truncated exhortation",
+      "previous_review": "Classic projection ends the visit exhortation with 'we must look life'. Modern/French convey a duty of genuine compassion; exact missing wording not established.",
+      "classic_projected_loci": [
+        {
+          "marker": "we must look life",
+          "normalized_chapter_offset": 2678,
+          "normalized_context": " under his professions of godliness. Many look upon it only as a compliment to visit their friends in sorrow; we must look life. And if the example of Job's friends is not enough to lead us to pity the afflicted, let us seek the mind that was in C"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Job.32",
+      "chapter": "Job.32",
+      "anchor": "Job.32.15-Job.32.22",
+      "locator": "corrupt phrase concerning divine wrath",
+      "previous_review": "Classic projection 'Could we set the wrath Lord always before us' is malformed. Modern/French refer to the Lord's mercy and terrors of his wrath; retain provisionally, exact wording unresolved.",
+      "classic_projected_loci": [
+        {
+          "marker": "Could we set the wrath Lord",
+          "normalized_chapter_offset": 1588,
+          "normalized_context": "d, as our Maker, and the more we dread his wrath and justice, the less shall we sinfully fear or flatter men. Could we set the wrath Lord always before us, in his mercies and his terrors, we should not be moved from doing our duty in whatever we are called "
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": {
+        "secondary_digital": "https://ccel.org/ccel/henry/mhcc.xix.xxxii.html",
+        "finding": "CCEL reproduces the same malformed wording; no independent correction found."
+      }
+    },
+    {
+      "id": "R-Job.33",
+      "chapter": "Job.33",
+      "anchor": "Job.33.29-Job.33.33",
+      "locator": "missing object and conditional transition",
+      "previous_review": "Classic projection 'By whatever means we are kept back from the we shall bless the Lord' lacks text. Modern/French refer to being turned away from ruin and gratitude even for painful means. Exact missing object and transition not attested.",
+      "classic_projected_loci": [
+        {
+          "marker": "kept back from the we shall bless",
+          "normalized_chapter_offset": 3507,
+          "normalized_context": " to save them from being for ever miserable, and to bring them to be for ever happy. By whatever means we are kept back from the we shall bless the Lord for them at least, and should bless him for them though they be painful and distressing. Those that perish for"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Job.36",
+      "chapter": "Job.36",
+      "anchor": "Job.36.1-Job.36.4; Job.36.24-Job.36.33",
+      "locator": "duplicated phrase and missing verb",
+      "previous_review": "First section repeats the statement about the true reason for Job's trials; modern/French convey the intelligible statement once. Last section has 'cause the Lord to his face'; French describes sins coming between us and his face, but the missing verb remains unverified.",
+      "classic_projected_loci": [
+        {
+          "marker": "those trials with which he had been pointed out",
+          "normalized_chapter_offset": 671,
+          "normalized_context": "ihu's discourse to the dispute between Job and his friends is plain. It pointed out to Job the true reason of those trials with which he had been pointed out to Job the true reason of those trials with which he had been visited. It taught that God had acted in mercy towards hi"
+        },
+        {
+          "marker": "cause the Lord to his face",
+          "normalized_chapter_offset": 3862,
+          "normalized_context": "t of his countenance, the most blessed light of all, even that light has many a cloud. The clouds of our sins cause the Lord to his face, and hinder the light of his loving-kindness from shining on our souls."
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Ps.4",
+      "chapter": "Ps.4",
+      "anchor": "Ps.4.1-Ps.4.5",
+      "locator": "overlapping duplicate and incomplete confidence clause",
+      "previous_review": "Classic repeats part of the exhortation to await conscience's answer and not excuse sin; the intervening confidence sentence is damaged. Modern/French retain coherent exhortation and confidence in God alone, supported by the closing biblical quotation. Exact missing wording is not attested.",
+      "classic_projected_loci": [
+        {
+          "marker": "All confidence must be pan answer",
+          "normalized_chapter_offset": 1135,
+          "normalized_context": "ave asked conscience a question, be serious, be silent, wait for an answer. Open not the mouth to excuse sin. All confidence must be pan answer. Open not the mouth to excuse sin. All confidence only: therefore, after commanding the sacrifices of righteousness, th"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    },
+    {
+      "id": "R-Ps.18",
+      "chapter": "Ps.18",
+      "anchor": "Ps.18.29-Ps.18.50",
+      "locator": "disordered and incomplete clauses",
+      "previous_review": "Classic projection interleaves seeking release, prayer without reconciliation, and David as a type of Jesus. Modern/French express these coherent themes; exact ordering and missing wording not established. French retains the later classic reconciliation-or-subjection expression.",
+      "classic_projected_loci": [
+        {
+          "marker": "seek release being made through Christ",
+          "normalized_chapter_offset": 3513,
+          "normalized_context": "rrior, whereby he is prepared for the contest, after the example of his victorious Leader. Learn that we must seek release being made through Christ, shall be rejected. In David the type, we behold out of trouble through Christ. The prayer put up, without reconciliati"
+        }
+      ],
+      "status": "historical_witness_required",
+      "diagnostic": null
+    }
+  ],
+  "next": "Obtain images of title/copyright pages and the 24 scoped passages of the Moody printing identified by CrossWire, or establish an independently attested compatible concise edition. Record page numbers, exact diplomatic readings and provenance; do not silently substitute complete-commentary wording. The remaining 10 reference/outline dossiers have separate status."
+}

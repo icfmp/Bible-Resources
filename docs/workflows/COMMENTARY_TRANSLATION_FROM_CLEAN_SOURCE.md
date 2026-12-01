@@ -13,9 +13,9 @@ Before translating, require one explicit, approved **clean-source handoff**:
 - Passing source structure/schema and native SWORD/index/reader evidence, including introductions, headings, verse/range associations, notes, quotations and references.
 - Source reference inventory: every link's **source occurrence identity** and correct, validated destination(s), including notes and references in titles, lists and introductions.
 - Existing editorial decisions (including excluded, deliberately unlinked or intentionally ambiguous citations), plus the original rights and the **separate** rights for distributing a translation.
-- A declared destination-language/style brief and a named source of authority for editorial review.
+- A declared destination-language/style brief and a named source of authority for editorial review. A second witness is optional: when the accepted source is also the authorial authority, use that single pinned source for both passes; do not manufacture a duplicate modernization or require a second edition.
 
-**Gate:** source integrity, source-link accuracy and redistribution/derivative rights are resolved **upstream of this workflow**. If any of these inputs is missing or an actual source defect is discovered, stop and return a **source handoff issue**. Do not silently repair the source inside the translation branch, invent a target or redo the full source-cleaning pipeline.
+**Gate:** source identity, integrity and the rights needed for the planned work are resolved upstream. Distinguish already reviewed and explicitly retained source uncertainties from a new material defect. Queue new defects with exact loci and evidence in the owning source issue; pause the affected unit only when faithful translation is impossible or rights are uncertain. Continue unaffected units. Never silently repair the source, invent a target, or reopen the entire intake. Final redistribution of the derivative still requires its own explicit permission.
 
 The input contract is generic; a CrossWire SWORD `K` entry or an HMCC 0.1.1 module ID is **not** required for other works. The source-specific importer is responsible for yielding a canonical inventory of ordered editorial units and reference occurrences.
 
@@ -61,7 +61,7 @@ Review the translation **against the actual source**, not only against English/F
 - Qualifications and limitations that change the author's claim; the distinction between the author's words and embedded biblical text.
 - Missing source paragraphs, tables, sentences, headings or clauses; any additions introduced for clarity.
 
-A fluent sentence with altered meaning **fails**. Use consistent terminology where context supports it, but do not rigidly force one rendering when it changes the meaning. Fix substantive discrepancies in the target draft, then recheck that whole affected unit. Prefer sampling independent human/editorial comparisons and high-risk passages over pretending an automated checker can certify every nuance. Record any unresolved ambiguity transparently.
+A fluent sentence with altered meaning **fails**. Use consistent terminology where context supports it, but do not rigidly force one rendering when it changes the meaning. Fix substantive discrepancies in the target draft, then recheck that whole affected unit. Perform a complete second semantic pass against the actual authoritative source for every unit; compare high-risk wording directly with the witness where one exists. A same-editor second pass is meaningful editorial evidence, not an independent audit. A separate independent reviewer can sample high-risk passages or review more when requested; do not automatically restart a completed corpus-wide review. Record the owner's acceptance and any deferred independent review explicitly. Record any unresolved ambiguity transparently.
 
 **Calibration:** review a small, diverse pilot (narrative, argument, poetry/allusion, a long entry, an introduction and a reference-dense section); agree on register and level of modernization, then use the same principles across the entire translation. Do not change style ad hoc per chapter.
 
@@ -111,7 +111,7 @@ If the clean source deliberately contains an unlinked or unresolved reference, *
 | --- | --- | --- |
 | **Source pin** | Original clean source SHA and source-unit/occurrence inventory exactly match the accepted handoff | Translation quality |
 | **Coverage** | Every original translatable unit and required introduction/heading/note has one traceable target unit; no unexplained missing units or new material | Correct wording |
-| **Semantic comparison** | All high-risk discrepancies resolved, sampled independent review documented, translation decisions recorded | Full automatic semantic equivalence |
+| **Semantic comparison** | Every unit has a recorded second pass against its authoritative source; substantive discrepancies corrected or explicitly retained with evidence; independent review status stated separately | Full automatic semantic equivalence or an independent audit by the same editor |
 | **Link identity** | Exact **multiset** of source occurrence IDs and destinations equals the target multiset; no phantom link | Correct visual attachment |
 | **Link placement** | Every target occurrence is in the right target unit, component type and **semantic location**; reviewable source→target anchor receipts | GUI click behavior |
 | **Standard markup** | Target OSIS/other standard is schema-valid; correct `annotateRef` section scopes; no dangling placeholders or invalid references | Actual SWORD compilation |
@@ -124,25 +124,65 @@ For a complete handoff, produce a machine-readable **link relocation receipt** w
 
 Inspect the structured target **before** compilation, the compiled OSIS/XML **after** SWORD readback, and actual reader interactions separately. A `diatheke` result can prove native accessibility, but not Xiphos click behavior. If GUI automation is inconclusive, label it `INCONCLUSIVE` or `NOT TESTED`; a human manual check may be explicitly scheduled or authorized separately, without relabeling it PASS.
 
-## 5. Batches and reproducible handoff
+## 5. High-throughput cohorts and durable checkpoints
 
-Use small, meaningful batches (whole chapters or consecutive chapter groups as appropriate), with automatic coverage and source-link checks in every batch. A logical chapter batch must not fragment an individual commentary entry. Prefer sustained batch processing once the pilot is calibrated rather than one manual chat exchange per verse.
+### 5.1 Prepare once; reuse across languages
 
-Suggested persisted records:
+Extract bounded, source-pinned packets **once** for the accepted edition. Prefer JSONL blocks and an index mapping a stable unit ID to file/line or byte range; each record includes structured source, optional authoritative witness/projection, reconstructable boundaries and reference/annotation anchors. A projection is a reading aid, never the source of authority. Pin extractor revision, source digest, order and each packet's content hash. Cache outside the production branch (or disposable workspace); a generated cache is not a second master.
+
+Reuse `scripts/commentary_translation_packets.py` for compatible container-chapter OSIS: its existing `extract`, `check`, `assemble` and `sync` commands were exercised in the concise-commentary translation. It currently accepts two source roles and identical ordered container chapter IDs, checks exact structural signatures with reversible exception receipts, and requires a reviewed header or full template. It is **not yet** a general milestone/verse-pair packetizer, single-source adapter or automatic text-slot reinjector. A one-source edition can use the same pinned source for both roles only if it meets the extractor's actual structural contract; avoid duplicating its full text in the prompt. Inspect the source representation before reusing the tool.
+
+For large works, run extraction in a reproducible repository environment; do not fetch the complete XML through the conversational connector or reread it per cohort. Count actual source words (state tokenizer), source units, paragraphs, references, notes and estimated source/output volume. Record all non-chapter material explicitly, including front matter, book introductions and material between chapter boundaries. Preserve tail text, order, namespaces, empty/paired markers and original scope. Roundtrip a packet without translation and compare the source structure and text before processing the corpus.
+
+### 5.2 Translate content rather than repeatedly generating markup
+
+The preferred improvement for future large translations is a generic text-slot projection/reinjection layer, **to be implemented and regression-tested before adoption**:
+
+- Build a stable ordered slot map from the actual source tree, including translatable element text and tails, headings, note bodies and visible reference labels. Give each slot a source-bound ID, semantic context and source digest; distinguish translatable text from protected identifiers and non-content whitespace.
+- Provide the editor with complete exposition/paragraph context and compact numbered slots. Produce an ordered array or explicit slot-ID-to-translation mapping, not repeated XML. Translate with the whole clause and its inline boundaries in mind; do not treat each inline fragment as an isolated sentence.
+- Reinject through an XML library (never string substitution), preserving tags, attributes, scopes, note/reference identities, namespace and escaping. Reject duplicate, unknown, missing or reordered slot IDs, missing text, leaked placeholders and unapproved structural changes. Preserve source/target attachment semantics, including emphasis around the intended words. Where French syntax requires moving an inline boundary, record a reversible reviewed mapping, not a forced word-by-word rendering.
+- Compare generated fragments against the source signatures, source-to-target link occurrences and contextual anchors. Structural checks cannot detect a missing idea inside a valid slot; the second editorial pass remains mandatory.
+- Until this improvement passes a representative real-source pilot and negative tests, retain the proven direct-OSIS-fragment path; never claim the optimized method has already been validated.
+
+### 5.3 Size cohorts by work, not by chapter count alone
+
+A **cohort** is one actual bounded editorial cycle covering all its declared units, including translation, second pass and automatic structural checks. Loading packets in smaller groups is an I/O subdivision, not another cohort. A cohort of 60 chapters is complete only when all 60 have been translated and reviewed, validated and retained; if interrupted at 31, report 31/60, not a completed cohort of 60.
+
+Start with a diverse pilot and measure actual source words, source+target token demand, longest entry, output capacity, tool response limits and review quality. Increase cohort size gradually only while quality and uninterrupted throughput remain stable. For a concise work, chapter counts are a useful reporting unit. For a full commentary, use a calibrated **source-word budget plus a maximum per-unit token budget**, never blindly copy the concise-work chapter count. Start with a conservative illustrative 10–20k source words only if context/output budget permits; reduce for dense or exceptionally long passages. Increase from measured completed cohorts, not announced quotas. Use smaller semantic units (whole original exposition, or consecutive paragraphs within a long exposition) for exceptionally long chapters; keep original passage ownership and do not split a sentence, quotation, reference, note or paired structure. Track internal units and mark a chapter complete only after all its units and boundary/context checks pass. No invented commentary keys or repeated exposition.
+
+For every group, retrieve source and optional witness together; draft all selected units, compare the actual wording in a separate pass, run structural/occurrence checks, then stage the accepted fragments. Continue groups without pausing for routine approval or at book boundaries. Unresolved substantive source questions belong to a bounded issue queue. Record honest partial results if execution limits intervene. Never compensate for low throughput by summarizing, skipping review or reducing fidelity.
+
+### 5.4 Git and progress: one durable commit per completed cohort
+
+Use the existing edition-local editorial directory:
 
 ```text
-translation/<edition>/
-  README.md                         # Style brief, source pin, rights and decisions
-  manifest.json                     # Units and reference occurrence inventory
-  target/                            # Editable target standard sources
-  audits/                            # Per-batch semantic and structural reports
-  links/                             # Occurrence-to-anchor relocation receipts
-  build/                             # Reproducible build config, no private original
+sources/cleaned/commentaries/<language>/<edition>/
+  <edition>.osis.xml                 # final canonical reviewed master only
+  CLEANUP_MANIFEST.json              # exact source and transformation provenance
+  editorial/
+    TRANSLATION_HANDOFF.json          # pinned source roles, brief and rights
+    progress.json                    # compact authoritative operational ledger
+    manuscripts/                     # reviewed target fragments with stable IDs
+    FINAL_REVIEW.json                # semantic review and explicit restorations
+    STRUCTURAL_REVISIONS.json        # exact reversible revision receipts when needed
+    RECONCILIATION_QUEUE.json         # unresolved or accepted source discrepancies
+    evidence/                        # source-bound final verification receipts
 ```
 
-This is an **illustrative organization**, not a mandatory proprietary data format. Prefer existing repository directories and source standards. Never upload restricted input to public workflows or logs. Keep checksums and concise receipts public only when rights permit.
+These names reflect the proven chapter workflow; adapt the unit names for a different source representation. Do not keep a second canonical master or commit a disposable packet cache into production.
 
-A meaningful checkpoint records: accepted source SHA, precise target coverage, link occurrence coverage and placement status, substantive translation ambiguities, native/reader outcomes, current commit, and next unprocessed batch. A single unreviewed draft is not an accepted translated chapter.
+At cohort start record branch head, source pin, exact ordered unit set, expected count and word budget. Fetch only the selected source packets and necessary manuscript/witness excerpts; never reload the full issue checklist or corpus in the model context. Stage accepted outputs in Git blobs and successive trees based on the previous tree, retaining the provisional tree SHA. A provisional tree is not a durable branch checkpoint: if interruption threatens, commit the completed subset and label it partial. Otherwise, make **one atomic cohort commit** containing manuscripts, verification receipts and updated progress. Move the branch using the expected starting SHA/lease, never overwrite another writer; inspect any conflict before retrying. Read back committed tree/paths and exact counts, then synchronize the issue checklist once per cohort. Do not create a PR for each cohort; use the normal final integration PR.
+
+A compact progress record must identify cohort ID, exact intended/completed IDs and pass status, source SHA, target blob/tree/commit, word count, paragraph/reference/note counts, control results, unresolved decisions and next unit. Counters derive from persisted IDs, not manually estimated progress. Report actual units, words, checks, anomalies, cumulative progress, commit and next point. A full checklist may mirror the ledger, but must never become the input context or sole truth. Existing `sync --progress <ledger>` is dry-run by default; `--apply` requires authenticated GitHub CLI and refuses regressions. Connector execution may perform the same bounded transformation without returning the whole issue body.
+
+### 5.5 Separate fast local checks from final expensive gates
+
+Run cheap fragment structure, slot, occurrence and scope checks in every cohort. Retain the completed two-pass review receipts and source pins. Run the full corpus assembly, coverage, official XSD/BRNP, native SWORD key/alias/text/structure/notes/references comparisons and real reader tests on the complete candidate at appropriate milestones, not after every small group. Invalidate affected results when their source, target or relevant tooling changes; reuse exact hash-bound receipts when nothing changed.
+
+For native presentation, compare ordered text and boundary positions as well as tags, and classify whitespace differences at structural, inline or ordinary-text locations. Check expected markup and absence of unexpected interior boundaries separately. Test actual installed reader content and style spans rather than only a nonempty buffer; link activation, screenshots, Flatpak and alternative readers are separate checks. Record actual outcomes and owner-approved limitations. Never use compiler normalization as permission to edit the manuscript.
+
+Separate final release authorization, rights (including secondary witnesses), exact candidate/payload/ZIP hashes and catalogue verification. A successful build, a workflow-generated branch commit or an approved PR is not a public release. Reuse the repository's existing release validator and publisher; the translation-specific evidence contract in `scripts/reviewed_modern_commentary_rebuild.py` binds source roles, candidate, native corpus, reader, member hashes and explicit authorization. Do not bypass these gates.
 
 ## 6. Completion and publication
 
@@ -150,6 +190,6 @@ The translation is editorially complete only when **all** accepted source units 
 
 Build under a **new SWORD module ID and version**, preserve the original unchanged, include an edition/translator attribution and independently reviewed redistribution rights for the new translated text. Confirm the compiled module's real reader index and the release-plan/catalogue binding. Use the repository's existing [single Release-before-Pages publisher](PUBLISHING.md); never introduce a translation-specific shortcut.
 
-**Lessons retained from HMCC Modern:** produce readable text while protecting doctrinal nuance; use stable source units, not verse-by-verse guesswork; restore citation markup according to the translated **meaningful anchor**, not the source's character position; keep cross-references auditable by individual occurrence; distinguish automated structural proof from human semantic acceptance and actual reader navigation. The source-cleaning, original-source error correction, historical restoration and unusual HMCC-only source experiments were preparation for that particular edition, **not part of this reusable translation procedure**.
+**Lessons retained from the modern-English and French concise-commentary projects:** produce readable text while protecting doctrinal nuance; use stable source units, not verse-by-verse guesswork; restore citation markup according to the translated **meaningful anchor**, not the source's character position; keep cross-references auditable by individual occurrence; distinguish automated structural proof from human semantic acceptance and actual reader navigation. The source-cleaning, original-source error correction, historical restoration and unusual HMCC-only source experiments were preparation for that particular edition, **not part of this reusable translation procedure**.
 
 **Reusable definition of done:** `source accepted → translated in accountable units → meaning reviewed → links reattached one-to-one at correct semantic anchors → standard/native roundtrip passed → real-reader checks recorded → owner/rights/release gates passed`.

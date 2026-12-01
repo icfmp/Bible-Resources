@@ -1,0 +1,15 @@
+{
+  "candidate_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+  "native_evidence_sha256": "740fa2b4798dab3f81e9ad49dd2ad5a45ae2cb3177efbee09bef1c3b59add3e1",
+  "native_raw_corpus_sha256": "bcdba7dacf96b412317658ad6ebd84cf544015b9f5a91b1f1073e61c6dad8f15",
+  "payload_sha256": {
+    "mods.d/ccmh.conf": "34cebc13bc9497dcd7a70a5b8cab260c447cc29b8cefccc49dc09137aa9bc17f",
+    "modules/comments/zcom/ccmh/nt.czs": "1d5cf0a8c1763d522769e405442839771bcecef1d10a0bc619a4cc979433ff62",
+    "modules/comments/zcom/ccmh/nt.czv": "8b705e50aa7c1ab0bee81e89c8190e3af7e46e29846f1f2567c72008fa7a4389",
+    "modules/comments/zcom/ccmh/nt.czz": "702233f890de7e555cb6b1b555226d5f0243c714b10d61270735890655beca5e",
+    "modules/comments/zcom/ccmh/ot.czs": "939b667933cb63165e41d8f202258f5b53a538a5b98f8c42d7685ed8bd8cacbb",
+    "modules/comments/zcom/ccmh/ot.czv": "288f62c863e392d1ed6688aef9b3ffeabada889a0497d621e7e40dfb29ba8504",
+    "modules/comments/zcom/ccmh/ot.czz": "b68a4d623d833cf8ec82072557c99a79d59870d1206f8478fe446ab391049462"
+  },
+  "schema_version": 1
+}

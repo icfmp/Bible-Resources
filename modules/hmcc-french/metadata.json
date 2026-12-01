@@ -1,0 +1,36 @@
+{
+  "canonical_edition_id": "matthew-henry-concise-modern-french-2026",
+  "category": "commentary",
+  "id": "hmcc-french",
+  "index_audit": {
+    "manifest": "config/commentary-rebuilds/hmcc-french.json",
+    "mode": "reviewed_modern_commentary_rebuild"
+  },
+  "language": "fr",
+  "origin": {
+    "publisher": "Bible Resources; original Matthew Henry text via CrossWire",
+    "source_revision": "HMCC Modern 1.0.0 and MHCC classic 1.0.0, exact pinned sources; two separately attributed historical restorations",
+    "url": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC"
+  },
+  "quality": {
+    "edition": "reader_optimized",
+    "reviewed_by": "Bible Resources complete two-pass editorial review; owner accepted on 2026-12-01; technical native and Bible GTK validation; independent third pass deferred",
+    "smoke_key": "Gen 1:1",
+    "status": "approved"
+  },
+  "rights": {
+    "derivatives_allowed": true,
+    "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562",
+    "license": "Copyrighted; Permission to distribute granted by copyright holder",
+    "redistribution_allowed": true,
+    "reviewed_by": "Bible Resources project owner — 2026-12-01; historical public-domain source statements retained"
+  },
+  "schema_version": 1,
+  "sword_id": "CCMH",
+  "title": {
+    "en": "Matthew Henry's Concise Commentary (French)",
+    "fr": "Commentaire Concis de Matthew Henry"
+  },
+  "versification": "KJV",
+  "version": "1.0.0"
+}

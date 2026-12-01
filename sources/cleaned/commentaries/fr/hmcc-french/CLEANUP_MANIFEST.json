@@ -1,0 +1,32 @@
+{
+  "approved_source_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+  "assembly": "Exact reviewed CCMH_CANDIDATE.osis.xml moved to canonical path; no source-byte change.",
+  "authorial_witness": {
+    "bytes": 7157453,
+    "edition": "MHCC classic 1.0.0",
+    "git_blob": "7ee8dc3fc0bb52dce4853e70170954a4fc4c8354",
+    "path": "sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml",
+    "sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e"
+  },
+  "drafting_source": {
+    "bytes": 5596387,
+    "edition": "HMCC Modern 1.0.0",
+    "git_blob": "5a060fe516d9715e868f27e315be3981ac6eb215",
+    "path": "sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml",
+    "sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38"
+  },
+  "editorial_receipts": [
+    "editorial/FINAL_REVIEW.json",
+    "editorial/RECONCILIATION_QUEUE.json",
+    "editorial/CCMH_NATIVE_VALIDATION.json"
+  ],
+  "historical_source_unchanged": true,
+  "language": "fr",
+  "owner_approval": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562",
+  "resource_id": "hmcc-french",
+  "schema_version": 1,
+  "source_bytes": 6451443,
+  "status": "exact_owner_authorized_translation_master",
+  "translated_chapters": 1189,
+  "type": "commentary"
+}

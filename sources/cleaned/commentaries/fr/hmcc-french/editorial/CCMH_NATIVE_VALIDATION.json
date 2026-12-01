@@ -1,0 +1,1313 @@
+{
+  "schema_version": 1,
+  "status": "technical_candidate_compiled_native_containment_and_key_parity_verified_not_release_approved",
+  "source_candidate": {
+    "path": "CCMH_CANDIDATE.osis.xml",
+    "sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+    "bytes": 6451443
+  },
+  "run": {
+    "url": "https://github.com/icfmp/Bible-Resources/actions/runs/46537853989",
+    "id": 46537853989,
+    "job_id": 142268455705,
+    "commit": "7fae7bbe37ac4f068fad534f49e73fbb5df6374a",
+    "conclusion": "success"
+  },
+  "compiler": {
+    "version": "SWORD 1.9.0 (Ubuntu package 1.9.0+dfsg-8build2)",
+    "command": "osis2mod <isolated zCom directory> <exact CCMH candidate OSIS> -z z -b 3",
+    "direct_source_compilation": true,
+    "compiler_projection_changed": false,
+    "driver": "zCom",
+    "versification": "KJV",
+    "license_metadata": "Private",
+    "module_id": "CCMH",
+    "candidate_version": "0.0.0",
+    "members": [
+      {
+        "path": "mods.d/ccmh.conf",
+        "bytes": 258,
+        "sha256": "d63fd2dad5997616af3fcb328e6f0ebb108d006e9bf5b58e720d736d3bcd4fc0"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/nt.czs",
+        "bytes": 3456,
+        "sha256": "1d5cf0a8c1763d522769e405442839771bcecef1d10a0bc619a4cc979433ff62"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/nt.czv",
+        "bytes": 82460,
+        "sha256": "8b705e50aa7c1ab0bee81e89c8190e3af7e46e29846f1f2567c72008fa7a4389"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/nt.czz",
+        "bytes": 1244777,
+        "sha256": "702233f890de7e555cb6b1b555226d5f0243c714b10d61270735890655beca5e"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/ot.czs",
+        "bytes": 11628,
+        "sha256": "939b667933cb63165e41d8f202258f5b53a538a5b98f8c42d7685ed8bd8cacbb"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/ot.czv",
+        "bytes": 241150,
+        "sha256": "288f62c863e392d1ed6688aef9b3ffeabada889a0497d621e7e40dfb29ba8504"
+      },
+      {
+        "path": "modules/comments/zcom/ccmh/ot.czz",
+        "bytes": 3073600,
+        "sha256": "b68a4d623d833cf8ec82072557c99a79d59870d1206f8478fe446ab391049462"
+      }
+    ],
+    "total_payload_bytes": 4657329
+  },
+  "osis": {
+    "status": "assembled_not_release_approved",
+    "commit": "7fae7bbe37ac4f068fad534f49e73fbb5df6374a",
+    "chapter_count": 1189,
+    "chapter_content_readback_matches": 1189,
+    "bytes": 6451443,
+    "sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+    "osis_work": "CCMH",
+    "commentary_sections": 4049,
+    "active_reference_elements": 1217,
+    "notes": 73,
+    "publication": false
+  },
+  "schema": {
+    "official_xsd_valid": true,
+    "schema_sha256": "bee01a2e957e9128a60328639761922b7aa701edad5efa5c8e885f762ff1baa2",
+    "error_count": 0,
+    "error_types": {},
+    "first_error_lines": [],
+    "publication": false
+  },
+  "native": {
+    "expected_verse_keys": 28792,
+    "actual_verse_keys": 28792,
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "missing_key_samples": [],
+    "extra_key_samples": [],
+    "native_intro_keys": 1255,
+    "native_top_keys": 2,
+    "native_raw_corpus_sha256": "bcdba7dacf96b412317658ad6ebd84cf544015b9f5a91b1f1073e61c6dad8f15",
+    "unique_raw_bodies": 5305,
+    "unparseable_unique_raw_bodies": 0,
+    "sections": 4049,
+    "intro_and_outline_blocks": 1250,
+    "expected_adjacent_range_links": 24742,
+    "native_adjacent_range_links_missing": 0,
+    "missing_alias_samples": [],
+    "checks": {
+      "section_text_pass": 4049,
+      "section_reference_pass": 4049,
+      "section_note_pass": 4049,
+      "intro_text_pass": 1250,
+      "intro_reference_pass": 1250,
+      "intro_note_pass": 1250
+    },
+    "failure_counts": {},
+    "failure_samples": [],
+    "publication": false,
+    "whitespace_insensitive_substring_and_ordered_reference_note_containment_only": true
+  },
+  "reader": {
+    "diatheke_samples": [
+      {
+        "key": "Genesis 1:1",
+        "bytes": 1758,
+        "sha256": "74269f32adbb80793d64d095463076916347ecbf26a22757b71446c61e5af14f",
+        "nontrivial": true
+      },
+      {
+        "key": "Genesis 17:27",
+        "bytes": 1381,
+        "sha256": "f11cd6c4b99aad34cdf80f189106c44da75d004b14324b69be5c5dd2c2862ffe",
+        "nontrivial": true
+      },
+      {
+        "key": "Leviticus 19:37",
+        "bytes": 4328,
+        "sha256": "f4e152b55302392bcaf5e0500d86eef0767721450a484ce6c44cc199b87c6315",
+        "nontrivial": true
+      },
+      {
+        "key": "Psalms 108:13",
+        "bytes": 1054,
+        "sha256": "4934c8b812dce9133c2c5476156e0e5a52058d56b232daefbe18d0bc609251a5",
+        "nontrivial": true
+      },
+      {
+        "key": "Matthew 13:24",
+        "bytes": 1573,
+        "sha256": "30cc6fa175e19835ce0f8bab22e9880cd939b9dcf06a4f2db2cf3c01d3a11962",
+        "nontrivial": true
+      },
+      {
+        "key": "Matthew 13:36",
+        "bytes": 1573,
+        "sha256": "d32bb31a9efc266753e570adf1d5b44643c184a3b58da3d291430812318698a5",
+        "nontrivial": true
+      },
+      {
+        "key": "John 20:30",
+        "bytes": 481,
+        "sha256": "ed730b7480385d460bd92c6c14dd964df20e68891a93ce86ea51fa69583cfd4d",
+        "nontrivial": true
+      },
+      {
+        "key": "Revelation 22:21",
+        "bytes": 1637,
+        "sha256": "4514f0bd0789353b47e13a2f6781e65e83557fd9a60271f31ac88af5d3f362d4",
+        "nontrivial": true
+      }
+    ],
+    "gui_reader_verified": false,
+    "publication": false
+  },
+  "limitations": [
+    "All occupied K keys independently enumerated with native commentary index and raw inspector. Native adjacent link checks use actual isLinked. Full source text is checked as whitespace-insensitive containment at every expected verse key, not exact punctuation-and-spacing equality or absence of all extra native markup.",
+    "References and note type/body are checked for ordered containment at each expected source section or introduction/outline. This is not exhaustive attribute/formatting equivalence or GUI note-link activation. Native introduction/top slots are observed, not all independently certified for ownership.",
+    "Eight diatheke sample reads are nontrivial, not independent exact-text comparisons or actual Xiphos/Bible/AndBible GUI acceptance.",
+    "The seven native module members were compiled and hashed in a disposable runner. No binary archive retained or uploaded and no rights or release approval inferred.",
+    "Independent semantic editorial audit, ten reference/outline dossiers, 24 historical witness dossiers, occurrence and formatting completeness, registry regeneration, real reader QA and publication authorization remain pending."
+  ],
+  "publication": false,
+  "followup_exact_markup_screen": {
+    "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46538963229",
+    "tested_commit": "0bc54b8411e65ccc2eaddc85ff5e5aac35737d36",
+    "job_id": 142272317723,
+    "workflow_conclusion": "failure",
+    "native_screen": {
+      "source_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+      "native_sha256": "bcdba7dacf96b412317658ad6ebd84cf544015b9f5a91b1f1073e61c6dad8f15",
+      "counts": {
+        "intro_units": 1250,
+        "intro_exact_text_containment_pass": 797,
+        "intro_exact_inner_markup_order_pass": 678,
+        "intro_same_body_text_no_prefix_suffix_pass": 682,
+        "section_units": 4049,
+        "section_exact_text_containment_pass": 2790,
+        "section_exact_inner_markup_order_pass": 0,
+        "section_same_body_text_no_prefix_suffix_pass": 2779
+      },
+      "failed_screen_counts": {
+        "intro_exact_text_containment": 453,
+        "intro_exact_inner_markup_order": 572,
+        "intro_same_body_text_no_prefix_suffix": 568,
+        "section_exact_text_containment": 1259,
+        "section_exact_inner_markup_order": 4049,
+        "section_same_body_text_no_prefix_suffix": 1270
+      },
+      "source_descendant_occurrences_by_tag": {
+        "title": 5302,
+        "p": 40443,
+        "hi": 15599,
+        "table": 1035,
+        "row": 4373,
+        "cell": 8746,
+        "reference": 1217,
+        "seg": 11,
+        "note": 73
+      },
+      "units_with_exact_tag_subsequence_difference": {
+        "p": 4252,
+        "table": 369,
+        "row": 1
+      },
+      "samples": [
+        {
+          "chapter": "Gen.1",
+          "source_child": 0,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 0,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 0,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 1,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 1,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 1,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 2,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 2,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 2,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 3,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 3,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 3,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 4,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 4,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 4,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 5,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 5,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 5,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 6,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 6,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 6,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 7,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 7,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 7,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 8,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 8,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 8,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 9,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 9,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.1",
+          "source_child": 9,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 0,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 0,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 0,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 1,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 1,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 1,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 2,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 2,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 2,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 3,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 3,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 3,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 4,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 4,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 4,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 5,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 5,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 5,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 6,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 6,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.2",
+          "source_child": 6,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 0,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 0,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 0,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 1,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 1,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 1,
+          "check": "same_body_text_no_prefix_suffix"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 2,
+          "check": "exact_text_containment"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 2,
+          "check": "exact_inner_markup_order"
+        },
+        {
+          "chapter": "Gen.3",
+          "source_child": 2,
+          "check": "same_body_text_no_prefix_suffix"
+        }
+      ],
+      "publication": false,
+      "limitations": "Strict interior text and ordered descendant containment; strips only outer text whitespace. Native serialization differences and milestone conversion can cause mismatches. Does not prove exact introduction ownership, absence of extra markup, HTML or GUI appearance. Diagnostic, not release approval."
+    },
+    "xiphos": {
+      "dependencies_installed": true,
+      "main_window_detected": false,
+      "passages_verified": 0,
+      "failure": "Xiphos main window not visible",
+      "classification": "reader harness startup failure, no CCMH rendering result"
+    },
+    "next_implementation_commit": "a8f766a113868659566601af1849418ca4ec4be4",
+    "next": "Boundary position diagnostic and exact Bible source-build GTK candidate test. Preserve existing source and remaining editorial and rights gates."
+  },
+  "followup_boundaries_and_bible": {
+    "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46539441496",
+    "tested_commit": "a8f766a113868659566601af1849418ca4ec4be4",
+    "job_id": 142273954779,
+    "workflow_conclusion": "failure",
+    "native_boundary_screen": {
+      "native_sha256": "bcdba7dacf96b412317658ad6ebd84cf544015b9f5a91b1f1073e61c6dad8f15",
+      "counts": {
+        "intro_units": 1250,
+        "intro_unique_compact_text_pass": 1250,
+        "intro_paragraph_boundary_containment_pass": 1250,
+        "intro_table_boundary_containment_pass": 1250,
+        "intro_exact_internal_whitespace_pass": 797,
+        "section_units": 4049,
+        "section_unique_compact_text_pass": 4049,
+        "section_paragraph_boundary_containment_pass": 4049,
+        "section_table_boundary_containment_pass": 4049,
+        "section_exact_internal_whitespace_pass": 2790
+      },
+      "samples": [
+        [
+          "Gen.1",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          4,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          5,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          6,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          7,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          8,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          9,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          4,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          5,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          6,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          4,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          5,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          6,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          7,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          4,
+          "exact_internal_whitespace"
+        ]
+      ],
+      "limitation": "Matched unique compact text and source boundary occurrence containment only; no extra marker exclusion or ownership guarantee. Exact interior whitespace is a separate check. No source modification or publication."
+    },
+    "bible_reader": {
+      "app_commit": "fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a",
+      "samples": [
+        {
+          "reference": "Gen.1.1",
+          "sha256": "b0ce79f165e75cdef3a6899d9634baceee3142e12e31a4588a3da5b755975495",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Gen.17.27",
+          "sha256": "4c0d6346f577b64986dd104ce89d1690f9e88abb3e717b3aea0f0b8936d08b9a",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Lev.19.37",
+          "sha256": "65772f91e9214db1dead35bcc6f3d906adc8bb74194c905aa5e583f13f5eeccf",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Ps.108.13",
+          "sha256": "695d92dc5c6a9936b7fef241dd22ef01db01682edf83e5a58f10d7460737400c",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Matt.13.24",
+          "sha256": "7dd8d86f1debe04657b2ca9dad3cac0665dc4ba2f10727cf73692232b7b0bd91",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Matt.13.36",
+          "sha256": "7dd8d86f1debe04657b2ca9dad3cac0665dc4ba2f10727cf73692232b7b0bd91",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "John.20.30",
+          "sha256": "9a8e1cc8ab40e278bd72312cce82b7d9e056dbf85b4ad2208236d128e6917980",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Rev.22.21",
+          "sha256": "6762d08b8355cd4baba374eb51ec3ace114ca633200ed06cdb4668c707664795",
+          "gtk_buffer_nonempty": true
+        }
+      ],
+      "source_build_real_gtk": true,
+      "packaged_flatpak_verified": false,
+      "actual_link_clicks_verified": false,
+      "publication": false
+    },
+    "xiphos": {
+      "dependencies_installed": true,
+      "main_window_detected": false,
+      "passages_verified": 0,
+      "failure": "Xiphos main window not visible",
+      "startup_log_counts": {
+        "error": 0,
+        "warning": 0,
+        "critical": 1,
+        "display": 0,
+        "webkit": 0,
+        "module": 0,
+        "failed": 1
+      }
+    },
+    "source_changed": false,
+    "publication": false,
+    "next": "Classify whitespace differences at structural/inline/plain positions and detect unexpected interior boundary events; improve Xiphos environment diagnostic and retry without declaring a module defect."
+  },
+  "owner_reader_acceptance": {
+    "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46540080104",
+    "tested_commit": "310d1a1c0ccc5fd36ec1abdf4523f4ae085d995b",
+    "job_id": 142276163075,
+    "workflow_conclusion": "success",
+    "native_boundary_screen": {
+      "native_sha256": "bcdba7dacf96b412317658ad6ebd84cf544015b9f5a91b1f1073e61c6dad8f15",
+      "counts": {
+        "intro_units": 1250,
+        "intro_unique_compact_text_pass": 1250,
+        "intro_paragraph_boundary_containment_pass": 1250,
+        "intro_table_boundary_containment_pass": 1250,
+        "intro_exact_internal_whitespace_pass": 797,
+        "section_units": 4049,
+        "section_unique_compact_text_pass": 4049,
+        "section_paragraph_boundary_containment_pass": 4049,
+        "section_table_boundary_containment_pass": 4049,
+        "section_exact_internal_whitespace_pass": 2790
+      },
+      "samples": [
+        [
+          "Gen.1",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          4,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          5,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          6,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          7,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          8,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          9,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          4,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          5,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          6,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          4,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          5,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          6,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          7,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          4,
+          "exact_internal_whitespace"
+        ]
+      ],
+      "limitation": "Matched unique compact text and source boundary occurrence containment only; no extra marker exclusion or ownership guarantee. Exact interior whitespace is a separate check. No source modification or publication."
+    },
+    "bible_reader": {
+      "app_commit": "fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a",
+      "samples": [
+        {
+          "reference": "Gen.1.1",
+          "sha256": "b0ce79f165e75cdef3a6899d9634baceee3142e12e31a4588a3da5b755975495",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Gen.17.27",
+          "sha256": "4c0d6346f577b64986dd104ce89d1690f9e88abb3e717b3aea0f0b8936d08b9a",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Lev.19.37",
+          "sha256": "65772f91e9214db1dead35bcc6f3d906adc8bb74194c905aa5e583f13f5eeccf",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Ps.108.13",
+          "sha256": "695d92dc5c6a9936b7fef241dd22ef01db01682edf83e5a58f10d7460737400c",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Matt.13.24",
+          "sha256": "7dd8d86f1debe04657b2ca9dad3cac0665dc4ba2f10727cf73692232b7b0bd91",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Matt.13.36",
+          "sha256": "7dd8d86f1debe04657b2ca9dad3cac0665dc4ba2f10727cf73692232b7b0bd91",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "John.20.30",
+          "sha256": "9a8e1cc8ab40e278bd72312cce82b7d9e056dbf85b4ad2208236d128e6917980",
+          "gtk_buffer_nonempty": true
+        },
+        {
+          "reference": "Rev.22.21",
+          "sha256": "6762d08b8355cd4baba374eb51ec3ace114ca633200ed06cdb4668c707664795",
+          "gtk_buffer_nonempty": true
+        }
+      ],
+      "source_build_real_gtk": true,
+      "packaged_flatpak_verified": false,
+      "actual_link_clicks_verified": false,
+      "publication": false
+    },
+    "xiphos": "Owner explicitly discontinued further testing; no Xiphos compatibility claim.",
+    "publication": false,
+    "limitations": "Exact spacing differences remain; Bible source-build GTK matched active native entry and nonempty buffer, not yet actual visible styling, link clicks, or packaged Flatpak. No independent editorial or legal acceptance."
+  },
+  "followup_whitespace_and_gtk_styles": {
+    "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46540312469",
+    "tested_commit": "ca2b1dd7a14d25643f21a2bbf6aafb59a977666e",
+    "job_id": 142276953872,
+    "workflow_conclusion": "success",
+    "native_boundary_screen": {
+      "native_sha256": "bcdba7dacf96b412317658ad6ebd84cf544015b9f5a91b1f1073e61c6dad8f15",
+      "counts": {
+        "intro_units": 1250,
+        "intro_unique_compact_text_pass": 1250,
+        "intro_paragraph_boundary_containment_pass": 1250,
+        "intro_table_boundary_containment_pass": 1250,
+        "intro_exact_internal_whitespace_pass": 797,
+        "intro_exact_interior_boundaries_pass": 1250,
+        "section_units": 4049,
+        "section_unique_compact_text_pass": 4049,
+        "section_paragraph_boundary_containment_pass": 4049,
+        "section_table_boundary_containment_pass": 4049,
+        "section_exact_internal_whitespace_pass": 2790,
+        "section_exact_interior_boundaries_pass": 4049
+      },
+      "samples": [
+        [
+          "Gen.1",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          4,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          5,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          6,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          7,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          8,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.1",
+          9,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          4,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          5,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.2",
+          6,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          4,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          5,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          6,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.3",
+          7,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          0,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          1,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          2,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          3,
+          "exact_internal_whitespace"
+        ],
+        [
+          "Gen.4",
+          4,
+          "exact_internal_whitespace"
+        ]
+      ],
+      "whitespace_gaps_by_source_location": {
+        "structural": 15299,
+        "ordinary_text": 1
+      },
+      "whitespace_transitions": {
+        "structural:line_or_tab->space": 14924,
+        "structural:line_or_tab->multiple_spaces": 375,
+        "ordinary_text:multiple_spaces->space": 1
+      },
+      "units_with_whitespace_differences_by_location": {
+        "intro:structural": 453,
+        "section:structural": 1258,
+        "section:ordinary_text": 1
+      },
+      "nonstructural_gap_samples": [
+        [
+          "Titus.2",
+          3,
+          "ordinary_text"
+        ]
+      ],
+      "limitation": "Matched unique compact text and source boundary occurrence containment only; interior boundary equality excludes shared endpoint positions. Gap counts are over distinct matched native bodies per unit, not verse aliases. No ownership guarantee. Exact interior whitespace is a separate check. No source modification or publication."
+    },
+    "bible_reader": {
+      "app_commit": "fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a",
+      "samples": [
+        {
+          "reference": "Gen.1.1",
+          "sha256": "b0ce79f165e75cdef3a6899d9634baceee3142e12e31a4588a3da5b755975495",
+          "gtk_buffer_nonempty": true,
+          "gtk_section_matches_document": true,
+          "gtk_style_spans_verified": {
+            "paragraph-space": 10,
+            "hidden": 2,
+            "italic": 1,
+            "heading": 1
+          }
+        },
+        {
+          "reference": "Gen.17.27",
+          "sha256": "4c0d6346f577b64986dd104ce89d1690f9e88abb3e717b3aea0f0b8936d08b9a",
+          "gtk_buffer_nonempty": true,
+          "gtk_section_matches_document": true,
+          "gtk_style_spans_verified": {
+            "paragraph-space": 13,
+            "heading": 1
+          }
+        },
+        {
+          "reference": "Lev.19.37",
+          "sha256": "65772f91e9214db1dead35bcc6f3d906adc8bb74194c905aa5e583f13f5eeccf",
+          "gtk_buffer_nonempty": true,
+          "gtk_section_matches_document": true,
+          "gtk_style_spans_verified": {
+            "paragraph-space": 39,
+            "hidden": 28,
+            "bold": 14,
+            "heading": 1
+          }
+        },
+        {
+          "reference": "Ps.108.13",
+          "sha256": "695d92dc5c6a9936b7fef241dd22ef01db01682edf83e5a58f10d7460737400c",
+          "gtk_buffer_nonempty": true,
+          "gtk_section_matches_document": true,
+          "gtk_style_spans_verified": {
+            "paragraph-space": 9,
+            "hidden": 12,
+            "bold": 6,
+            "heading": 1
+          }
+        },
+        {
+          "reference": "Matt.13.24",
+          "sha256": "7dd8d86f1debe04657b2ca9dad3cac0665dc4ba2f10727cf73692232b7b0bd91",
+          "gtk_buffer_nonempty": true,
+          "gtk_section_matches_document": true,
+          "gtk_style_spans_verified": {
+            "paragraph-space": 15,
+            "hidden": 10,
+            "bold": 5,
+            "heading": 1
+          }
+        },
+        {
+          "reference": "Matt.13.36",
+          "sha256": "7dd8d86f1debe04657b2ca9dad3cac0665dc4ba2f10727cf73692232b7b0bd91",
+          "gtk_buffer_nonempty": true,
+          "gtk_section_matches_document": true,
+          "gtk_style_spans_verified": {
+            "paragraph-space": 15,
+            "hidden": 10,
+            "bold": 5,
+            "heading": 1
+          }
+        },
+        {
+          "reference": "John.20.30",
+          "sha256": "9a8e1cc8ab40e278bd72312cce82b7d9e056dbf85b4ad2208236d128e6917980",
+          "gtk_buffer_nonempty": true,
+          "gtk_section_matches_document": true,
+          "gtk_style_spans_verified": {
+            "paragraph-space": 3,
+            "hidden": 4,
+            "bold": 2,
+            "heading": 1
+          }
+        },
+        {
+          "reference": "Rev.22.21",
+          "sha256": "6762d08b8355cd4baba374eb51ec3ace114ca633200ed06cdb4668c707664795",
+          "gtk_buffer_nonempty": true,
+          "gtk_section_matches_document": true,
+          "gtk_style_spans_verified": {
+            "paragraph-space": 15,
+            "hidden": 12,
+            "bold": 6,
+            "heading": 1
+          }
+        }
+      ],
+      "source_build_real_gtk": true,
+      "packaged_flatpak_verified": false,
+      "actual_link_clicks_verified": false,
+      "publication": false
+    },
+    "ordinary_whitespace_observation": {
+      "chapter": "Titus.2",
+      "source_child_zero_based": 3,
+      "scope": "Titus.2.11-Titus.2.15",
+      "manuscript": "manuscripts/Titus.2.xml",
+      "source_fragment": "sur elles  et plus",
+      "native_transformation": "multiple_spaces->space",
+      "classification": "single source double ASCII space in ordinary text; stock compiler normalizes to one space; retain manuscript unchanged"
+    },
+    "publication": false,
+    "limitations": "Exact interior paragraph/table boundaries exclude shared endpoint offsets. GTK sample verifies actual section buffer and selected expected style spans, not independent visual inspection or absence of all extra style tags. No reference click or packaged Flatpak claim."
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "status": "editorial_work_in_progress",
+  "tracking_issue": 587,
+  "target_language": "fr",
+  "provisional_edition_id": "hmcc-french",
+  "baseline_commit": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "translation_source": {
+    "edition": "HMCC Modern 1.0.0",
+    "path": "sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml",
+    "git_blob": "5a060fe516d9715e868f27e315be3981ac6eb215",
+    "sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+    "bytes": 5596387
+  },
+  "editorial_witness": {
+    "edition": "MHCC classic 1.0.0",
+    "path": "sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml",
+    "git_blob": "7ee8dc3fc0bb52dce4853e70170954a4fc4c8354",
+    "sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+    "bytes": 7157453
+  },
+  "verification": "Both complete UTF-8 blob contents hashed and matched declared SHA-256 and byte lengths. Modern internal OSIS header retains historical preview wording; published identity follows manifest and metadata. Do not edit source header in translation work.",
+  "rights": "Modern metadata allows derivatives; project owner requested French translation. French distribution rights and attribution must be separately recorded before release.",
+  "policy": "Natural contemporary French, complete semantic transfer, direct comparison against classic witness; preserve modern editorial structure and exact reference destinations. No silent source correction. No release approval. Owner clarification #587: classic witness governs Henry's theology and meaning; restore documented omissions or distortions in French and link modern correction issues. Revisit earlier discrepancies before final acceptance.",
+  "versification": "KJV",
+  "source_unit_inventory": "pending full corpus inventory; chapter-local source structure read directly",
+  "manuscript_format": "OSIS chapter fragments; introductions and outline retained at their source placement",
+  "first_checkpoint": {
+    "chapter": "Gen.1",
+    "translation": "complete",
+    "editorial_audit": "complete (same editor, separate comparison against classic, not independent human review)",
+    "manuscript_commit": "788a292d34b06df89508f789186897e7d5702f04",
+    "paragraphs": 62,
+    "commentary_sections": 8,
+    "outline_rows": 9,
+    "inline_reference_destinations": [
+      "1John.5.20",
+      "Eccl.7.29"
+    ],
+    "book_introduction": "translated and reviewed",
+    "audit_notes": [
+      "Preserved classical empty/confused creation and evil works rather than strengthening the statement to metaphysical nothingness.",
+      "Preserved grace, temporal mercies, the power of providence, the ordering of affections, and the Trinitarian purpose of creation.",
+      "Maintained quoted Scripture and both exact reference destinations at their source semantic anchors."
+    ],
+    "technical_validation": "not performed; simple chapter structure counts only",
+    "next": "Gen.2"
+  },
+  "latest_checkpoint": {
+    "chapter": "Gen.15",
+    "translation": "complete",
+    "editorial_audit": "complete (same editor, direct comparison with classic, not independent human review)",
+    "manuscript_commit": "20d6c19b1a3e25e021c183ef1d0a2d7a89f32b15",
+    "paragraphs": 54,
+    "commentary_sections": 5,
+    "outline_rows": 6,
+    "inline_reference_destinations": [
+      "Rom.4.24",
+      "Jer.34.18",
+      "Jer.34.19",
+      "Ps.50.5"
+    ],
+    "audit_notes": [
+      "Preserved the contrast between complaining of God and to God, justification by faith in the person and work of Christ, forgiveness through faith in his blood, distinctions in the vision, and qualified interpretation of the sacrificial sign.",
+      "All source tags, attributes and reference occurrences checked in sequence."
+    ],
+    "technical_validation": "chapter-local markup equality for all three chapters; no schema validation, SWORD compilation or reader tests",
+    "next": "Gen.16"
+  },
+  "previous_checkpoint": {
+    "chapter": "Gen.12",
+    "translation": "complete",
+    "editorial_audit": "complete (same editor, direct comparison with classic, not independent human review)",
+    "manuscript_commit": "cb67b3cedf987f71f6c0f9d22f5e02bf82ea4b1d",
+    "paragraphs": 70,
+    "commentary_sections": 4,
+    "outline_rows": 5,
+    "inline_reference_destinations": [
+      "Heb.11.8",
+      "Heb.11.16",
+      "Heb.11.13",
+      "Heb.11.14"
+    ],
+    "audit_notes": [
+      "Preserved the six promises, Christ as the greatest blessing, the grafting metaphor, perseverance, family worship, and the critique of Abram's deceptive conduct.",
+      "Retained the source-only quarantined Hebrews 13:14 text and both approved editorial correction links as distinct note types; translated the note labels without activating the quarantined target or rewriting the source.",
+      "The French rendering follows modern paragraph boundaries and all modern tags, attributes and reference occurrences were checked in sequence."
+    ],
+    "technical_validation": "chapter-local markup equality for both chapters; no schema validation, SWORD compilation or reader tests",
+    "next": "Gen.13"
+  },
+  "batch_checkpoints": [
+    {
+      "chapter": "Gen.4",
+      "translation": "complete",
+      "editorial_audit": "complete (same editor, direct comparison with classic, not independent human review)",
+      "manuscript_commit": "1b8efe29131dba557e6e5f203cf16806515e982c",
+      "paragraphs": 91,
+      "commentary_sections": 5,
+      "outline_rows": 6,
+      "inline_reference_destinations": [
+        "Jer.6.16",
+        "Heb.11.4",
+        "Rev.3.20",
+        "1John.3.12"
+      ],
+      "audit_notes": [
+        "Retained the hypothetical identification of Cain as the promised Seed, possible sin-offering interpretation of Genesis 4:7, acceptance through faith, and distinction between God's mercy and the right of firstborn.",
+        "Preserved Cain's impenitence, Abel's atoning-sacrifice witness, the qualified interpretation of Nod, marriage teaching, and the distinction between public profession and profane life."
+      ]
+    },
+    {
+      "chapter": "Gen.6",
+      "translation": "complete",
+      "editorial_audit": "complete (same editor, direct comparison with classic, not independent human review)",
+      "manuscript_commit": "d8eb9c315a58e8337fddb20643a7d06ed291f92d",
+      "paragraphs": 91,
+      "commentary_sections": 4,
+      "outline_rows": 5,
+      "inline_reference_destinations": [
+        "Ps.25.14"
+      ],
+      "audit_notes": [
+        "Preserved the anthropomorphic language concerning God's regret and the explicit denial of divine change or unhappiness; Noah's justification by faith and subsequent holiness; the distinction between the covenant of providence and the covenant of grace; and conditional wording about benefits of parental piety.",
+        "Retained the modern edition's attribution of the historical size comparison to Henry, without updating his measurement or treating it as a verified modern fact."
+      ]
+    },
+    {
+      "chapter": "Gen.8",
+      "translation": "complete",
+      "editorial_audit": "complete (same editor, direct comparison with classic, not independent human review)",
+      "manuscript_commit": "1f7ec789278f1dacd92529ebef0f8b3ae0896f32",
+      "paragraphs": 48,
+      "commentary_sections": 4,
+      "outline_rows": 5,
+      "inline_reference_destinations": [
+        "Ps.116.7",
+        "Gen.8.13-Gen.8.19"
+      ],
+      "audit_notes": [
+        "Preserved divine justice, gradual deliverance, Christ as rest, conditional protection, typology of sacrifice and inherited sin. Retained the modern source's treatment of the classic duplicated dove sentence and the explicitly linked section heading."
+      ]
+    },
+    {
+      "chapter": "Gen.9",
+      "translation": "complete",
+      "editorial_audit": "complete (same editor, direct comparison with classic, not independent human review)",
+      "manuscript_commit": "14180c69129b9ab08e1d874aaad0349480845501",
+      "paragraphs": 66,
+      "commentary_sections": 5,
+      "outline_rows": 6,
+      "inline_reference_destinations": [
+        "Rom.13.4",
+        "Luke.21.34",
+        "1Pet.4.8"
+      ],
+      "audit_notes": [
+        "Preserved the modern edition's attributed historical interpretation of Canaan and Africa, its explicit rejection of enslaving Black Africans and its condemnation of slaveholders. This historically dated interpretation remains Henry's claim, not an independently verified historical or theological endorsement. Do not silently rewrite the accepted modern source.",
+        "Preserved the attributed capital punishment position, fallen humanity's remaining image of God, the covenant seal, dependence on grace, Christ's human descent and Jewish/Gentile unity."
+      ]
+    },
+    {
+      "chapter": "Gen.11",
+      "translation": "complete",
+      "editorial_audit": "complete (same editor, direct comparison with classic, not independent human review)",
+      "manuscript_commit": "f3b7f63257d9e27f555e5b56c2ff6d5c56328d05",
+      "paragraphs": 54,
+      "commentary_sections": 4,
+      "outline_rows": 5,
+      "inline_reference_destinations": [],
+      "audit_notes": [
+        "Preserved the need for the sanctifying grace of the Holy Spirit, divine justice and mercy, qualified speculation about language disputes, and the contrast between reaching Haran and entering the kingdom. No new links introduced."
+      ]
+    },
+    {
+      "chapter": "Gen.13",
+      "translation": "complete",
+      "editorial_audit": "complete (same editor, direct comparison with classic, not independent human review)",
+      "manuscript_commit": "788c34eeb49debd2f743198df937e72ddbb3e258",
+      "paragraphs": 57,
+      "commentary_sections": 4,
+      "outline_rows": 5,
+      "inline_reference_destinations": [
+        "Hab.2.6",
+        "Prov.10.22",
+        "Mark.10.23",
+        "Mark.10.24",
+        "Ezek.16.49"
+      ],
+      "audit_notes": [
+        "Preserved the distinction between wealth as a burden and prosperity used wisely, Abram's initiative and humility in peace-making, the priority of the soul, and the difference between outward loss and spiritual peace."
+      ]
+    },
+    {
+      "chapter": "Gen.14",
+      "translation": "complete",
+      "editorial_audit": "complete (same editor, direct comparison with classic, not independent human review)",
+      "manuscript_commit": "a2ad85faa72ccf96f6be73b6bd800c2145d977b8",
+      "paragraphs": 43,
+      "commentary_sections": 4,
+      "outline_rows": 5,
+      "inline_reference_destinations": [
+        "2Cor.6.17",
+        "Heb.7.3",
+        "Heb.7.4"
+      ],
+      "audit_notes": [
+        "Preserved qualified identification of Salem and Melchizedek, Christ's mediation of prayer and praise, typology of bread and wine, and Abram's refusal to cast doubt on God's covenant."
+      ]
+    }
+  ],
+  "completed_batch": {
+    "range": "Gen.3–Gen.12",
+    "chapters": 10,
+    "translation": 10,
+    "editorial_audit": 10,
+    "paragraphs": 699,
+    "reference_occurrences": 39,
+    "scope": "Includes heading and editorial note references. Source chapter-local markup compared; no publication or global technical validation.",
+    "next_planned_batch": "Gen.13–Gen.32 (20 chapters, save bounded subgroups as needed)"
+  },
+  "active_batch": {
+    "range": "Gen.13–Gen.32",
+    "chapters_target": 20,
+    "completed": 3,
+    "paragraphs": 154,
+    "reference_occurrences": 12,
+    "next": "Gen.16"
+  },
+  "target_identity": {
+    "display_title": "Commentaire Concis de Matthew Henry",
+    "short_name": "CCMH",
+    "osis_work_id": "CCMH",
+    "sword_id": "CCMH",
+    "language": "fr",
+    "versification": "KJV",
+    "internal_resource_slug": "hmcc-french",
+    "owner_decision": "Owner supplied display title and short name on 2026-12-01; distinct OSIS and future SWORD identifier follows short name. No release approval.",
+    "candidate_header": "CCMH_HEADER.xml",
+    "publication_status": "not_authorized"
+  }
+}

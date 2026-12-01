@@ -1,0 +1,20 @@
+{
+  "authorization": {
+    "decision": "Owner authorized exact French 1.0.0 with documented source uncertainties and two-pass review; same distribution terms as modern English.",
+    "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562",
+    "reviewed_by": "Bible Resources project owner — 2026-12-01",
+    "source_rights": "CrossWire public-domain historical text; authorized modern English derivative and French translation; two public-domain historical expositions corroborated by StudyLight."
+  },
+  "editorial_path": "modules/hmcc-french/EDITORIAL.md",
+  "evidence_path": "modules/hmcc-french/SOURCE_VALIDATION.json",
+  "module_id": "hmcc-french",
+  "notes_path": "sources/cleaned/commentaries/fr/hmcc-french/editorial/releases/CCMH-1.0.0.md",
+  "package_sha256": "79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8",
+  "package_size_bytes": 3095541,
+  "schema_version": 1,
+  "sword_id": "CCMH",
+  "tag": "hmcc-french-1.0.0",
+  "title": "Commentaire Concis de Matthew Henry — 1.0.0",
+  "version": "1.0.0",
+  "zip_name": "CCMH-1.0.0.zip"
+}
