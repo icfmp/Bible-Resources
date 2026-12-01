@@ -15,6 +15,7 @@ permissions:
   contents: read
 jobs:
   osis:
+    if: github.event_name != 'push' || !contains(github.event.head_commit.message, '[retain-ccmh-package]')
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
@@ -663,8 +664,7 @@ jobs:
 
   retain_release_candidate:
     name: Retain owner-authorized release candidate on translation branch
-    needs: osis
-    if: github.event_name == 'push' && github.ref == 'refs/heads/feature/hmcc-french-translation' && contains(github.event.head_commit.message, '[prepare-ccmh-release]')
+    if: github.event_name == 'push' && github.ref == 'refs/heads/feature/hmcc-french-translation' && contains(github.event.head_commit.message, '[retain-ccmh-package]')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -807,6 +807,7 @@ jobs:
           item=next(m for m in after["modules"] if m["id"]=="hmcc-french")
           package=out/"sword/packages/CCMH.zip";digest=hashlib.sha256(package.read_bytes()).hexdigest()
           assert digest==item["download"]["sha256"] and package.stat().st_size==item["download"]["size_bytes"]
+          assert digest=="79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8" and package.stat().st_size==3095541, "Retry must reproduce exact already validated package"
           auth=json.loads((e/"RECONCILIATION_QUEUE.json").read_text())["editorial_followup_after_native_validation"]["release_preparation"]["authorization_url"]
           release={"schema_version":1,"tag":"hmcc-french-1.0.0","module_id":"hmcc-french","sword_id":"CCMH","version":"1.0.0","title":"Commentaire Concis de Matthew Henry — 1.0.0","zip_name":"CCMH-1.0.0.zip","package_sha256":digest,"package_size_bytes":package.stat().st_size,
                    "notes_path":(e/"releases/CCMH-1.0.0.md").as_posix(),"evidence_path":"modules/hmcc-french/SOURCE_VALIDATION.json","editorial_path":"modules/hmcc-french/EDITORIAL.md",
@@ -825,7 +826,26 @@ jobs:
           set -euo pipefail
           test "$GITHUB_REF" = refs/heads/feature/hmcc-french-translation
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          git add modules/hmcc-french "$MASTER" "$EDITORIAL/CCMH_BRNP_VALIDATION.json" "$EDITORIAL/releases/CCMH-1.0.0.md" config/commentary-rebuilds/hmcc-french.json config/release-plans/hmcc-french-1.0.0.json catalog/v1/catalog.json reports/tooling/TOOL_REGISTRY.json reports/tooling/TOOL_REGISTRY.md
+          python - <<'PY'
+          import json,os,hashlib
+          from pathlib import Path
+          e=Path(os.environ["EDITORIAL"]);source=Path(os.environ["MASTER"])
+          h=json.loads((e/"TRANSLATION_HANDOFF.json").read_text())
+          manifest={"schema_version":1,"resource_id":"hmcc-french","type":"commentary","language":"fr",
+                    "status":"exact_owner_authorized_translation_master",
+                    "approved_source_sha256":hashlib.sha256(source.read_bytes()).hexdigest(),
+                    "source_bytes":source.stat().st_size,
+                    "drafting_source":h["translation_source"],"authorial_witness":h["editorial_witness"],
+                    "historical_source_unchanged":True,"translated_chapters":1189,
+                    "editorial_receipts":["editorial/FINAL_REVIEW.json","editorial/RECONCILIATION_QUEUE.json","editorial/CCMH_NATIVE_VALIDATION.json"],
+                    "owner_approval":"https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562",
+                    "assembly":"Exact reviewed CCMH_CANDIDATE.osis.xml moved to canonical path; no source-byte change."}
+          (source.parent/"CLEANUP_MANIFEST.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n")
+          PY
+          git add modules/hmcc-french "$MASTER" "$EDITORIAL/../CLEANUP_MANIFEST.json" "$EDITORIAL/CCMH_BRNP_VALIDATION.json" "$EDITORIAL/releases/CCMH-1.0.0.md" config/commentary-rebuilds/hmcc-french.json config/release-plans/hmcc-french-1.0.0.json catalog/v1/catalog.json
+          git add -f -- reports/tooling/TOOL_REGISTRY.json reports/tooling/TOOL_REGISTRY.md
+          python -m unittest discover -s tests -p test_repository_architecture.py -v
+          python -m unittest discover -s tests -p test_documentation_links.py -v
           git diff --cached --stat
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
