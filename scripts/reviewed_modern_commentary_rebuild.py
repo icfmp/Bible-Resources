@@ -370,9 +370,34 @@ def verify_editorial_revision_candidate(directory, root, metadata, conf, plan, p
             and previous["sha256"] != candidate["sha256"]
             and previous["language"] == lang and classic["language"] == lang,
             "Revision source roles differ")
-    old = pin(previous, edition + "editorial/releases/")
+    archive = edition + "editorial/releases/" + old_version + "/"
+    old = pin(previous, archive)
     new = pin(candidate, edition)
     witness = pin(classic, "sources/cleaned/commentaries/")
+    prior = plan["previous_release"]
+    require(set(prior)=={"metadata","review_manifest","source_validation","artifact_proof","release_plan","configuration"},
+            "Incomplete previous release archive")
+    prev = {k:json.loads(pin(v,archive,2_000_000)) for k,v in prior.items() if k!="configuration"}
+    old_conf = pin(prior["configuration"],archive,1_000_000)
+    def approved_source(obj):
+        return (obj.get("header_revision",{}).get("candidate_source_sha256")
+                or obj.get("candidate_sha256") or obj.get("candidate",{}).get("sha256")
+                or obj.get("source_approved_osis_sha256"))
+    pm, pp, pv, pa, pl = (prev[k] for k in ("metadata","review_manifest","source_validation","artifact_proof","release_plan"))
+    require(pm["id"]==pp["module_id"]==pl["module_id"]==ident
+            and pm["sword_id"]==pp["sword_id"]==pl["sword_id"]==sid
+            and pm["version"]==pp["version"]==pl["version"]==old_version
+            and pm["language"]==lang and pm["quality"]["status"]=="approved"
+            and pm["rights"]["redistribution_allowed"] is True
+            and pm["rights"]["derivatives_allowed"] is True
+            and pp["status"]=="owner_authorized_for_release" and pv["status"]=="validated"
+            and approved_source(pp)==approved_source(pv)==digest(old)
+            and SHA.fullmatch(pl["package_sha256"])
+            and digest(old_conf)==pa["payload_sha256"]["mods.d/"+sid.lower()+".conf"],
+            "Previous approved release archive does not bind source and identity")
+    require(plan["source_approved_osis_sha256"]==digest(new)
+            and proof["previous_release"]==prior,
+            "Revision previous release or source binding differs")
     old_ch, new_ch, classic_ch = (chapters(_source_tree(raw)) for raw in (old,new,witness))
     require(list(old_ch) == list(new_ch) == list(classic_ch), "Revision chapter inventory differs")
     review = json.loads(pin(plan["validation"], edition + "editorial/", 2_000_000))
@@ -468,6 +493,9 @@ def verify_editorial_revision_candidate(directory, root, metadata, conf, plan, p
             and proof["schema_version"]==artifact["schema_version"]==1
             and proof["source_kind"]==plan["source_kind"]
             and proof["candidate_sha256"]==artifact["candidate_sha256"]==digest(new)
+            and proof["source_approved_osis_sha256"]==digest(new)
+            and proof["package_sha256"]==package["package_sha256"]
+            and proof["package_size_bytes"]==package["package_size_bytes"]
             and proof["native_raw_corpus_sha256"]==artifact["native_raw_corpus_sha256"]==n["native_raw_corpus_sha256"]
             and proof["validation_sha256"]==plan["validation"]["sha256"]
             and proof["package_receipt_sha256"]==artifact["package_receipt_sha256"]==plan["package_receipt"]["sha256"],
@@ -491,7 +519,8 @@ def verify_editorial_revision_release(directory, root, metadata, conf, plan, pro
             or auth["approved_by"]!="Bible Resources project owner"
             or any(auth.get(k) is not True for k in ("editorial_approved","publication_approved","known_limitations_accepted"))
             or not approval_url(auth["evidence_url"])
-            or proof["editorial_approval_url"]!=auth["evidence_url"]):
+            or proof["editorial_approval_url"]!=auth["evidence_url"]
+            or plan["candidate"]["path"]!="sources/cleaned/commentaries/"+metadata["language"]+"/"+metadata["id"]+"/"+metadata["id"]+".osis.xml"):
         raise ValueError("Explicit revision editorial/publication authorization missing")
     if (rights.get("redistribution_allowed") is not True or rights.get("derivatives_allowed") is not True
             or rights["license"]!=conf.get("DistributionLicense")

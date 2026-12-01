@@ -45,7 +45,15 @@ jobs:
           sha=lambda path:hashlib.sha256(path.read_bytes()).hexdigest()
           def pin(path,**extra):
               return {"path":path.as_posix(),"sha256":sha(path),**extra}
+          archive=edition/"editorial/releases/1.0.0"
+          previous_release={k:pin(archive/name) for k,name in {
+              "metadata":"metadata.json","review_manifest":"review-manifest.json",
+              "source_validation":"SOURCE_VALIDATION.json","artifact_proof":"RELEASE_ARTIFACT_PROOF.json",
+              "release_plan":"release-plan.json","configuration":"module.conf"}.items()}
           plan={"schema_version":1,"source_kind":"reviewed_commentary_editorial_revision",
+                "previous_release":previous_release,
+                "source_approved_osis_sha256":rc["package"]["source_sha256"],
+                "source_decisions":"sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/OWNER_EDITORIAL_DECISIONS_2026-11-19.json",
                 "status":"validated_unpublished_release_candidate","module_id":"hmcc-modern","sword_id":"HMCCModern","version":"1.1.0","previous_version":"1.0.0","language":"en",
                 "previous_source":pin(edition/"editorial/releases/1.0.0/hmcc-modern.osis.xml",language="en",edition="HMCC Modern 1.0.0"),
                 "candidate":pin(staging/"hmcc-modern.osis.xml",language="en",edition="HMCC Modern 1.1.0"),
@@ -55,6 +63,8 @@ jobs:
                 "authorization":{"approved_by":"Bible Resources project owner","editorial_approved":False,"publication_approved":False,"known_limitations_accepted":False}}
           proof={"schema_version":1,"status":"validated_unpublished_candidate","source_kind":plan["source_kind"],
                  "candidate_sha256":plan["candidate"]["sha256"],"native_raw_corpus_sha256":validation_data["native"]["native_raw_corpus_sha256"],
+                 "source_approved_osis_sha256":plan["candidate"]["sha256"],"previous_release":previous_release,
+                 "package_sha256":rc["package"]["package_sha256"],"package_size_bytes":rc["package"]["package_size_bytes"],
                  "validation_sha256":plan["validation"]["sha256"],"package_receipt_sha256":plan["package_receipt"]["sha256"]}
           artifact={"schema_version":1,"candidate_sha256":proof["candidate_sha256"],"native_raw_corpus_sha256":proof["native_raw_corpus_sha256"],
                     "package_receipt_sha256":proof["package_receipt_sha256"],"payload_sha256":rc["package"]["payload_sha256"]}
@@ -77,6 +87,8 @@ jobs:
               reject("unapproved release",lambda:verify_editorial_revision_release(mod,root,meta,conf,plan,proof,artifact),"authorization")
               p=copy.deepcopy(plan);p["previous_source"]["sha256"]="0"*64
               reject("altered previous digest",lambda:check(p),"SHA256")
+              p=copy.deepcopy(plan);p["previous_release"]["review_manifest"]["sha256"]="0"*64
+              reject("altered previous release proof",lambda:check(p),"SHA256")
               p=copy.deepcopy(plan);p["ledgers"].pop()
               reject("missing annotation ledger",lambda:check(p),"inventory")
               p=copy.deepcopy(plan);p["ledgers"][0]["sha256"]="0"*64
@@ -96,12 +108,45 @@ jobs:
           out=Path(os.environ["RUNNER_TEMP"])/"revision-evidence";out.mkdir()
           for name,obj in (("review-manifest-candidate.json",plan),("SOURCE_VALIDATION-candidate.json",proof),("RELEASE_ARTIFACT_PROOF-candidate.json",artifact)):
               (out/name).write_text(json.dumps(obj,indent=2,sort_keys=True)+"\n")
+          # These are pending templates, not an authorized active release plan.
+          meta["quality"]["status"]="candidate"
+          meta["quality"]["reviewed_by"]="PENDING explicit owner release authorization; source-bound candidate verified"
+          release={"schema_version":1,"tag":"hmcc-modern-1.1.0","version":"1.1.0",
+                   "module_id":"hmcc-modern","sword_id":"HMCCModern","zip_name":"HMCCModern-1.1.0.zip",
+                   "title":"Matthew Henry's Modern Concise Commentary — 1.1.0",
+                   "package_sha256":proof["package_sha256"],"package_size_bytes":proof["package_size_bytes"],
+                   "editorial_path":"modules/hmcc-modern/EDITORIAL.md","evidence_path":"modules/hmcc-modern/SOURCE_VALIDATION.json",
+                   "notes_path":(edition/"editorial/releases/HMCC-Modern-1.1.0.md").as_posix(),
+                   "authorization":{"reviewed_by":"PENDING","decision":"Not authorized for publication",
+                                    "source_rights":"Pending explicit owner approval of derivative revision and retained source rights","evidence_url":""}}
+          plan["rights_components"]={k:{"cleared":False,"evidence_url":""} for k in ("previous_edition","authorial_witness","revision","secondary_material")}
+          for name,obj in (("review-manifest-candidate.json",plan),("metadata-candidate.json",meta),("release-plan-candidate.json",release)):
+              (out/name).write_text(json.dumps(obj,indent=2,sort_keys=True)+"\n")
           result={"source_sha256":proof["candidate_sha256"],"native_raw_corpus_sha256":proof["native_raw_corpus_sha256"],
                   "previous_source_sha256":plan["previous_source"]["sha256"],"exact_replay":True,
                   "source_edits":validation_data["candidate"]["edits"],"annotation_edits":validation_data["candidate"]["editorial_annotations"],
                   "negative_cases":cases,"publication":False,"run_id":os.environ["GITHUB_RUN_ID"],"commit":os.environ["GITHUB_SHA"]}
           (out/"REVISION_GATE.json").write_text(json.dumps(result,indent=2)+"\n")
           print("HMCC_REVISION_GATE",json.dumps(result))
+          PY
+      - name: Verify unchanged current catalogue and native payload hashes
+        run: |
+          python scripts/validate.py
+          python scripts/build.py --output "$RUNNER_TEMP/current-dist"
+          python scripts/catalogue_release_coverage.py --built "$RUNNER_TEMP/current-dist"
+          PYTHONPATH=scripts python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          from reviewed_modern_commentary_rebuild import reviewed_modern_commentary_errors
+          from validate import parse_conf
+          root=Path.cwd()
+          m=root/"modules/hmcc-french"
+          meta=json.loads((m/"metadata.json").read_text())
+          conf=parse_conf(m/"payload/mods.d/ccmh.conf")[1]
+          assert not reviewed_modern_commentary_errors(m,root,meta,conf)
+          p=json.loads((root/"config/commentary-rebuilds/hmcc-french.json").read_text())
+          assert p["sources"]["drafting_source"]["sha256"]==hashlib.sha256((root/p["sources"]["drafting_source"]["path"]).read_bytes()).hexdigest()
+          print("HMCC_FRENCH_ARCHIVE_PIN_OK")
           PY
       - name: Regenerate tool registry without changing reviewed branch
         run: |
