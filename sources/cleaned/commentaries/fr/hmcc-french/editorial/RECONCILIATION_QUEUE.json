@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Complete source-bound registry regeneration and independent editorial audit handoff; historical witness research, owner decisions and French rights/approval remain open. No publication.",
+  "next": "Retain regenerated registry after read-only job; prepare independent audit from exact candidate pin. Await owner decisions for Jer.22 and note placement, acquire printed witness and obtain French licensing/publication sign-off. No publication.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2599,8 +2599,17 @@
         {
           "url": "https://books.google.com/books?id=QlZVqNZVr7UC",
           "result": "1834 Fessenden volume belongs to William Jenks comprehensive compilation; catalogue title proves condensed Henry material, not exact equivalence with Moody concise text. No relevant printed passage inspected."
+        },
+        {
+          "url": "https://archive.org/details/concisecommentar00henr",
+          "result": "Specific Internet Archive item cited as Moody Press (1963), ISBN 9780802451903, by https://handwiki.org/wiki/Religion%3ABiblical_Sabbath. Both item and metadata endpoints inaccessible in current web session; neither printing identity nor actual page reading confirmed. Stronger acquisition lead, not certified witness."
+        },
+        {
+          "url": "https://www.abebooks.com/9780802451903/Matthew-Henry-Concise-Commentary-Whole-080245190X/plp",
+          "result": "Moody 1981/1982 later print, 1024 pages, matching CrossWire-declared ISBN. Existing copies available, but not proven 28th printing; no purchase or printed inspection performed."
         }
-      ]
+      ],
+      "next": "Acquire legitimate access to the precise Moody print or independently attested compatible concise edition, first verify title/copyright/printing pages, then the 28 exact classic loci across 24 dossiers. Do not equate catalogue record or digital transcription with printed evidence."
     },
     "rights_review": {
       "status": "source permissions documented; French edition license and release permission pending",
@@ -2672,6 +2681,69 @@
       },
       "role_change_disposition": "Matt.4 ordinal 2 Deut.8.3 is the documented annotation relocation in editorial-annotation-cohort; historical/source association uncertainty remains open."
     },
-    "publication": false
+    "publication": false,
+    "nonchapter_label_followup": {
+      "status": "five known classic outside-chapter book labels located in translated chapter introduction headings; source inventory references prior complete classic traversal",
+      "scope": "Title coverage only, not a fresh independent historical witness or a re-audit of book introduction prose.",
+      "checks": [
+        {
+          "chapter": "Obad.1",
+          "manuscript_blob": "d3b48074412a796c13ad7f5ba4b1964883162d5b",
+          "first_div_resp": "BibleResourcesModernCandidateExactOriginalChapterI",
+          "first_title": "Abdias — Introduction au livre",
+          "outline_title": "Plan original du chapitre",
+          "result": "French heading and chapter outline present; preserve inherited structural provenance attribute."
+        },
+        {
+          "chapter": "Phlm.1",
+          "manuscript_blob": "a5a27a58b011801a93ac8213ef9e4c32157dc53f",
+          "first_div_resp": "BibleResourcesModernCandidateExactOriginalChapterI",
+          "first_title": "Philémon — Introduction au livre",
+          "outline_title": "Plan original du chapitre",
+          "result": "French heading and chapter outline present; preserve inherited structural provenance attribute."
+        },
+        {
+          "chapter": "2John.1",
+          "manuscript_blob": "2213e2bf8eecf3f377049de3af82333ae69ac202",
+          "first_div_resp": "BibleResourcesModernCandidateExactOriginalChapterI",
+          "first_title": "2 Jean — Introduction au livre",
+          "outline_title": "Plan original du chapitre",
+          "result": "French heading and chapter outline present; preserve inherited structural provenance attribute."
+        },
+        {
+          "chapter": "3John.1",
+          "manuscript_blob": "8e54d2f08d37d46c66503e5986e99f520fa9b923",
+          "first_div_resp": "BibleResourcesModernCandidateExactOriginalChapterI",
+          "first_title": "3 Jean — Introduction au livre",
+          "outline_title": "Plan original du chapitre",
+          "result": "French heading and chapter outline present; preserve inherited structural provenance attribute."
+        },
+        {
+          "chapter": "Jude.1",
+          "manuscript_blob": "197dec1306d9724e10bfa8beb9071e3e5323b547",
+          "first_div_resp": "BibleResourcesModernCandidateExactOriginalChapterI",
+          "first_title": "Jude — Introduction au livre",
+          "outline_title": "Plan original du chapitre",
+          "result": "French heading and chapter outline present; preserve inherited structural provenance attribute."
+        }
+      ]
+    },
+    "registry_regeneration": {
+      "status": "generated and --check passed in disposable checkout; repository retention pending completed job log",
+      "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46541623901",
+      "tested_commit": "4aa2a6ebec44f449ddf70ebc4ff39543f328e16d",
+      "permissions": "contents read only; metadata-only generated registry transfer"
+    },
+    "independent_audit_handoff": {
+      "status": "prepared_not_executed",
+      "candidate_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+      "requirements": [
+        "Independent reviewer must not treat the translator's same-editor chapter review, green CI, or recorded decisions as semantic evidence. Verify both frozen masters and candidate hash; review source/target directly before reading earlier dispositions where possible.",
+        "Audit complete French semantic transfer in bounded resumable cohorts against classic authority and Modern drafting source; distinguish omissions, additions, doctrinal shift, change of emphasis, source corruptions, legitimate contemporary French and translation errors. Review all 1,189 chapters, including 64 book introductions, 8 restorations, 46 annotations, 8 reference additions, 24 historical dossiers and remaining 10 reference/outline dossiers.",
+        "Retain chapter, actual source locus and exact French locus, classification, source evidence, severity, proposed minimal reversible correction and disposition. Require independent explicit validation of every correction and maintain unresolved source uncertainty; no publication or manuscript changes during audit without approved action.",
+        "Confirm exact source/target reference occurrence and note identities, not merely counts; no source-specific renderer workaround. Separate machine checks, editorial findings, rights and release sign-off."
+      ],
+      "reviewer": "Independent Codex or human reviewer; none assigned or executed in this session."
+    }
   }
 }
