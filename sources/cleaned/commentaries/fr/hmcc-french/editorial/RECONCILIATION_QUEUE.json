@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Complete release gate regression and registry retention; obtain a single explicit owner decision on documented residual uncertainties, component rights and release. Prepare exact approved package and normal release plan only when cleared. No third pass.",
+  "next": "Prepare exact native package on the translation branch, verify BRNP, full repository validation and catalogue release plan; integrate through ordinary reviewed main publication workflow only after required checks. No independent audit repeated.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2620,7 +2620,7 @@
       "next": "Acquire legitimate access to the precise Moody print or independently attested compatible concise edition, first verify title/copyright/printing pages, then the 28 exact classic loci across 24 dossiers. Do not equate catalogue record or digital transcription with printed evidence."
     },
     "rights_review": {
-      "status": "source permissions documented; French edition license and release permission pending",
+      "status": "Owner authorized French derivative distribution under same conditions as published English; source claims and secondary historical prose evidence documented; no independent legal opinion or blanket CCEL permission.",
       "classic": {
         "edition": "MHCC 1.0.0",
         "metadata": "modules/mhcc-crosswire/metadata.json",
@@ -2640,9 +2640,10 @@
       "french": {
         "title": "Commentaire Concis de Matthew Henry",
         "attribution_proposal": "Matthew Henry; French translation and editorial work by Bible Resources, based on HMCC Modern 1.0.0 and compared against MHCC classic 1.0.0 (CrossWire, derived from the Bible Foundation digital text).",
-        "license_decision": "not selected",
-        "redistribution_approved": false,
-        "publication_approved": false
+        "license_decision": "Copyrighted; Permission to distribute granted by copyright holder",
+        "redistribution_approved": true,
+        "publication_approved": true,
+        "authorization_url": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562"
       },
       "limitations": "Source metadata and provider declaration are evidence of source permissions, not proof of an independent historical edition or automatic license for the French translation. No CCEL digitization rights inferred; separately attest any incorporated secondary witness material.",
       "secondary_restoration_followup": {
@@ -4547,7 +4548,7 @@
       }
     },
     "release_preparation": {
-      "status": "draft_not_authorized",
+      "status": "owner_authorized_package_preparation",
       "module_id": "hmcc-french",
       "sword_id": "CCMH",
       "version": "1.0.0",
@@ -4556,7 +4557,24 @@
       "proposed_disposition": "Release the faithful current readings with documented uncertainties; retain original Jer.22 outline and inherited note scopes for this first version unless the owner explicitly requests correction. No new historical conjecture or manuscript edit.",
       "proposed_rights": "Keep original public-domain attribution, reuse authorized English derivative rights, separately confirm French distribution and rights in secondary-witness passages. Apply CC0 only to independently controllable new contributions if owner elects it; no blanket relicensing.",
       "release_route": "Existing reviewed_modern_commentary_rebuild mode with a generic translation evidence contract; no change to legacy English proof; no active release plan or approved metadata before owner permission.",
-      "publication_authorized": false
+      "publication_authorized": true,
+      "authorization_url": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562",
+      "authorization_date": "2026-12-01",
+      "candidate_final_source": "sources/cleaned/commentaries/fr/hmcc-french/hmcc-french.osis.xml",
+      "license": "Copyrighted; Permission to distribute granted by copyright holder",
+      "editorial_disposition": "Keep current text, documented historical uncertainties, inherited original outline and note scopes; owner accepted previous two-pass review, not independent review.",
+      "secondary_material_rights_evidence": [
+        {
+          "scope": "1Sam.25.39-44",
+          "url": "https://www.studylight.org/commentaries/eng/mhn/1-samuel-25.html",
+          "claim": "StudyLight identifies the published concise commentary files as public domain; body includes the historical 39–44 exposition. No CCEL presentation or proprietary editorial material imported."
+        },
+        {
+          "scope": "Ps.95.7-11",
+          "url": "https://www.studylight.org/commentaries/eng/mhn/psalms-95.html",
+          "claim": "StudyLight identifies the published concise commentary files as public domain; cached passage contains the historical 7–11 exposition. Direct page open failed; search result contained text and rights statement."
+        }
+      ]
     }
   }
 }

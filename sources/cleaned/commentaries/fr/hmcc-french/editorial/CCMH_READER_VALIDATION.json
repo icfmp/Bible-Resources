@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46543356997",
+  "conclusion": "success",
+  "candidate_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+  "native_raw_corpus_sha256": "bcdba7dacf96b412317658ad6ebd84cf544015b9f5a91b1f1073e61c6dad8f15",
+  "samples_passed": 8,
+  "samples_expected": 8,
+  "bible_reader": {
+    "app_commit": "fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a",
+    "samples": [
+      {
+        "reference": "Gen.1.1",
+        "sha256": "b0ce79f165e75cdef3a6899d9634baceee3142e12e31a4588a3da5b755975495",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 10,
+          "hidden": 2,
+          "italic": 1,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "Gen.17.27",
+        "sha256": "4c0d6346f577b64986dd104ce89d1690f9e88abb3e717b3aea0f0b8936d08b9a",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 13,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "Lev.19.37",
+        "sha256": "65772f91e9214db1dead35bcc6f3d906adc8bb74194c905aa5e583f13f5eeccf",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 39,
+          "hidden": 28,
+          "bold": 14,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "Ps.108.13",
+        "sha256": "695d92dc5c6a9936b7fef241dd22ef01db01682edf83e5a58f10d7460737400c",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 9,
+          "hidden": 12,
+          "bold": 6,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "Matt.13.24",
+        "sha256": "7dd8d86f1debe04657b2ca9dad3cac0665dc4ba2f10727cf73692232b7b0bd91",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 15,
+          "hidden": 10,
+          "bold": 5,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "Matt.13.36",
+        "sha256": "7dd8d86f1debe04657b2ca9dad3cac0665dc4ba2f10727cf73692232b7b0bd91",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 15,
+          "hidden": 10,
+          "bold": 5,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "John.20.30",
+        "sha256": "9a8e1cc8ab40e278bd72312cce82b7d9e056dbf85b4ad2208236d128e6917980",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 3,
+          "hidden": 4,
+          "bold": 2,
+          "heading": 1
+        }
+      },
+      {
+        "reference": "Rev.22.21",
+        "sha256": "6762d08b8355cd4baba374eb51ec3ace114ca633200ed06cdb4668c707664795",
+        "gtk_buffer_nonempty": true,
+        "gtk_section_matches_document": true,
+        "gtk_style_spans_verified": {
+          "paragraph-space": 15,
+          "hidden": 12,
+          "bold": 6,
+          "heading": 1
+        }
+      }
+    ],
+    "source_build_real_gtk": true,
+    "packaged_flatpak_verified": false,
+    "actual_link_clicks_verified": false,
+    "publication": false
+  }
+}
