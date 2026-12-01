@@ -234,7 +234,7 @@ jobs:
           assert sha(package)==release["package_sha256"] and package.stat().st_size==release["package_size_bytes"]
           fr=next(x for x in catalog["modules"] if x["id"]=="hmcc-french")
           assert sha(dist/"sword/packages/CCMH.zip")==fr["download"]["sha256"]
-          assert len([x for x in result["planned"] if x["module_id"]=="hmcc-modern"])==1
+          assert len([p for _,p in result["planned"] if p["module_id"]=="hmcc-modern"])==1
           # Retain only the tested catalogue entry and real hash/count results,
           # not simulated authorization or modified metadata.
           save(out/"catalogue-entry-candidate.json",entry)
