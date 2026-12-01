@@ -1,0 +1,115 @@
+name: Validate editorial commentary revision (unpublished)
+on:
+  push:
+    branches: [feature/hmcc-modern-1.1.0-release]
+    paths:
+      - '.github/workflows/commentary-editorial-revision-check.yml'
+      - 'scripts/reviewed_modern_commentary_rebuild.py'
+      - 'tests/test_reviewed_modern_commentary_rebuild.py'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      EDITION: sources/cleaned/commentaries/en/hmcc-modern
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Verify unchanged active publication contracts
+        run: |
+          python -m unittest discover -s tests -p test_reviewed_modern_commentary_rebuild.py -v
+          python -m unittest discover -s tests -p test_recovered_cleaned_source_integrity.py -v
+          python -m unittest discover -s tests -p test_repository_architecture.py -v
+      - name: Verify actual unpublished candidate and reject tampering
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import copy,hashlib,json,os,shutil,tempfile
+          from pathlib import Path
+          from validate import parse_conf
+          from reviewed_modern_commentary_rebuild import verify_editorial_revision_candidate,verify_editorial_revision_release
+          root=Path.cwd()
+          edition=Path(os.environ["EDITION"])
+          staging=edition/"editorial/releases/1.1.0-candidate"
+          evidence=edition/"editorial/evidence/modern-reconciliation"
+          rc_path=edition/"editorial/releases/HMCC-Modern-1.1.0-RC.json"
+          validation=evidence/"VALIDATION_027.json"
+          rc=json.loads(rc_path.read_text())
+          validation_data=json.loads(validation.read_text())
+          sha=lambda path:hashlib.sha256(path.read_bytes()).hexdigest()
+          def pin(path,**extra):
+              return {"path":path.as_posix(),"sha256":sha(path),**extra}
+          plan={"schema_version":1,"source_kind":"reviewed_commentary_editorial_revision",
+                "status":"validated_unpublished_release_candidate","module_id":"hmcc-modern","sword_id":"HMCCModern","version":"1.1.0","previous_version":"1.0.0","language":"en",
+                "previous_source":pin(edition/"editorial/releases/1.0.0/hmcc-modern.osis.xml",language="en",edition="HMCC Modern 1.0.0"),
+                "candidate":pin(staging/"hmcc-modern.osis.xml",language="en",edition="HMCC Modern 1.1.0"),
+                "authorial_witness":pin(Path("sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml"),language="en",edition="MHCC classic 1.0.0"),
+                "validation":pin(validation),"package_receipt":pin(rc_path),
+                "ledgers":[pin(p,kind="source") for p in sorted(evidence.glob("COHORT_*.json"))]+[pin(evidence/"EDITORIAL_ANNOTATION_TRANSFERS.json",kind="annotation")],
+                "authorization":{"approved_by":"Bible Resources project owner","editorial_approved":False,"publication_approved":False,"known_limitations_accepted":False}}
+          proof={"schema_version":1,"status":"validated_unpublished_candidate","source_kind":plan["source_kind"],
+                 "candidate_sha256":plan["candidate"]["sha256"],"native_raw_corpus_sha256":validation_data["native"]["native_raw_corpus_sha256"],
+                 "validation_sha256":plan["validation"]["sha256"],"package_receipt_sha256":plan["package_receipt"]["sha256"]}
+          artifact={"schema_version":1,"candidate_sha256":proof["candidate_sha256"],"native_raw_corpus_sha256":proof["native_raw_corpus_sha256"],
+                    "package_receipt_sha256":proof["package_receipt_sha256"],"payload_sha256":rc["package"]["payload_sha256"]}
+          meta=json.loads(Path("modules/hmcc-modern/metadata.json").read_text())
+          meta["version"]="1.1.0"
+          with tempfile.TemporaryDirectory() as tmp:
+              mod=Path(tmp)/"hmcc-modern";mod.mkdir()
+              shutil.copytree(staging/"payload",mod/"payload")
+              conf=parse_conf(mod/"payload/mods.d/hmccmodern.conf")[1]
+              def check(p=plan,pr=proof,ar=artifact,cfg=conf):
+                  verify_editorial_revision_candidate(mod,root,meta,cfg,p,pr,ar)
+              check()
+              cases=[]
+              def reject(label,fn,needle):
+                  try:fn()
+                  except ValueError as exc:
+                      assert needle.lower() in str(exc).lower(),(label,str(exc))
+                      cases.append(label)
+                  else:raise AssertionError(label+" unexpectedly accepted")
+              reject("unapproved release",lambda:verify_editorial_revision_release(mod,root,meta,conf,plan,proof,artifact),"authorization")
+              p=copy.deepcopy(plan);p["previous_source"]["sha256"]="0"*64
+              reject("altered previous digest",lambda:check(p),"SHA256")
+              p=copy.deepcopy(plan);p["ledgers"].pop()
+              reject("missing annotation ledger",lambda:check(p),"inventory")
+              p=copy.deepcopy(plan);p["ledgers"][0]["sha256"]="0"*64
+              reject("altered ledger digest",lambda:check(p),"SHA256")
+              p=copy.deepcopy(plan);p["candidate"]["sha256"]="0"*64
+              reject("altered candidate digest",lambda:check(p),"SHA256")
+              pr=copy.deepcopy(proof);pr["native_raw_corpus_sha256"]="0"*64
+              reject("unbound native proof",lambda:check(pr=pr),"binding")
+              ar=copy.deepcopy(artifact);ar["payload_sha256"].pop(next(iter(ar["payload_sha256"])))
+              reject("incomplete payload proof",lambda:check(ar=ar),"binding")
+              cfg=dict(conf,Version="9.9.9")
+              reject("wrong native version",lambda:check(cfg=cfg),"metadata")
+              member=next((mod/"payload").rglob("*.czz"))
+              original=member.read_bytes();member.write_bytes(original+b"\x00")
+              reject("tampered binary",check,"SHA256")
+              member.write_bytes(original);check()
+          out=Path(os.environ["RUNNER_TEMP"])/"revision-evidence";out.mkdir()
+          for name,obj in (("review-manifest-candidate.json",plan),("SOURCE_VALIDATION-candidate.json",proof),("RELEASE_ARTIFACT_PROOF-candidate.json",artifact)):
+              (out/name).write_text(json.dumps(obj,indent=2,sort_keys=True)+"\n")
+          result={"source_sha256":proof["candidate_sha256"],"native_raw_corpus_sha256":proof["native_raw_corpus_sha256"],
+                  "previous_source_sha256":plan["previous_source"]["sha256"],"exact_replay":True,
+                  "source_edits":validation_data["candidate"]["edits"],"annotation_edits":validation_data["candidate"]["editorial_annotations"],
+                  "negative_cases":cases,"publication":False,"run_id":os.environ["GITHUB_RUN_ID"],"commit":os.environ["GITHUB_SHA"]}
+          (out/"REVISION_GATE.json").write_text(json.dumps(result,indent=2)+"\n")
+          print("HMCC_REVISION_GATE",json.dumps(result))
+          PY
+      - name: Regenerate tool registry without changing reviewed branch
+        run: |
+          python -m scripts.tool_registry --write
+          python -m scripts.tool_registry --check
+          cp reports/tooling/TOOL_REGISTRY.json reports/tooling/TOOL_REGISTRY.md "$RUNNER_TEMP/revision-evidence/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: commentary-editorial-revision-evidence
+          path: ${{ runner.temp }}/revision-evidence/
+          if-no-files-found: error
