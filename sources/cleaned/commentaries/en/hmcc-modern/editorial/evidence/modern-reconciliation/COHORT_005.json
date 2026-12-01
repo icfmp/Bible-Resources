@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R086",
+      "issue": 591,
+      "chapter": "Luke.11",
+      "kind": "meaning",
+      "before": "Henry compares an unconverted heart to a palace where Satan exercises authority.",
+      "after": "Henry compares every unconverted sinner's heart to the devil's palace, where he dwells and rules.",
+      "classic_evidence": [
+        "The heart of every unconverted sinner is the devil's palace, where he dwells, and where he rules."
+      ],
+      "reason": "Restore dwelling and universal scope."
+    },
+    {
+      "id": "R087",
+      "issue": 591,
+      "chapter": "Luke.11",
+      "kind": "meaning",
+      "before": "There can be a counterfeit peace in such a heart:",
+      "after": "There is a kind of peace in the unconverted soul while the devil, like an armed strong man, guards it:",
+      "classic_evidence": [
+        "There is a kind of peace in the heart of an unconverted soul, while the devil, as a strong man armed, keeps it."
+      ],
+      "reason": "Restore strong man image."
+    },
+    {
+      "id": "R088",
+      "issue": 591,
+      "chapter": "Luke.11",
+      "kind": "meaning",
+      "before": "restoring freedom and bringing the mind and body into service to Christ.",
+      "after": "restoring the soul's freedom, reclaiming Christ's own interest in it and power over it, and bringing all the faculties of mind and body into his service.",
+      "classic_evidence": [
+        "restoring the soul to its liberty, and recovering his own interest in it and power over it."
+      ],
+      "reason": "Restore Christ's recovered authority."
+    },
+    {
+      "id": "R089",
+      "issue": 591,
+      "chapter": "Luke.11",
+      "kind": "meaning",
+      "before": "Without Christ, the evil spirits return readily and resume their power.",
+      "after": "The evil spirits enter without difficulty; they are welcomed, dwell there, work there and rule there.",
+      "classic_evidence": [
+        "The wicked spirits enter in without any difficulty; they are welcomed, and they dwell there; there they work, there they rule."
+      ],
+      "reason": "Restore welcome and activity."
+    },
+    {
+      "id": "R090",
+      "issue": 591,
+      "chapter": "Luke.11",
+      "kind": "meaning",
+      "before": "which Matthew explains in relation to <hi type=\"bold\">Christ's resurrection</hi>.",
+      "after": "which Matthew explains as meaning <hi type=\"bold\">Christ's resurrection</hi>; Jesus warned them to make good use of this sign.",
+      "classic_evidence": [
+        "as meaning the resurrection of Christ; and he warned them to improve this sign."
+      ],
+      "reason": "Restore application."
+    },
+    {
+      "id": "R091",
+      "issue": 591,
+      "chapter": "Luke.11",
+      "kind": "meaning",
+      "before": "Rather, pray for opened hearts and understanding",
+      "after": "Rather, pray without ceasing for opened hearts and understanding",
+      "classic_evidence": [
+        "We should pray without ceasing that our hearts and understandings may be opened"
+      ],
+      "reason": "Restore continual prayer."
+    },
+    {
+      "id": "R092",
+      "issue": 591,
+      "chapter": "Luke.11",
+      "kind": "meaning",
+      "before": "grant us meekness enough to bear insults for Christ with joy, resting under the grace of the Holy Spirit.",
+      "after": "grant us such meekness and patience that we may glory in reproaches for Christ's sake, and that your Holy Spirit may rest upon us.",
+      "classic_evidence": [
+        "Furnish us with such meekness and patience that we may glory in reproaches, for Christ's sake, and that thy Holy Spirit may rest upon us."
+      ],
+      "reason": "Restore patience and the Spirit resting on believers."
+    },
+    {
+      "id": "R093",
+      "issue": 591,
+      "chapter": "Luke.12",
+      "kind": "meaning",
+      "before": "God would require his soul from him and call him to account.",
+      "after": "Worldly-minded people are fools; the day is coming when God will call them by their true name and they will call themselves fools. Their death is miserable in itself and terrible to them. He is unwilling to part with his soul, but God will require it, call him to account, and require it as a guilty soul to be punished without delay.",
+      "classic_evidence": [
+        "Carnal worldlings are fools; and the day is coming when God will call them by their own name, and they will call themselves so.",
+        "require it as a guilty soul to be punished without delay."
+      ],
+      "reason": "Restore omitted judgment and misery."
+    },
+    {
+      "id": "R094",
+      "issue": 591,
+      "chapter": "Luke.13",
+      "kind": "meaning",
+      "before": "Those who are saved undergo a <hi type=\"bold\">change of the whole person</hi>.",
+      "after": "All who will be saved must enter through the narrow gate and undergo a <hi type=\"bold\">change of the whole person</hi>; those who would enter must strive to enter.",
+      "classic_evidence": [
+        "All that will be saved, must enter in at the strait gate, must undergo a change of the whole man. Those that would enter in, must strive to enter."
+      ],
+      "reason": "Restore necessity and striving."
+    },
+    {
+      "id": "R095",
+      "issue": 591,
+      "chapter": "Luke.13",
+      "kind": "meaning",
+      "before": "<p>The warning is urgent.</p>",
+      "after": "<p>These are awakening considerations that reinforce the exhortation. May we all be awakened by them!</p>",
+      "classic_evidence": [
+        "Here are awakening considerations, to enforce this exhortation. Oh that we may be all awakened by them!"
+      ],
+      "reason": "Restore prayer and exhortation."
+    },
+    {
+      "id": "R096",
+      "issue": 591,
+      "chapter": "Luke.15",
+      "kind": "meaning",
+      "before": "It displays the riches of gospel grace and has helped countless sinners find encouragement to repent.",
+      "after": "It fully displays the riches of gospel grace and has been, and will be as long as the world stands, of unspeakable help to poor sinners, directing and encouraging them to repent and return to God.",
+      "classic_evidence": [
+        "It fully sets forth the riches of gospel grace; and it has been, and will be, while the world stands, of unspeakable use to poor sinners"
+      ],
+      "reason": "Restore future scope and return to God."
+    },
+    {
+      "id": "R097",
+      "issue": 591,
+      "chapter": "Luke.15",
+      "kind": "meaning",
+      "before": "The world and flesh cannot supply what a soul needs; they offer what poisons it instead of nourishing it.",
+      "after": "A sinful condition cannot look for relief from any creature. We cry to the world and flesh in vain: they have what poisons a soul but nothing that will feed and nourish it.",
+      "classic_evidence": [
+        "A sinful state is a state which cannot look for relief from any creature."
+      ],
+      "reason": "Restore impossibility of creaturely relief."
+    },
+    {
+      "id": "R098",
+      "issue": 591,
+      "chapter": "Luke.15",
+      "kind": "meaning",
+      "before": "because the sinner lacks the life of God.",
+      "after": "because the sinner is dead in trespasses and sins, without spiritual life.",
+      "classic_evidence": [
+        "A sinner is dead in trespasses and sins, destitute of spiritual life."
+      ],
+      "reason": "Restore biblical language."
+    },
+    {
+      "id": "R099",
+      "issue": 591,
+      "chapter": "Luke.15",
+      "kind": "meaning",
+      "before": "whom the Father loves and in whom the Holy Spirit dwells!",
+      "after": "who are objects of the Father's choice and temples of the Holy Spirit!",
+      "classic_evidence": [
+        "who are objects of the Father's choice, and temples of the Holy Ghost!"
+      ],
+      "reason": "Restore election and temple imagery."
+    },
+    {
+      "id": "R100",
+      "issue": 591,
+      "chapter": "Luke.16",
+      "kind": "meaning",
+      "before": "and still perish under divine judgment.",
+      "after": "and yet perish forever under God's wrath and curse.",
+      "classic_evidence": [
+        "yet perish for ever under God's wrath and curse."
+      ],
+      "reason": "Restore eternal scope and wrath."
+    },
+    {
+      "id": "R101",
+      "issue": 591,
+      "chapter": "Luke.16",
+      "kind": "meaning",
+      "before": "But there will be no relief from final judgment.",
+      "after": "But the condemned in hell will not have the slightest relief from their torment.",
+      "classic_evidence": [
+        "But the damned in hell shall not have the least abatement of their torment."
+      ],
+      "reason": "Restore explicit place and lack of abatement."
+    },
+    {
+      "id": "R102",
+      "issue": 591,
+      "chapter": "Luke.16",
+      "kind": "meaning",
+      "before": "there is still no impassable gulf between sin and grace.",
+      "after": "there is still, blessed be God, no gulf between the state of nature and the state of grace.",
+      "classic_evidence": [
+        "In this world, blessed be God, there is no gulf between a state of nature and grace"
+      ],
+      "reason": "Restore state terminology and praise."
+    },
+    {
+      "id": "R103",
+      "issue": 591,
+      "chapter": "Luke.16",
+      "kind": "meaning",
+      "before": "It is the desperate request of a condemned person, and the request was refused.",
+      "after": "They go far in search of proofs when the mistake of a condemned sinner is the only example they can find.",
+      "classic_evidence": [
+        "go far to seek for proofs, when the mistake of a damned sinner is all they can find for an example."
+      ],
+      "reason": "Restore Henry's actual argument."
+    },
+    {
+      "id": "R104",
+      "issue": 591,
+      "chapter": "Luke.17",
+      "kind": "meaning",
+      "before": "the Roman destruction of the Jewish nation",
+      "after": "Christ's destruction of the Jewish nation through the Roman armies",
+      "classic_evidence": [
+        "When Christ came to destroy the Jewish nation by the Roman armies"
+      ],
+      "reason": "Restore agency within attributed historical interpretation."
+    },
+    {
+      "id": "R105",
+      "issue": 591,
+      "chapter": "Luke.18",
+      "kind": "meaning",
+      "before": "Everyone who comes to God in the same humble faith through <hi type=\"bold\">Jesus Christ</hi> can find that mercy.",
+      "after": "We too will be justified if we pray as he did, through <hi type=\"bold\">Jesus Christ</hi>.",
+      "classic_evidence": [
+        "for so shall we be, if we pray it, as he did, through Jesus Christ."
+      ],
+      "reason": "Restore certainty of justification."
+    },
+    {
+      "id": "R106",
+      "issue": 591,
+      "chapter": "Luke.18",
+      "kind": "meaning",
+      "before": "Henry speaks of the divine promise given to believers and their descendants, encouraging families to welcome children into the Savior's presence.",
+      "after": "Henry says that the promise is to us and to our children; therefore Christ will welcome them to himself with us.",
+      "classic_evidence": [
+        "The promise is to us, and to our seed; therefore He will bid them welcome to him with us."
+      ],
+      "reason": "Restore promise and Christ's welcome, attributed to Henry."
+    },
+    {
+      "id": "R107",
+      "issue": 591,
+      "chapter": "Luke.21",
+      "kind": "meaning",
+      "before": "God does not ignore sin.",
+      "after": "sins will not go unpunished.",
+      "classic_evidence": [
+        "to show that sins will not pass unpunished"
+      ],
+      "reason": "Restore force of warning."
+    },
+    {
+      "id": "R108",
+      "issue": 591,
+      "chapter": "Luke.22",
+      "kind": "meaning",
+      "before": "and that we may share its benefits.",
+      "after": "and the assurance that we have a share in that atonement.",
+      "classic_evidence": [
+        "and the assurance of an interest in that atonement."
+      ],
+      "reason": "Restore assurance, not possibility."
+    },
+    {
+      "id": "R109",
+      "issue": 591,
+      "chapter": "Luke.22",
+      "kind": "meaning",
+      "before": "as a testimony that we are joined to him through an",
+      "after": "as a memorial of what we do in joining ourselves to him in an",
+      "classic_evidence": [
+        "for a memorial of what we do, in joining ourselves to him in an everlasting covenant."
+      ],
+      "reason": "Restore active covenant memorial."
+    },
+    {
+      "id": "R110",
+      "issue": 591,
+      "chapter": "Luke.22",
+      "kind": "meaning",
+      "before": "reminding Peter whom he had denied.",
+      "after": "as though Jesus said, “Do you not know me, Peter?”",
+      "classic_evidence": [
+        "Dost thou not know me, Peter?"
+      ],
+      "reason": "Restore direct question."
+    },
+    {
+      "id": "R111",
+      "issue": 591,
+      "chapter": "Luke.22",
+      "kind": "meaning",
+      "before": "<p>It was <hi type=\"bold\">rebuking</hi>, confronting his wrongdoing.</p>",
+      "after": "<p>It was <hi type=\"bold\">rebuking</hi>. Let us consider how justly Christ may look on us with rebuke when we have sinned.</p>",
+      "classic_evidence": [
+        "Let us think with what a rebuking countenance Christ may justly look upon us when we have sinned."
+      ],
+      "reason": "Restore application to readers."
+    },
+    {
+      "id": "R112",
+      "issue": 591,
+      "chapter": "Luke.22",
+      "kind": "meaning",
+      "before": "recalling his earlier confident promise to remain loyal.",
+      "after": "recalling that Peter had been foremost in confessing Jesus as the Son of God and had solemnly promised never to disown him.",
+      "classic_evidence": [
+        "Thou who wast the most forward to confess me to be the Son of God, and didst solemnly promise thou wouldest never disown me!"
+      ],
+      "reason": "Restore confession and solemn promise."
+    },
+    {
+      "id": "R113",
+      "issue": 591,
+      "chapter": "Luke.23",
+      "kind": "meaning",
+      "before": "This man's experience was exceptional.",
+      "after": "Everyone may be sure they cannot have the advantages this repentant criminal had. His case was exceptional, as the uncommon effects of God's grace upon him show.",
+      "classic_evidence": [
+        "but every man may be sure he cannot have the advantages this penitent thief had.",
+        "if we observe the uncommon effects of God's grace upon this man."
+      ],
+      "reason": "Restore uniqueness of circumstances."
+    },
+    {
+      "id": "R114",
+      "issue": 591,
+      "chapter": "Luke.23",
+      "kind": "meaning",
+      "before": "He confessed faith while Jesus was still suffering deep disgrace, before the signs that would later move the centurion.",
+      "after": "He confessed faith while Jesus was suffering the deepest disgrace as a supposed deceiver, not delivered by his Father, before the wonders that honored Christ's sufferings and startled the centurion.",
+      "classic_evidence": [
+        "Christ was in the depth of disgrace, suffering as a deceiver, and not delivered by his Father."
+      ],
+      "reason": "Restore circumstances of confession."
+    },
+    {
+      "id": "R115",
+      "issue": 591,
+      "chapter": "Luke.23",
+      "kind": "meaning",
+      "before": "Christ died to open heaven to repentant believers.",
+      "after": "Christ died to open the kingdom of heaven to all repentant, obedient believers.",
+      "classic_evidence": [
+        "Jesus Christ died to open the kingdom of heaven to all penitent, obedient believers."
+      ],
+      "reason": "Restore obedience and scope."
+    },
+    {
+      "id": "R116",
+      "issue": 591,
+      "chapter": "Luke.24",
+      "kind": "meaning",
+      "before": "he may come among them as a third companion",
+      "after": "he will come to them and make a third companion",
+      "classic_evidence": [
+        "he will come to them, and make a third."
+      ],
+      "reason": "Restore promise."
+    },
+    {
+      "id": "R117",
+      "issue": 591,
+      "chapter": "Luke.24",
+      "kind": "meaning",
+      "before": "Though Jesus had entered his glorified state, he still noticed the sorrows of his disciples.",
+      "after": "Though Jesus has entered his glorified state, he still notices the sorrows of his disciples and is afflicted in their afflictions.",
+      "classic_evidence": [
+        "yet he notices the sorrows of his disciples, and is afflicted in their afflictions."
+      ],
+      "reason": "Restore sympathy."
+    },
+    {
+      "id": "R118",
+      "issue": 591,
+      "chapter": "Luke.24",
+      "kind": "meaning",
+      "before": "Beginning with <hi type=\"bold\">Moses</hi>, Jesus explained",
+      "after": "Beginning with <hi type=\"bold\">Moses</hi>, the first inspired writer of the Old Testament, Jesus explained",
+      "classic_evidence": [
+        "Beginning at Moses, the first inspired writer of the Old Testament, Jesus expounded"
+      ],
+      "reason": "Restore authorial attribution."
+    },
+    {
+      "id": "R119",
+      "issue": 591,
+      "chapter": "John.1",
+      "kind": "meaning",
+      "before": "John therefore selected events displaying",
+      "after": "John was therefore directed to select events displaying",
+      "classic_evidence": [
+        "For this purpose, John was directed to select for his narrative"
+      ],
+      "reason": "Restore divine direction."
+    },
+    {
+      "id": "R120",
+      "issue": 591,
+      "chapter": "John.1",
+      "kind": "meaning",
+      "before": "and was <hi type=\"bold\">with God</hi>.",
+      "after": "and coexisted with the Father: he was <hi type=\"bold\">with God</hi>.",
+      "classic_evidence": [
+        "His coexistence with the Father. The Word was with God."
+      ],
+      "reason": "Restore coexistence."
+    },
+    {
+      "id": "R121",
+      "issue": 591,
+      "chapter": "John.1",
+      "kind": "meaning",
+      "before": "Through faith, fallen sinners receive from him everything",
+      "after": "Through faith, fallen sinners have received and will receive from him alone everything",
+      "classic_evidence": [
+        "from which alone fallen sinners have, and shall receive, by faith, all"
+      ],
+      "reason": "Restore exclusivity and continuing reception."
+    },
+    {
+      "id": "R122",
+      "issue": 591,
+      "chapter": "John.1",
+      "kind": "meaning",
+      "before": "Do we desire him to know us as genuine Christians?",
+      "after": "Does he know us? Let us desire to know him and seek and pray to be true Israelites without deceit, genuine Christians approved by Christ himself.",
+      "classic_evidence": [
+        "Does He know us? Let us desire to know him. Let us seek and pray to be Israelites indeed, in whom is no guile; truly Christians, approved of Christ himself."
+      ],
+      "reason": "Restore prayer and desire to know him."
+    },
+    {
+      "id": "R123",
+      "issue": 591,
+      "chapter": "John.1",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">probably praying earnestly</hi> for the hope and consolation of Israel",
+      "after": "<hi type=\"bold\">probably praying earnestly</hi>, seeking direction concerning the Hope and Consolation of Israel",
+      "classic_evidence": [
+        "Probably he was then in fervent prayer, seeking direction as to the Hope and Consolation of Israel"
+      ],
+      "reason": "Restore purpose of prayer."
+    },
+    {
+      "id": "R124",
+      "issue": 591,
+      "chapter": "John.2",
+      "kind": "meaning",
+      "before": "<p>He will hear.</p>",
+      "after": "<p>He will come.</p>",
+      "classic_evidence": [
+        "must invite him by prayer, and he will come."
+      ],
+      "reason": "Restore promise of presence."
+    },
+    {
+      "id": "R125",
+      "issue": 591,
+      "chapter": "John.2",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">misplaced worship of Mary</hi> that Henry sees in later centuries.",
+      "after": "<hi type=\"bold\">idolatry of later ages</hi> that Henry identifies in giving undue honors to Jesus' mother.",
+      "classic_evidence": [
+        "it is a standing testimony against the idolatry of after-ages, in giving undue honours to his mother."
+      ],
+      "reason": "Restore historical polemic with attribution."
+    },
+    {
+      "id": "R126",
+      "issue": 591,
+      "chapter": "John.2",
+      "kind": "meaning",
+      "before": "The wine was excellent.",
+      "after": "It was the best wine.",
+      "classic_evidence": [
+        "It was the best wine."
+      ],
+      "reason": "Restore superlative."
+    },
+    {
+      "id": "R127",
+      "issue": 591,
+      "chapter": "John.3",
+      "kind": "meaning",
+      "before": "Something is done <hi type=\"bold\">within us and for us</hi> that we cannot accomplish by our own efforts.",
+      "after": "This new birth is from heaven and tends toward heaven. It is a great change in the sinner's heart by the power of the Holy Spirit. Something is done <hi type=\"bold\">within us and for us</hi> that we cannot accomplish by our own efforts.",
+      "classic_evidence": [
+        "This new birth is from heaven,",
+        "and its tendency is to heaven. It is a great change made in the heart of a sinner, by the power of the Holy Spirit."
+      ],
+      "reason": "Restore intact heavenly-origin clauses; no conjectural repair of corrupt next sentence."
+    },
+    {
+      "id": "R128",
+      "issue": 591,
+      "chapter": "John.3",
+      "kind": "meaning",
+      "before": "Jesus also taught that salvation comes through looking to him, like the Israelites bitten by poisonous serpents who survived through looking at the",
+      "after": "Jesus Christ came to save us by healing us, just as the Israelites bitten by poisonous serpents were healed and lived by looking at the",
+      "classic_evidence": [
+        "Jesus Christ came to save us by healing us, as the children of Israel, stung with fiery serpents, were cured and lived by looking up to the brazen serpent"
+      ],
+      "reason": "Restore healing as means of saving."
+    },
+    {
+      "id": "R129",
+      "issue": 591,
+      "chapter": "John.3",
+      "kind": "meaning",
+      "before": "Those who reject the Son remain <hi type=\"bold\">condemned already</hi>, under the law's charge for their sins and without the gospel's pardon.",
+      "after": "Those who reject the Son are <hi type=\"bold\">condemned already</hi>: their condemnation is certain and present. God's wrath now rests upon them, and their own hearts condemn them. They also remain liable to condemnation for their former guilt, under the law for all their sins, because by faith they have no share in the gospel's pardon.",
+      "classic_evidence": [
+        "they are condemned already; which speaks a certain condemnation; a present condemnation.",
+        "The wrath of God now fastens upon them; and their own hearts condemn them."
+      ],
+      "reason": "Restore present wrath and distinction of former guilt."
+    },
+    {
+      "id": "R130",
+      "issue": 591,
+      "chapter": "John.4",
+      "kind": "meaning",
+      "before": "Once it arrives, everyone must work while the opportunity remains, because harvest time is brief and cannot be recovered after it passes.",
+      "after": "Once it arrives, everyone must work while the opportunity remains, because harvest time is brief. So the time of the gospel is a season which, once past, cannot be recovered.",
+      "classic_evidence": [
+        "so the time of the gospel is a season, which if once past, cannot be recalled."
+      ],
+      "reason": "Restore explicit gospel application."
+    },
+    {
+      "id": "R131",
+      "issue": 591,
+      "chapter": "John.5",
+      "kind": "meaning",
+      "before": "without divine grace.",
+      "after": "without God's distinguishing grace.",
+      "classic_evidence": [
+        "without the grace of God, his distinguishing grace"
+      ],
+      "reason": "Restore distinguishing grace."
+    },
+    {
+      "id": "R132",
+      "issue": 591,
+      "chapter": "John.5",
+      "kind": "meaning",
+      "before": "Jesus declared his authority as the Messiah.",
+      "after": "Jesus declared his authority and character as the Messiah.",
+      "classic_evidence": [
+        "Our Lord declared his authority and character, as the Messiah."
+      ],
+      "reason": "Restore character."
+    },
+    {
+      "id": "R133",
+      "issue": 591,
+      "chapter": "John.5",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">hear the Son of God's voice and receive new life</hi>.",
+      "after": "<hi type=\"bold\">hear the Son of God's voice and receive new life</hi> by the power of the Spirit.",
+      "classic_evidence": [
+        "to newness of life, by the power of the Spirit"
+      ],
+      "reason": "Restore Spirit's agency."
+    },
+    {
+      "id": "R134",
+      "issue": 591,
+      "chapter": "John.6",
+      "kind": "meaning",
+      "before": "the most important—and often the most difficult—part",
+      "after": "the most important and difficult part",
+      "classic_evidence": [
+        "is the most important and difficult part of the obedience required from us"
+      ],
+      "reason": "Remove added qualification."
+    },
+    {
+      "id": "R135",
+      "issue": 591,
+      "chapter": "John.6",
+      "kind": "meaning",
+      "before": "those who feed on him receive <hi type=\"bold\">eternal life</hi>.",
+      "after": "those who feed on him <hi type=\"bold\">will never die</hi>.",
+      "classic_evidence": [
+        "the man who feedeth on it shall never die."
+      ],
+      "reason": "Restore explicit perseverance promise."
+    },
+    {
+      "id": "R136",
+      "issue": 591,
+      "chapter": "John.6",
+      "kind": "meaning",
+      "before": "draw us to receive it by faith.",
+      "after": "draw us to Christ, so that we may live by faith in him.",
+      "classic_evidence": [
+        "draw us unto Christ, that we may live by faith in him."
+      ],
+      "reason": "Restore object of drawing and life by faith."
+    },
+    {
+      "id": "R137",
+      "issue": 591,
+      "chapter": "John.7",
+      "kind": "meaning",
+      "before": "not expect the apostles' extraordinary miraculous gifts",
+      "after": "not expect the miraculous gifts of the Holy Spirit",
+      "classic_evidence": [
+        "The miraculous gifts of the Holy Spirit we do not expect"
+      ],
+      "reason": "Preserve Henry's scope rather than restricting to apostles."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted comparisons of inspected pinned chapter packets. Runner must verify exact reversible anchors and classic evidence against complete masters. Partial issue review: Luke 12 assurance, Luke 19, John 3 final warning, John 4–6 residual points require further review; no independent editorial or release claim."
+}
