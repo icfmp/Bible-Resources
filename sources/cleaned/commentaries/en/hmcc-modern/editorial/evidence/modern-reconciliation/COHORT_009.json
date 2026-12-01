@@ -1,0 +1,894 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R234",
+      "issue": 592,
+      "chapter": "John.8",
+      "kind": "meaning",
+      "before": "<p>Only Christ's gracious teaching supplies an argument powerful enough to turn a sinner to God.</p><p>Only <hi type=\"bold\">the Holy Spirit</hi> supplies power to accomplish that inward change.</p>",
+      "after": "<p>Only the doctrine of Christ's grace supplies an argument powerful enough to turn us from sin to God.</p><p>Only <hi type=\"bold\">the Spirit of Christ's grace</hi> is powerful enough to accomplish that change. This Spirit and this doctrine are given to work upon those alone who believe in Christ.</p>",
+      "classic_evidence": [
+        "Nothing but the doctrine of Christ's grace will be an argument powerful enough",
+        "that Spirit is given, and that doctrine is given, to work upon those only who believe in Christ."
+      ],
+      "reason": "Restore both means and recipients."
+    },
+    {
+      "id": "R235",
+      "issue": 592,
+      "chapter": "John.8",
+      "kind": "meaning",
+      "before": "People who imitate Satan's falsehoods become his servants and share his condemnation unless they repent.",
+      "after": "He is the author of all lies; liars resemble and obey him, and with him all liars will have their portion forever.",
+      "classic_evidence": [
+        "He is the author of all lies; whom liars resemble and obey, with whom all liars shall have their portion for ever."
+      ],
+      "reason": "Restore warning."
+    },
+    {
+      "id": "R236",
+      "issue": 592,
+      "chapter": "John.9",
+      "kind": "meaning",
+      "before": "Jesus came to open the eyes of the spiritually blind, while those proud of their supposed wisdom remained shut up in ignorance.",
+      "after": "Jesus came to give sight to the spiritually blind and also so that those who see might be made blind; those who think highly of their own wisdom might be sealed up in ignorance.",
+      "classic_evidence": [
+        "Also, that those who see might be made blind; that those who have a high conceit of their own wisdom, might be sealed up in ignorance."
+      ],
+      "reason": "Restore judicial blindness."
+    },
+    {
+      "id": "R237",
+      "issue": 592,
+      "chapter": "John.9",
+      "kind": "meaning",
+      "before": "Nothing hardens the heart more than supposing that the applause of others guarantees God's approval.",
+      "after": "Nothing more fortifies people's corrupt hearts against the convictions of the word than the high opinion others have of them, as though all that gains human applause must obtain God's approval.",
+      "classic_evidence": [
+        "Nothing fortifies men's corrupt hearts against the convictions of the word, more than the high opinion which others have of them"
+      ],
+      "reason": "Restore resistance to conviction."
+    },
+    {
+      "id": "R238",
+      "issue": 592,
+      "chapter": "John.10",
+      "kind": "meaning",
+      "before": "Wrong principles often produce wrong conduct.",
+      "after": "Bad principles are the root of bad conduct.",
+      "classic_evidence": [
+        "Bad principles are the root of bad practices."
+      ],
+      "reason": "Restore causal relationship."
+    },
+    {
+      "id": "R239",
+      "issue": 592,
+      "chapter": "John.10",
+      "kind": "meaning",
+      "before": "He willingly came to be our Savior.",
+      "after": "He offered himself to be our Savior: “Here I am, I have come.”",
+      "classic_evidence": [
+        "He offered himself to be the Saviour; Lo, I come."
+      ],
+      "reason": "Restore self-offering."
+    },
+    {
+      "id": "R240",
+      "issue": 592,
+      "chapter": "John.10",
+      "kind": "meaning",
+      "before": "both the priest who offers and the offering itself",
+      "after": "both the offerer and the offering itself",
+      "classic_evidence": [
+        "He was both the offerer and the offering"
+      ],
+      "reason": "Restore authorial wording."
+    },
+    {
+      "id": "R241",
+      "issue": 592,
+      "chapter": "John.10",
+      "kind": "meaning",
+      "before": "Jesus did not merely die to defend a doctrine.",
+      "after": "Our Lord did not lay down his life for his doctrine.",
+      "classic_evidence": [
+        "Our Lord laid not his life down for his doctrine, but for his sheep."
+      ],
+      "reason": "Restore contrast."
+    },
+    {
+      "id": "R242",
+      "issue": 592,
+      "chapter": "John.10",
+      "kind": "meaning",
+      "before": "The holy God will not choose people for his service without fitting them for it through holiness.",
+      "after": "The holy God will reward, and therefore will employ, none but those he makes holy.",
+      "classic_evidence": [
+        "The holy God will reward, and therefore will employ, none but such as he makes holy."
+      ],
+      "reason": "Restore reward."
+    },
+    {
+      "id": "R243",
+      "issue": 592,
+      "chapter": "John.11",
+      "kind": "meaning",
+      "before": "Grace does not prevent every sorrow from visiting our homes.",
+      "after": "Grace will keep sorrow from the heart, but not from the home.",
+      "classic_evidence": [
+        "Grace will keep sorrow from the heart, but not from the house."
+      ],
+      "reason": "Restore contrast."
+    },
+    {
+      "id": "R244",
+      "issue": 592,
+      "chapter": "John.11",
+      "kind": "meaning",
+      "before": "When God approaches us in mercy",
+      "after": "When God, by his grace and providence, approaches us in mercy and comfort",
+      "classic_evidence": [
+        "When God, by his grace and providence, is coming towards us in ways of mercy and comfort"
+      ],
+      "reason": "Restore providence."
+    },
+    {
+      "id": "R245",
+      "issue": 592,
+      "chapter": "John.11",
+      "kind": "meaning",
+      "before": "Jesus declared himself <hi type=\"bold\">the Resurrection and the Life</hi>.",
+      "after": "To enlarge Martha's expectations, Jesus declared himself <hi type=\"bold\">the Resurrection and the Life</hi>.",
+      "classic_evidence": [
+        "To enlarge Martha's expectations, our Lord declared himself to be the Resurrection and the Life."
+      ],
+      "reason": "Restore purpose."
+    },
+    {
+      "id": "R246",
+      "issue": 592,
+      "chapter": "John.11",
+      "kind": "meaning",
+      "before": "Christ calls us through his word and ordinances.",
+      "after": "When Christ our Master comes, he calls for us. He comes in his word and ordinances, calls us to them, calls us through them, and calls us to himself.",
+      "classic_evidence": [
+        "When Christ our Master comes, he calls for us. He comes in his word and ordinances, and calls us to them, calls us by them, calls us to himself."
+      ],
+      "reason": "Restore full call."
+    },
+    {
+      "id": "R247",
+      "issue": 592,
+      "chapter": "John.11",
+      "kind": "meaning",
+      "before": "He truly shared the grief of his friends.",
+      "after": "In all the afflictions of believers he is afflicted. Appearing as a man, he acts as human beings do.",
+      "classic_evidence": [
+        "In all the afflictions of believers he is afflicted.",
+        "Being found in fashion as a man, he acts in the way and manner of the sons of men."
+      ],
+      "reason": "Restore universal sympathy and incarnation."
+    },
+    {
+      "id": "R248",
+      "issue": 592,
+      "chapter": "John.11",
+      "kind": "meaning",
+      "before": "If we trust Christ's promise and power, we will see God's glory.",
+      "after": "If we take Christ at his word and rely on his power and faithfulness, we will see God's glory and be happy in that sight.",
+      "classic_evidence": [
+        "If we take Christ's word, and rely on his power and faithfulness, we shall see the glory of God, and be happy in the sight."
+      ],
+      "reason": "Restore faithfulness and joy."
+    },
+    {
+      "id": "R249",
+      "issue": 592,
+      "chapter": "John.11",
+      "kind": "meaning",
+      "before": "A believer cannot sanctify the self apart from God, yet must put aside every hindrance.",
+      "after": "A believer cannot sanctify themselves, yet must lay aside every weight and hindrance.",
+      "classic_evidence": [
+        "the believer cannot sanctify himself, but he is to lay aside every weight and hinderance."
+      ],
+      "reason": "Restore distinction."
+    },
+    {
+      "id": "R250",
+      "issue": 592,
+      "chapter": "John.11",
+      "kind": "meaning",
+      "before": "can instruct, warn and invite them",
+      "after": "should instruct, warn and invite them",
+      "classic_evidence": [
+        "we should instruct, warn, and invite them."
+      ],
+      "reason": "Restore duty."
+    },
+    {
+      "id": "R251",
+      "issue": 592,
+      "chapter": "John.12",
+      "kind": "meaning",
+      "before": "God had anointed Christ with the oil of gladness above his companions.",
+      "after": "God's Anointed should be our Anointed. God has anointed Christ with the oil of gladness above his companions.",
+      "classic_evidence": [
+        "God's Anointed should be our Anointed.",
+        "Has God poured on him the oil of gladness above his fellows"
+      ],
+      "reason": "Restore appropriation."
+    },
+    {
+      "id": "R252",
+      "issue": 592,
+      "chapter": "John.12",
+      "kind": "meaning",
+      "before": "Christ humbled himself to satisfy the honor of God offended through human sin.",
+      "after": "Our Lord Jesus undertook to satisfy God's offended honor, and did so by humbling himself.",
+      "classic_evidence": [
+        "Our Lord Jesus undertook to satisfy God's injured honour, and he did it by humbling himself."
+      ],
+      "reason": "Restore undertaking."
+    },
+    {
+      "id": "R253",
+      "issue": 592,
+      "chapter": "John.13",
+      "kind": "meaning",
+      "before": "confessing fresh guilt and resisting whatever might defile them.",
+      "after": "cleansing themselves from daily guilt and watching against everything that defiles.",
+      "classic_evidence": [
+        "to cleanse themselves from daily guilt, and to watch against everything defiling."
+      ],
+      "reason": "Restore cleansing."
+    },
+    {
+      "id": "R254",
+      "issue": 592,
+      "chapter": "John.14",
+      "kind": "meaning",
+      "before": "Jesus' words describe <hi type=\"bold\">a Person</hi>, whose work displays divine perfection, not an impersonal force.",
+      "after": "The expressions used here and elsewhere plainly describe <hi type=\"bold\">a Person</hi>, and the office itself includes all divine perfections.",
+      "classic_evidence": [
+        "The expressions used here and elsewhere, plainly denote a person, and the office itself includes all the Divine perfections."
+      ],
+      "reason": "Restore all perfections."
+    },
+    {
+      "id": "R255",
+      "issue": 592,
+      "chapter": "John.14",
+      "kind": "meaning",
+      "before": "This gift is a mark of God's special favor.",
+      "after": "This is the favor God bears to his chosen people.",
+      "classic_evidence": [
+        "This is the favour God bears to his chosen."
+      ],
+      "reason": "Restore election."
+    },
+    {
+      "id": "R256",
+      "issue": 592,
+      "chapter": "John.15",
+      "kind": "meaning",
+      "before": "Fruitfulness requires <hi type=\"bold\">abiding in Christ</hi> through faith, continued dependence and fellowship with him.",
+      "after": "Fruitfulness requires <hi type=\"bold\">abiding in Christ</hi> and union with him by faith. The great concern of all Christ's disciples is to maintain constant dependence upon Christ and fellowship with him.",
+      "classic_evidence": [
+        "In order to fruitfulness, we must abide in Christ, must have union with him by faith.",
+        "It is the great concern of all Christ's disciples, constantly to keep up dependence upon Christ, and communion with him."
+      ],
+      "reason": "Restore union and concern."
+    },
+    {
+      "id": "R257",
+      "issue": 592,
+      "chapter": "John.15",
+      "kind": "meaning",
+      "before": "Believers know from experience that whenever active trust in Christ weakens, holy affections fade, sinful tendencies return and spiritual comfort declines.",
+      "after": "True Christians know by experience that any interruption in the exercise of their faith causes holy affections to decline, their corruptions to revive and their comforts to droop.",
+      "classic_evidence": [
+        "True Christians find by experience, that any interruption in the exercise of their faith, causes holy affections to decline, their corruptions to revive, and their comforts to droop."
+      ],
+      "reason": "Restore scope."
+    },
+    {
+      "id": "R258",
+      "issue": 592,
+      "chapter": "John.16",
+      "kind": "meaning",
+      "before": "its reality, guilt, folly, pollution, source in fallen human nature and final consequence in death.",
+      "after": "its reality, guilt, folly, pollution, by which we have become hateful to God, its source in our corrupt nature, and finally its fruit, which is death.",
+      "classic_evidence": [
+        "of the filth of sin, that by it we are become hateful to God",
+        "of the fountain of sin, the corrupt nature; and lastly, of the fruit of sin, that the end thereof is death."
+      ],
+      "reason": "Restore consequence."
+    },
+    {
+      "id": "R259",
+      "issue": 592,
+      "chapter": "John.16",
+      "kind": "meaning",
+      "before": "His righteousness is made available to believers for <hi type=\"bold\">justification and salvation</hi>.",
+      "after": "His righteousness is imparted to us for <hi type=\"bold\">justification and salvation</hi>.",
+      "classic_evidence": [
+        "Also, of Christ's righteousness, imparted to us for justification and salvation."
+      ],
+      "reason": "Restore imparted righteousness."
+    },
+    {
+      "id": "R260",
+      "issue": 592,
+      "chapter": "John.16",
+      "kind": "meaning",
+      "before": "Christ's ascension demonstrates that the ransom has been accepted and the saving righteousness completed.",
+      "after": "Christ's ascension proves that the ransom has been accepted and the righteousness completed through which believers were to be justified.",
+      "classic_evidence": [
+        "Christ's ascension proves the ransom was accepted, and the righteousness finished, through which believers were to be justified."
+      ],
+      "reason": "Restore justification clause."
+    },
+    {
+      "id": "R261",
+      "issue": 592,
+      "chapter": "John.17",
+      "kind": "meaning",
+      "before": "In this prayer he particularly intercedes for <hi type=\"bold\">his believing people</hi>, rather than the world considered as a whole.",
+      "after": "Christ offered this prayer for <hi type=\"bold\">his own people alone as believers</hi>, not for the world at large.",
+      "classic_evidence": [
+        "Christ offered this prayer for his people alone as believers; not for the world at large."
+      ],
+      "reason": "Restore particularity."
+    },
+    {
+      "id": "R262",
+      "issue": 592,
+      "chapter": "John.17",
+      "kind": "meaning",
+      "before": "Earnest conviction of sin and desire for his salvation are hopeful signs that grace is already working—evidence of God's choice through <hi type=\"bold\">the Spirit's sanctification and faith in the truth</hi>.",
+      "after": "Earnest convictions and desires are hopeful signs of a work already accomplished in a person; they begin to show that they have been chosen for salvation through <hi type=\"bold\">the Spirit's sanctification and belief in the truth</hi>.",
+      "classic_evidence": [
+        "Earnest convictions and desires, are hopeful tokens of a work already wrought in a man; they begin to evidence that he has been chosen unto salvation, through sanctification of the Spirit and belief of the truth."
+      ],
+      "reason": "Restore completed work and election."
+    },
+    {
+      "id": "R263",
+      "issue": 592,
+      "chapter": "John.18",
+      "kind": "meaning",
+      "before": "Our earthly trials are like a cup. They are given to us by <hi type=\"bold\">a Father</hi>, whose authority is right, whose affection is kind and whose purposes cannot wrong us.",
+      "after": "It is only a cup, a small matter. It is a cup given to us: sufferings are gifts. It is given by <hi type=\"bold\">a Father</hi>, who has a father's authority and does us no wrong, a father's affection and means us no harm.",
+      "classic_evidence": [
+        "It is but a cup, a small matter. It is a cup that is given us; sufferings are gifts.",
+        "a father's affection, and means us no hurt."
+      ],
+      "reason": "Restore gifts."
+    },
+    {
+      "id": "R264",
+      "issue": 592,
+      "chapter": "John.18",
+      "kind": "meaning",
+      "before": "If Jesus accepted his appointed cup, how can we distrust the love of our Father when he appoints much lighter burdens to us?",
+      "after": "From our Savior's example let us learn to receive our lighter afflictions and ask whether we should oppose our Father's will or distrust his love.",
+      "classic_evidence": [
+        "From the example of our Saviour we should learn how to receive our lighter afflictions, and to ask ourselves whether we ought to oppose our Father's will, or to distrust his love."
+      ],
+      "reason": "Restore obedience."
+    },
+    {
+      "id": "R265",
+      "issue": 592,
+      "chapter": "John.19",
+      "kind": "meaning",
+      "before": "we would have remained rejected before God",
+      "after": "we would have been rejected by God forever",
+      "classic_evidence": [
+        "Had not Christ been thus rejected of men, we had been for ever rejected of God."
+      ],
+      "reason": "Restore eternity."
+    },
+    {
+      "id": "R266",
+      "issue": 592,
+      "chapter": "John.19",
+      "kind": "meaning",
+      "before": "The ceremonial law had reached its end, because the reality it foreshadowed had now arrived.",
+      "after": "The ceremonial law was abolished: the substance had now come, and all the shadows were done away with.",
+      "classic_evidence": [
+        "the ceremonial law is abolished; the substance is now come, and all the shadows are done away."
+      ],
+      "reason": "Restore abolition."
+    },
+    {
+      "id": "R267",
+      "issue": 592,
+      "chapter": "John.19",
+      "kind": "meaning",
+      "before": "Transgression was dealt with through the bringing in of",
+      "after": "An end was made of transgression through the bringing in of",
+      "classic_evidence": [
+        "an end is made of transgression by bringing in an everlasting righteousness."
+      ],
+      "reason": "Restore finality."
+    },
+    {
+      "id": "R268",
+      "issue": 592,
+      "chapter": "John.20",
+      "kind": "meaning",
+      "before": "without it there is neither light nor life.",
+      "after": "without it there is neither light nor life. Nothing of God is seen, known, discerned or felt except through this.",
+      "classic_evidence": [
+        "Nothing is seen, known, discerned, or felt of God, but through this."
+      ],
+      "reason": "Restore dependence."
+    },
+    {
+      "id": "R269",
+      "issue": 592,
+      "chapter": "John.20",
+      "kind": "meaning",
+      "before": "Henry explicitly rejects the view that the apostles possessed an independent power to forgive or condemn as judges.",
+      "after": "Henry explicitly says that the apostles had no power at all to give judgment.",
+      "classic_evidence": [
+        "This power did not exist at all in the apostles as a power to give judgment"
+      ],
+      "reason": "Restore categorical distinction."
+    },
+    {
+      "id": "R270",
+      "issue": 592,
+      "chapter": "John.20",
+      "kind": "meaning",
+      "before": "Through their teaching we can discern genuine believers from false professors.",
+      "after": "They have clearly laid down the marks distinguishing a child of God from a false professor, and every case will be decided at the day of judgment according to what they have declared.",
+      "classic_evidence": [
+        "according to what they have declared shall every case be decided in the day of judgment."
+      ],
+      "reason": "Restore criterion."
+    },
+    {
+      "id": "R271",
+      "issue": 592,
+      "chapter": "John.20",
+      "kind": "meaning",
+      "before": "Sometimes disciples prolong their own sorrows through neglect or refusal to believe.",
+      "after": "The fears and sorrows of disciples are often prolonged to punish their negligence.",
+      "classic_evidence": [
+        "The fears and sorrows of the disciples are often lengthened, to punish their negligence."
+      ],
+      "reason": "Restore purpose."
+    },
+    {
+      "id": "R272",
+      "issue": 592,
+      "chapter": "John.21",
+      "kind": "meaning",
+      "before": "This passage also shows how unreliable <hi type=\"bold\">unwritten traditions</hi> can be.",
+      "after": "How little <hi type=\"bold\">unwritten traditions</hi> are to be relied upon!",
+      "classic_evidence": [
+        "How little are any unwritten traditions to be relied upon!"
+      ],
+      "reason": "Restore force."
+    },
+    {
+      "id": "R273",
+      "issue": 592,
+      "chapter": "Acts.2",
+      "kind": "meaning",
+      "before": "The Holy Spirit was not given to abolish Scripture",
+      "after": "Christ's disciples never learn beyond their Bible. The Holy Spirit was not given to abolish Scripture",
+      "classic_evidence": [
+        "Christ's scholars never learn above their Bible"
+      ],
+      "reason": "Restore principle."
+    },
+    {
+      "id": "R274",
+      "issue": 592,
+      "chapter": "Acts.2",
+      "kind": "meaning",
+      "before": "according to an eternal counsel that could not fail.",
+      "after": "according to an eternal counsel that could not be altered.",
+      "classic_evidence": [
+        "according to an eternal counsel, which could not be altered."
+      ],
+      "reason": "Restore immutability."
+    },
+    {
+      "id": "R275",
+      "issue": 592,
+      "chapter": "Acts.2",
+      "kind": "meaning",
+      "before": "All genuine believers receive the Spirit's indispensable <hi type=\"bold\">adopting, converting, guiding and sanctifying grace</hi>.",
+      "after": "There can be no doubt that the gift of the Holy Spirit they all received, and from which no true believer has ever been excluded, was the Spirit of adoption, the <hi type=\"bold\">converting, guiding and sanctifying grace</hi> bestowed on all members of our heavenly Father's family.",
+      "classic_evidence": [
+        "There can be no doubt that the gift of the Holy Ghost, which they all received, and from which no true believer has ever been shut out, was that Spirit of adoption"
+      ],
+      "reason": "Restore full formulation."
+    },
+    {
+      "id": "R276",
+      "issue": 592,
+      "chapter": "Acts.3",
+      "kind": "meaning",
+      "before": "Everyone seeking forgiveness and the comfort of Christ's pardoning love must be urgently called to <hi type=\"bold\">repentance</hi>.",
+      "after": "The absolute necessity of <hi type=\"bold\">repentance</hi> must be solemnly pressed upon the consciences of all who desire their sins to be blotted out and to share in the refreshment that only a sense of Christ's pardoning love can afford.",
+      "classic_evidence": [
+        "The absolute necessity of repentance is to be solemnly charged upon the consciences of all who desire that their sins may be blotted out"
+      ],
+      "reason": "Restore necessity."
+    },
+    {
+      "id": "R277",
+      "issue": 592,
+      "chapter": "Acts.4",
+      "kind": "meaning",
+      "before": "for his kingdom's glory will last forever.",
+      "after": "for since the glory of his kingdom is everlasting, their grief will also be everlasting.",
+      "classic_evidence": [
+        "for since the glory of that kingdom is everlasting, their grief will be everlasting also."
+      ],
+      "reason": "Restore consequence."
+    },
+    {
+      "id": "R278",
+      "issue": 592,
+      "chapter": "Acts.4",
+      "kind": "meaning",
+      "before": "or perish in their sins.",
+      "after": "or perish forever.",
+      "classic_evidence": [
+        "or they must perish for ever."
+      ],
+      "reason": "Restore eternity."
+    },
+    {
+      "id": "R279",
+      "issue": 592,
+      "chapter": "Acts.4",
+      "kind": "meaning",
+      "before": "only means of salvation from divine judgment",
+      "after": "only means by which believers are saved from the wrath to come",
+      "classic_evidence": [
+        "as that whereby alone believers are saved from the wrath to come."
+      ],
+      "reason": "Restore recipients."
+    },
+    {
+      "id": "R280",
+      "issue": 592,
+      "chapter": "Acts.5",
+      "kind": "meaning",
+      "before": "The sudden judgment also served as a warning of mercy to many others.",
+      "after": "This punishment was in reality mercy to vast numbers.",
+      "classic_evidence": [
+        "And this punishment was in reality mercy to vast numbers."
+      ],
+      "reason": "Restore assertion."
+    },
+    {
+      "id": "R281",
+      "issue": 592,
+      "chapter": "Acts.5",
+      "kind": "meaning",
+      "before": "Those who refuse his reign face judgment.",
+      "after": "He will surely destroy those who will not have him reign over them.",
+      "classic_evidence": [
+        "And He will surely destroy those who will not have Him to reign over them."
+      ],
+      "reason": "Restore certainty."
+    },
+    {
+      "id": "R282",
+      "issue": 592,
+      "chapter": "Acts.6",
+      "kind": "meaning",
+      "before": "the fallen heart, deceitful and deeply wicked",
+      "after": "the fallen heart, deceitful above all things and desperately wicked",
+      "classic_evidence": [
+        "which is deceitful above all things and desperately wicked."
+      ],
+      "reason": "Restore expression."
+    },
+    {
+      "id": "R283",
+      "issue": 592,
+      "chapter": "Acts.7",
+      "kind": "meaning",
+      "before": "resists the Holy Spirit",
+      "after": "always resists the Holy Spirit",
+      "classic_evidence": [
+        "which always resists the Holy Ghost"
+      ],
+      "reason": "Restore frequency."
+    },
+    {
+      "id": "R284",
+      "issue": 592,
+      "chapter": "Acts.8",
+      "kind": "meaning",
+      "before": "The gospel can affect the mind outwardly while producing <hi type=\"bold\">no inward holiness</hi>.",
+      "after": "The gospel preached may have a common operation upon a soul where it has never produced <hi type=\"bold\">inward holiness</hi>.",
+      "classic_evidence": [
+        "The gospel preached may have a common operation upon a soul, where it never produced inward holiness."
+      ],
+      "reason": "Restore distinction."
+    },
+    {
+      "id": "R285",
+      "issue": 592,
+      "chapter": "Acts.9",
+      "kind": "meaning",
+      "before": "Just as a living person must breathe, a spiritually living Christian must pray.",
+      "after": "Regenerating grace sets people praying. We might as well find a living person without breath as a living Christian without prayer.",
+      "classic_evidence": [
+        "Regenerating grace sets people on praying; you may as well find a living man without breath, as a living Christian without prayer."
+      ],
+      "reason": "Restore cause."
+    },
+    {
+      "id": "R286",
+      "issue": 592,
+      "chapter": "Acts.10",
+      "kind": "meaning",
+      "before": "Apart from that mediation they could not merit God's favor.",
+      "after": "Without that mediation they would have been rejected.",
+      "classic_evidence": [
+        "Through Christ also his prayers and alms were accepted, which otherwise would have been rejected."
+      ],
+      "reason": "Restore acceptance versus rejection."
+    },
+    {
+      "id": "R287",
+      "issue": 592,
+      "chapter": "Acts.11",
+      "kind": "meaning",
+      "before": "His mercy does not merely accept repentance when offered.",
+      "after": "His free grace not only accepts repentance.",
+      "classic_evidence": [
+        "not only his free grace accepts it"
+      ],
+      "reason": "Restore free grace."
+    },
+    {
+      "id": "R288",
+      "issue": 592,
+      "chapter": "Acts.11",
+      "kind": "meaning",
+      "before": "But genuine faith carries the promises of <hi type=\"bold\">this life and the life to come</hi>.",
+      "after": "While bare profession brings neither profit nor delight, possessing true religion gives both, together with the promise of <hi type=\"bold\">this life and the life to come</hi>.",
+      "classic_evidence": [
+        "While the bare profession will bestow neither profit nor delight, the possession of it will give both the promise of the life that now is, and of that which is to come."
+      ],
+      "reason": "Restore contrast."
+    },
+    {
+      "id": "R289",
+      "issue": 592,
+      "chapter": "Acts.12",
+      "kind": "meaning",
+      "before": "The Comforter will eventually enable them to recognize that blessed transformation.",
+      "after": "But when the Comforter comes, whom the Father will send sooner or later, he will let them know what a blessed change has been accomplished.",
+      "classic_evidence": [
+        "But when the Comforter comes, whom the Father will send, sooner or later, he will let them know what a blessed change is wrought."
+      ],
+      "reason": "Restore sending."
+    },
+    {
+      "id": "R290",
+      "issue": 592,
+      "chapter": "Acts.12",
+      "kind": "meaning",
+      "before": "Those who carry out persecution are themselves exposed to danger under God's judgment.",
+      "after": "Those who carry out persecution are themselves exposed to danger; God's wrath hangs over all who engage in this hateful work.",
+      "classic_evidence": [
+        "the wrath of God hangs over all that engage in this hateful work."
+      ],
+      "reason": "Restore wrath."
+    },
+    {
+      "id": "R291",
+      "issue": 592,
+      "chapter": "Acts.12",
+      "kind": "meaning",
+      "before": "before judgment overtakes us.",
+      "after": "lest wrath come upon us to the utmost.",
+      "classic_evidence": [
+        "lest wrath come upon us to the utmost."
+      ],
+      "reason": "Restore force."
+    },
+    {
+      "id": "R292",
+      "issue": 592,
+      "chapter": "Acts.13",
+      "kind": "meaning",
+      "before": "without dishonoring God's justice.",
+      "after": "without any injury to God's honor.",
+      "classic_evidence": [
+        "without any injury to God's honour."
+      ],
+      "reason": "Restore honor."
+    },
+    {
+      "id": "R293",
+      "issue": 592,
+      "chapter": "Acts.13",
+      "kind": "meaning",
+      "before": "from guilt they could never be justified from through Moses' law.",
+      "after": "from all the guilt and stain of sin, from which they could not be justified by Moses' law.",
+      "classic_evidence": [
+        "from all the guilt and stain of sin, from which they could not be justified by the law of Moses."
+      ],
+      "reason": "Restore stain and all."
+    },
+    {
+      "id": "R294",
+      "issue": 592,
+      "chapter": "Acts.13",
+      "kind": "meaning",
+      "before": "The great need of a convicted sinner is to be acquitted from all guilt and accepted as righteous before God.",
+      "after": "The great concern of convicted sinners is to be justified, acquitted from all guilt and accepted as righteous before God, for if any guilt remains charged against a sinner, that person is undone.",
+      "classic_evidence": [
+        "for if any is left charged upon the sinner, he is undone."
+      ],
+      "reason": "Restore consequence."
+    },
+    {
+      "id": "R295",
+      "issue": 592,
+      "chapter": "Acts.14",
+      "kind": "meaning",
+      "before": "from the sinful habits later formed.",
+      "after": "from the dominion of sinful habits later formed.",
+      "classic_evidence": [
+        "from the dominion of sinful habits since formed"
+      ],
+      "reason": "Restore dominion."
+    },
+    {
+      "id": "R296",
+      "issue": 592,
+      "chapter": "Acts.14",
+      "kind": "meaning",
+      "before": "God's honor mattered more to them than their own safety.",
+      "after": "God's honor mattered more to them than their own honor.",
+      "classic_evidence": [
+        "being more concerned for God's honour than their own."
+      ],
+      "reason": "Restore comparison."
+    },
+    {
+      "id": "R297",
+      "issue": 592,
+      "chapter": "Acts.15",
+      "kind": "meaning",
+      "before": "the Holy Spirit guided their decision",
+      "after": "they were directed by the immediate influence of the Holy Spirit",
+      "classic_evidence": [
+        "Being warranted to declare themselves directed by the immediate influence of the Holy Ghost"
+      ],
+      "reason": "Restore immediacy."
+    },
+    {
+      "id": "R298",
+      "issue": 592,
+      "chapter": "Acts.15",
+      "kind": "meaning",
+      "before": "It seemed good to the Holy Spirit and to them",
+      "after": "They were assured that it seemed good to God the Holy Spirit and to them",
+      "classic_evidence": [
+        "were assured that it seemed good unto God the Holy Spirit, as well as to them"
+      ],
+      "reason": "Restore deity."
+    },
+    {
+      "id": "R299",
+      "issue": 592,
+      "chapter": "Acts.16",
+      "kind": "meaning",
+      "before": "baptized together with his household",
+      "after": "baptized in Christ's name together with his household",
+      "classic_evidence": [
+        "was baptized in that name, with his family."
+      ],
+      "reason": "Restore name."
+    },
+    {
+      "id": "R300",
+      "issue": 592,
+      "chapter": "Acts.17",
+      "kind": "meaning",
+      "before": "Genuinely noble people take Scripture as their rule and constantly consult it.",
+      "after": "Those who make Scripture their rule and consult it accordingly are truly noble and likely to become more and more so.",
+      "classic_evidence": [
+        "Those are truly noble, and likely to be more and more so, who make the Scriptures their rule, and consult them accordingly."
+      ],
+      "reason": "Restore growth."
+    },
+    {
+      "id": "R301",
+      "issue": 592,
+      "chapter": "Acts.17",
+      "kind": "meaning",
+      "before": "Our time deserves wiser use, because how we employ it has consequences reaching into eternity.",
+      "after": "Those who spend their time in this way have a very uncomfortable account to give of it.",
+      "classic_evidence": [
+        "a very uncomfortable account they have to give of their time who thus spend it."
+      ],
+      "reason": "Restore accountability."
+    },
+    {
+      "id": "R302",
+      "issue": 592,
+      "chapter": "Acts.17",
+      "kind": "meaning",
+      "before": "commanded all people everywhere to repent",
+      "after": "commanded all people everywhere to repent of their idolatry",
+      "classic_evidence": [
+        "commanded all men every where to repent of their idolatry."
+      ],
+      "reason": "Restore object."
+    },
+    {
+      "id": "R303",
+      "issue": 592,
+      "chapter": "Acts.18",
+      "kind": "meaning",
+      "before": "While we remain in this world, some unbelief persists and our faith is still imperfect.",
+      "after": "As long as we remain in this world, remnants of unbelief remain, something is lacking in our faith that must be perfected, and the work of faith must be fulfilled.",
+      "classic_evidence": [
+        "there are remainders of unbelief, and something lacking in their faith to be perfected, and the work of faith to be fulfilled."
+      ],
+      "reason": "Restore work of faith."
+    },
+    {
+      "id": "R304",
+      "issue": 592,
+      "chapter": "Acts.19",
+      "kind": "meaning",
+      "before": "honest confession to God in prayer",
+      "after": "free confession of sin to God in every prayer",
+      "classic_evidence": [
+        "there will be free confession of sin to God in every prayer"
+      ],
+      "reason": "Restore every prayer."
+    },
+    {
+      "id": "R305",
+      "issue": 592,
+      "chapter": "Acts.19",
+      "kind": "meaning",
+      "before": "How valuable it would be to calm our own unruly passions",
+      "after": "How well it would be to quiet our disorderly appetites and passions",
+      "classic_evidence": [
+        "How well it were if we would thus quiet our disorderly appetites and passions"
+      ],
+      "reason": "Restore appetites."
+    },
+    {
+      "id": "R306",
+      "issue": 592,
+      "chapter": "Acts.19",
+      "kind": "meaning",
+      "before": "God's overruling Providence keeps a measure of public peace",
+      "after": "God's overruling providence keeps the public peace",
+      "classic_evidence": [
+        "the overruling providence of God keeps the public peace"
+      ],
+      "reason": "Restore claim."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted review of John 8–21 and Acts 1–19 from inspected pinned paired chapter packets. Full exact master verification pending. Same-editor review only; historical source defects deferred to classic issues 608–610. No publication."
+}
