@@ -19,7 +19,7 @@
     "authorial_witness": {
       "edition": "MHCC classic 1.0.0",
       "language": "en",
-      "path": "sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml",
+      "path": "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/release-1.0.0/mhcc.osis.xml",
       "sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e"
     },
     "drafting_source": {

@@ -153,6 +153,121 @@ def _review_deltas(edits: object, links: object, original: dict,
 
 
 
+def _check_chained_revision(archive: Path, evidence_dir: Path, metadata: dict,
+                            previous: dict, revision: dict, evidence: dict,
+                            source: Path, review: dict) -> None:
+    """Verify exact replay from an already-reviewed semantic release.
+
+    No historic raw-byte identity or normalization is asserted for a newer
+    source revision. Bind the archived predecessor and exact ordered ledger
+    to the native and actual-reader evidence used for this release.
+    """
+    def require(ok, message):
+        if not ok:
+            raise ValueError(message)
+
+    old_meta, meta_sha = _object(archive / "metadata.json", 256_000)
+    old_proof, proof_sha = _object(archive / "SOURCE_VALIDATION.json", 256_000)
+    require(meta_sha == revision.get("previous_metadata_sha256")
+            and proof_sha == revision.get("previous_validation_sha256")
+            and old_meta["id"] == metadata["id"]
+            and old_meta["sword_id"] == metadata["sword_id"]
+            and old_meta["language"] == metadata["language"]
+            and old_meta["version"] == revision["previous_version"]
+            and old_meta["quality"]["status"] == "approved"
+            and old_proof["status"] == "validated"
+            and old_proof["curated_version"] == old_meta["version"]
+            and old_proof["curated_module_id"] == metadata["sword_id"]
+            and old_proof["source_kind"] == "reviewed_compiled_commentary_rebuild"
+            and old_proof["source_audit_sha256"] == previous["source_audit_sha256"]
+            and old_proof["candidate_source_sha256"] == revision["previous_source_sha256"]
+            and old_proof["candidate_native_corpus_sha256"] == revision["previous_native_corpus_sha256"]
+            and previous["incremental_revision"]["candidate_source_sha256"] == revision["previous_source_sha256"],
+            "Previous semantic release proof or metadata differs")
+    archived_source = archive / revision["source_name"]
+    require(archived_source.is_file() and not archived_source.is_symlink()
+            and archived_source.stat().st_size <= 128 * 1024 * 1024,
+            "Archived predecessor source unavailable")
+    raw = archived_source.read_bytes()
+    require(sha256(raw).hexdigest() == revision["previous_source_sha256"],
+            "Archived predecessor source checksum mismatch")
+    ledger, ledger_sha = _object(evidence_dir / "SOURCE_LEDGER.json", 2_000_000)
+    native, native_sha = _object(evidence_dir / "NATIVE_RECEIPT.json", 2_000_000)
+    package, package_sha = _object(evidence_dir / "PACKAGE_RECEIPT.json", 1_000_000)
+    require(evidence["source_ledger_sha256"] == revision["source_ledger_sha256"] == ledger_sha
+            and evidence["native_receipt_sha256"] == native_sha
+            and evidence["package_receipt_sha256"] == package_sha
+            and ledger["schema_version"] == native["schema_version"] == package["schema_version"] == 1
+            and ledger["previous_source_sha256"] == revision["previous_source_sha256"]
+            and ledger["candidate_source_sha256"] == revision["candidate_source_sha256"]
+            and ledger["source_reversible"] is True
+            and ledger["nonreference_structure_equal"] is True
+            and ledger["only_declared_visible_text_delta"] is True,
+            "Chained source ledger or evidence checksum differs")
+    operations = ledger["operations"]
+    require(isinstance(operations, list) and 0 < len(operations) <= 100000,
+            "Invalid chained operation inventory")
+    ids = set()
+    chunks = []
+    cursor = delta = 0
+    for op in sorted(operations, key=lambda x: x["offset"]):
+        before, after = op["before_xml"].encode(), op["after_xml"].encode()
+        pos = op["offset"]
+        require(type(pos) is int and cursor <= pos and before and after and before != after
+                and raw[pos:pos+len(before)] == before
+                and op["id"] not in ids and op["output_offset"] == pos + delta
+                and op["kind"] in {"extend_visible_citation", "replace_destination",
+                                    "split_visible_composite", "visible_reference_erratum",
+                                    "outline_spelling", "text_erratum"},
+                "Invalid or non-reversible chained operation")
+        ids.add(op["id"])
+        chunks.extend((raw[cursor:pos], after))
+        cursor = pos + len(before)
+        delta += len(after) - len(before)
+    chunks.append(raw[cursor:])
+    require(b"".join(chunks) == source.read_bytes(),
+            "Exact chained source replay differs")
+    hosts = native["operation_hosts"]
+    require(set(hosts) == ids and all(isinstance(v, list) and v for v in hosts.values())
+            and all(isinstance(k, list) and len(k) == 2 and k[0] == "K"
+                    and isinstance(k[1], str) and KEY.fullmatch(k[1])
+                    for values in hosts.values() for k in values),
+            "Chained native operation ownership differs")
+    changed = sorted({k[1] for v in hosts.values() for k in v})
+    refs = sorted({k[1] for op in operations
+                   if op["kind"] in {"extend_visible_citation", "replace_destination",
+                                     "split_visible_composite", "visible_reference_erratum"}
+                   for k in hosts[op["id"]]})
+    require(native["status"] == "validated_unpublished_candidate"
+            and native["source_sha256"] == revision["candidate_source_sha256"]
+            and native["previous_native_sha256"] == revision["previous_native_corpus_sha256"]
+            and native["recompiled_previous_native_sha256"] == revision["previous_native_corpus_sha256"]
+            and native["candidate_native_sha256"] == review["candidate_native_corpus_sha256"]
+            and native["native_counts"] == review["candidate_native_counts"]
+            and all(native[k] is True for k in ("all_native_entries_compared",
+                    "unchanged_native_link_topology", "all_historical_aliases_preserved",
+                    "opaque_top_bytes_equal", "exact_expected_native_delta"))
+            and sorted(native["changed_keys"]) == [["K", k] for k in changed]
+            and changed == revision["semantic_changed_keys"] and refs == revision["reference_changed_keys"],
+            "Chained native receipt or exact changed addresses differs")
+    samples = package["samples"]
+    require(package["status"] == "validated_unpublished_release_candidate"
+            and package["module_id"] == metadata["id"]
+            and package["sword_id"] == metadata["sword_id"]
+            and package["version"] == metadata["version"]
+            and package["source_sha256"] == revision["candidate_source_sha256"]
+            and package["native_corpus_sha256"] == review["candidate_native_corpus_sha256"]
+            and package["payload_sha256"] == review["payload_sha256"]
+            and _digest(package["package_sha256"])
+            and type(package["package_size_bytes"]) is int and package["package_size_bytes"] > 0
+            and isinstance(samples, list) and len(samples) > 0
+            and len({s["reference"] for s in samples}) == len(samples)
+            and all(s["actual_reader_pass"] is True and KEY.fullmatch(s["reference"])
+                    and all(_digest(s[k]) for k in ("native_sha256","plain_sha256","internal_sha256"))
+                    for s in samples),
+            "Chained package or reader evidence differs")
+
+
 def _check_incremental_revision(module_dir: Path, root: Path, metadata: dict,
                                 review: dict, audit: dict) -> dict:
     """Bind a source-attested semantic rebuild to its prior immutable review.
@@ -179,7 +294,7 @@ def _check_incremental_revision(module_dir: Path, root: Path, metadata: dict,
     archive = edition / "editorial/evidence" / ("release-" + previous_version)
     previous, previous_sha = _object(archive / "review-manifest.json", 1_000_000)
     previous_audit, previous_audit_sha = _object(archive / "SOURCE_AUDIT.json", 1_000_000)
-    if (previous.get("schema_version") != 1 or previous.get("status") != "owner_authorized_for_release"
+    if (previous.get("schema_version") not in (1, 2) or previous.get("status") != "owner_authorized_for_release"
             or previous.get("version") != previous_version
             or previous.get("module_id") != metadata["id"]
             or previous.get("sword_id") != metadata["sword_id"]
@@ -210,8 +325,8 @@ def _check_incremental_revision(module_dir: Path, root: Path, metadata: dict,
             or not _digest(revision.get("candidate_source_sha256"))
             or revision["previous_source_sha256"] == revision["candidate_source_sha256"]):
         raise ValueError("Missing distinct source revision fingerprints")
-    evidence, evidence_sha = _object(
-        edition / "editorial/evidence" / ("release-" + version) / "incremental-native-reader.json", 1_000_000)
+    evidence_dir = edition / "editorial/evidence" / ("release-" + version)
+    evidence, evidence_sha = _object(evidence_dir / "incremental-native-reader.json", 1_000_000)
     if (evidence_sha != revision.get("evidence_sha256")
             or evidence.get("schema_version") != 1
             or evidence.get("previous_source_sha256") != revision["previous_source_sha256"]
@@ -229,7 +344,7 @@ def _check_incremental_revision(module_dir: Path, root: Path, metadata: dict,
             or evidence.get("native_link_topology_equal") is not True
             or evidence.get("opaque_top_bytes_equal") is not True
             or evidence.get("source_reversible") is not True
-            or evidence.get("source_idempotent_normalization") is not True
+            or (previous["schema_version"] == 1 and evidence.get("source_idempotent_normalization") is not True)
             or evidence.get("remaining_source_text_and_markup_equal") is not True
             or evidence.get("all_native_entries_compared") is not True
             or evidence.get("reader_checks_passed") is not True):
@@ -241,6 +356,8 @@ def _check_incremental_revision(module_dir: Path, root: Path, metadata: dict,
             or not isinstance(ref_changes, list) or ref_changes != sorted(set(ref_changes))
             or not set(ref_changes).issubset(changes)):
         raise ValueError("Unbounded or invalid incremental source correction scope")
+    if previous["schema_version"] == 2:
+        _check_chained_revision(archive, evidence_dir, metadata, previous, revision, evidence, source, review)
     if audit.get("incremental_revision") != revision:
         raise ValueError("Native audit does not bind the exact incremental review")
     return {"candidate_source_sha256": revision["candidate_source_sha256"],

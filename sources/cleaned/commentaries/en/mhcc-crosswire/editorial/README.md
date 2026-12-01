@@ -1,6 +1,6 @@
 # Matthew Henry Concise Commentary — editorial decisions
 
-**Release:** `MHCC` 0.1.2 (classic English), derived from CrossWire MHCC 2.0. Not the complete MHC commentary.
+**Release candidate authorized by owner:** `MHCC` 1.1.0 (classic English), derived from CrossWire MHCC 2.0. Not the complete MHC commentary.
 
 ## Decisions worth preserving
 
@@ -10,13 +10,17 @@
 - Chapter-only commentary remains one authorial unit. A reader may expose it throughout the chapter without duplicating the source prose.
 - SWORD ID `MHCC` collides with CrossWire's own module name; old `BRMHCC` installs require deliberate handling.
 
+## 1.1.0 reconciliation
+
+59 exact reversible corrections; original 1.0.0 master archived, all native addresses and aliases preserved. Retained historical uncertainties and reader limits are recorded in the [1.1.0 release record](releases/MHCC-1.1.0.md). No new printed witness certification or Flatpak GUI verification claimed.
+
 ## Source of truth
 
 | Need | Record |
 | --- | --- |
 | Reconstructed master, exact claims and SHA | [Cleaned source manifest](../CLEANUP_MANIFEST.json) |
 | Approved corrections and alias list | [Rebuild manifest](../../../../../../config/commentary-rebuilds/mhcc-crosswire.json) |
-| Release, rights and reader limitations | [0.1.2 release record](releases/MHCC-0.1.2.md) |
+| Release, rights and reader limitations | [1.1.0 release record](releases/MHCC-1.1.0.md) |
 | Native-entry evidence | [Native source audit](../../../../../../modules/mhcc-crosswire/SOURCE_AUDIT.json) |
 | Historical why/alternatives | [Editorial disposition](evidence/release-0.1.1/0.1.1-editorial-disposition.md), only when investigating a disputed decision |
 | Earlier untouched stock edition | [0.1.0 release](releases/MHCC-0.1.0.md) |

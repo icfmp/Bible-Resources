@@ -1,0 +1,959 @@
+{
+  "schema_version": 1,
+  "status": "unpublished_candidate",
+  "previous_source_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "candidate_source_sha256": "6b49161bb0602bc18ce6605062a168951a7a4a5ad86eabb3ed8cded7b1cea270",
+  "source_reversible": true,
+  "nonreference_structure_equal": true,
+  "only_declared_visible_text_delta": true,
+  "operations": [
+    {
+      "id": "C001",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Gen.17.23-Gen.17.27",
+      "target": "Rom.2.28",
+      "label": "Ro 2:28",
+      "prefix": ", ",
+      "token": "29",
+      "dest": "Rom.2.29",
+      "offset": 171582,
+      "before_xml": "<reference osisRef=\"Rom.2.28\">Ro 2:28</reference>, 29",
+      "after_xml": "<reference osisRef=\"Rom.2.28\">Ro 2:28</reference>, <reference osisRef=\"Rom.2.29\" resp=\"BibleResourcesEditorialVisibleCitationLink\">29</reference>",
+      "output_offset": 171725
+    },
+    {
+      "id": "C002",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "2Chr.9.13-2Chr.9.31",
+      "target": "Eccl.2.18",
+      "label": "Ec 2:18",
+      "prefix": ", ",
+      "token": "19",
+      "dest": "Eccl.2.19",
+      "offset": 2118334,
+      "before_xml": "<reference osisRef=\"Eccl.2.18\">Ec 2:18</reference>, 19",
+      "after_xml": "<reference osisRef=\"Eccl.2.18\">Ec 2:18</reference>, <reference osisRef=\"Eccl.2.19\" resp=\"BibleResourcesEditorialVisibleCitationLink\">19</reference>",
+      "output_offset": 2118684
+    },
+    {
+      "id": "C003",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Isa.11.1-Isa.11.9",
+      "target": "Col.1.19",
+      "label": "Col. 1:19",
+      "prefix": "; ",
+      "token": "2:9",
+      "dest": "Col.2.9",
+      "offset": 3819456,
+      "before_xml": "<reference osisRef=\"Col.1.19\">Col. 1:19</reference>; 2:9",
+      "after_xml": "<reference osisRef=\"Col.1.19\">Col. 1:19</reference>; <reference osisRef=\"Col.2.9\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2:9</reference>",
+      "output_offset": 3820091
+    },
+    {
+      "id": "C004",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Isa.56.1-Isa.56.2",
+      "target": "Isa.56.1",
+      "label": "Is. 56:1",
+      "prefix": ",",
+      "token": "2",
+      "dest": "Isa.56.2",
+      "offset": 4023997,
+      "before_xml": "<reference osisRef=\"Isa.56.1\">Is. 56:1</reference>,2",
+      "after_xml": "<reference osisRef=\"Isa.56.1\">Is. 56:1</reference>,<reference osisRef=\"Isa.56.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "output_offset": 4024723
+    },
+    {
+      "id": "C005",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Isa.57.1-Isa.57.2",
+      "target": "Isa.57.1",
+      "label": "Is. 57:1",
+      "prefix": ",",
+      "token": "2",
+      "dest": "Isa.57.2",
+      "offset": 4028180,
+      "before_xml": "<reference osisRef=\"Isa.57.1\">Is. 57:1</reference>,2",
+      "after_xml": "<reference osisRef=\"Isa.57.1\">Is. 57:1</reference>,<reference osisRef=\"Isa.57.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "output_offset": 4028998
+    },
+    {
+      "id": "C006",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Isa.58.1-Isa.58.2",
+      "target": "Isa.58.1",
+      "label": "Is. 58:1",
+      "prefix": ",",
+      "token": "2",
+      "dest": "Isa.58.2",
+      "offset": 4033816,
+      "before_xml": "<reference osisRef=\"Isa.58.1\">Is. 58:1</reference>,2",
+      "after_xml": "<reference osisRef=\"Isa.58.1\">Is. 58:1</reference>,<reference osisRef=\"Isa.58.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "output_offset": 4034726
+    },
+    {
+      "id": "C007",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Matt.1.1-Matt.1.17",
+      "target": "Ps.89.3",
+      "label": "Psa 89:3",
+      "prefix": ", &c.; ",
+      "token": "132:11",
+      "dest": "Ps.132.11",
+      "offset": 4864442,
+      "before_xml": "<reference osisRef=\"Ps.89.3\">Psa 89:3</reference>, &amp;c.; 132:11",
+      "after_xml": "<reference osisRef=\"Ps.89.3\">Psa 89:3</reference>, &amp;c.; <reference osisRef=\"Ps.132.11\" resp=\"BibleResourcesEditorialVisibleCitationLink\">132:11</reference>",
+      "output_offset": 4866142
+    },
+    {
+      "id": "C008",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "John.20.26-John.20.29",
+      "target": "Rom.15.1",
+      "label": "Ro 15:1",
+      "prefix": ", ",
+      "token": "2",
+      "dest": "Rom.15.2",
+      "offset": 5750644,
+      "before_xml": "<reference osisRef=\"Rom.15.1\">Ro 15:1</reference>, 2",
+      "after_xml": "<reference osisRef=\"Rom.15.1\">Ro 15:1</reference>, <reference osisRef=\"Rom.15.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "output_offset": 5752900
+    },
+    {
+      "id": "C009",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Rom.13.1-Rom.13.7",
+      "target": "2Cor.2.2",
+      "label": "2",
+      "dest": "1Tim.2.2",
+      "decision": "Explicit label 1Ti 2:1, 2; already corrected in both derivatives.",
+      "offset": 6132488,
+      "before_xml": "<reference osisRef=\"2Cor.2.2\">2</reference>",
+      "after_xml": "<reference osisRef=\"1Tim.2.2\" resp=\"BibleResourcesEditorialVisibleCitationLink\">2</reference>",
+      "output_offset": 6134761
+    },
+    {
+      "id": "C010",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Song.1.1",
+      "target": "1Cor.7.8",
+      "label": "1:7,8",
+      "tail": "",
+      "parts": [
+        [
+          "Song.1.7",
+          "1:7"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Song.1.8",
+          "8"
+        ]
+      ],
+      "decision": "Approved source-first ordinal 6.",
+      "offset": 3716936,
+      "before_xml": "<reference osisRef=\"1Cor.7.8\">1:7,8</reference>",
+      "after_xml": "<reference osisRef=\"Song.1.7\" resp=\"BibleResourcesEditorialVisibleCitationLink\">1:7</reference>,<reference osisRef=\"Song.1.8\" resp=\"BibleResourcesEditorialVisibleCitationLink\">8</reference>",
+      "output_offset": 3717287
+    },
+    {
+      "id": "C011",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Jer.50.1-Jer.50.7",
+      "target": "Jer.50.1-Jer.3.8",
+      "label": "Jr 50:1-3,8",
+      "tail": "-16,21-32,35-46",
+      "parts": [
+        [
+          "Jer.50.1-Jer.50.3",
+          "Jr 50:1-3"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.8-Jer.50.16",
+          "8-16"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.21-Jer.50.32",
+          "21-32"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.35-Jer.50.46",
+          "35-46"
+        ]
+      ],
+      "decision": "Approved source-first ordinal 1.",
+      "offset": 4287132,
+      "before_xml": "<reference osisRef=\"Jer.50.1-Jer.3.8\">Jr 50:1-3,8</reference>-16,21-32,35-46",
+      "after_xml": "<reference osisRef=\"Jer.50.1-Jer.50.3\" resp=\"BibleResourcesEditorialVisibleCitationLink\">Jr 50:1-3</reference>,<reference osisRef=\"Jer.50.8-Jer.50.16\" resp=\"BibleResourcesEditorialVisibleCitationLink\">8-16</reference>,<reference osisRef=\"Jer.50.21-Jer.50.32\" resp=\"BibleResourcesEditorialVisibleCitationLink\">21-32</reference>,<reference osisRef=\"Jer.50.35-Jer.50.46\" resp=\"BibleResourcesEditorialVisibleCitationLink\">35-46</reference>",
+      "output_offset": 4288134
+    },
+    {
+      "id": "C012",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Jer.50.1-Jer.50.7",
+      "target": "Jer.50.4-Jer.7.17",
+      "label": "Jr 50:4-7,17",
+      "tail": "-20,33,34",
+      "parts": [
+        [
+          "Jer.50.4-Jer.50.7",
+          "Jr 50:4-7"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.17-Jer.50.20",
+          "17-20"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.33",
+          "33"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.34",
+          "34"
+        ]
+      ],
+      "decision": "Approved source-first ordinal 2.",
+      "offset": 4287244,
+      "before_xml": "<reference osisRef=\"Jer.50.4-Jer.7.17\">Jr 50:4-7,17</reference>-20,33,34",
+      "after_xml": "<reference osisRef=\"Jer.50.4-Jer.50.7\" resp=\"BibleResourcesEditorialVisibleCitationLink\">Jr 50:4-7</reference>,<reference osisRef=\"Jer.50.17-Jer.50.20\" resp=\"BibleResourcesEditorialVisibleCitationLink\">17-20</reference>,<reference osisRef=\"Jer.50.33\" resp=\"BibleResourcesEditorialVisibleCitationLink\">33</reference>,<reference osisRef=\"Jer.50.34\" resp=\"BibleResourcesEditorialVisibleCitationLink\">34</reference>",
+      "output_offset": 4288605
+    },
+    {
+      "id": "C013",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Matt.23.1-Matt.23.12",
+      "target": "Exod.13.2-Exod.10.13",
+      "label": "Ex 13:2-10; 13",
+      "tail": ":11-16; De 6:4-9; 11:",
+      "parts": [
+        [
+          "Exod.13.2-Exod.13.10",
+          "Ex 13:2-10"
+        ],
+        [
+          null,
+          "; "
+        ],
+        [
+          "Exod.13.11-Exod.13.16",
+          "13:11-16"
+        ],
+        [
+          null,
+          "; "
+        ],
+        [
+          "Deut.6.4-Deut.6.9",
+          "De 6:4-9"
+        ],
+        [
+          null,
+          "; "
+        ],
+        [
+          "Deut.11.13-Deut.11.21",
+          "11:"
+        ]
+      ],
+      "decision": "Approved source-first ordinal 1; retain separate ordinal 2.",
+      "offset": 5107104,
+      "before_xml": "<reference osisRef=\"Exod.13.2-Exod.10.13\">Ex 13:2-10; 13</reference>:11-16; De 6:4-9; 11:",
+      "after_xml": "<reference osisRef=\"Exod.13.2-Exod.13.10\" resp=\"BibleResourcesEditorialVisibleCitationLink\">Ex 13:2-10</reference>; <reference osisRef=\"Exod.13.11-Exod.13.16\" resp=\"BibleResourcesEditorialVisibleCitationLink\">13:11-16</reference>; <reference osisRef=\"Deut.6.4-Deut.6.9\" resp=\"BibleResourcesEditorialVisibleCitationLink\">De 6:4-9</reference>; <reference osisRef=\"Deut.11.13-Deut.11.21\" resp=\"BibleResourcesEditorialVisibleCitationLink\">11:</reference>",
+      "output_offset": 5108947
+    },
+    {
+      "id": "C014",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Matt.23.1-Matt.23.12",
+      "target": "Deut.9.13-Deut.9.21",
+      "label": "13-21",
+      "dest": "Deut.11.13-Deut.11.21",
+      "decision": "Approved source-first ordinal 2; separate occurrence.",
+      "offset": 5107193,
+      "before_xml": "<reference osisRef=\"Deut.9.13-Deut.9.21\">13-21</reference>",
+      "after_xml": "<reference osisRef=\"Deut.11.13-Deut.11.21\" resp=\"BibleResourcesEditorialVisibleCitationLink\">13-21</reference>",
+      "output_offset": 5109397
+    },
+    {
+      "id": "C015",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Jude.1.8-Jude.1.16",
+      "target": "Judg.1.17-Judg.1.23",
+      "label": "Jud 1:17-23",
+      "dest": "Jude.1.17-Jude.1.23",
+      "decision": "Approved source-first ordinal 2; chapter transition in previous section, retain location.",
+      "offset": 7000133,
+      "before_xml": "<reference osisRef=\"Judg.1.17-Judg.1.23\">Jud 1:17-23</reference>",
+      "after_xml": "<reference osisRef=\"Jude.1.17-Jude.1.23\" resp=\"BibleResourcesEditorialVisibleCitationLink\">Jud 1:17-23</reference>",
+      "output_offset": 7002373
+    },
+    {
+      "id": "C016",
+      "issue": 610,
+      "kind": "outline_spelling",
+      "section": "2Kgs.24.1-2Kgs.24.7",
+      "before": "Jehoiachim captive in Babylon.",
+      "after": "Jehoiachin captive in Babylon.",
+      "decision": "Confirmed internal contrast with exposition; classic candidate only pending owner authorization.",
+      "offset": 2022101,
+      "before_xml": "Jehoiachim captive in Babylon.",
+      "after_xml": "Jehoiachin captive in Babylon.",
+      "output_offset": 2022526
+    },
+    {
+      "id": "C017",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Deut.9.1-Deut.9.6",
+      "target": "2Cor.11.12",
+      "label": "11, 12",
+      "tail": "",
+      "parts": [
+        [
+          "Eph.2.11",
+          "11"
+        ],
+        [
+          null,
+          ", "
+        ],
+        [
+          "Eph.2.12",
+          "12"
+        ]
+      ],
+      "decision": "Owner decision 2026-11-19: Deut.9.1 ordinal 2.",
+      "offset": 1056386,
+      "before_xml": "<reference osisRef=\"2Cor.11.12\">11, 12</reference>",
+      "after_xml": "<reference osisRef=\"Eph.2.11\" resp=\"BibleResourcesEditorialVisibleCitationLink\">11</reference>, <reference osisRef=\"Eph.2.12\" resp=\"BibleResourcesEditorialVisibleCitationLink\">12</reference>",
+      "output_offset": 1056671
+    },
+    {
+      "id": "C018",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Esth.1.1-Esth.1.9",
+      "target": "2Cor.2.16",
+      "label": "16",
+      "dest": "Hab.2.16",
+      "decision": "Owner decision: Esth.1.1 ordinal 2.",
+      "offset": 2294333,
+      "before_xml": "<reference osisRef=\"2Cor.2.16\">16</reference>",
+      "after_xml": "<reference osisRef=\"Hab.2.16\" resp=\"BibleResourcesEditorialVisibleCitationLink\">16</reference>",
+      "output_offset": 2294776
+    },
+    {
+      "id": "C019",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Gen.12.6-Gen.12.9",
+      "target": "Heb.13.14",
+      "label": "13, 14",
+      "tail": "",
+      "parts": [
+        [
+          "Heb.11.13",
+          "13"
+        ],
+        [
+          null,
+          ", "
+        ],
+        [
+          "Heb.11.14",
+          "14"
+        ]
+      ],
+      "decision": "Owner decision: Gen.12.6 ordinal 2.",
+      "offset": 129784,
+      "before_xml": "<reference osisRef=\"Heb.13.14\">13, 14</reference>",
+      "after_xml": "<reference osisRef=\"Heb.11.13\" resp=\"BibleResourcesEditorialVisibleCitationLink\">13</reference>, <reference osisRef=\"Heb.11.14\" resp=\"BibleResourcesEditorialVisibleCitationLink\">14</reference>",
+      "output_offset": 129784
+    },
+    {
+      "id": "C020",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Matt.5.43-Matt.5.48",
+      "target": "1Cor.1.16",
+      "label": "16",
+      "dest": "1Pet.1.16",
+      "decision": "Owner decision: Matt.5.43 ordinal 2.",
+      "offset": 4914371,
+      "before_xml": "<reference osisRef=\"1Cor.1.16\">16</reference>",
+      "after_xml": "<reference osisRef=\"1Pet.1.16\" resp=\"BibleResourcesEditorialVisibleCitationLink\">16</reference>",
+      "output_offset": 4916164
+    },
+    {
+      "id": "C021",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Song.1.1",
+      "target": "2Cor.3.1",
+      "label": "3:1",
+      "dest": "Jer.3.1",
+      "decision": "Owner decision: Song.1.1 ordinal 5.",
+      "offset": 3715502,
+      "before_xml": "<reference osisRef=\"2Cor.3.1\">3:1</reference>",
+      "after_xml": "<reference osisRef=\"Jer.3.1\" resp=\"BibleResourcesEditorialVisibleCitationLink\">3:1</reference>",
+      "output_offset": 3715804
+    },
+    {
+      "id": "C022",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Job.21.27-Job.21.34",
+      "target": "1Cor.1.15",
+      "label": "15",
+      "dest": "Jude.1.15",
+      "decision": "Owner decision: Job.21.27 ordinal 2.",
+      "offset": 2453211,
+      "before_xml": "<reference osisRef=\"1Cor.1.15\">15</reference>",
+      "after_xml": "<reference osisRef=\"Jude.1.15\" resp=\"BibleResourcesEditorialVisibleCitationLink\">15</reference>",
+      "output_offset": 2453707
+    },
+    {
+      "id": "C023",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Song.1.9-Song.1.17",
+      "target": "1Cor.10.11",
+      "label": "1:10,11",
+      "tail": "",
+      "parts": [
+        [
+          "Song.1.10",
+          "1:10"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Song.1.11",
+          "11"
+        ]
+      ],
+      "decision": "Owner decision: Song.1.9 ordinal 1.",
+      "offset": 3722639,
+      "before_xml": "<reference osisRef=\"1Cor.10.11\">1:10,11</reference>",
+      "after_xml": "<reference osisRef=\"Song.1.10\" resp=\"BibleResourcesEditorialVisibleCitationLink\">1:10</reference>,<reference osisRef=\"Song.1.11\" resp=\"BibleResourcesEditorialVisibleCitationLink\">11</reference>",
+      "output_offset": 3723132
+    },
+    {
+      "id": "C024",
+      "issue": 608,
+      "kind": "visible_reference_erratum",
+      "section": "Num.29.1-Num.29.11",
+      "target": "Lev.22.24",
+      "label": "Le 22:24",
+      "dest": "Lev.23.24",
+      "new_label": "Le 23:24",
+      "decision": "Owner decision: Num.29.1 ordinal 1; explicit printed citation erratum already applied in both derivatives.",
+      "offset": 968199,
+      "before_xml": "<reference osisRef=\"Lev.22.24\">Le 22:24</reference>",
+      "after_xml": "<reference osisRef=\"Lev.23.24\" resp=\"BibleResourcesEditorialVisibleCitationLink\">Le 23:24</reference>",
+      "output_offset": 968434
+    },
+    {
+      "id": "C025",
+      "issue": 608,
+      "kind": "visible_reference_erratum",
+      "section": "Eccl.10.11-Eccl.10.15",
+      "target": "Isa.25.8",
+      "label": "Is. 25:8",
+      "dest": "Isa.35.8",
+      "new_label": "Is. 35:8",
+      "decision": "Owner decision: Eccl.10.11 ordinal 1; highway context and prior derivative destination; not new printed certification.",
+      "offset": 3704008,
+      "before_xml": "<reference osisRef=\"Isa.25.8\">Is. 25:8</reference>",
+      "after_xml": "<reference osisRef=\"Isa.35.8\" resp=\"BibleResourcesEditorialVisibleCitationLink\">Is. 35:8</reference>",
+      "output_offset": 3704260
+    },
+    {
+      "id": "C026",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "2Kgs.5.15-2Kgs.5.19",
+      "before": "Elijah refused any recompence",
+      "after": "Elisha refused any recompence",
+      "decision": "Minimal original-language correction carrying forward R-2Kgs.5 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 1923151,
+      "before_xml": "Elijah refused any recompence",
+      "after_xml": "Elisha refused any recompence",
+      "output_offset": 1923576
+    },
+    {
+      "id": "C027",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "1Chr.22.1-1Chr.22.5",
+      "before": "The prices commanded to assist.",
+      "after": "The princes commanded to assist.",
+      "decision": "Minimal original-language correction carrying forward R-1Chr.22 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 2074338,
+      "before_xml": "The prices commanded to assist.",
+      "after_xml": "The princes commanded to assist.",
+      "output_offset": 2074687
+    },
+    {
+      "id": "C028",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Matt.10.1-Matt.10.4",
+      "before": "a slave for every sore",
+      "after": "a salve for every sore",
+      "decision": "Minimal original-language correction carrying forward R-Matt.10 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 4972100,
+      "before_xml": "a slave for every sore",
+      "after_xml": "a salve for every sore",
+      "output_offset": 4973943
+    },
+    {
+      "id": "C029",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Matt.12.1-Matt.12.8",
+      "before": "to froward, not to hinder",
+      "after": "to forward, not to hinder",
+      "decision": "Minimal original-language correction carrying forward R-Matt.12 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 4993515,
+      "before_xml": "to froward, not to hinder",
+      "after_xml": "to forward, not to hinder",
+      "output_offset": 4995358
+    },
+    {
+      "id": "C030",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Mark.16.1-Mark.16.8",
+      "before": "The men ran with all the haste",
+      "after": "The women ran with all the haste",
+      "decision": "Minimal original-language correction carrying forward R-Mark.16 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 5305913,
+      "before_xml": "The men ran with all the haste",
+      "after_xml": "The women ran with all the haste",
+      "output_offset": 5308169
+    },
+    {
+      "id": "C031",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Luke.1.57-Luke.1.66",
+      "before": "he believers, therefore he speaks",
+      "after": "he believes, therefore he speaks",
+      "decision": "Minimal original-language correction carrying forward R-Luke.1 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 5322761,
+      "before_xml": "he believers, therefore he speaks",
+      "after_xml": "he believes, therefore he speaks",
+      "output_offset": 5325019
+    },
+    {
+      "id": "C032",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "John.10.39-John.10.42",
+      "before": "deliver the godly our of",
+      "after": "deliver the godly out of",
+      "decision": "Minimal original-language correction carrying forward R-John.10 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 5651620,
+      "before_xml": "deliver the godly our of",
+      "after_xml": "deliver the godly out of",
+      "output_offset": 5653877
+    },
+    {
+      "id": "C033",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "John.10.39-John.10.42",
+      "before": "his gospel our of",
+      "after": "his gospel out of",
+      "decision": "Minimal original-language correction carrying forward R-John.10 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 5651735,
+      "before_xml": "his gospel our of",
+      "after_xml": "his gospel out of",
+      "output_offset": 5653992
+    },
+    {
+      "id": "C034",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "John.12.27-John.12.33",
+      "before": "the troubled of Christ's soul",
+      "after": "the trouble of Christ's soul",
+      "decision": "Minimal original-language correction carrying forward R-John.12 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 5673025,
+      "before_xml": "the troubled of Christ's soul",
+      "after_xml": "the trouble of Christ's soul",
+      "output_offset": 5675282
+    },
+    {
+      "id": "C035",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Acts.8.14-Acts.8.25",
+      "before": "these coverts",
+      "after": "these converts",
+      "decision": "Minimal original-language correction carrying forward R-Acts.8 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 5828782,
+      "before_xml": "these coverts",
+      "after_xml": "these converts",
+      "output_offset": 5831130
+    },
+    {
+      "id": "C036",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Acts.19.1-Acts.19.7",
+      "before": "John never design that",
+      "after": "John never designed that",
+      "decision": "Minimal original-language correction carrying forward R-Acts.19 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 5926966,
+      "before_xml": "John never design that",
+      "after_xml": "John never designed that",
+      "output_offset": 5929314
+    },
+    {
+      "id": "C037",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Acts.19.1-Acts.19.7",
+      "before": "Gentile coverts",
+      "after": "Gentile converts",
+      "decision": "Minimal original-language correction carrying forward R-Acts.19 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 5927353,
+      "before_xml": "Gentile coverts",
+      "after_xml": "Gentile converts",
+      "output_offset": 5929703
+    },
+    {
+      "id": "C038",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Acts.12.12-Acts.12.19",
+      "before": "the range of persecutors",
+      "after": "the rage of persecutors",
+      "decision": "Minimal original-language correction carrying forward R-Acts.12 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 5866762,
+      "before_xml": "the range of persecutors",
+      "after_xml": "the rage of persecutors",
+      "output_offset": 5869111
+    },
+    {
+      "id": "C039",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "1Cor.3.10-1Cor.3.15",
+      "before": "the day of trail",
+      "after": "the day of trial",
+      "decision": "Minimal original-language correction carrying forward R-1Cor.3 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 6187394,
+      "before_xml": "the day of trail",
+      "after_xml": "the day of trial",
+      "output_offset": 6189717
+    },
+    {
+      "id": "C040",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Heb.10.32-Heb.10.39",
+      "before": "great trails",
+      "after": "great trials",
+      "decision": "Minimal original-language correction carrying forward R-Heb.10 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 6778201,
+      "before_xml": "great trails",
+      "after_xml": "great trials",
+      "output_offset": 6780444
+    },
+    {
+      "id": "C041",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "1John.2.1-1John.2.2",
+      "before": "When have an Advocate",
+      "after": "We have an Advocate",
+      "decision": "Minimal original-language correction carrying forward R-1John.2 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 6932200,
+      "before_xml": "When have an Advocate",
+      "after_xml": "We have an Advocate",
+      "output_offset": 6934443
+    },
+    {
+      "id": "C042",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "2John.1.1-2John.1.3",
+      "before": "And old disciple",
+      "after": "An old disciple",
+      "decision": "Minimal original-language correction carrying forward R-2John.1 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 6977196,
+      "before_xml": "And old disciple",
+      "after_xml": "An old disciple",
+      "output_offset": 6979437
+    },
+    {
+      "id": "C043",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "Rev.11.1-Rev.11.2",
+      "before": "Two witnesses prophesy is sackcloth.",
+      "after": "Two witnesses prophesy in sackcloth.",
+      "decision": "Minimal original-language correction carrying forward R-Rev.11 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 7077755,
+      "before_xml": "Two witnesses prophesy is sackcloth.",
+      "after_xml": "Two witnesses prophesy in sackcloth.",
+      "output_offset": 7080045
+    },
+    {
+      "id": "C044",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Rev.11.3-Rev.11.13",
+      "before": "not a present exposed",
+      "after": "not at present exposed",
+      "decision": "Minimal original-language correction carrying forward R-Rev.11 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 7081195,
+      "before_xml": "not a present exposed",
+      "after_xml": "not at present exposed",
+      "output_offset": 7083485
+    },
+    {
+      "id": "C045",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Job.3.1-Job.3.10",
+      "before": "without offering consolidation",
+      "after": "without offering consolation",
+      "decision": "Minimal original-language correction carrying forward R-Job.3 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 2347635,
+      "before_xml": "without offering consolidation",
+      "after_xml": "without offering consolation",
+      "output_offset": 2348127
+    },
+    {
+      "id": "C046",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "Job.5.1-Job.5.5",
+      "before": "Eliphaz urges that the sin of sinners in their ruin.",
+      "after": "Eliphaz urges that the sin of sinners tends to their ruin.",
+      "decision": "Minimal original-language correction carrying forward R-Job.5 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 2359406,
+      "before_xml": "Eliphaz urges that the sin of sinners in their ruin.",
+      "after_xml": "Eliphaz urges that the sin of sinners tends to their ruin.",
+      "output_offset": 2359896
+    },
+    {
+      "id": "C047",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Job.34.31-Job.34.37",
+      "before": "Let will only oblige him",
+      "after": "Elihu will only oblige him",
+      "decision": "Minimal original-language correction carrying forward R-Job.34 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 2520033,
+      "before_xml": "Let will only oblige him",
+      "after_xml": "Elihu will only oblige him",
+      "output_offset": 2520579
+    },
+    {
+      "id": "C048",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Ps.17.1-Ps.17.7",
+      "before": "by faith prayer",
+      "after": "by faith and prayer",
+      "decision": "Minimal original-language correction carrying forward R-Ps.17 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 2626726,
+      "before_xml": "by faith prayer",
+      "after_xml": "by faith and prayer",
+      "output_offset": 2627123
+    },
+    {
+      "id": "C049",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Ps.137.1-Ps.137.4",
+      "before": "Scoffers are not to be compiled with.",
+      "after": "Scoffers are not to be complied with.",
+      "decision": "Minimal original-language correction carrying forward R-Ps.137 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 3178193,
+      "before_xml": "Scoffers are not to be compiled with.",
+      "after_xml": "Scoffers are not to be complied with.",
+      "output_offset": 3178444
+    },
+    {
+      "id": "C050",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "1Chr.1.1-1Chr.1.27",
+      "before": "descended entirely from any of one nation, nor the greatest part of any, is descended entirely from any of these fountains",
+      "after": "descended entirely from any of these fountains",
+      "decision": "Minimal original-language correction carrying forward R-1Chr.1 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 2032938,
+      "before_xml": "descended entirely from any of one nation, nor the greatest part of any, is descended entirely from any of these fountains",
+      "after_xml": "descended entirely from any of these fountains",
+      "output_offset": 2033363
+    },
+    {
+      "id": "C051",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Ps.86.8-Ps.86.17",
+      "before": "And the believing soul will be more desirous to be taught the way and the truth. And the believing soul will be more desirous",
+      "after": "And the believing soul will be more desirous",
+      "decision": "Minimal original-language correction carrying forward R-Ps.86 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 2957959,
+      "before_xml": "And the believing soul will be more desirous to be taught the way and the truth. And the believing soul will be more desirous",
+      "after_xml": "And the believing soul will be more desirous",
+      "output_offset": 2958360
+    },
+    {
+      "id": "C052",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Ps.119.1-Ps.119.8",
+      "before": "The tempter would make men think they are at them out of those ways. The tempter would make men think they are at liberty",
+      "after": "The tempter would make men think they are at liberty",
+      "decision": "Minimal original-language correction carrying forward R-Ps.119 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 3091676,
+      "before_xml": "The tempter would make men think they are at them out of those ways. The tempter would make men think they are at liberty",
+      "after_xml": "The tempter would make men think they are at liberty",
+      "output_offset": 3091996
+    },
+    {
+      "id": "C053",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Rom.2.1-Rom.2.16",
+      "before": "Conscience is a witness, and first or last will bear witness. As they nature. Conscience is a witness, and first or last will bear witness.",
+      "after": "Conscience is a witness, and first or last will bear witness.",
+      "decision": "Minimal original-language correction carrying forward R-Rom.2 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 6021582,
+      "before_xml": "Conscience is a witness, and first or last will bear witness. As they nature. Conscience is a witness, and first or last will bear witness.",
+      "after_xml": "Conscience is a witness, and first or last will bear witness.",
+      "output_offset": 6023933
+    },
+    {
+      "id": "C054",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Ps.17.1-Ps.17.7",
+      "before": "If we carefully avoid the paths of sin, it will be very lead to destruction. If we carefully avoid the paths of sin, it will be very comfortable",
+      "after": "If we carefully avoid the paths of sin, it will be very comfortable",
+      "decision": "Minimal original-language correction carrying forward R-Ps.17 from the accepted French/Modern review; no independent printed certification.",
+      "offset": 2626323,
+      "before_xml": "If we carefully avoid the paths of sin, it will be very lead to destruction. If we carefully avoid the paths of sin, it will be very comfortable",
+      "after_xml": "If we carefully avoid the paths of sin, it will be very comfortable",
+      "output_offset": 2626797
+    },
+    {
+      "id": "C055",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Job.36.1-Job.36.4",
+      "before": "those trials with which he had been pointed out to Job the true reason of those trials with which he had been visited",
+      "after": "those trials with which he had been visited",
+      "decision": "Minimal original-language correction carrying forward R-Job.36 (duplicate only, not unresolved missing verb) from the accepted French/Modern review; no independent printed certification.",
+      "offset": 2527956,
+      "before_xml": "those trials with which he had been pointed out to Job the true reason of those trials with which he had been visited",
+      "after_xml": "those trials with which he had been visited",
+      "output_offset": 2528504
+    },
+    {
+      "id": "C056",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "1Cor.15.35-1Cor.15.50",
+      "before": "The bodies of the dead, when they rise, will be fitted for the heavenly bodies. The bodies of the dead, when they rise, will be fitted for the heavenly state",
+      "after": "The bodies of the dead, when they rise, will be fitted for the heavenly state",
+      "decision": "Minimal original-language correction carrying forward R-1Cor.15 (duplicate only, not unresolved reward clause) from the accepted French/Modern review; no independent printed certification.",
+      "offset": 6278346,
+      "before_xml": "The bodies of the dead, when they rise, will be fitted for the heavenly bodies. The bodies of the dead, when they rise, will be fitted for the heavenly state",
+      "after_xml": "The bodies of the dead, when they rise, will be fitted for the heavenly state",
+      "output_offset": 6280669
+    },
+    {
+      "id": "C057",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "Eccl.5.1-Eccl.5.3",
+      "before": "Eccl. 5:9-7",
+      "after": "Eccl. 5:9-17",
+      "decision": "R-Eccl.5: carry forward the previous explicit range correction; match the actual section.",
+      "offset": 3674820,
+      "before_xml": "Eccl. 5:9-7",
+      "after_xml": "Eccl. 5:9-17",
+      "output_offset": 3675071
+    },
+    {
+      "id": "C058",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "Luke.17.1-Luke.17.10",
+      "before": "(11-19)",
+      "after": "(1-10)",
+      "decision": "R-Luke.17: first outline entry belongs to 1–10; preserve its text and formatting.",
+      "offset": 5462471,
+      "before_xml": "(11-19)",
+      "after_xml": "(1-10)",
+      "output_offset": 5464728
+    },
+    {
+      "id": "C059",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "Luke.17.1-Luke.17.10",
+      "before": "(1-10)",
+      "after": "(11-19)",
+      "decision": "R-Luke.17: second outline entry belongs to 11–19; preserve its text and formatting.",
+      "offset": 5462619,
+      "before_xml": "(1-10)",
+      "after_xml": "(11-19)",
+      "output_offset": 5464875
+    }
+  ],
+  "publication_approved": false
+}

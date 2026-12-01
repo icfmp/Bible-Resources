@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "status": "source_path_relocation_only",
+  "historical_source_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "previous_path": "sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml",
+  "archived_path": "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/release-1.0.0/mhcc.osis.xml",
+  "previous_files": [
+    {
+      "path": "config/commentary-rebuilds/hmcc-modern.json",
+      "previous_git_blob": "7f73f83d1f94988187c96b1ee7d302b693514806",
+      "occurrences": 1
+    },
+    {
+      "path": "config/commentary-rebuilds/hmcc-french.json",
+      "previous_git_blob": "db217fe0f1b92be8001d909c26ffa9fe7993655a",
+      "occurrences": 1
+    },
+    {
+      "path": "modules/hmcc-french/SOURCE_VALIDATION.json",
+      "previous_git_blob": "5cb75238a3da841b8eb5f580182487a953d47f92",
+      "occurrences": 1
+    },
+    {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/CLEANUP_MANIFEST.json",
+      "previous_git_blob": "d8d4c7b4bed44af4df4f1c0b4d4d2c928bec9068",
+      "occurrences": 1
+    },
+    {
+      "path": "sources/cleaned/commentaries/fr/hmcc-french/CLEANUP_MANIFEST.json",
+      "previous_git_blob": "07939dd161b4184e61a047ed34ff88fc3438bc3c",
+      "occurrences": 1
+    },
+    {
+      "path": "sources/cleaned/commentaries/fr/hmcc-french/editorial/BATCH_WORKFLOW.md",
+      "previous_git_blob": "0f7f72eb4bf6be2c6b17f2cf83470d6591a809d7",
+      "occurrences": 1
+    },
+    {
+      "path": "sources/cleaned/commentaries/fr/hmcc-french/editorial/TRANSLATION_HANDOFF.json",
+      "previous_git_blob": "0db4f803fd8612ca2c411a2a14477db3583379a8",
+      "occurrences": 1
+    }
+  ],
+  "previous_commit": "f811df3aa41fc59518f75673483181eff657d6ed",
+  "scope": "Relocate exact historical witness pins only; no derivative source, text, binary, package, review or release identity changes. Historical staging receipts retain their original recorded paths."
+}

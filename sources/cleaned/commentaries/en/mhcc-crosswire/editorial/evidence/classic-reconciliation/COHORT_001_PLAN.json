@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "status": "unpublished_candidate",
+  "base_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "publication_approved": false,
+  "source": "MHCC classic 1.0.0",
+  "operations": [
+    {
+      "id": "C001",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Gen.17.23-Gen.17.27",
+      "target": "Rom.2.28",
+      "label": "Ro 2:28",
+      "prefix": ", ",
+      "token": "29",
+      "dest": "Rom.2.29"
+    },
+    {
+      "id": "C002",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "2Chr.9.13-2Chr.9.31",
+      "target": "Eccl.2.18",
+      "label": "Ec 2:18",
+      "prefix": ", ",
+      "token": "19",
+      "dest": "Eccl.2.19"
+    },
+    {
+      "id": "C003",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Isa.11.1-Isa.11.9",
+      "target": "Col.1.19",
+      "label": "Col. 1:19",
+      "prefix": "; ",
+      "token": "2:9",
+      "dest": "Col.2.9"
+    },
+    {
+      "id": "C004",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Isa.56.1-Isa.56.2",
+      "target": "Isa.56.1",
+      "label": "Is. 56:1",
+      "prefix": ",",
+      "token": "2",
+      "dest": "Isa.56.2"
+    },
+    {
+      "id": "C005",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Isa.57.1-Isa.57.2",
+      "target": "Isa.57.1",
+      "label": "Is. 57:1",
+      "prefix": ",",
+      "token": "2",
+      "dest": "Isa.57.2"
+    },
+    {
+      "id": "C006",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Isa.58.1-Isa.58.2",
+      "target": "Isa.58.1",
+      "label": "Is. 58:1",
+      "prefix": ",",
+      "token": "2",
+      "dest": "Isa.58.2"
+    },
+    {
+      "id": "C007",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "Matt.1.1-Matt.1.17",
+      "target": "Ps.89.3",
+      "label": "Psa 89:3",
+      "prefix": ", &c.; ",
+      "token": "132:11",
+      "dest": "Ps.132.11"
+    },
+    {
+      "id": "C008",
+      "issue": 608,
+      "kind": "extend_visible_citation",
+      "section": "John.20.26-John.20.29",
+      "target": "Rom.15.1",
+      "label": "Ro 15:1",
+      "prefix": ", ",
+      "token": "2",
+      "dest": "Rom.15.2"
+    },
+    {
+      "id": "C009",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Rom.13.1-Rom.13.7",
+      "target": "2Cor.2.2",
+      "label": "2",
+      "dest": "1Tim.2.2",
+      "decision": "Explicit label 1Ti 2:1, 2; already corrected in both derivatives."
+    },
+    {
+      "id": "C010",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Song.1.1",
+      "target": "1Cor.7.8",
+      "label": "1:7,8",
+      "tail": "",
+      "parts": [
+        [
+          "Song.1.7",
+          "1:7"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Song.1.8",
+          "8"
+        ]
+      ],
+      "decision": "Approved source-first ordinal 6."
+    },
+    {
+      "id": "C011",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Jer.50.1-Jer.50.7",
+      "target": "Jer.50.1-Jer.3.8",
+      "label": "Jr 50:1-3,8",
+      "tail": "-16,21-32,35-46",
+      "parts": [
+        [
+          "Jer.50.1-Jer.50.3",
+          "Jr 50:1-3"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.8-Jer.50.16",
+          "8-16"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.21-Jer.50.32",
+          "21-32"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.35-Jer.50.46",
+          "35-46"
+        ]
+      ],
+      "decision": "Approved source-first ordinal 1."
+    },
+    {
+      "id": "C012",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Jer.50.1-Jer.50.7",
+      "target": "Jer.50.4-Jer.7.17",
+      "label": "Jr 50:4-7,17",
+      "tail": "-20,33,34",
+      "parts": [
+        [
+          "Jer.50.4-Jer.50.7",
+          "Jr 50:4-7"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.17-Jer.50.20",
+          "17-20"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.33",
+          "33"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Jer.50.34",
+          "34"
+        ]
+      ],
+      "decision": "Approved source-first ordinal 2."
+    },
+    {
+      "id": "C013",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Matt.23.1-Matt.23.12",
+      "target": "Exod.13.2-Exod.10.13",
+      "label": "Ex 13:2-10; 13",
+      "tail": ":11-16; De 6:4-9; 11:",
+      "parts": [
+        [
+          "Exod.13.2-Exod.13.10",
+          "Ex 13:2-10"
+        ],
+        [
+          null,
+          "; "
+        ],
+        [
+          "Exod.13.11-Exod.13.16",
+          "13:11-16"
+        ],
+        [
+          null,
+          "; "
+        ],
+        [
+          "Deut.6.4-Deut.6.9",
+          "De 6:4-9"
+        ],
+        [
+          null,
+          "; "
+        ],
+        [
+          "Deut.11.13-Deut.11.21",
+          "11:"
+        ]
+      ],
+      "decision": "Approved source-first ordinal 1; retain separate ordinal 2."
+    },
+    {
+      "id": "C014",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Matt.23.1-Matt.23.12",
+      "target": "Deut.9.13-Deut.9.21",
+      "label": "13-21",
+      "dest": "Deut.11.13-Deut.11.21",
+      "decision": "Approved source-first ordinal 2; separate occurrence."
+    },
+    {
+      "id": "C015",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Jude.1.8-Jude.1.16",
+      "target": "Judg.1.17-Judg.1.23",
+      "label": "Jud 1:17-23",
+      "dest": "Jude.1.17-Jude.1.23",
+      "decision": "Approved source-first ordinal 2; chapter transition in previous section, retain location."
+    },
+    {
+      "id": "C016",
+      "issue": 610,
+      "kind": "outline_spelling",
+      "section": "2Kgs.24.1-2Kgs.24.7",
+      "before": "Jehoiachim captive in Babylon.",
+      "after": "Jehoiachin captive in Babylon.",
+      "decision": "Confirmed internal contrast with exposition; classic candidate only pending owner authorization."
+    }
+  ],
+  "policy": "Exact classic occurrence and label, preserve visible text for links, preserve source section scope. Approved derivative destinations are reused; source-level changes remain candidate only. No historical conjectural changes."
+}

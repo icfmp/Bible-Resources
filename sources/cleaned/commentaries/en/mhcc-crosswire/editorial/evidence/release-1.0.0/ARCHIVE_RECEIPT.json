@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "files": {
+    "mhcc.osis.xml": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+    "CLEANUP_MANIFEST.json": "d1cca990e9e207c0ed84b3af249232949bd0ca8fc1048192392352416864d585",
+    "review-manifest.json": "48963b1c1f58af275546e2ac123856b1ea07422b0d7ef1e2f103591f50df73d5",
+    "metadata.json": "fa7213aeea2422cc317f3e2feca3bf75008c5862872b6e8e3356b250cf314a6c",
+    "SOURCE_VALIDATION.json": "5e376cfcc3548c4bf9647cb49a120272a3b181fe40f946dfafedaee0bcde105b",
+    "SOURCE_AUDIT.json": "caab3e72f633d3b381766d705544c84bcd730b26de4f2c1527929d8eab9094d6",
+    "EDITORIAL.md": "9594ef57fb09df9cd1dc05e0f512c9f4cf5cc20b4d50b53e04b5e9a9fea449f6",
+    "module.conf": "3feb409841dcbe58228f9469f77d8a59f1be2bb563a646fd9a338cb5aacd936d",
+    "release-plan.json": "2c6b0243ee5836148fcbe4f851bffc48cfeb027cee8da2f4f721b43b0c7a230f"
+  },
+  "source_commit": "d7ca0d7ef1714c68836b7a769044a629136f0452"
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "status": "secondary_digital_witness_research_not_print_certification",
+  "source_baseline": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "witness": {
+    "url": "https://dir.sermon-online.com/english/MatthewHenry/Matthew_Henrys_Concise_Commentary_On_The_Bible.pdf",
+    "description": "Bible Truth Forum digital re-typeset PDF, 1736 pages, self-declared public-domain writings on cover; same witness previously used for #291. Exact printing and independent print lineage not established. Text extraction inspected; web screenshot endpoint failed (cache miss), so no facsimile certification claimed. Page numbers below are zero-based PDF indexes.",
+    "publication_approval": false
+  },
+  "records": [
+    {
+      "id": "R-1Chr.16",
+      "page": 506,
+      "disposition": "alternative_complete",
+      "notes": "The witness preserves the covenant exhortation and remembrance of earlier mercies; classic loses the intervening sentences."
+    },
+    {
+      "id": "R-Ps.104",
+      "page": 765,
+      "disposition": "same_corruption",
+      "notes": "Isolated phrase persists."
+    },
+    {
+      "id": "R-Ps.137",
+      "page": 806,
+      "disposition": "alternative_complete",
+      "notes": "The missing warning concerns a professing believer satisfied away from ordinances or ashamed of his profession."
+    },
+    {
+      "id": "R-Isa.63",
+      "page": 989,
+      "disposition": "same_corruption",
+      "notes": "Conversation retained in witness; no new authority for conversion."
+    },
+    {
+      "id": "R-Dan.12",
+      "page": 1126,
+      "disposition": "same_corruption",
+      "notes": "Heathenism of Judaism retained."
+    },
+    {
+      "id": "R-Rom.11",
+      "page": 1487,
+      "disposition": "same_corruption",
+      "notes": "Broken sheepfold clause persists."
+    },
+    {
+      "id": "R-John.20",
+      "page": 1403,
+      "disposition": "same_corruption",
+      "notes": "Both malformed clauses persist."
+    },
+    {
+      "id": "R-Rom.5",
+      "page": 1472,
+      "disposition": "same_corruption",
+      "notes": "Power of the enemy retained; full MHC parallel is diagnostic only."
+    },
+    {
+      "id": "R-1Cor.15",
+      "page": 1525,
+      "disposition": "same_corruption",
+      "notes": "Broken reward argument and duplicated resurrection statement both persist."
+    },
+    {
+      "id": "R-2Cor.10",
+      "page": 1542,
+      "disposition": "same_corruption",
+      "notes": "Malformed outward appearance clause persists."
+    },
+    {
+      "id": "R-1Kgs.2",
+      "page": 431,
+      "disposition": "alternative_complete",
+      "notes": "Witness restores the cause of God and Israel and Joab's lack of repentance."
+    },
+    {
+      "id": "R-Deut.32",
+      "page": 292,
+      "disposition": "same_corruption",
+      "notes": "Defective negation remains."
+    },
+    {
+      "id": "R-Josh.9",
+      "page": 308,
+      "disposition": "alternative_complete",
+      "notes": "Both gaps supplied: warning against doing evil for good, and successive falsehoods about bread and bottles."
+    },
+    {
+      "id": "R-Job.2",
+      "page": 593,
+      "disposition": "alternative_complete",
+      "notes": "Missing exhortation to visit sorrowing friends as a duty and fruit of religion restored in witness."
+    },
+    {
+      "id": "R-Job.32",
+      "page": 630,
+      "disposition": "alternative_complete",
+      "notes": "Witness reads set the Lord before us, with wrath in previous sentence."
+    },
+    {
+      "id": "R-Job.33",
+      "page": 632,
+      "disposition": "alternative_complete",
+      "notes": "Witness supplies pit, and coherent time contrast in blessing the Lord."
+    },
+    {
+      "id": "R-Job.36",
+      "page": [
+        636,
+        637
+      ],
+      "disposition": "alternative_complete",
+      "notes": "Witness has one account of trials and the missing verb hide."
+    },
+    {
+      "id": "R-Ps.4",
+      "page": 650,
+      "disposition": "alternative_complete",
+      "notes": "Witness has a single exhortation and justification by faith only."
+    },
+    {
+      "id": "R-Ps.18",
+      "page": 665,
+      "disposition": "alternative_complete",
+      "notes": "Witness gives coherent order of release, prayer, reconciliation and David as type."
+    },
+    {
+      "id": "R-John.15",
+      "page": 1393,
+      "disposition": "alternative_complete",
+      "notes": "Witness supplies the missing outline words, not inferred from the biblical passage."
+    },
+    {
+      "id": "R-Acts.4",
+      "page": 1415,
+      "disposition": "alternative_not_decisive",
+      "notes": "Witness expands Is 17 to Isaiah 1:7; context does not establish that target. Retain the source pending stronger evidence."
+    },
+    {
+      "id": "R-1Kgs.6",
+      "page": 436,
+      "disposition": "same_reference",
+      "notes": "Witness explicitly retains Mark 5:27. No conjectural target replacement."
+    },
+    {
+      "id": "R-Eccl.10",
+      "page": 887,
+      "disposition": "alternative_complete_reference",
+      "notes": "Witness explicitly reads Isaiah 35:8, in agreement with the highway/wayfaring context and derivative correction. Propose explicit classic citation erratum, including visible label, pending owner approval."
+    },
+    {
+      "id": "R-Rom.13",
+      "page": null,
+      "disposition": "markup_only",
+      "notes": "Explicit visible citation corrected in proposed cohort 001; no historical conjecture required."
+    }
+  ],
+  "summary": {
+    "historical_dossiers": 24,
+    "prose_dossiers_examined": 19,
+    "prose_dossiers_with_alternative_complete_readings": 10,
+    "prose_dossiers_reproducing_corruption": 9,
+    "outline_alternative": 1,
+    "new_printed_witness_certifications": 0
+  },
+  "policy": "Retain current classic master. Derive exact minimally scoped before/after proposals from the candidate witness; record and request owner approval for substantive restorations, not a blanket substitution of the secondary edition."
+}

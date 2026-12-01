@@ -1,0 +1,20 @@
+{
+  "authorization": {
+    "decision": "Owner authorized the exact 59 reversible MHCC classic 1.1.0 corrections and publication on 2026-12-01; retained uncertain historical readings and unverified Flatpak/manual GUI checks explicitly disclosed.",
+    "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7318599067",
+    "reviewed_by": "Bible Resources project owner",
+    "source_rights": "CrossWire Public Domain; exact recorded derivative candidate; no new secondary text adopted."
+  },
+  "editorial_path": "modules/mhcc-crosswire/EDITORIAL.md",
+  "evidence_path": "modules/mhcc-crosswire/SOURCE_VALIDATION.json",
+  "module_id": "mhcc-crosswire",
+  "notes_path": "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/releases/MHCC-1.1.0.md",
+  "package_sha256": "b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5",
+  "package_size_bytes": 2474870,
+  "schema_version": 1,
+  "sword_id": "MHCC",
+  "tag": "mhcc-1.1.0",
+  "title": "Matthew Henry's Concise Commentary — MHCC 1.1.0",
+  "version": "1.1.0",
+  "zip_name": "MHCC-1.1.0.zip"
+}

@@ -141,8 +141,8 @@
       "canonical_edition_id": "matthew-henry-concise-crosswire-2.0",
       "category": "commentary",
       "download": {
-        "sha256": "04bdbeb103e3b766b723c0aa627e4ceab29adaacc657f3070bb5c99fb5df08b3",
-        "size_bytes": 2474083,
+        "sha256": "b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5",
+        "size_bytes": 2474870,
         "url": "https://icfmp.github.io/Bible-Resources/sword/packages/MHCC.zip"
       },
       "edition": "faithful",
@@ -154,7 +154,7 @@
         "fr": "Commentaire concis de Matthew Henry sur toute la Bible"
       },
       "versification": "KJV",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ],
   "repository": "Bible Resources",
