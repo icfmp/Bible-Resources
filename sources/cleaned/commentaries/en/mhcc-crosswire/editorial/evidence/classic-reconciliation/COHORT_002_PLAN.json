@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "status": "unpublished_candidate_prior_decisions_only",
+  "base_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "publication_approved": false,
+  "source": "MHCC classic 1.0.0",
+  "policy": "Carry forward existing derivative decisions. Preserve original English wherever possible; no new printed certification, no application of newly researched historical wording. The derivative-approved visible citation errata explicitly change the visible labels. All other reference edits preserve visible text.",
+  "operations": [
+    {
+      "id": "C017",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Deut.9.1-Deut.9.6",
+      "target": "2Cor.11.12",
+      "label": "11, 12",
+      "tail": "",
+      "parts": [
+        [
+          "Eph.2.11",
+          "11"
+        ],
+        [
+          null,
+          ", "
+        ],
+        [
+          "Eph.2.12",
+          "12"
+        ]
+      ],
+      "decision": "Owner decision 2026-11-19: Deut.9.1 ordinal 2."
+    },
+    {
+      "id": "C018",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Esth.1.1-Esth.1.9",
+      "target": "2Cor.2.16",
+      "label": "16",
+      "dest": "Hab.2.16",
+      "decision": "Owner decision: Esth.1.1 ordinal 2."
+    },
+    {
+      "id": "C019",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Gen.12.6-Gen.12.9",
+      "target": "Heb.13.14",
+      "label": "13, 14",
+      "tail": "",
+      "parts": [
+        [
+          "Heb.11.13",
+          "13"
+        ],
+        [
+          null,
+          ", "
+        ],
+        [
+          "Heb.11.14",
+          "14"
+        ]
+      ],
+      "decision": "Owner decision: Gen.12.6 ordinal 2."
+    },
+    {
+      "id": "C020",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Matt.5.43-Matt.5.48",
+      "target": "1Cor.1.16",
+      "label": "16",
+      "dest": "1Pet.1.16",
+      "decision": "Owner decision: Matt.5.43 ordinal 2."
+    },
+    {
+      "id": "C021",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Song.1.1",
+      "target": "2Cor.3.1",
+      "label": "3:1",
+      "dest": "Jer.3.1",
+      "decision": "Owner decision: Song.1.1 ordinal 5."
+    },
+    {
+      "id": "C022",
+      "issue": 608,
+      "kind": "replace_destination",
+      "section": "Job.21.27-Job.21.34",
+      "target": "1Cor.1.15",
+      "label": "15",
+      "dest": "Jude.1.15",
+      "decision": "Owner decision: Job.21.27 ordinal 2."
+    },
+    {
+      "id": "C023",
+      "issue": 608,
+      "kind": "split_visible_composite",
+      "section": "Song.1.9-Song.1.17",
+      "target": "1Cor.10.11",
+      "label": "1:10,11",
+      "tail": "",
+      "parts": [
+        [
+          "Song.1.10",
+          "1:10"
+        ],
+        [
+          null,
+          ","
+        ],
+        [
+          "Song.1.11",
+          "11"
+        ]
+      ],
+      "decision": "Owner decision: Song.1.9 ordinal 1."
+    },
+    {
+      "id": "C024",
+      "issue": 608,
+      "kind": "visible_reference_erratum",
+      "section": "Num.29.1-Num.29.11",
+      "target": "Lev.22.24",
+      "label": "Le 22:24",
+      "dest": "Lev.23.24",
+      "new_label": "Le 23:24",
+      "decision": "Owner decision: Num.29.1 ordinal 1; explicit printed citation erratum already applied in both derivatives."
+    },
+    {
+      "id": "C025",
+      "issue": 608,
+      "kind": "visible_reference_erratum",
+      "section": "Eccl.10.11-Eccl.10.15",
+      "target": "Isa.25.8",
+      "label": "Is. 25:8",
+      "dest": "Isa.35.8",
+      "new_label": "Is. 35:8",
+      "decision": "Owner decision: Eccl.10.11 ordinal 1; highway context and prior derivative destination; not new printed certification."
+    },
+    {
+      "id": "C026",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "2Kgs.5.15-2Kgs.5.19",
+      "before": "Elijah refused any recompence",
+      "after": "Elisha refused any recompence",
+      "decision": "Minimal original-language correction carrying forward R-2Kgs.5 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C027",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "1Chr.22.1-1Chr.22.5",
+      "before": "The prices commanded to assist.",
+      "after": "The princes commanded to assist.",
+      "decision": "Minimal original-language correction carrying forward R-1Chr.22 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C028",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Matt.10.1-Matt.10.4",
+      "before": "a slave for every sore",
+      "after": "a salve for every sore",
+      "decision": "Minimal original-language correction carrying forward R-Matt.10 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C029",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Matt.12.1-Matt.12.8",
+      "before": "to froward, not to hinder",
+      "after": "to forward, not to hinder",
+      "decision": "Minimal original-language correction carrying forward R-Matt.12 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C030",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Mark.16.1-Mark.16.8",
+      "before": "The men ran with all the haste",
+      "after": "The women ran with all the haste",
+      "decision": "Minimal original-language correction carrying forward R-Mark.16 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C031",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Luke.1.57-Luke.1.66",
+      "before": "he believers, therefore he speaks",
+      "after": "he believes, therefore he speaks",
+      "decision": "Minimal original-language correction carrying forward R-Luke.1 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C032",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "John.10.39-John.10.42",
+      "before": "deliver the godly our of",
+      "after": "deliver the godly out of",
+      "decision": "Minimal original-language correction carrying forward R-John.10 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C033",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "John.10.39-John.10.42",
+      "before": "his gospel our of",
+      "after": "his gospel out of",
+      "decision": "Minimal original-language correction carrying forward R-John.10 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C034",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "John.12.27-John.12.33",
+      "before": "the troubled of Christ's soul",
+      "after": "the trouble of Christ's soul",
+      "decision": "Minimal original-language correction carrying forward R-John.12 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C035",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Acts.8.14-Acts.8.25",
+      "before": "these coverts",
+      "after": "these converts",
+      "decision": "Minimal original-language correction carrying forward R-Acts.8 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C036",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Acts.19.1-Acts.19.7",
+      "before": "John never design that",
+      "after": "John never designed that",
+      "decision": "Minimal original-language correction carrying forward R-Acts.19 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C037",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Acts.19.1-Acts.19.7",
+      "before": "Gentile coverts",
+      "after": "Gentile converts",
+      "decision": "Minimal original-language correction carrying forward R-Acts.19 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C038",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Acts.12.12-Acts.12.19",
+      "before": "the range of persecutors",
+      "after": "the rage of persecutors",
+      "decision": "Minimal original-language correction carrying forward R-Acts.12 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C039",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "1Cor.3.10-1Cor.3.15",
+      "before": "the day of trail",
+      "after": "the day of trial",
+      "decision": "Minimal original-language correction carrying forward R-1Cor.3 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C040",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Heb.10.32-Heb.10.39",
+      "before": "great trails",
+      "after": "great trials",
+      "decision": "Minimal original-language correction carrying forward R-Heb.10 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C041",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "1John.2.1-1John.2.2",
+      "before": "When have an Advocate",
+      "after": "We have an Advocate",
+      "decision": "Minimal original-language correction carrying forward R-1John.2 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C042",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "2John.1.1-2John.1.3",
+      "before": "And old disciple",
+      "after": "An old disciple",
+      "decision": "Minimal original-language correction carrying forward R-2John.1 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C043",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "Rev.11.1-Rev.11.2",
+      "before": "Two witnesses prophesy is sackcloth.",
+      "after": "Two witnesses prophesy in sackcloth.",
+      "decision": "Minimal original-language correction carrying forward R-Rev.11 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C044",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Rev.11.3-Rev.11.13",
+      "before": "not a present exposed",
+      "after": "not at present exposed",
+      "decision": "Minimal original-language correction carrying forward R-Rev.11 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C045",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Job.3.1-Job.3.10",
+      "before": "without offering consolidation",
+      "after": "without offering consolation",
+      "decision": "Minimal original-language correction carrying forward R-Job.3 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C046",
+      "issue": 610,
+      "kind": "text_erratum",
+      "section": "Job.5.1-Job.5.5",
+      "before": "Eliphaz urges that the sin of sinners in their ruin.",
+      "after": "Eliphaz urges that the sin of sinners tends to their ruin.",
+      "decision": "Minimal original-language correction carrying forward R-Job.5 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C047",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Job.34.31-Job.34.37",
+      "before": "Let will only oblige him",
+      "after": "Elihu will only oblige him",
+      "decision": "Minimal original-language correction carrying forward R-Job.34 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C048",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Ps.17.1-Ps.17.7",
+      "before": "by faith prayer",
+      "after": "by faith and prayer",
+      "decision": "Minimal original-language correction carrying forward R-Ps.17 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C049",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Ps.137.1-Ps.137.4",
+      "before": "Scoffers are not to be compiled with.",
+      "after": "Scoffers are not to be complied with.",
+      "decision": "Minimal original-language correction carrying forward R-Ps.137 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C050",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "1Chr.1.1-1Chr.1.27",
+      "before": "descended entirely from any of one nation, nor the greatest part of any, is descended entirely from any of these fountains",
+      "after": "descended entirely from any of these fountains",
+      "decision": "Minimal original-language correction carrying forward R-1Chr.1 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C051",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Ps.86.8-Ps.86.17",
+      "before": "And the believing soul will be more desirous to be taught the way and the truth. And the believing soul will be more desirous",
+      "after": "And the believing soul will be more desirous",
+      "decision": "Minimal original-language correction carrying forward R-Ps.86 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C052",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Ps.119.1-Ps.119.8",
+      "before": "The tempter would make men think they are at them out of those ways. The tempter would make men think they are at liberty",
+      "after": "The tempter would make men think they are at liberty",
+      "decision": "Minimal original-language correction carrying forward R-Ps.119 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C053",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Rom.2.1-Rom.2.16",
+      "before": "Conscience is a witness, and first or last will bear witness. As they nature. Conscience is a witness, and first or last will bear witness.",
+      "after": "Conscience is a witness, and first or last will bear witness.",
+      "decision": "Minimal original-language correction carrying forward R-Rom.2 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C054",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Ps.17.1-Ps.17.7",
+      "before": "If we carefully avoid the paths of sin, it will be very lead to destruction. If we carefully avoid the paths of sin, it will be very comfortable",
+      "after": "If we carefully avoid the paths of sin, it will be very comfortable",
+      "decision": "Minimal original-language correction carrying forward R-Ps.17 from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C055",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "Job.36.1-Job.36.4",
+      "before": "those trials with which he had been pointed out to Job the true reason of those trials with which he had been visited",
+      "after": "those trials with which he had been visited",
+      "decision": "Minimal original-language correction carrying forward R-Job.36 (duplicate only, not unresolved missing verb) from the accepted French/Modern review; no independent printed certification."
+    },
+    {
+      "id": "C056",
+      "issue": 609,
+      "kind": "text_erratum",
+      "section": "1Cor.15.35-1Cor.15.50",
+      "before": "The bodies of the dead, when they rise, will be fitted for the heavenly bodies. The bodies of the dead, when they rise, will be fitted for the heavenly state",
+      "after": "The bodies of the dead, when they rise, will be fitted for the heavenly state",
+      "decision": "Minimal original-language correction carrying forward R-1Cor.15 (duplicate only, not unresolved reward clause) from the accepted French/Modern review; no independent printed certification."
+    }
+  ]
+}

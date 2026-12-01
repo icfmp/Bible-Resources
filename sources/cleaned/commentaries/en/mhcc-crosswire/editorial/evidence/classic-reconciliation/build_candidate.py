@@ -14,6 +14,9 @@ tmp=Path(os.environ["RUNNER_TEMP"])
 edition=root/"sources/cleaned/commentaries/en/mhcc-crosswire"
 ev=edition/"editorial/evidence/classic-reconciliation"
 plan=json.loads((ev/"COHORT_001_PLAN.json").read_text())
+second=json.loads((ev/"COHORT_002_PLAN.json").read_text())
+assert second["base_sha256"]==plan["base_sha256"] and not second["publication_approved"]
+plan["operations"]+=second["operations"]
 raw=(edition/"mhcc.osis.xml").read_bytes()
 sha=lambda x:hashlib.sha256(x).hexdigest()
 assert sha(raw)==plan["base_sha256"] and not plan["publication_approved"]
@@ -54,8 +57,8 @@ def link(target,label,template=None):
     return ('<reference osisRef="'+target+'" resp="BibleResourcesEditorialVisibleCitationLink">'+escape(label)+'</reference>').encode()
 for op in plan["operations"]:
     k=op["kind"]
-    if k=="outline_spelling":
-        before=op["before"].encode();after=op["after"].encode()
+    if k in ("outline_spelling","text_erratum"):
+        before=escape(op["before"]).encode();after=escape(op["after"]).encode()
         # The heading is an outline contained in the first commentary section.
         if op["section"] not in sections:
             raise ValueError(op["section"])
@@ -76,9 +79,9 @@ for op in plan["operations"]:
             end+=len(tail)
             before=raw[start:end]
             after=original+prefix+link(op["dest"],op["token"])
-        elif k=="replace_destination":
+        elif k in ("replace_destination","visible_reference_erratum"):
             before=original
-            after=link(op["dest"],ref["label"],original)
+            after=link(op["dest"],op.get("new_label",ref["label"]),original)
         elif k=="split_visible_composite":
             tail=escape(op["tail"]).encode()
             assert raw[end:end+len(tail)]==tail,(op["id"],raw[end:end+len(tail)+10])
@@ -110,10 +113,25 @@ assert list(chapters(a))==list(chapters(b))
 visible=lambda x:"".join(x.itertext())
 expected=visible(a)
 for op in edits:
-    if op["kind"]=="outline_spelling":
-        assert expected.count(op["before"])==1
-        expected=expected.replace(op["before"],op["after"],1)
-assert visible(b)==expected
+    if op["kind"] in ("outline_spelling","text_erratum","visible_reference_erratum"):
+        before=op.get("before",op.get("label"));after=op.get("after",op.get("new_label"))
+        assert before and after
+# The exact byte ledger guarantees unchanged out-of-scope text. Compare each
+# section's visible stream against its own scoped operations.
+def section_texts(root):
+    return {n.get("annotateRef"):"".join(n.itertext()) for n in root.iter()
+            if isinstance(n.tag,str) and etree.QName(n).localname=="div"
+            and n.get("type")=="section" and n.get("annotateRef")}
+old_text,new_text=section_texts(a),section_texts(b)
+assert old_text.keys()==new_text.keys()
+for op in edits:
+    if op["kind"] in ("outline_spelling","text_erratum","visible_reference_erratum"):
+        before=op.get("before",op.get("label"));after=op.get("after",op.get("new_label"))
+        scope=op["section"]
+        assert old_text[scope].count(before)==1,(op["id"],scope,"visible text anchor")
+        old_text[scope]=old_text[scope].replace(before,after,1)
+assert old_text==new_text
+assert len(visible(b))-len(visible(a))==sum(len(op.get("after",op.get("new_label","")))-len(op.get("before",op.get("label",""))) for op in edits if op["kind"] in ("outline_spelling","text_erratum","visible_reference_erratum"))
 # Preserve every non-reference element and attribute, including ownership.
 signature=lambda x:[(n.tag,sorted(n.attrib.items())) for n in x.iter() if isinstance(n.tag,str) and etree.QName(n).localname!="reference"]
 assert signature(a)==signature(b)
