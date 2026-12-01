@@ -99,8 +99,8 @@
   ],
   "authorization": {
     "approved_by": "Bible Resources project owner",
-    "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7318599067",
-    "scope": "Owner authorized the exact 59 reversible MHCC classic 1.1.0 corrections and publication on 2026-12-01; retained uncertain historical readings and unverified Flatpak/manual GUI checks explicitly disclosed."
+    "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/608",
+    "scope": "Owner authorized the exact 59 reversible MHCC classic 1.1.0 corrections and publication on 2026-12-01; retained uncertain historical readings and unverified Flatpak/manual GUI checks explicitly disclosed. Exact approval recorded in issue comment 7318599067."
   },
   "block_type": "CHAPTER",
   "candidate_native_corpus_sha256": "bd057906b228d95872c7c49edcaee6c9076b872482c9a9b276ebebe0e1467114",
