@@ -43,6 +43,7 @@ CORE = {
 # Retention is not editorial approval and does not prohibit later refactoring.
 REVIEWED_ACTIVE = frozenset({
     "approved_osis_sword_candidate.py", "audit_osis.py", "check_brnp.py",
+    "commentary_translation_packets.py",  # generic extraction, check, assembly and progress sync
     "normalize_bible_references.py", "segment_osis_reference_destinations.py",
     "apply_reviewed_osis_editorial_corrections.py",
     "mark_osis_preverse_section_titles.py", "sword_option_filters.py",
