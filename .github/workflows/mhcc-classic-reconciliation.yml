@@ -46,14 +46,20 @@ jobs:
               end=m.end()+next_ch.start() if next_ch else len(raw)
               chunk=raw[start:end]
               refs=[]
-              for match in re.finditer(rb'<reference\b[^>]*>.*?</reference>',chunk,re.S):
-                  ref=match.group().decode()
-                  if any(n in ref for n in need):
-                      refs.append(chunk[max(0,match.start()-70):min(len(chunk),match.end()+100)].decode(errors="replace"))
-              print("CLASSIC_REF",json.dumps({"chapter":key,"opening":m.group().decode(),"matches":refs},ensure_ascii=False),flush=True)
+              for n in node.iter():
+                  if not isinstance(n.tag,str) or etree.QName(n).localname!="reference":
+                      continue
+                  target=n.get("osisRef","")
+                  if not any(t in target for t in need):
+                      continue
+                  exact=[]
+                  for m2 in re.finditer(re.escape(target.encode()),chunk):
+                      exact.append(chunk[max(0,m2.start()-90):min(len(chunk),m2.end()+150)].decode(errors="replace"))
+                  refs.append({"target":target,"label":"".join(n.itertext()),"tail":(n.tail or "")[:100],"parent":dict(n.getparent().attrib),"raw_context":exact[:5]})
+              print("CLASSIC_REF",json.dumps({"chapter":key,"matches":refs},ensure_ascii=False),flush=True)
           for key in ("2Kgs.24","Jer.22","Ezek.19","John.15"):
               node=ch[key]
-              titles=[etree.tostring(n,encoding="unicode",with_tail=False).split(' xmlns=')[0] for n in node.iter() if isinstance(n.tag,str) and etree.QName(n).localname=="title"]
+              titles=[''.join(n.itertext()) for n in node.iter() if isinstance(n.tag,str) and etree.QName(n).localname=="title"]
               print("CLASSIC_OUTLINE",json.dumps({"chapter":key,"titles":titles[:12],"opening_text":" ".join("".join(node.itertext()).split())[:600]},ensure_ascii=False),flush=True)
           work=json.loads(Path("sources/cleaned/commentaries/fr/hmcc-french/editorial/HISTORICAL_WITNESS_WORKLIST.json").read_text())
           for rec in work["records"]:
