@@ -1,0 +1,28 @@
+{
+  "issue": 596,
+  "scope": "Targeted lexical/section screening of 43 chapters (1 Samuel 18–31, 2 Samuel 2–24 excluding 21, 1 Kings 1–7).",
+  "records": [
+    "R635",
+    "R636",
+    "R637",
+    "R638",
+    "R639",
+    "R640",
+    "R641",
+    "R642",
+    "R643",
+    "R644"
+  ],
+  "modified_chapters": [
+    "1Sam.31",
+    "2Sam.2",
+    "2Sam.3",
+    "2Sam.6",
+    "2Sam.12",
+    "2Sam.24",
+    "1Kgs.2",
+    "1Kgs.7",
+    "1Sam.30"
+  ],
+  "limitations": "Not a complete clause-by-clause review; no independent approval. Previously restored passages remain unchanged. Historical witness gaps remain open."
+}

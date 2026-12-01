@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "publication_approved": false,
+  "limitations": "Targeted lexical/section screening of 1 Samuel 18–31, 2 Samuel 2–24 and 1 Kings 1–8; not exhaustive editorial collation. Previously reconciled passages excluded.",
+  "records": [
+    {
+      "id": "R635",
+      "issue": 596,
+      "chapter": "1Sam.31",
+      "kind": "meaning",
+      "before": "But refusing to fear the One who can destroy both body and soul in hell is extreme folly.",
+      "after": "But refusing to fear the wrath of the One who can destroy both body and soul in hell is the extreme of folly and wickedness.",
+      "classic_evidence": [
+        "but not to fear His wrath, who is able to destroy both body and soul in hell, is the extreme of folly and wickedness."
+      ],
+      "reason": "Restore wrath and wickedness."
+    },
+    {
+      "id": "R636",
+      "issue": 596,
+      "chapter": "1Sam.31",
+      "kind": "meaning",
+      "before": "The honor people give the dead cannot help those suffering under God's judgment.",
+      "after": "How useless is the respect of fellow creatures to those who suffer God's wrath!",
+      "classic_evidence": [
+        "How useless is the respect of fellow-creatures to those who are suffering the wrath of God!"
+      ],
+      "reason": "Restore explicit wrath."
+    },
+    {
+      "id": "R637",
+      "issue": 596,
+      "chapter": "2Sam.2",
+      "kind": "meaning",
+      "before": "David made this use of his calling, and all whom God chooses should do likewise.",
+      "after": "David made this good use of his election, and so will all whom God has chosen.",
+      "classic_evidence": [
+        "This good use David made of his election, and so will all whom God has chosen."
+      ],
+      "reason": "Restore election and indicative assurance."
+    },
+    {
+      "id": "R638",
+      "issue": 596,
+      "chapter": "2Sam.3",
+      "kind": "meaning",
+      "before": "The guilt of murder can bring a curse upon families.",
+      "after": "The guilt of bloodshed brings a curse upon families.",
+      "classic_evidence": [
+        "The guilt of blood brings a curse upon families: if men do not avenge it, God will."
+      ],
+      "reason": "Restore assertion rather than possibility."
+    },
+    {
+      "id": "R639",
+      "issue": 596,
+      "chapter": "2Sam.6",
+      "kind": "meaning",
+      "before": "But God judged her.",
+      "after": "But God punished her.",
+      "classic_evidence": [
+        "but God punished her."
+      ],
+      "reason": "Restore explicit punishment."
+    },
+    {
+      "id": "R640",
+      "issue": 596,
+      "chapter": "2Sam.12",
+      "kind": "meaning",
+      "before": "God showed special favor to Solomon and directed that he be called <hi type=\"bold\">Jedidiah</hi>, meaning <hi type=\"bold\">“Beloved of the Lord.”</hi>",
+      "after": "God, by his grace, acknowledged and specially favored that son and directed that he be called <hi type=\"bold\">Jedidiah</hi>, meaning <hi type=\"bold\">“Beloved of the Lord.”</hi>",
+      "classic_evidence": [
+        "God, by his grace, particularly owned and favoured that son, and ordered him to be called Jedidiah, Beloved of the Lord."
+      ],
+      "reason": "Restore grace and acknowledgment."
+    },
+    {
+      "id": "R641",
+      "issue": 596,
+      "chapter": "2Sam.24",
+      "kind": "meaning",
+      "before": "Only through him can we expect to escape God's righteous judgment and receive his favor.",
+      "after": "In him alone can we expect to escape God's wrath and find favor with God.",
+      "classic_evidence": [
+        "Christ is our Altar, our Sacrifice; in him alone we may expect to escape his wrath, and to find favour with God."
+      ],
+      "reason": "Restore wrath and union language."
+    },
+    {
+      "id": "R642",
+      "issue": 596,
+      "chapter": "1Kgs.2",
+      "kind": "meaning",
+      "before": "The altar provided refuge in matters where the appointed sacrifice could atone.",
+      "after": "The altar was a refuge in the case of sins for which the blood of animals could atone.",
+      "classic_evidence": [
+        "In case of such sins as the blood of beasts would atone for, the altar was a refuge, but not in Joab's case."
+      ],
+      "reason": "Restore explicit blood and sins."
+    },
+    {
+      "id": "R643",
+      "issue": 596,
+      "chapter": "1Kgs.7",
+      "kind": "meaning",
+      "before": "If we finally remain among the unclean, we have only ourselves to blame for rejecting what he provided.",
+      "after": "If we have our lot forever among the unclean, it will be our own fault.",
+      "classic_evidence": [
+        "There are full means provided for our cleansing; so that if we have our lot for ever among the unclean it will be our own fault."
+      ],
+      "reason": "Restore eternity."
+    },
+    {
+      "id": "R644",
+      "issue": 596,
+      "chapter": "1Sam.30",
+      "kind": "meaning",
+      "before": "God used this cruelly treated servant in the defeat of the Amalekites.",
+      "after": "Providence justly made this poor servant, who had been cruelly treated by his master, an instrument in the destruction of the Amalekites.",
+      "classic_evidence": [
+        "Justly did Providence make this poor servant, who was basely used by his master, an instrument in the destruction of the Amalekites; for God hears the cry of the oppressed."
+      ],
+      "reason": "Restore justice, providence and historical wording."
+    }
+  ]
+}
