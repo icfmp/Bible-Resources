@@ -775,6 +775,44 @@
       ]
     },
     {
+      "classification": "UNDECIDED",
+      "confidence": "low",
+      "entrypoint_hint": "CLI or __main__ present",
+      "format_signals_not_certified_support": [
+        "OSIS"
+      ],
+      "has_direct_tests_by_filename": true,
+      "owner": "Bible Resources maintainers",
+      "path": "scripts/commentary_translation_packets.py",
+      "proposed_action": "Review source and callers before changing lifecycle.",
+      "purpose_first_line": "Bounded commentary translation packets, structural checks and issue sync.",
+      "python_imports": [
+        "__future__",
+        "argparse",
+        "copy",
+        "hashlib",
+        "io",
+        "json",
+        "lxml",
+        "pathlib",
+        "re",
+        "source_osis_inventory",
+        "subprocess",
+        "tempfile"
+      ],
+      "reader_tool_signals": [],
+      "release_approval": "never inferred from inventory",
+      "sha256_at_inventory": "0d485358636d37ee9930a821064f63cd25077e3815a0acbc641ed946e70ee94d",
+      "side_effects": "unknown; inspect CLI and subprocesses before use",
+      "source_sha_requirement": "must be separately checked; static scan is not proof",
+      "stage_hint": "not determined",
+      "static_reference_count": 2,
+      "static_references": [
+        ".github/workflows/commentary-translation-candidate.yml",
+        "tests/test_commentary_translation_packets.py"
+      ]
+    },
+    {
       "classification": "KEEP_GENERIC",
       "confidence": "high",
       "entrypoint_hint": "library, native helper or workflow-invoked",
@@ -884,10 +922,11 @@
       "side_effects": "unknown; inspect CLI and subprocesses before use",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 14,
+      "static_reference_count": 15,
       "static_references": [
         "scripts/tool_registry.py",
         ".github/workflows/brnp-review.yml",
+        ".github/workflows/commentary-translation-candidate.yml",
         ".github/workflows/generic-usfm-conversion-research.yml",
         ".github/workflows/lsg-chapter-heading-review.yml",
         ".github/workflows/lsg-reference-review.yml",
@@ -974,7 +1013,7 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 16,
+      "static_reference_count": 17,
       "static_references": [
         "scripts/audit_osis.py",
         "scripts/check_brnp.py",
@@ -984,6 +1023,7 @@
         "scripts/normalize_osis.py",
         "scripts/publish_reviewed_release.py",
         "scripts/tool_registry.py",
+        ".github/workflows/commentary-translation-candidate.yml",
         ".github/workflows/osis-schema-review.yml",
         "docs/policies/NORMALIZATION_POLICY.md",
         "docs/technical/SOURCE_NATIVE_INDEX_AUDIT.md",
@@ -2209,9 +2249,10 @@
       "side_effects": "unknown; inspect CLI and subprocesses before use",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "source/native audit",
-      "static_reference_count": 16,
+      "static_reference_count": 19,
       "static_references": [
         "scripts/approved_osis_sword_candidate.py",
+        "scripts/commentary_translation_packets.py",
         "scripts/convert_usfm.py",
         "scripts/osis_semantic_fidelity.py",
         "scripts/remove_reviewed_empty_osis_paragraphs.py",
@@ -2222,9 +2263,11 @@
         "scripts/research/bible/source_usfx_editorial.py",
         "scripts/research/bible/usfm_source_projection.py",
         "scripts/tool_registry.py",
+        ".github/workflows/commentary-translation-candidate.yml",
         ".github/workflows/validate.yml",
         "docs/technical/SOURCE_NATIVE_INDEX_AUDIT.md",
         "docs/technical/SOURCE_OSIS_INVENTORY.md",
+        "tests/test_commentary_translation_packets.py",
         "tests/test_osis_semantic_fidelity.py",
         "tests/test_source_osis_inventory.py"
       ]
@@ -2307,11 +2350,12 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 3,
+      "static_reference_count": 4,
       "static_references": [
         "scripts/tool_registry.py",
         ".github/workflows/commentary-intake.yml",
-        ".github/workflows/commentary-native-raw-corpus.yml"
+        ".github/workflows/commentary-native-raw-corpus.yml",
+        ".github/workflows/commentary-translation-candidate.yml"
       ]
     },
     {
@@ -2336,10 +2380,11 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 2,
+      "static_reference_count": 3,
       "static_references": [
         "scripts/tool_registry.py",
-        ".github/workflows/commentary-native-raw-corpus.yml"
+        ".github/workflows/commentary-native-raw-corpus.yml",
+        ".github/workflows/commentary-translation-candidate.yml"
       ]
     },
     {
@@ -2486,10 +2531,11 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "source/native audit",
-      "static_reference_count": 6,
+      "static_reference_count": 7,
       "static_references": [
         "scripts/commentary_native_raw_inventory.py",
         "scripts/tool_registry.py",
+        ".github/workflows/commentary-translation-candidate.yml",
         ".github/workflows/validate.yml",
         "docs/technical/NATIVE_SWORD_WHOLE_CORPUS.md",
         "tests/test_commentary_native_raw_inventory.py",
@@ -2631,8 +2677,9 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 4,
+      "static_reference_count": 5,
       "static_references": [
+        ".github/workflows/commentary-translation-candidate.yml",
         ".github/workflows/lsg-rendering-regression.yml",
         ".github/workflows/lsg-v1-reviewed-candidate.yml",
         ".github/workflows/tool-registry-maintenance.yml",

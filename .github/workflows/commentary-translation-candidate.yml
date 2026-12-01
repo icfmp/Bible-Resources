@@ -28,21 +28,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Generate and verify source-bound tool registry in disposable checkout
-        run: |
-          python scripts/tool_registry.py --write
-          python scripts/tool_registry.py --check
-          python - <<'PY'
-          import hashlib,json
-          from pathlib import Path
-          for name in ("TOOL_REGISTRY.json","TOOL_REGISTRY.md"):
-              path=Path("reports/tooling")/name
-              body=path.read_text(encoding="utf-8")
-              print("REGISTRY_RECEIPT",json.dumps({"file":name,"sha256":hashlib.sha256(body.encode()).hexdigest(),"characters":len(body)}))
-              # Transfer only generated public tool metadata, never source text.
-              for offset in range(0,len(body),3000):
-                  print("REGISTRY_CHUNK",json.dumps({"file":name,"offset":offset,"text":body[offset:offset+3000]},ensure_ascii=False))
-          PY
+      - name: Verify tracked source-bound tool registry (read-only)
+        run: python scripts/tool_registry.py --check
       - name: Install existing XML and test dependencies
         run: python -m pip install -r requirements.txt
       - name: Run existing and new translation regression tests
