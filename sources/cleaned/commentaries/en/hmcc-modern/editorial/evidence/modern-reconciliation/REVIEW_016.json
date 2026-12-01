@@ -1,0 +1,52 @@
+{
+  "issue": 595,
+  "status": "targeted_comparison_continued",
+  "chapters_inspected": [
+    "2Pet.2",
+    "2Pet.3",
+    "1John.1",
+    "1John.2",
+    "1John.3",
+    "1John.4",
+    "1John.5",
+    "2John.1",
+    "3John.1",
+    "Jude.1",
+    "Rev.1",
+    "Rev.2",
+    "Rev.3",
+    "Rev.4",
+    "Rev.5",
+    "Rev.6",
+    "Rev.7",
+    "Rev.8",
+    "Rev.9",
+    "Rev.10",
+    "Rev.11",
+    "Rev.12",
+    "Rev.13",
+    "Rev.14",
+    "Rev.15",
+    "Rev.16",
+    "Rev.17",
+    "Rev.18",
+    "Rev.19",
+    "Rev.20",
+    "Rev.21",
+    "Rev.22"
+  ],
+  "records": 28,
+  "skipped": [],
+  "retained": [
+    "2Pet.3 righteousness and sanctification retained; 1John.3 regeneration and repentance retained; 1John.5 textual-critical qualification and Trinity preserved without inserting any verse.",
+    "2John, 3John and Jude historical and non-coercive readings retained; Jude Moses conjecture explicitly attributed.",
+    "Rev.1 satisfaction retained; Rev.2 eternal second death retained; Rev.4 imputed righteousness, Rev.7 exclusive cleansing blood, Rev.9 Ottoman reading, Rev.12 Roman historical reading, Rev.13 uncertainty of 666, Rev.17 papal interpretation, Rev.19 justification and sanctification, Rev.20 historical millennium, Rev.21 divine presence, Rev.22 procession and doxology retained.",
+    "Existing R154–157 not duplicated."
+  ],
+  "remaining": [
+    "Independent clause-by-clause editorial review; no release authorization.",
+    "Native reference verification separate from packet review: Heb.2 inherited Ps.18.2 already documented in REFERENCE_OUTLINE_DISPOSITIONS; Heb.11 and Jude need native-source evidence. Jude packet shows classic Judg.1.17-Judg.1.23 and modern corrected Jude.1.17-Jude.1.23; preserve approved target, no change.",
+    "Skipped candidates if any must be revisited."
+  ],
+  "limitations": "Targeted keyword/paragraph comparison of the listed 32 chapters, not exhaustive collation or independent editorial review."
+}

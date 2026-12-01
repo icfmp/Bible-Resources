@@ -1,0 +1,26 @@
+{
+  "issue": 594,
+  "status": "targeted_comparison_continued",
+  "chapters_inspected": [
+    "Eph.1",
+    "Eph.2",
+    "Eph.3",
+    "Eph.4",
+    "Eph.5",
+    "Eph.6"
+  ],
+  "records": 41,
+  "skipped": [],
+  "retained": [
+    "Eph.1 election unto holiness, salvation in Christ and divine preservation substantially retained; targeted nuances corrected.",
+    "Eph.2:19–22 conclusion already restored by R175; no duplicate restoration.",
+    "Eph.4 baptism as sign of regeneration, mortification, stolen offerings and resurrection pledge present.",
+    "Eph.5 eternal kingdom distinction, marital duties, sanctification and baptism as outward sign retained.",
+    "Eph.6 historical slavery and Christianity claim already attributed to Henry; imputed and implanted righteousness retained."
+  ],
+  "remaining": [
+    "Independent review of Eph.2:14–18 Trinitarian referent (classic wording is syntactically compressed).",
+    "Other listed books in #594 and detailed remaining clauses; review reference placement separately."
+  ],
+  "limitations": "Targeted same-editor comparison, not exhaustive issue completion. No release authorization."
+}

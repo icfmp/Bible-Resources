@@ -1,0 +1,26 @@
+{
+  "issue": 596,
+  "status": "targeted_comparison_continued",
+  "chapters_inspected": [
+    "Lev.11",
+    "Lev.12",
+    "Lev.13",
+    "Lev.14",
+    "Josh.13",
+    "2Sam.21",
+    "1Kgs.8"
+  ],
+  "records": 23,
+  "skipped": [],
+  "retained": [
+    "Lev.12 R002 under #600 already restores explicit curse; no duplication.",
+    "Lev.13 original corruption and Christ's cleansing retained; Lev.14 guilt offering and same ceremony for rich and poor retained.",
+    "2Sam.21 existing historical qualification of collective punishment preserved. Classical wording regarding the execution, divine wrath, and satisfaction, plus missing clauses on justice, requires editorial approval before changing the established contextual framing.",
+    "1Kgs.8 Christ as temple substance and promise-guided desires preserved."
+  ],
+  "remaining": [
+    "Broader Samuel/Kings wording queue, Isaiah and other later #596 follow-up ranges.",
+    "Independent editorial comparison, historical source verification and GUI checks."
+  ],
+  "limitations": "Targeted same-editor packet comparison, not exhaustive issue completion. No release authorization."
+}

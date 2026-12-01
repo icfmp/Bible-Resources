@@ -1,0 +1,30 @@
+{
+  "issue": 594,
+  "status": "targeted_comparison_continued",
+  "chapters_inspected": [
+    "Phil.1",
+    "Phil.2",
+    "Phil.3",
+    "Phil.4",
+    "Col.1",
+    "Col.2",
+    "Col.3",
+    "Col.4"
+  ],
+  "records": 38,
+  "skipped": [],
+  "retained": [
+    "Phil.1 completion of genuine regenerated work already expressed; non-meritorious suffering retained.",
+    "Phil.2 divine and human natures, eternal Son, divine worship, union in exaltation and perseverance already retained.",
+    "Phil.3 complete righteousness in Christ and faith in his blood retained.",
+    "Col.1 full satisfaction and distinct redemptive suffering retained; wording of eternity and common sufferings refined.",
+    "Col.2 Christ as sole mediator and head, liberty and moral duty of worship retained.",
+    "Col.3 progressive destruction of sin, forgiveness through which saved and household duties retained.",
+    "Col.4 speech always with grace and prayer already conveyed."
+  ],
+  "remaining": [
+    "Remaining #594 books and detailed clauses; independent editorial review and reference placement.",
+    "Any skipped candidate anchors are not edits and require separate comparison."
+  ],
+  "limitations": "Targeted same-editor comparison, not exhaustive issue completion. No release authorization."
+}

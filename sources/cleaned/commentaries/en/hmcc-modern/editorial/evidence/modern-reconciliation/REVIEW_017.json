@@ -1,0 +1,36 @@
+{
+  "issue": 596,
+  "status": "targeted_comparison_continued",
+  "chapters_inspected": [
+    "Josh.17",
+    "Josh.21",
+    "Josh.22",
+    "Josh.23",
+    "Josh.24",
+    "Judg.2",
+    "Judg.3",
+    "Judg.4",
+    "Judg.5",
+    "Judg.6",
+    "Judg.7"
+  ],
+  "records": 27,
+  "skipped": [],
+  "retained": [
+    "Josh.17 eternal inheritance and brotherly unity retained.",
+    "Josh.21 certainty of heavenly Canaan retained.",
+    "Josh.22 original altar and Spirit's unity retained; sanctification and ecclesial unity clarified.",
+    "Josh.23 all main listed themes of faithfulness and fatal apostasy substantially conveyed; no new edit.",
+    "Judg.2 divine authority of Son and discipline retained; divine agency clarified.",
+    "Judg.3 mercy and free salvation retained; vengeance and punishment restored.",
+    "Judg.4 attribution of Jael interpretation preserved; no change to disputed historical reading.",
+    "Judg.5 will, power and success from God already retained.",
+    "Judg.6 means of grace in different measures retained.",
+    "Judg.7 everlasting gospel and Lord/Gideon imagery retained."
+  ],
+  "remaining": [
+    "Other #596 follow-up ranges, including Judges 8–16, Ruth, Samuel and later Old Testament queues.",
+    "Independent editorial comparison and GUI/native reference placement remain separate."
+  ],
+  "limitations": "Targeted same-editor packet comparison, not exhaustive issue completion. No release authorization."
+}

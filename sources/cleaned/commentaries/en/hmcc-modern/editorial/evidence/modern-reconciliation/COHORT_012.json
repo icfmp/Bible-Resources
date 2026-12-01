@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R375",
+      "issue": 594,
+      "chapter": "Eph.1",
+      "kind": "meaning",
+      "before": "Every Christian ought to be a <hi type=\"bold\">saint</hi>, someone set apart for God.",
+      "after": "Every Christian must be a <hi type=\"bold\">saint</hi>, someone set apart for God.",
+      "classic_evidence": [
+        "All Christians must be saints"
+      ],
+      "reason": "Restore necessity rather than a mere recommendation."
+    },
+    {
+      "id": "R376",
+      "issue": 594,
+      "chapter": "Eph.1",
+      "kind": "meaning",
+      "before": "Grace means <hi type=\"bold\">God's undeserved love and favor</hi> together with the spiritual blessings that flow from it.",
+      "after": "Grace means <hi type=\"bold\">God's free and undeserved love and favor</hi> together with the graces of the Spirit that flow from it.",
+      "classic_evidence": [
+        "the free and undeserved love and favour of God, and those graces of the Spirit which come from it"
+      ],
+      "reason": "Restore free favor and the Spirit's graces."
+    },
+    {
+      "id": "R377",
+      "issue": 594,
+      "chapter": "Eph.1",
+      "kind": "meaning",
+      "before": "Peace includes the inward and outward blessings that are genuinely good for us.",
+      "after": "Peace includes all other blessings, spiritual and temporal, which are the fruits of grace.",
+      "classic_evidence": [
+        "all other blessings, spiritual and temporal, the fruits of the former"
+      ],
+      "reason": "Restore categories and dependence on grace."
+    },
+    {
+      "id": "R378",
+      "issue": 594,
+      "chapter": "Eph.1",
+      "kind": "meaning",
+      "before": "He chose believers <hi type=\"bold\">to become holy</hi>, separated from sin, dedicated to God and sanctified by the Holy Spirit.",
+      "after": "He chose believers <hi type=\"bold\">to become holy</hi>, separated from sin, dedicated to God and sanctified by the Holy Spirit as a consequence of their election in Christ.",
+      "classic_evidence": [
+        "in consequence of their election in Christ"
+      ],
+      "reason": "Restore explicit relation of sanctification to election."
+    },
+    {
+      "id": "R379",
+      "issue": 594,
+      "chapter": "Eph.1",
+      "kind": "meaning",
+      "before": "Through his divine teaching, some are brought to see the glory of truths that others continue to reject or even mock.",
+      "after": "Through his divine teaching, he leads those he pleases to see the glory of truths that others are left to blaspheme.",
+      "classic_evidence": [
+        "His Divine teaching led whom he pleased to see the glory of those truths, which others were left to blaspheme."
+      ],
+      "reason": "Restore the agency and wording of the contrast."
+    },
+    {
+      "id": "R380",
+      "issue": 594,
+      "chapter": "Eph.1",
+      "kind": "meaning",
+      "before": "His present blessings are <hi type=\"bold\">the first fruits of everlasting happiness</hi>.",
+      "after": "His present blessings are <hi type=\"bold\">the first fruits of holy happiness</hi>.",
+      "classic_evidence": [
+        "These are the first-fruits of holy happiness."
+      ],
+      "reason": "Restore holiness rather than substituting duration."
+    },
+    {
+      "id": "R381",
+      "issue": 594,
+      "chapter": "Eph.1",
+      "kind": "meaning",
+      "before": "Everything God has done for us aims ultimately at <hi type=\"bold\">the praise of his glory</hi>.",
+      "after": "Everything God has done for us aims ultimately at <hi type=\"bold\">the praise of his glory</hi>; let us ascribe it all to his praise.",
+      "classic_evidence": [
+        "let all be ascribed unto the praise of his glory"
+      ],
+      "reason": "Restore the concluding exhortation."
+    },
+    {
+      "id": "R382",
+      "issue": 594,
+      "chapter": "Eph.1",
+      "kind": "meaning",
+      "before": "Christ supplies the needs of those who trust him and gives his blessings abundantly.",
+      "after": "Christ the Savior supplies all the needs of those who trust him and gives them all blessings in the richest abundance.",
+      "classic_evidence": [
+        "Christ the Saviour, who supplies all the necessities of those who trust in him, and gives them all blessings in the richest abundance."
+      ],
+      "reason": "Restore the title and comprehensive scope."
+    },
+    {
+      "id": "R383",
+      "issue": 594,
+      "chapter": "Eph.2",
+      "kind": "meaning",
+      "before": "Scripture teaches that people are naturally <hi type=\"bold\">children of disobedience and exposed to wrath</hi>, whether their sins take the form of bodily indulgence or the equally serious pride of the spirit.",
+      "after": "Scripture teaches that all people are by nature <hi type=\"bold\">children of disobedience and children of wrath</hi>, whether they are more prone to sensual or to spiritual wickedness.",
+      "classic_evidence": [
+        "whether men have been most prone to sensual or to spiritual wickedness, all men, being naturally children of disobedience, are also by nature children of wrath."
+      ],
+      "reason": "Restore universal scope and the two scriptural descriptions."
+    },
+    {
+      "id": "R384",
+      "issue": 594,
+      "chapter": "Eph.2",
+      "kind": "meaning",
+      "before": "The source of God's mercies is his <hi type=\"bold\">great love and rich compassion</hi>.",
+      "after": "God's eternal love or goodwill toward his creatures is the source of all his mercies to us; his love is <hi type=\"bold\">great love and his mercy is rich mercy</hi>.",
+      "classic_evidence": [
+        "God's eternal love or good-will toward his creatures, is the fountain whence all his mercies flow to us; and that love of God is great love, and that mercy is rich mercy."
+      ],
+      "reason": "Restore eternity, scope and distinction of love and mercy."
+    },
+    {
+      "id": "R385",
+      "issue": 594,
+      "chapter": "Eph.2",
+      "kind": "meaning",
+      "before": "Anyone claiming that salvation by grace encourages sin has misunderstood or rejected Scripture's teaching.",
+      "after": "All who abuse this teaching or accuse it of encouraging evil are without excuse.",
+      "classic_evidence": [
+        "All who do so, are without excuse."
+      ],
+      "reason": "Restore explicit moral accountability."
+    },
+    {
+      "id": "R386",
+      "issue": 594,
+      "chapter": "Eph.2",
+      "kind": "meaning",
+      "before": "A person in that condition has no fellowship with God as a loving Father and must face <hi type=\"bold\">his righteous judgment</hi>.",
+      "after": "A person in that condition has no God but <hi type=\"bold\">a God of vengeance</hi> for all eternity.",
+      "classic_evidence": [
+        "without any God but a God of vengeance, to all eternity?"
+      ],
+      "reason": "Restore the explicit eternal consequence."
+    },
+    {
+      "id": "R387",
+      "issue": 594,
+      "chapter": "Eph.2",
+      "kind": "meaning",
+      "before": "Their worship and service are received under the Holy Spirit's instruction, because they are united to the Father and the Son.",
+      "after": "Their worship and service are received under the instruction of the Holy Spirit, who is one with the Father and the Son.",
+      "classic_evidence": [
+        "under the teaching of the Holy Spirit, as one with the Father and the Son."
+      ],
+      "reason": "Restore the likely Trinitarian referent of the classic clause; flag for independent editorial review."
+    },
+    {
+      "id": "R388",
+      "issue": 594,
+      "chapter": "Eph.3",
+      "kind": "meaning",
+      "before": "The gospel's promises and joyful announcement all come from <hi type=\"bold\">God's rich grace</hi>.",
+      "after": "All the gracious offers of the gospel and its joyful message come from <hi type=\"bold\">God's rich grace</hi>.",
+      "classic_evidence": [
+        "All the gracious offers of the gospel, and the joyful tidings it contains, come from the rich grace of God"
+      ],
+      "reason": "Restore offers rather than promises."
+    },
+    {
+      "id": "R389",
+      "issue": 594,
+      "chapter": "Eph.3",
+      "kind": "meaning",
+      "before": "Through that message, the Holy Spirit ordinarily produces grace in human souls.",
+      "after": "It is the great means by which the Holy Spirit works grace in human souls.",
+      "classic_evidence": [
+        "it is the great means by which the Spirit works grace in the souls of men."
+      ],
+      "reason": "Restore primary means and remove added qualification."
+    },
+    {
+      "id": "R390",
+      "issue": 594,
+      "chapter": "Eph.3",
+      "kind": "meaning",
+      "before": "When God gives people an honorable calling, he often makes them <hi type=\"bold\">humble in their own eyes</hi>.",
+      "after": "When God gives people an honorable calling, he makes them <hi type=\"bold\">humble in their own eyes</hi>.",
+      "classic_evidence": [
+        "Those whom God advances to honourable employments, he makes low in their own eyes"
+      ],
+      "reason": "Remove unsupported frequency qualification."
+    },
+    {
+      "id": "R391",
+      "issue": 594,
+      "chapter": "Eph.3",
+      "kind": "meaning",
+      "before": "Those who refuse such a gift have no reason to blame its Giver.",
+      "after": "If we are not enriched by these riches, it is our own fault.",
+      "classic_evidence": [
+        "And if we are not enriched with them it is our own fault."
+      ],
+      "reason": "Restore the stated responsibility and inclusive exhortation."
+    },
+    {
+      "id": "R392",
+      "issue": 594,
+      "chapter": "Eph.3",
+      "kind": "meaning",
+      "before": "Its <hi type=\"bold\">depth</hi> reaches people sunk in the deepest sin and misery.",
+      "after": "Its <hi type=\"bold\">depth</hi> shows how it saves those sunk in the depths of sin and misery.",
+      "classic_evidence": [
+        "the depth, its saving those who are sunk into the depths of sin and misery"
+      ],
+      "reason": "Restore saving action."
+    },
+    {
+      "id": "R393",
+      "issue": 594,
+      "chapter": "Eph.3",
+      "kind": "meaning",
+      "before": "Prayer should naturally lead to <hi type=\"bold\">thanksgiving and praise</hi>.",
+      "after": "It is fitting always to end our prayers with <hi type=\"bold\">praise</hi>.",
+      "classic_evidence": [
+        "It is proper always to end prayers with praises."
+      ],
+      "reason": "Restore the explicit universal closing practice."
+    },
+    {
+      "id": "R394",
+      "issue": 594,
+      "chapter": "Eph.4",
+      "kind": "meaning",
+      "before": "God's children should hate lying and refuse to practice it.",
+      "after": "God's people are children who will not lie, dare not lie, and hate and abhor lying.",
+      "classic_evidence": [
+        "God's people are children who will not lie, who dare not lie, who hate and abhor lying."
+      ],
+      "reason": "Restore description and emphasis."
+    },
+    {
+      "id": "R395",
+      "issue": 594,
+      "chapter": "Eph.4",
+      "kind": "meaning",
+      "before": "Resist sin and avoid even circumstances that invite wrongdoing.",
+      "after": "Since yielding to sin lets the devil in upon us, we must resist sin and keep away from every appearance of evil.",
+      "classic_evidence": [
+        "as sin, if yielded unto, lets in the devil upon us, we are to resist it, keeping from all appearance of evil."
+      ],
+      "reason": "Restore the stated causal warning."
+    },
+    {
+      "id": "R396",
+      "issue": 594,
+      "chapter": "Eph.4",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Idleness creates temptation</hi>, including temptation to steal.",
+      "after": "<hi type=\"bold\">Idleness makes thieves</hi>. Those who will not work expose themselves to temptation to steal.",
+      "classic_evidence": [
+        "Idleness makes thieves. Those who will not work, expose themselves to temptations to steal."
+      ],
+      "reason": "Restore both distinct assertions."
+    },
+    {
+      "id": "R397",
+      "issue": 594,
+      "chapter": "Eph.4",
+      "kind": "meaning",
+      "before": "People should work diligently not only to provide for themselves but also <hi type=\"bold\">to have something with which to help those in need</hi>.",
+      "after": "People should work diligently to do some good and be kept from temptation, not only to live honestly but also <hi type=\"bold\">to have something with which to help those in need</hi>.",
+      "classic_evidence": [
+        "Men ought to be industrious, that they may do some good, and that they may be kept from temptation. They must labour, not only that they may live honestly, but that they may have to give to the wants of others."
+      ],
+      "reason": "Restore omitted purposes of work."
+    },
+    {
+      "id": "R398",
+      "issue": 594,
+      "chapter": "Eph.4",
+      "kind": "meaning",
+      "before": "Do not provoke the holy and blessed Spirit to withdraw his gracious influences and felt presence.",
+      "after": "Do not provoke the holy and blessed Spirit to withdraw his presence and gracious influences.",
+      "classic_evidence": [
+        "Provoke not the holy, blessed Spirit of God to withdraw his presence and his gracious influences."
+      ],
+      "reason": "Remove the added restriction to felt presence."
+    },
+    {
+      "id": "R399",
+      "issue": 594,
+      "chapter": "Eph.5",
+      "kind": "meaning",
+      "before": "If we participate in their sins, we should fear sharing in their judgment.",
+      "after": "If we share in their sins, we must expect to share in their plagues.",
+      "classic_evidence": [
+        "And if we share with others in their sins, we must expect to share in their plagues."
+      ],
+      "reason": "Restore certainty of consequence."
+    },
+    {
+      "id": "R400",
+      "issue": 594,
+      "chapter": "Eph.5",
+      "kind": "meaning",
+      "before": "Henry also says we should <hi type=\"bold\">rebuke wrongdoing rather than quietly approve it</hi>.",
+      "after": "Henry says that <hi type=\"bold\">if we do not rebuke the sins of others, we share in them</hi>.",
+      "classic_evidence": [
+        "If we do not reprove the sins of others, we have fellowship with them."
+      ],
+      "reason": "Restore the explicit warning rather than a general recommendation."
+    },
+    {
+      "id": "R401",
+      "issue": 594,
+      "chapter": "Eph.5",
+      "kind": "meaning",
+      "before": "If we have wasted much of our past, we should become more diligent in the time that remains.",
+      "after": "If we have wasted our time in the past, we must double our diligence in the future.",
+      "classic_evidence": [
+        "If we have lost our time heretofore, we must double our diligence for the future."
+      ],
+      "reason": "Restore urgency and double diligence."
+    },
+    {
+      "id": "R402",
+      "issue": 594,
+      "chapter": "Eph.5",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Drunkenness</hi> rarely comes alone.",
+      "after": "<hi type=\"bold\">Drunkenness</hi> is a sin that never comes alone.",
+      "classic_evidence": [
+        "Drunkenness is a sin that never goes alone"
+      ],
+      "reason": "Restore categorical warning."
+    },
+    {
+      "id": "R403",
+      "issue": 594,
+      "chapter": "Eph.5",
+      "kind": "meaning",
+      "before": "The person ruled by drink becomes a terrible example to family and community and rushes toward ruin.",
+      "after": "The drunkard presents to family and community the sad sight of a sinner unusually hardened and rushing toward destruction.",
+      "classic_evidence": [
+        "The drunkard holds out to his family and to the world the sad spectacle of a sinner hardened beyond what is common, and hastening to perdition."
+      ],
+      "reason": "Restore the hardening of the sinner."
+    },
+    {
+      "id": "R404",
+      "issue": 594,
+      "chapter": "Eph.5",
+      "kind": "meaning",
+      "before": "There is never a shortage of reasons for gratitude—<hi type=\"bold\">even during hardship</hi>—because God's dealings have a gracious purpose for his people.",
+      "after": "Throughout our lives we should never lack a disposition to give thanks, for we never lack reasons to do so. We should give thanks always—<hi type=\"bold\">even in trials and afflictions</hi>—and for all things, confident of their loving intent and good tendency.",
+      "classic_evidence": [
+        "we should never want disposition for this duty, as we never want matter for it, through the whole course of our lives. Always, even in trials and afflictions, and for all things; being satisfied of their loving intent, and good tendency."
+      ],
+      "reason": "Restore disposition, all things, and loving intent."
+    },
+    {
+      "id": "R405",
+      "issue": 594,
+      "chapter": "Eph.5",
+      "kind": "meaning",
+      "before": "He guides believers away from sin and teaches them to <hi type=\"bold\">submit to one another</hi> in the duties he has commanded, for his glory and their mutual good.",
+      "after": "God keeps believers from sinning against him and moves them to <hi type=\"bold\">submit to one another</hi> in all he has commanded, to promote his glory and fulfill their duties to one another.",
+      "classic_evidence": [
+        "God keeps believers from sinning against him, and engages them to submit one to another in all he has commanded, to promote his glory, and to fulfil their duties to each other."
+      ],
+      "reason": "Restore divine keeping and full scope."
+    },
+    {
+      "id": "R406",
+      "issue": 594,
+      "chapter": "Eph.6",
+      "kind": "meaning",
+      "before": "Yet he often blesses parents' <hi type=\"bold\">faithful teaching, godly example and prayers</hi>.",
+      "after": "Yet he blesses parents' <hi type=\"bold\">good teaching and example</hi>, and answers their prayers.",
+      "classic_evidence": [
+        "he gives his blessing to the good lessons and examples of parents, and answers their prayers."
+      ],
+      "reason": "Restore explicit answer to prayer and remove added frequency qualification."
+    },
+    {
+      "id": "R407",
+      "issue": 594,
+      "chapter": "Eph.6",
+      "kind": "meaning",
+      "before": "Work done in love rather than resentment can become easier to perform and pleasing to Christ.",
+      "after": "Service done out of love for masters and their concerns rather than grudgingly or under compulsion becomes easier for servants, pleasing to their masters and acceptable to the Lord Christ.",
+      "classic_evidence": [
+        "not grudgingly or by constraint, but from a principle of love to the masters and their concerns. This makes service easy to them, pleasing to their masters, and acceptable to the Lord Christ."
+      ],
+      "reason": "Restore Henry's historical argument without extending it beyond its context."
+    },
+    {
+      "id": "R408",
+      "issue": 594,
+      "chapter": "Eph.6",
+      "kind": "meaning",
+      "before": "Like a shield, faith receives Christ and the benefits of redemption, relying on the unseen realities of his promise.",
+      "after": "Like a shield providing defense on every side, faith relies on unseen realities, receives Christ and the benefits of redemption, and so draws grace from him.",
+      "classic_evidence": [
+        "Faith, as relying on unseen objects, receiving Christ and the benefits of redemption, and so deriving grace from him, is like a shield, a defence every way."
+      ],
+      "reason": "Restore grace derived from Christ and defensive scope."
+    },
+    {
+      "id": "R409",
+      "issue": 594,
+      "chapter": "Eph.6",
+      "kind": "meaning",
+      "before": "The solid hope of victory and eternal life helps keep our thoughts from being corrupted.",
+      "after": "A good hope of salvation, a scriptural expectation of victory, will purify the soul and keep it from being defiled by Satan.",
+      "classic_evidence": [
+        "A good hope of salvation, a Scriptural expectation of victory, will purify the soul, and keep it from being defiled by Satan."
+      ],
+      "reason": "Restore purifying effect and adversary."
+    },
+    {
+      "id": "R410",
+      "issue": 594,
+      "chapter": "Eph.6",
+      "kind": "meaning",
+      "before": "It opposes evil desires and blasphemous thoughts rising from within.",
+      "after": "It subdues and puts to death evil desires and blasphemous thoughts as they rise within.",
+      "classic_evidence": [
+        "It subdues and mortifies evil desires and blasphemous thoughts as they rise within"
+      ],
+      "reason": "Restore mortification."
+    },
+    {
+      "id": "R411",
+      "issue": 594,
+      "chapter": "Eph.6",
+      "kind": "meaning",
+      "before": "Even <hi type=\"bold\">one biblical passage understood accurately and used rightly</hi> can destroy a powerful temptation or objection.",
+      "after": "Even <hi type=\"bold\">one biblical passage understood accurately and used rightly</hi> at once destroys a temptation or objection and subdues the most formidable adversary.",
+      "classic_evidence": [
+        "A single text, well understood, and rightly applied, at once destroys a temptation or an objection, and subdues the most formidable adversary."
+      ],
+      "reason": "Restore immediacy and omitted adversary."
+    },
+    {
+      "id": "R412",
+      "issue": 594,
+      "chapter": "Eph.6",
+      "kind": "meaning",
+      "before": "Our ordinary thoughts should be directed toward holy things.",
+      "after": "Our ordinary thoughts should be directed toward holy things. A vain heart will be vain in prayer.",
+      "classic_evidence": [
+        "A vain heart will be vain in prayer."
+      ],
+      "reason": "Restore omitted warning."
+    },
+    {
+      "id": "R413",
+      "issue": 594,
+      "chapter": "Eph.6",
+      "kind": "meaning",
+      "before": "Continue praying even when answers seem delayed.",
+      "after": "Persevere in particular requests despite discouragements.",
+      "classic_evidence": [
+        "in particular requests, notwithstanding discouragements."
+      ],
+      "reason": "Restore specific requests and broader discouragement."
+    },
+    {
+      "id": "R414",
+      "issue": 594,
+      "chapter": "Eph.6",
+      "kind": "meaning",
+      "before": "Our enemies are powerful and our strength is small.",
+      "after": "Our enemies are powerful and we are without strength.",
+      "classic_evidence": [
+        "Our enemies are mighty, and we are without strength"
+      ],
+      "reason": "Restore human helplessness."
+    },
+    {
+      "id": "R415",
+      "issue": 594,
+      "chapter": "Eph.6",
+      "kind": "meaning",
+      "before": "Such grace belongs to those who <hi type=\"bold\">sincerely love the Lord Jesus Christ</hi>.",
+      "after": "Such grace is and will be with all who <hi type=\"bold\">sincerely love the Lord Jesus Christ</hi>, and with them only.",
+      "classic_evidence": [
+        "is and shall be with all those who thus love our Lord Jesus Christ in sincerity, and with them only."
+      ],
+      "reason": "Restore present and future blessing and exclusivity."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted comparison of both Corinthian epistles against pinned source packets. Exact whole-master verification pending. Same-editor review only; not exhaustive verse-by-verse review. No publication."
+}

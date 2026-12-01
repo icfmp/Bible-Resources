@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R307",
+      "issue": 593,
+      "chapter": "Acts.20",
+      "kind": "meaning",
+      "before": "This gives Christ's sacrifice its infinite worth, sufficient to redeem believers from every evil and purchase every good.",
+      "after": "This gave his blood such dignity and worth as to ransom believers from every evil and purchase every good.",
+      "classic_evidence": [
+        "This put such dignity and worth into it, as to ransom believers from all evil, and purchase all good."
+      ],
+      "reason": "Restore actual ransom and the referent blood."
+    },
+    {
+      "id": "R308",
+      "issue": 593,
+      "chapter": "Acts.21",
+      "kind": "meaning",
+      "before": "God had honored him greatly, yet the other apostles did not envy his fruitful service; they glorified the Lord.",
+      "after": "God had honored him more than any of the apostles, yet they did not envy him; on the contrary, they glorified the Lord.",
+      "classic_evidence": [
+        "God had honoured him more than any of the apostles, yet they did not envy him; but on the contrary, glorified the Lord."
+      ],
+      "reason": "Restore comparison."
+    },
+    {
+      "id": "R309",
+      "issue": 593,
+      "chapter": "Acts.21",
+      "kind": "meaning",
+      "before": "The apostles were not beyond criticism in every action",
+      "after": "The apostles were not free from blame in everything they did",
+      "classic_evidence": [
+        "The apostles were not free from blame in all they did"
+      ],
+      "reason": "Restore direct admission of blame."
+    },
+    {
+      "id": "R310",
+      "issue": 593,
+      "chapter": "Acts.22",
+      "kind": "meaning",
+      "before": "Everyone called to understand God's will must look to Christ",
+      "after": "Those whom God has chosen to know his will must look to Jesus",
+      "classic_evidence": [
+        "Those whom God has chosen to know his will, must look to Jesus"
+      ],
+      "reason": "Restore election."
+    },
+    {
+      "id": "R311",
+      "issue": 593,
+      "chapter": "Acts.22",
+      "kind": "meaning",
+      "before": "take hold of Christ's righteousness and seek power to put his sinful desires to death.",
+      "after": "take hold of Christ's righteousness for that purpose and receive power against sin to put his corruptions to death.",
+      "classic_evidence": [
+        "lay hold on his righteousness for that purpose; and receive power against sin, for the mortifying of thy corruptions."
+      ],
+      "reason": "Restore receiving power."
+    },
+    {
+      "id": "R312",
+      "issue": 593,
+      "chapter": "Acts.22",
+      "kind": "meaning",
+      "before": "He knew God could sustain him through any suffering genuinely required for Christ's sake.",
+      "after": "He knew that the God he served would sustain him under all suffering for his name's sake.",
+      "classic_evidence": [
+        "He knew that the God whom he served would support him under all sufferings for his name's sake."
+      ],
+      "reason": "Restore assurance."
+    },
+    {
+      "id": "R313",
+      "issue": 593,
+      "chapter": "Acts.23",
+      "kind": "meaning",
+      "before": "divine Providence ordinarily works through reasonable and prudent means",
+      "after": "divine providence acts through reasonable and prudent means",
+      "classic_evidence": [
+        "the Divine providence acts by reasonable and prudent means"
+      ],
+      "reason": "Restore source's assertion."
+    },
+    {
+      "id": "R314",
+      "issue": 593,
+      "chapter": "Acts.23",
+      "kind": "meaning",
+      "before": "Had he neglected the means available to protect himself, he could not have rightly expected God to preserve him by extraordinary intervention.",
+      "after": "Had he neglected the means in his power, he could not have expected God's providence to work on his behalf.",
+      "classic_evidence": [
+        "if he neglected to use the means in his power, he could not expect God's providence to work on his behalf."
+      ],
+      "reason": "Restore scope."
+    },
+    {
+      "id": "R315",
+      "issue": 593,
+      "chapter": "Acts.24",
+      "kind": "meaning",
+      "before": "Paul reasoned with Felix about <hi type=\"bold\">righteousness, self-control and the judgment to come</hi>.",
+      "after": "Paul reasoned about the nature and obligations of <hi type=\"bold\">righteousness, self-control and the judgment to come</hi>, showing the oppressive judge and his immoral mistress their need of repentance, forgiveness and the grace of the gospel.",
+      "classic_evidence": [
+        "The apostle reasoned concerning the nature and obligations of righteousness, temperance, and of a judgment to come; thus showing the oppressive judge and his profligate mistress, their need of repentance, forgiveness, and of the grace of the gospel."
+      ],
+      "reason": "Restore application."
+    },
+    {
+      "id": "R316",
+      "issue": 593,
+      "chapter": "Acts.24",
+      "kind": "meaning",
+      "before": "The prospect of future judgment can make even the boldest person tremble.",
+      "after": "The prospect of the judgment to come is enough to make the stoutest heart tremble.",
+      "classic_evidence": [
+        "A prospect of the judgment to come, is enough to make the stoutest heart to tremble."
+      ],
+      "reason": "Restore sufficiency."
+    },
+    {
+      "id": "R317",
+      "issue": 593,
+      "chapter": "Acts.26",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">Christ and heaven</hi> are two central doctrines of the gospel.",
+      "after": "<hi type=\"bold\">Christ and heaven</hi> are the two great doctrines of the gospel.",
+      "classic_evidence": [
+        "Christ and heaven, are the two great doctrines of the gospel"
+      ],
+      "reason": "Restore definite formulation."
+    },
+    {
+      "id": "R318",
+      "issue": 593,
+      "chapter": "Acts.26",
+      "kind": "meaning",
+      "before": "The prospect of eternal life should move us to steadfast devotion.",
+      "after": "The prospect of eternal life should engage us to be diligent and steadfast in all religious exercises.",
+      "classic_evidence": [
+        "The prospect of eternal life should engage us to be diligent and stedfast in all religious exercises."
+      ],
+      "reason": "Restore diligence and scope."
+    },
+    {
+      "id": "R319",
+      "issue": 593,
+      "chapter": "Acts.26",
+      "kind": "meaning",
+      "before": "Faithful gospel workers are often dismissed as dreamers or mad people because they believe wonderful events and insist that others, regardless of social status, need the same faith and diligence for salvation.",
+      "after": "Active and diligent followers of the gospel have often been despised as dreamers or mad people because they believe such doctrines and wonderful facts and testify that the same faith and diligence and an experience like their own are necessary to everyone, whatever their rank, for salvation.",
+      "classic_evidence": [
+        "Active and laborious followers of the gospel often have been despised as dreamers or madmen, for believing such doctrines and such wonderful facts; and for attesting that the same faith and diligence, and an experience like their own, are necessary to all men, whatever their rank, in order to their salvation."
+      ],
+      "reason": "Restore doctrines and experience."
+    },
+    {
+      "id": "R320",
+      "issue": 593,
+      "chapter": "Acts.27",
+      "kind": "meaning",
+      "before": "It is deadly presumption to expect his saving promise to be fulfilled while refusing those appointed means.",
+      "after": "It is fatal presumption to expect salvation in any other way.",
+      "classic_evidence": [
+        "it is fatal presumption to expect it in any other way."
+      ],
+      "reason": "Restore explicit scope."
+    },
+    {
+      "id": "R321",
+      "issue": 593,
+      "chapter": "Rom.1",
+      "kind": "meaning",
+      "before": "Only those effectively called by Jesus Christ are brought to this obedience.",
+      "after": "All those, and only those, who are effectually called by Jesus Christ are brought to the obedience of faith.",
+      "classic_evidence": [
+        "And all those, and those only, are brought to obedience of the faith, who are effectually called of Jesus Christ."
+      ],
+      "reason": "Restore all and only."
+    },
+    {
+      "id": "R322",
+      "issue": 593,
+      "chapter": "Rom.3",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">not by being a meritorious act or a good work</hi>",
+      "after": "<hi type=\"bold\">not as an act of obedience or a good work in this matter</hi>",
+      "classic_evidence": [
+        "By faith, not in this matter an act of obedience, or a good work"
+      ],
+      "reason": "Restore distinction without implying non-meritorious obedience is instrument of justification."
+    },
+    {
+      "id": "R323",
+      "issue": 593,
+      "chapter": "Rom.3",
+      "kind": "meaning",
+      "before": "A person refusing that union remains under condemnation.",
+      "after": "The unbeliever who is not thus united or related to Christ remains under condemnation.",
+      "classic_evidence": [
+        "the unbeliever who is not thus united or related to him, should remain under condemnation."
+      ],
+      "reason": "Restore the state of unbelief rather than an added refusal."
+    },
+    {
+      "id": "R324",
+      "issue": 593,
+      "chapter": "Rom.7",
+      "kind": "meaning",
+      "before": "He described himself as <hi type=\"bold\">carnal</hi>, like a person sold unwillingly to a cruel master he hates but cannot escape without help.",
+      "after": "Compared with the holy rule of conduct in God's law, the apostle found himself so far short of perfection that he seemed to be <hi type=\"bold\">carnal</hi>, like a person sold against their will to a hated master from whom they cannot set themselves free.",
+      "classic_evidence": [
+        "Compared with the holy rule of conduct in the law of God, the apostle found himself so very far short of perfection, that he seemed to be carnal; like a man who is sold against his will to a hated master, from whom he cannot set himself at liberty."
+      ],
+      "reason": "Restore comparison and seemed."
+    },
+    {
+      "id": "R325",
+      "issue": 593,
+      "chapter": "Rom.7",
+      "kind": "meaning",
+      "before": "The genuine Christian is unwillingly troubled by <hi type=\"bold\">remaining sin</hi> and cannot remove its last chains until a gracious and powerful Friend delivers them.",
+      "after": "A genuine Christian unwillingly serves this hated master, <hi type=\"bold\">remaining sin</hi>, yet cannot shake off its painful chain until their powerful and gracious Friend above rescues them.",
+      "classic_evidence": [
+        "A real Christian unwillingly serves this hated master, yet cannot shake off the galling chain, till his powerful and gracious Friend above, rescues him."
+      ],
+      "reason": "Restore involuntary service."
+    },
+    {
+      "id": "R326",
+      "issue": 593,
+      "chapter": "Rom.7",
+      "kind": "meaning",
+      "before": "According to his renewed mind, will, affections and purposes, Paul served God's law.",
+      "after": "With his mind, his prevailing judgment, affections and purposes, as a regenerate man, Paul himself by divine grace served and obeyed God's law.",
+      "classic_evidence": [
+        "So then, says he, I myself, with my mind, my prevailing judgement, affections, and purposes, as a regenerate man, by Divine grace, serve and obey the law of God"
+      ],
+      "reason": "Restore regenerate status and grace."
+    },
+    {
+      "id": "R327",
+      "issue": 593,
+      "chapter": "Rom.7",
+      "kind": "meaning",
+      "before": "Yet within his flesh the remaining corrupt nature continued fighting against his mind.",
+      "after": "But with the flesh, his carnal nature and the remnants of depravity, he served the law of sin, which wars against the law of his mind.",
+      "classic_evidence": [
+        "but with the flesh, the carnal nature, the remains of depravity, I serve the law of sin, which wars against the law of my mind."
+      ],
+      "reason": "Restore final antithesis."
+    },
+    {
+      "id": "R328",
+      "issue": 593,
+      "chapter": "Rom.8",
+      "kind": "meaning",
+      "before": "But the Spirit bears witness to truly sanctified people by bringing <hi type=\"bold\">divine peace to the conscience</hi>.",
+      "after": "But those who are sanctified have God's Spirit bearing witness with their spirits, in and through his speaking <hi type=\"bold\">peace to the soul</hi>.",
+      "classic_evidence": [
+        "But those who are sanctified, have God's Spirit witnessing with their spirits, in and by his speaking peace to the soul."
+      ],
+      "reason": "Restore joint witness."
+    },
+    {
+      "id": "R329",
+      "issue": 593,
+      "chapter": "Rom.8",
+      "kind": "meaning",
+      "before": "When God's love begins to rule hearts once hostile to him, that demonstrates his calling according to his purpose.",
+      "after": "God's love ruling in the hearts of those who were once his enemies proves they have been called according to his purpose.",
+      "classic_evidence": [
+        "The love of God, ruling in the hearts of those who once were enemies to him, proves that they have been called according to his purpose."
+      ],
+      "reason": "Restore proof."
+    },
+    {
+      "id": "R330",
+      "issue": 593,
+      "chapter": "Rom.8",
+      "kind": "meaning",
+      "before": "Those he appointed for final happiness and glory he also appointed to the necessary path of grace and holiness.",
+      "after": "All whom God designed for glory and happiness as the end, he decreed to grace and holiness as the way.",
+      "classic_evidence": [
+        "All that God designed for glory and happiness as the end, he decreed to grace and holiness as the way."
+      ],
+      "reason": "Restore decree."
+    },
+    {
+      "id": "R331",
+      "issue": 593,
+      "chapter": "Rom.10",
+      "kind": "meaning",
+      "before": "through faith in the perfect righteousness of the promised Redeemer",
+      "after": "through faith, by which they became partakers of the perfect righteousness of the promised Redeemer",
+      "classic_evidence": [
+        "obtained that blessing by faith, whereby they were made partakers of the perfect righteousness of the promised Redeemer."
+      ],
+      "reason": "Restore participation."
+    },
+    {
+      "id": "R332",
+      "issue": 593,
+      "chapter": "Rom.12",
+      "kind": "meaning",
+      "before": "Every day we receive fresh evidence of the Lord's mercy.",
+      "after": "Every day we receive from the Lord the fruits of his mercy.",
+      "classic_evidence": [
+        "We receive from the Lord every day the fruits of his mercy."
+      ],
+      "reason": "Restore fruits."
+    },
+    {
+      "id": "R333",
+      "issue": 593,
+      "chapter": "Rom.12",
+      "kind": "meaning",
+      "before": "Depending on God's grace, we should hate evil and hold firmly to everything good, kind and useful.",
+      "after": "Depending on divine grace, we must detest and dread all evil, and love and delight in whatever is kind and useful.",
+      "classic_evidence": [
+        "Depending on Divine grace, they must detest and dread all evil, and love and delight in whatever is kind and useful."
+      ],
+      "reason": "Restore dread and delight."
+    },
+    {
+      "id": "R334",
+      "issue": 593,
+      "chapter": "Rom.13",
+      "kind": "meaning",
+      "before": "<hi type=\"bold\">with the same sincerity</hi>, even when not necessarily with exactly the same degree or intensity as self-love.",
+      "after": "<hi type=\"bold\">with the same sincerity</hi> as we love ourselves, though not in the same measure and degree.",
+      "classic_evidence": [
+        "with the same sincerity that thou lovest thyself, though not in the same measure and degree."
+      ],
+      "reason": "Restore distinction."
+    },
+    {
+      "id": "R335",
+      "issue": 593,
+      "chapter": "Rom.15",
+      "kind": "meaning",
+      "before": "If we try to please people in that way, we cease acting as servants of Christ.",
+      "after": "If we seek to please people in that way, we are not servants of Christ.",
+      "classic_evidence": [
+        "if we thus seek to please men, we are not the servants of Christ."
+      ],
+      "reason": "Restore direct warning."
+    },
+    {
+      "id": "R336",
+      "issue": 593,
+      "chapter": "Gal.1",
+      "kind": "meaning",
+      "before": "Rejecting God's <hi type=\"bold\">moral law as a rule for Christian living</hi> dishonors Christ and destroys true religion.",
+      "after": "Rejecting God's <hi type=\"bold\">moral law as a rule for Christian living</hi> tends to dishonor Christ and destroy true religion.",
+      "classic_evidence": [
+        "to reject the moral law as a rule of life, tends to dishonour Christ, and destroy true religion"
+      ],
+      "reason": "Restore precise qualification."
+    },
+    {
+      "id": "R337",
+      "issue": 593,
+      "chapter": "Gal.1",
+      "kind": "meaning",
+      "before": "Be zealous for good deeds, but never put them <hi type=\"bold\">where Christ's righteousness alone belongs</hi>.",
+      "after": "Be zealous for good deeds, but be careful not to put them <hi type=\"bold\">where Christ's righteousness alone belongs</hi> or advance anything that may lead others into so dreadful a delusion.",
+      "classic_evidence": [
+        "While we are zealous for good works, let us be careful not to put them in the place of Christ's righteousness, and not to advance any thing which may betray others into so dreadful a delusion."
+      ],
+      "reason": "Restore warning to teachers."
+    },
+    {
+      "id": "R338",
+      "issue": 593,
+      "chapter": "Gal.2",
+      "kind": "meaning",
+      "before": "Grace can never be combined with human merit as its basis.",
+      "after": "God's grace cannot stand with human merit.",
+      "classic_evidence": [
+        "God's grace cannot stand with man's merit."
+      ],
+      "reason": "Restore direct antithesis."
+    },
+    {
+      "id": "R339",
+      "issue": 593,
+      "chapter": "Gal.3",
+      "kind": "meaning",
+      "before": "Had they received the Holy Spirit by keeping the Mosaic law or by any meritorious works of their own?",
+      "after": "Had they been made partakers of the Holy Spirit through the ministry of the law, or on account of any works they had done in obedience to it?",
+      "classic_evidence": [
+        "Had they been made partakers of the Holy Spirit, by the ministration of the law, or on account of any works done by them in obedience thereto?"
+      ],
+      "reason": "Restore question without added merit restriction."
+    },
+    {
+      "id": "R340",
+      "issue": 593,
+      "chapter": "Gal.3",
+      "kind": "meaning",
+      "before": "Though the law cannot free us from its own curse, faith in Christ can.",
+      "after": "Though deliverance cannot be expected from the law, a way is open to escape the curse and regain God's favor through faith in Christ.",
+      "classic_evidence": [
+        "Though deliverance is not to be expected from the law, there is a way open to escape the curse, and regain the favour of God, namely, through faith in Christ."
+      ],
+      "reason": "Restore favor and avoid attributing agency to faith itself."
+    },
+    {
+      "id": "R341",
+      "issue": 593,
+      "chapter": "Gal.4",
+      "kind": "meaning",
+      "before": "May our attitudes and actions demonstrate our adoption!",
+      "after": "May the temper and conduct of children always show our adoption!",
+      "classic_evidence": [
+        "May the temper and conduct of sons ever show our adoption"
+      ],
+      "reason": "Restore continual childlike conduct."
+    },
+    {
+      "id": "R342",
+      "issue": 593,
+      "chapter": "Gal.5",
+      "kind": "meaning",
+      "before": "The God of love may withdraw the felt comfort of his grace; the Spirit of love is resisted, and the evil spirit who seeks destruction gains an advantage.",
+      "after": "What can we expect but that the God of love should deny his grace, that the Spirit of love should depart, and that the evil spirit who seeks their destruction should prevail?",
+      "classic_evidence": [
+        "what can be expected but that the God of love should deny his grace, that the Spirit of love should depart, and the evil spirit, who seeks their destruction, should prevail?"
+      ],
+      "reason": "Restore Henry's warning without interpreting grace as merely felt comfort."
+    },
+    {
+      "id": "R343",
+      "issue": 593,
+      "chapter": "Gal.5",
+      "kind": "meaning",
+      "before": "as a covenant requiring merit",
+      "after": "as a covenant of works",
+      "classic_evidence": [
+        "are not under the law as a covenant of works"
+      ],
+      "reason": "Restore covenant terminology."
+    },
+    {
+      "id": "R344",
+      "issue": 593,
+      "chapter": "Gal.6",
+      "kind": "meaning",
+      "before": "No one can pay another person's ransom through personal ability.",
+      "after": "No one can pay a ransom for another.",
+      "classic_evidence": [
+        "No man can pay a ransom for his brother"
+      ],
+      "reason": "Restore unqualified assertion."
+    },
+    {
+      "id": "R345",
+      "issue": 593,
+      "chapter": "Gal.6",
+      "kind": "meaning",
+      "before": "Many people are spiritually dead and therefore have no awareness of sin's burden.",
+      "after": "Most people are dead in their sins and therefore have no sight or sense of the spiritual burden of sin.",
+      "classic_evidence": [
+        "Most men are dead in their sins, and therefore have no sight or sense of the spiritual burden of sin."
+      ],
+      "reason": "Restore most and spiritual burden."
+    },
+    {
+      "id": "R346",
+      "issue": 593,
+      "chapter": "Gal.6",
+      "kind": "meaning",
+      "before": "The promised reward is given to those who <hi type=\"bold\">persevere in good work</hi>.",
+      "after": "The reward is promised only to those who <hi type=\"bold\">persevere in doing good</hi>.",
+      "classic_evidence": [
+        "Only to perseverance in well-doing is the reward promised."
+      ],
+      "reason": "Restore exclusivity."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted comparison of Acts 20–28, Romans 1–16 and Galatians 1–6 pinned chapter packets. Full exact source and native validation pending. Same-editor review only. 1/2 Corinthians remain to be reviewed; classic anomalies deferred to #608–610. No publication."
+}

@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R209",
+      "issue": 591,
+      "chapter": "Luke.12",
+      "kind": "meaning",
+      "before": "Christ will not acknowledge them.",
+      "after": "Christ will not know or acknowledge them, nor show them favor.",
+      "classic_evidence": [
+        "for Christ will not know them, will not own them, nor show them favour."
+      ],
+      "reason": "Restore complete warning."
+    },
+    {
+      "id": "R210",
+      "issue": 591,
+      "chapter": "Luke.12",
+      "kind": "meaning",
+      "before": "a trembling believer who has fallen and genuinely repents need not doubt the possibility of forgiveness",
+      "after": "a trembling, repentant believer who has fallen need not doubt that they will obtain forgiveness",
+      "classic_evidence": [
+        "let no trembling, penitent backslider doubt of obtaining forgiveness."
+      ],
+      "reason": "Restore assurance, not possibility."
+    },
+    {
+      "id": "R211",
+      "issue": 591,
+      "chapter": "Luke.12",
+      "kind": "meaning",
+      "before": "is not forgiven <hi type=\"bold\">because it is not repented of</hi>.",
+      "after": "will never be forgiven <hi type=\"bold\">because it will never be repented of</hi>.",
+      "classic_evidence": [
+        "which shall never be forgiven, because it will never be repented of."
+      ],
+      "reason": "Restore temporal force."
+    },
+    {
+      "id": "R212",
+      "issue": 591,
+      "chapter": "Luke.19",
+      "kind": "meaning",
+      "before": "the suffering his enemies would bring upon themselves",
+      "after": "the miseries awaiting his murderers",
+      "classic_evidence": [
+        "looking forward to the miseries that awaited his murderers"
+      ],
+      "reason": "Restore authorial description."
+    },
+    {
+      "id": "R213",
+      "issue": 591,
+      "chapter": "Luke.19",
+      "kind": "meaning",
+      "before": "He wept over Jerusalem, and terrible judgment later fell upon it.",
+      "after": "Though he wept over Jerusalem, he executed terrible vengeance upon it.",
+      "classic_evidence": [
+        "though Jesus wept over Jerusalem, he executed awful vengeance upon it."
+      ],
+      "reason": "Restore agency, with attribution to the commentary's historical interpretation."
+    },
+    {
+      "id": "R214",
+      "issue": 591,
+      "chapter": "Luke.19",
+      "kind": "meaning",
+      "before": "The Son of God did not weep for himself or over something trivial.",
+      "after": "The Son of God did not shed vain or causeless tears, nor weep over a trivial matter or for himself.",
+      "classic_evidence": [
+        "The Son of God did not weep vain and causeless tears, nor for a light matter, nor for himself."
+      ],
+      "reason": "Restore full contrast."
+    },
+    {
+      "id": "R215",
+      "issue": 591,
+      "chapter": "Luke.19",
+      "kind": "meaning",
+      "before": "He knew the value of souls and the heavy weight of human guilt.",
+      "after": "He knows the value of souls, the weight of guilt, and how low it will press and sink humanity.",
+      "classic_evidence": [
+        "He knows the value of souls, the weight of guilt, and how low it will press and sink mankind."
+      ],
+      "reason": "Restore consequence and present tense."
+    },
+    {
+      "id": "R216",
+      "issue": 591,
+      "chapter": "Luke.21",
+      "kind": "meaning",
+      "before": "Although divine judgments during the gospel age often affect people's spiritual condition, God still sometimes uses",
+      "after": "Although spiritual judgments are the most common in gospel times, God also uses",
+      "classic_evidence": [
+        "Though spiritual judgements are the most common in gospel times, yet God makes use of temporal judgments also."
+      ],
+      "reason": "Restore comparison."
+    },
+    {
+      "id": "R217",
+      "issue": 591,
+      "chapter": "Luke.21",
+      "kind": "meaning",
+      "before": "In Henry's interpretation, the first historical judgment delivered Christians oppressed by hostile authorities, bringing the churches a period of rest.",
+      "after": "In Henry's historical interpretation, when Christ came to destroy the Jews, he came to redeem Christians who were being persecuted and oppressed by them; then the churches had rest.",
+      "classic_evidence": [
+        "When Christ came to destroy the Jews, he came to redeem the Christians that were persecuted and oppressed by them; and then had the churches rest."
+      ],
+      "reason": "Retain the historical claim explicitly as Henry's interpretation, not a new editorial generalization."
+    },
+    {
+      "id": "R218",
+      "issue": 591,
+      "chapter": "Luke.21",
+      "kind": "meaning",
+      "before": "His warnings to unrepentant sinners will be fulfilled, as his prophetic word was fulfilled in that judgment.",
+      "after": "All the terrors of the Lord and his threats against unrepentant sinners will come to pass, just as his word proved true and his wrath was great upon Jerusalem.",
+      "classic_evidence": [
+        "the terrors of the Lord, and his threatenings against impenitent sinners, will all come to pass, even as his word was true, and his wrath great upon Jerusalem."
+      ],
+      "reason": "Restore all terrors and historical comparison."
+    },
+    {
+      "id": "R219",
+      "issue": 591,
+      "chapter": "John.3",
+      "kind": "meaning",
+      "before": "Jesus' teaching about heavenly things invited Nicodemus to seek deeper understanding.",
+      "after": "Christ's teaching of gospel truths shows the folly of those who make these things strange to themselves, and urges us to investigate them.",
+      "classic_evidence": [
+        "shows the folly of those who make these things strange unto them; and it recommends us to search them out."
+      ],
+      "reason": "Restore general application."
+    },
+    {
+      "id": "R220",
+      "issue": 591,
+      "chapter": "John.3",
+      "kind": "meaning",
+      "before": "We learn these things through revelation from above, received by faith.",
+      "after": "God is the One who is, and heaven is the dwelling place of his holiness. Knowledge of this must come from above and can be received by faith alone.",
+      "classic_evidence": [
+        "God is the \"HE THAT IS,\" and heaven is the dwelling-place of his holiness.",
+        "The knowledge of this must be from above, and can be received by faith alone."
+      ],
+      "reason": "Restore omitted assertion and exclusivity."
+    },
+    {
+      "id": "R221",
+      "issue": 591,
+      "chapter": "John.3",
+      "kind": "meaning",
+      "before": "Sin is deadly.",
+      "after": "Observe the deadly and destructive nature of sin. Ask awakened consciences and condemned sinners:",
+      "classic_evidence": [
+        "In this observe the deadly and destructive nature of sin. Ask awakened consciences, ask damned sinners"
+      ],
+      "reason": "Restore appeal."
+    },
+    {
+      "id": "R222",
+      "issue": 591,
+      "chapter": "John.3",
+      "kind": "meaning",
+      "before": "What benefit would abundant food, fine clothes, pleasure, success or long years give us if we died <hi type=\"bold\">without being born again</hi> and finally heard the Judge say he never knew us?",
+      "after": "What does it matter if we have abundant food and a variety of clothing, if we are <hi type=\"bold\">without being born again</hi>? What does it matter if, after a few mornings and evenings spent in thoughtless merriment, sensual pleasure and riotous living, we die in our sins and lie down in sorrow? What does it matter if we can play our part in life well in every other respect, if at last we hear the supreme Judge say, “Depart from me, I do not know you, you workers of iniquity”?",
+      "classic_evidence": [
+        "What does it signify though we have food to eat in plenty, and variety of raiment to put on, if we are not born again?",
+        "if after a few mornings and evenings spent in unthinking mirth, carnal pleasure, and riot, we die in our sins, and lie down in sorrow?",
+        "if at last we hear from the Supreme Judge"
+      ],
+      "reason": "Restore the complete concluding warning and the source's composite quotation, not a replacement Bible verse."
+    },
+    {
+      "id": "R223",
+      "issue": 591,
+      "chapter": "John.4",
+      "kind": "meaning",
+      "before": "Yet no place possesses greater acceptance before God simply by its location.",
+      "after": "Yet religion gives no preference to one place over another in respect of holiness and God's approval.",
+      "classic_evidence": [
+        "religion gives no preference to one place above another, in respect of holiness and approval with God."
+      ],
+      "reason": "Restore holiness."
+    },
+    {
+      "id": "R224",
+      "issue": 591,
+      "chapter": "John.4",
+      "kind": "meaning",
+      "before": "He revealed himself exceptionally clearly to a woman who was both a Samaritan and a social outsider.",
+      "after": "Although she was an outsider and a hostile Samaritan, and even speaking with her was thought to dishonor Jesus, he revealed himself to her more fully than he had yet done to any of his disciples.",
+      "classic_evidence": [
+        "She was an alien and a hostile Samaritan, merely speaking to her was thought to disgrace our Lord Jesus.",
+        "more fully than as yet he had done to any of his disciples."
+      ],
+      "reason": "Restore comparative disclosure."
+    },
+    {
+      "id": "R225",
+      "issue": 591,
+      "chapter": "John.4",
+      "kind": "meaning",
+      "before": "The coming harvest is planned and awaited.",
+      "after": "The harvest is appointed and looked for before it comes; so was the gospel.",
+      "classic_evidence": [
+        "The harvest is appointed and looked for before it comes; so was the gospel."
+      ],
+      "reason": "Restore analogy."
+    },
+    {
+      "id": "R226",
+      "issue": 591,
+      "chapter": "John.4",
+      "kind": "meaning",
+      "before": "<p>Through one poor woman, Jesus spread saving knowledge throughout a town.</p>",
+      "after": "<p>Through one poor woman, Jesus spread saving knowledge throughout a town. Blessed are those who are not offended by Christ. Those taught by God truly desire to learn more. Our love for Christ and his word is all the more commendable when it conquers prejudices.</p>",
+      "classic_evidence": [
+        "Blessed are those who are not offended at Christ. Those taught of God, are truly desirous to learn more. It adds much to the praise of our love to Christ and his word, if it conquers prejudices."
+      ],
+      "reason": "Restore missing applications before faith's growth."
+    },
+    {
+      "id": "R227",
+      "issue": 591,
+      "chapter": "John.5",
+      "kind": "meaning",
+      "before": "Both readings teach an important duty.",
+      "after": "The first acknowledges that they do well to search Scripture, though they did so for their own glory. The second is an appeal: since they profess to receive and believe Scripture, let Scripture be the judge. For all Christians it is advice or a command to search the Scriptures.",
+      "classic_evidence": [
+        "\"Ye do search the Scriptures,\" and ye do well to do so.",
+        "They did indeed search the Scriptures, but it was with a view to their own glory.",
+        "Ye profess to receive and believe the Scripture, let that be the judge.",
+        "It is spoken to us as advising or commanding all Christians to search the Scriptures."
+      ],
+      "reason": "Restore distinction between readings."
+    },
+    {
+      "id": "R228",
+      "issue": 591,
+      "chapter": "John.6",
+      "kind": "meaning",
+      "before": "The gospel does not find fallen sinners naturally eager to accept its humbling, holy way of salvation.",
+      "after": "The gospel finds no one willing to be saved in the humbling, holy way it reveals.",
+      "classic_evidence": [
+        "The gospel finds none willing to be saved in the humbling, holy manner, made known therein"
+      ],
+      "reason": "Restore no one, not merely lack of eagerness."
+    },
+    {
+      "id": "R229",
+      "issue": 591,
+      "chapter": "John.6",
+      "kind": "meaning",
+      "before": "Meditating on the cross awakens",
+      "after": "Meditating on the cross of Christ gives life to",
+      "classic_evidence": [
+        "Meditating upon the cross of Christ gives life to our repentance, love, and gratitude."
+      ],
+      "reason": "Restore image."
+    },
+    {
+      "id": "R230",
+      "issue": 591,
+      "chapter": "John.6",
+      "kind": "meaning",
+      "before": "such distrust can lead to <hi type=\"bold\">turning back</hi>.",
+      "after": "such temptation will end in <hi type=\"bold\">turning back</hi>.",
+      "classic_evidence": [
+        "which, if the Lord in mercy prevent not, will end in drawing back."
+      ],
+      "reason": "Restore certainty under existing mercy condition."
+    },
+    {
+      "id": "R231",
+      "issue": 594,
+      "chapter": "Heb.11",
+      "kind": "meaning",
+      "before": "It does not value their company, counsel, example or service, because it rejects Christ and his grace",
+      "after": "It is not worthy of their company, example, counsel or other benefits, for it does not know what a saint is, what a saint is worth or how to treat one; it hates and drives them away just as it rejects the offer of Christ and his grace",
+      "classic_evidence": [
+        "They are not worthy of their company, example, counsel, or other benefits.",
+        "For they know not what a saint is, nor the worth of a saint, nor how to use him; they hate, and drive such away, as they do the offer of Christ and his grace."
+      ],
+      "reason": "Restore the complete application and analogy; reference retained."
+    },
+    {
+      "id": "R232",
+      "issue": 596,
+      "chapter": "Exod.20",
+      "kind": "meaning",
+      "before": "Other commands forbid desires that would lead us to harm our neighbor.",
+      "after": "The other commandments forbid all desire to do anything that would injure our neighbor.",
+      "classic_evidence": [
+        "The others forbid all desire of doing what will be an injury to our neighbour"
+      ],
+      "reason": "Restore scope."
+    },
+    {
+      "id": "R233",
+      "issue": 596,
+      "chapter": "Exod.20",
+      "kind": "meaning",
+      "before": "This one also forbids wrong desires to possess something merely to gratify ourselves.",
+      "after": "This one forbids all wrong desire to possess what would gratify ourselves.",
+      "classic_evidence": [
+        "this forbids all wrong desire of having what will gratify ourselves."
+      ],
+      "reason": "Remove unsupported merely."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Follow-up to targeted 591 review and 594/596 individual cases. Same-editor review only. Remaining broad issue queues open; no publication."
+}

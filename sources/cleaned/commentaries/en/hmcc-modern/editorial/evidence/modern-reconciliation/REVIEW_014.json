@@ -1,0 +1,30 @@
+{
+  "issue": 594,
+  "status": "targeted_comparison_continued",
+  "chapters_inspected": [
+    "1Thess.1",
+    "1Thess.2",
+    "1Thess.3",
+    "1Thess.4",
+    "1Thess.5",
+    "2Thess.1",
+    "2Thess.2",
+    "2Thess.3"
+  ],
+  "records": 33,
+  "skipped": [],
+  "retained": [
+    "1Thess.1 election evidenced by the Spirit's power and mortification, gospel efficacy retained.",
+    "1Thess.3 direct prayer to Christ already allowed; obligation strengthened.",
+    "1Thess.4 resurrection and comfort in Christ retained.",
+    "1Thess.5 vernacular Scripture and reading in congregations already explicit; baptism with Spirit and fire restored.",
+    "2Thess.1 non-meritorious suffering retained.",
+    "2Thess.2 historical identification of papal system already attributed; omitted details restored as Henry's interpretation, not independently established facts.",
+    "2Thess.3 distinction between deliberate idleness and supporting the sick retained."
+  ],
+  "remaining": [
+    "Remaining #594 books and detailed clauses; independent editorial review and reference placement.",
+    "Any skipped candidate anchors are not edits and require separate comparison."
+  ],
+  "limitations": "Targeted same-editor comparison, not exhaustive issue completion. No release authorization."
+}

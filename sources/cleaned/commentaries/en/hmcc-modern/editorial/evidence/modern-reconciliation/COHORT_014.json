@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "records": [
+    {
+      "id": "R454",
+      "issue": 594,
+      "chapter": "1Thess.1",
+      "kind": "meaning",
+      "before": "sinners have no lasting good to expect",
+      "after": "sinners have no good to expect",
+      "classic_evidence": [
+        "no good can be hoped for by sinners"
+      ],
+      "reason": "Remove added temporal qualification."
+    },
+    {
+      "id": "R455",
+      "issue": 594,
+      "chapter": "1Thess.1",
+      "kind": "meaning",
+      "before": "could not easily unsettle them",
+      "after": "could not unsettle them",
+      "classic_evidence": [
+        "so as not to be shaken in mind by objections and doubts"
+      ],
+      "reason": "Restore assurance without added qualification."
+    },
+    {
+      "id": "R456",
+      "issue": 594,
+      "chapter": "1Thess.1",
+      "kind": "meaning",
+      "before": "This resurrection gives everyone an assurance",
+      "after": "This resurrection gives everyone full assurance",
+      "classic_evidence": [
+        "which is a full assurance unto all men"
+      ],
+      "reason": "Restore fullness of assurance."
+    },
+    {
+      "id": "R457",
+      "issue": 594,
+      "chapter": "1Thess.2",
+      "kind": "meaning",
+      "before": "They are also among the best means of winning people.",
+      "after": "This is the way to win people.",
+      "classic_evidence": [
+        "This is the way to win people."
+      ],
+      "reason": "Restore authorial assertion."
+    },
+    {
+      "id": "R458",
+      "issue": 594,
+      "chapter": "1Thess.2",
+      "kind": "meaning",
+      "before": "Our chief work in life should be to honor, serve and please him.",
+      "after": "Our chief work in life should be to honor, serve and please him, and to seek to be worthy of him.",
+      "classic_evidence": [
+        "Our great business is to honour, serve, and please God, and to seek to be worthy of him."
+      ],
+      "reason": "Restore omitted aspiration."
+    },
+    {
+      "id": "R459",
+      "issue": 594,
+      "chapter": "1Thess.2",
+      "kind": "meaning",
+      "before": "They oppose both <hi type=\"bold\">God's glory and the salvation of their neighbors</hi>.",
+      "after": "They are enemies of <hi type=\"bold\">God's glory and the salvation of his people</hi>.",
+      "classic_evidence": [
+        "are enemies to the glory of God, and to the salvation of his people"
+      ],
+      "reason": "Restore scope and strength."
+    },
+    {
+      "id": "R460",
+      "issue": 594,
+      "chapter": "1Thess.2",
+      "kind": "meaning",
+      "before": "those who serve him in the gospel of his Son",
+      "after": "those who serve him with their spirit in the gospel of his Son",
+      "classic_evidence": [
+        "all who serve him with their spirit in the gospel of his Son"
+      ],
+      "reason": "Restore inner service."
+    },
+    {
+      "id": "R461",
+      "issue": 594,
+      "chapter": "1Thess.3",
+      "kind": "meaning",
+      "before": "It is God's purpose that his people should enter his kingdom",
+      "after": "It is God's will and purpose that his people should enter his kingdom",
+      "classic_evidence": [
+        "It is the will and purpose of God, that we enter into his kingdom"
+      ],
+      "reason": "Restore both terms."
+    },
+    {
+      "id": "R462",
+      "issue": 594,
+      "chapter": "1Thess.3",
+      "kind": "meaning",
+      "before": "Because Jesus is our Lord and Savior, <hi type=\"bold\">prayer can be addressed directly to him</hi>.",
+      "after": "Because Jesus is our Lord and Savior, <hi type=\"bold\">prayer is also to be addressed directly to him</hi>.",
+      "classic_evidence": [
+        "but offered up to Christ himself, as our Lord and our Saviour."
+      ],
+      "reason": "Restore prescribed prayer, not mere permission."
+    },
+    {
+      "id": "R463",
+      "issue": 594,
+      "chapter": "1Thess.3",
+      "kind": "meaning",
+      "before": "Everyone who hopes to enter heaven must pursue <hi type=\"bold\">holiness</hi>.",
+      "after": "<hi type=\"bold\">Holiness</hi> is required of everyone who would enter heaven.",
+      "classic_evidence": [
+        "Holiness is required of all who would go to heaven"
+      ],
+      "reason": "Restore requirement rather than pursuit alone."
+    },
+    {
+      "id": "R464",
+      "issue": 594,
+      "chapter": "1Thess.4",
+      "kind": "meaning",
+      "before": "and despising them means",
+      "after": "and breaking them means",
+      "classic_evidence": [
+        "to break them is to despise God"
+      ],
+      "reason": "Restore the stated equivalence."
+    },
+    {
+      "id": "R465",
+      "issue": 594,
+      "chapter": "1Thess.4",
+      "kind": "meaning",
+      "before": "They often neglect the related command <hi type=\"bold\">to work diligently in their own responsibilities</hi>.",
+      "after": "They seldom heed the related command <hi type=\"bold\">to be diligent in their own calling and work with their own hands</hi>.",
+      "classic_evidence": [
+        "They seldom mind the other exhortation, to be diligent in their own calling, to work with their own hands."
+      ],
+      "reason": "Restore explicit manual work."
+    },
+    {
+      "id": "R466",
+      "issue": 594,
+      "chapter": "1Thess.4",
+      "kind": "meaning",
+      "before": "Yet we have reliable assurance of",
+      "after": "Yet we have full assurance of",
+      "classic_evidence": [
+        "of these doctrines we have full assurance"
+      ],
+      "reason": "Restore fullness."
+    },
+    {
+      "id": "R467",
+      "issue": 594,
+      "chapter": "1Thess.4",
+      "kind": "meaning",
+      "before": "those who have reason to know <hi type=\"bold\">their sins have been forgiven</hi>.",
+      "after": "those with whose spirit the Spirit of God bears witness that <hi type=\"bold\">their sins have been blotted out</hi>.",
+      "classic_evidence": [
+        "with whose spirit the Spirit of God bears witness that his sins are blotted out"
+      ],
+      "reason": "Restore direct testimony and image."
+    },
+    {
+      "id": "R468",
+      "issue": 594,
+      "chapter": "1Thess.5",
+      "kind": "meaning",
+      "before": "We should enjoy earthly comforts as blessings that will not last forever.",
+      "after": "We should rejoice in earthly comforts as though we did not rejoice, and must not expect to live many years and rejoice in them all.",
+      "classic_evidence": [
+        "We are to rejoice in creature-comforts, as if we rejoiced not, and must not expect to live many years, and rejoice in them all"
+      ],
+      "reason": "Restore Pauline allusion and warning."
+    },
+    {
+      "id": "R469",
+      "issue": 594,
+      "chapter": "1Thess.5",
+      "kind": "meaning",
+      "before": "We may thank God even amid <hi type=\"bold\">trials, corrections and painful providences</hi>, because he intends them for the good of his people even when we cannot yet understand how.",
+      "after": "We should thank God also for <hi type=\"bold\">afflicting providences, chastisements and corrections</hi>, because he intends them all for our good even when we cannot yet see how.",
+      "classic_evidence": [
+        "Not only for prosperous and pleasing, but also for afflicting providences, for chastisements and corrections; for God designs all for our good, though we at present see not how they tend to it."
+      ],
+      "reason": "Restore thanksgiving for rather than merely amid afflictions."
+    },
+    {
+      "id": "R470",
+      "issue": 594,
+      "chapter": "1Thess.5",
+      "kind": "meaning",
+      "before": "The Spirit is compared to <hi type=\"bold\">fire</hi> because he <hi type=\"bold\">illuminates, gives life and purifies</hi> the soul.",
+      "after": "Christians are said to be baptized with the Holy Spirit and with fire. The Spirit works like <hi type=\"bold\">fire</hi> because he <hi type=\"bold\">illuminates, gives life and purifies</hi> the soul.",
+      "classic_evidence": [
+        "Christians are said to be baptized with the Holy Ghost and with fire. He worketh as fire, by enlightening, enlivening, and purifying the souls of men."
+      ],
+      "reason": "Restore omitted baptism statement."
+    },
+    {
+      "id": "R471",
+      "issue": 594,
+      "chapter": "1Thess.5",
+      "kind": "meaning",
+      "before": "ordinary Christians are not merely permitted to read Scripture; <hi type=\"bold\">they have a duty to read it</hi>.",
+      "after": "ordinary Christians are not merely permitted to read Scripture; <hi type=\"bold\">they have a duty to read it</hi>, and should be encouraged to do so.",
+      "classic_evidence": [
+        "Not only are the common people allowed to read the Scriptures, but it is their duty, and what they should be persuaded to do."
+      ],
+      "reason": "Restore encouragement to read."
+    },
+    {
+      "id": "R472",
+      "issue": 594,
+      "chapter": "1Thess.5",
+      "kind": "meaning",
+      "before": "He is a <hi type=\"bold\">fountain of grace that never stops flowing</hi> and provides everything necessary for his people.",
+      "after": "He is a <hi type=\"bold\">fountain of grace that never stops flowing and overflows</hi>, supplying all our needs.",
+      "classic_evidence": [
+        "He is an ever-flowing and an over-flowing fountain of grace to supply all our wants."
+      ],
+      "reason": "Restore abundance."
+    },
+    {
+      "id": "R473",
+      "issue": 594,
+      "chapter": "2Thess.1",
+      "kind": "meaning",
+      "before": "As faith becomes stronger, love should also increase",
+      "after": "As faith grows, love will abound",
+      "classic_evidence": [
+        "Where faith grows, love will abound"
+      ],
+      "reason": "Restore indicative of grace."
+    },
+    {
+      "id": "R474",
+      "issue": 594,
+      "chapter": "2Thess.1",
+      "kind": "meaning",
+      "before": "trials permitted by Providence and persecution inflicted by people",
+      "after": "trials from God and persecution inflicted by people",
+      "classic_evidence": [
+        "trials from God, and persecutions from men"
+      ],
+      "reason": "Restore stated agency."
+    },
+    {
+      "id": "R475",
+      "issue": 594,
+      "chapter": "2Thess.1",
+      "kind": "meaning",
+      "before": "Patient endurance can <hi type=\"bold\">prepare us to enjoy the promised joy</hi>, but it does not purchase that joy.",
+      "after": "Through patient endurance under suffering we are <hi type=\"bold\">prepared for the promised joy</hi>, but do not purchase that joy.",
+      "classic_evidence": [
+        "but by our patience under sufferings, we are prepared for the promised joy."
+      ],
+      "reason": "Restore indicative while retaining non-merit."
+    },
+    {
+      "id": "R476",
+      "issue": 594,
+      "chapter": "2Thess.1",
+      "kind": "meaning",
+      "before": "One of the clearest signs of a person moving toward destruction is <hi type=\"bold\">a spirit of persecution and hostility toward God's people</hi>.",
+      "after": "Nothing more strongly marks a person for eternal ruin than <hi type=\"bold\">a spirit of persecution and hostility toward God's name and people</hi>.",
+      "classic_evidence": [
+        "Nothing more strongly marks a man for eternal ruin, than a spirit of persecution and enmity to the name and people of God."
+      ],
+      "reason": "Restore eternal consequence, God's name and superlative."
+    },
+    {
+      "id": "R477",
+      "issue": 594,
+      "chapter": "2Thess.1",
+      "kind": "meaning",
+      "before": "God's justice in judging wicked people will be acknowledged.",
+      "after": "The glory of God's justice in the condemnation of the wicked will be admired.",
+      "classic_evidence": [
+        "The glory of thy justice in the damnation of the wicked will be admired"
+      ],
+      "reason": "Restore admiration and condemnation."
+    },
+    {
+      "id": "R478",
+      "issue": 594,
+      "chapter": "2Thess.1",
+      "kind": "meaning",
+      "before": "Even angels will marvel.",
+      "after": "Adoring angels will marvel with holy admiration, and his admiring saints will rejoice with eternal delight.",
+      "classic_evidence": [
+        "How will this strike the adoring angels with holy admiration, and transport thy admiring saints with eternal rapture!"
+      ],
+      "reason": "Restore omitted saints' response."
+    },
+    {
+      "id": "R479",
+      "issue": 594,
+      "chapter": "2Thess.2",
+      "kind": "meaning",
+      "before": "Some may be fraudulent displays or claimed miracles intended <hi type=\"bold\">to mislead people</hi>.",
+      "after": "These are lying wonders or merely pretended miracles intended <hi type=\"bold\">to deceive people</hi>; Henry regards the diabolical deceits supporting this antichristian system as notorious.",
+      "classic_evidence": [
+        "lying wonders, or only pretended miracles, to cheat the people; and the diabolical deceits with which the antichristian state has been supported, are notorious."
+      ],
+      "reason": "Restore omitted historical assessment as Henry's view."
+    },
+    {
+      "id": "R480",
+      "issue": 594,
+      "chapter": "2Thess.2",
+      "kind": "meaning",
+      "before": "He also insists that <hi type=\"bold\">the Lord has not yet completely destroyed this evil through his appearing</hi>,",
+      "after": "In Henry's interpretation, the son of destruction has already been revealed, opposed and exalted himself above all called God or worshiped, spoken and acted as if he were a god on earth, displayed insolent pride and supported his delusions by lying miracles and every kind of fraud. He also insists that <hi type=\"bold\">the Lord has not yet completely destroyed him through the brightness of his coming</hi>,",
+      "classic_evidence": [
+        "though he has opposed and exalted himself above all that is called God, or that is worshipped; and has spoken and acted as if he were a god upon earth, and has proclaimed his insolent pride, and supported his delusions, by lying miracles and all kinds of frauds"
+      ],
+      "reason": "Restore omitted historical interpretation with explicit attribution, not an independent factual claim."
+    },
+    {
+      "id": "R481",
+      "issue": 594,
+      "chapter": "2Thess.2",
+      "kind": "meaning",
+      "before": "When many turn away from the faith, we can rejoice that God preserves <hi type=\"bold\">a remnant chosen by grace</hi>.",
+      "after": "When we hear that many have turned away from the faith, it is a great comfort and joy that there is <hi type=\"bold\">a remnant chosen by grace that does and will persevere</hi>.",
+      "classic_evidence": [
+        "there is a remnant according to the election of grace, which does and shall persevere"
+      ],
+      "reason": "Restore explicit present and future perseverance."
+    },
+    {
+      "id": "R482",
+      "issue": 594,
+      "chapter": "2Thess.2",
+      "kind": "meaning",
+      "before": "present from before the world's foundation",
+      "after": "from the beginning of the world",
+      "classic_evidence": [
+        "from the beginning of the world"
+      ],
+      "reason": "Restore the temporal expression of the actual witness."
+    },
+    {
+      "id": "R483",
+      "issue": 594,
+      "chapter": "2Thess.2",
+      "kind": "meaning",
+      "before": "reject unsupported additions and vain traditions",
+      "after": "reject all additions and vain traditions",
+      "classic_evidence": [
+        "reject all additions, and vain traditions"
+      ],
+      "reason": "Restore scope."
+    },
+    {
+      "id": "R484",
+      "issue": 594,
+      "chapter": "2Thess.3",
+      "kind": "meaning",
+      "before": "it will often <hi type=\"bold\">turn toward evil</hi>",
+      "after": "it will <hi type=\"bold\">do evil</hi>",
+      "classic_evidence": [
+        "if it is not employed in doing good, it will be doing evil"
+      ],
+      "reason": "Restore categorical warning."
+    },
+    {
+      "id": "R485",
+      "issue": 594,
+      "chapter": "2Thess.3",
+      "kind": "meaning",
+      "before": "Believers could withdraw familiar fellowship from them when necessary.",
+      "after": "Believers were to separate from their company.",
+      "classic_evidence": [
+        "and to separate from his company"
+      ],
+      "reason": "Restore directive while retaining loving admonition."
+    },
+    {
+      "id": "R486",
+      "issue": 594,
+      "chapter": "2Thess.3",
+      "kind": "meaning",
+      "before": "Continue faithfully until your task is finished.",
+      "after": "Hold on your way and persevere to the end; never give up or tire in your work.",
+      "classic_evidence": [
+        "Hold on your way, and hold on to the end. We must never give over, or tire in our work."
+      ],
+      "reason": "Restore perseverance exhortation."
+    }
+  ],
+  "publication_approved": false,
+  "limitations": "Targeted comparison of both Corinthian epistles against pinned source packets. Exact whole-master verification pending. Same-editor review only; not exhaustive verse-by-verse review. No publication."
+}
