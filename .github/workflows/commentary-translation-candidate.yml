@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/workflows/commentary-translation-candidate.yml'
       - 'scripts/commentary_translation_packets.py'
+      - 'scripts/tool_registry.py'
+      - 'reports/tooling/**'
       - 'tests/test_commentary_translation_packets.py'
       - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/manuscripts/**'
       - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/CCMH_HEADER.xml'
