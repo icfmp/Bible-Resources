@@ -1,0 +1,49 @@
+{
+  "issue": 596,
+  "scope": "Targeted lexical/section screening of Isaiah 32–66 (35 chapters); 21 flagged sections inspected.",
+  "records": [
+    "R664",
+    "R665",
+    "R666",
+    "R667",
+    "R668",
+    "R669",
+    "R670",
+    "R671",
+    "R672",
+    "R673",
+    "R674",
+    "R675",
+    "R676",
+    "R677",
+    "R678",
+    "R679",
+    "R680",
+    "R681",
+    "R682"
+  ],
+  "modified_chapters": [
+    "Isa.33",
+    "Isa.34",
+    "Isa.35",
+    "Isa.40",
+    "Isa.42",
+    "Isa.44",
+    "Isa.46",
+    "Isa.47",
+    "Isa.48",
+    "Isa.57",
+    "Isa.58",
+    "Isa.59",
+    "Isa.63",
+    "Isa.64",
+    "Isa.66"
+  ],
+  "retained": [
+    "Isa.40 eternal loss and condemnation already conveyed.",
+    "Isa.50 vindicated retains the forensic sense; no automatic lexical substitution.",
+    "Isa.43 and Isa.66 outline-only search matches excluded.",
+    "Isa.63 historical conversation/conversion anomaly remains for primary-witness review."
+  ],
+  "limitations": "Not a complete clause-by-clause review; no independent approval. Historical source and editorial additions remain separate."
+}
