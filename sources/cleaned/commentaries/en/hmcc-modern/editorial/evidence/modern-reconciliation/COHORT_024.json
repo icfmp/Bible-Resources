@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "status": "proposed_exact_source_bound_candidate_edits_not_release_approved",
+  "source_baseline": "c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa",
+  "modern_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+  "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "packet_commit": "354b145094512d69ec5649a39338a9989cd5fe0e",
+  "publication_approved": false,
+  "limitations": "Targeted lexical/section screening of Ezekiel and Daniel; not exhaustive editorial certification.",
+  "records": [
+    {
+      "id": "R705",
+      "issue": 596,
+      "chapter": "Ezek.1",
+      "kind": "meaning",
+      "before": "The fire of divine anger was about to break out against Jerusalem, yet <hi type=\"bold\">limits would be set to the judgment</hi>.",
+      "after": "The fire of God's wrath was breaking out against Jerusalem, yet <hi type=\"bold\">limits would be set to it</hi>.",
+      "classic_evidence": [
+        "The fire of God's wrath was breaking out against Jerusalem, but bounds should be set to it;"
+      ],
+      "reason": "Restore tense and wrath."
+    },
+    {
+      "id": "R706",
+      "issue": 596,
+      "chapter": "Ezek.2",
+      "kind": "meaning",
+      "before": "Discovering sin and hearing warnings of God's judgment should move us to grief and lamentation.",
+      "after": "Discovering sin and hearing warnings of God's wrath should move us to grief and lamentation.",
+      "classic_evidence": [
+        "The discoveries of sin, and the warnings of wrath, should be matter of lamentation."
+      ],
+      "reason": "Restore explicit wrath."
+    },
+    {
+      "id": "R707",
+      "issue": 596,
+      "chapter": "Ezek.3",
+      "kind": "meaning",
+      "before": "We owe every blessing of fellowship between God and humanity to <hi type=\"bold\">Christ's mediation</hi>.",
+      "after": "Let us acknowledge that we are forever indebted to <hi type=\"bold\">Christ's mediation</hi> for the blessed fellowship between God and humanity.",
+      "classic_evidence": [
+        "Let us own ourselves for ever indebted to the mediation of Christ, for the blessed intercourse between God and man;"
+      ],
+      "reason": "Restore eternal indebtedness and exhortation."
+    },
+    {
+      "id": "R708",
+      "issue": 596,
+      "chapter": "Ezek.5",
+      "kind": "meaning",
+      "before": "The fire and sword of divine judgment will reach those who persist without repentance.",
+      "after": "The fire and sword of God's wrath will consume them.",
+      "classic_evidence": [
+        "To whatever refuge sinners flee, the fire and sword of God's wrath will consume them."
+      ],
+      "reason": "Restore original outcome."
+    },
+    {
+      "id": "R709",
+      "issue": 596,
+      "chapter": "Ezek.6",
+      "kind": "meaning",
+      "before": "If we appreciate the worth of <hi type=\"bold\">human souls</hi> and the danger facing those who do not believe, we will consider the salvation of even <hi type=\"bold\">one sinner who flees to Jesus</hi> an ample reward for all the contempt or opposition we may encounter in serving him.",
+      "after": "If we appreciate the worth of <hi type=\"bold\">human souls</hi> and the danger facing those who do not believe, we will consider every <hi type=\"bold\">sinner who takes refuge in Jesus from the wrath to come</hi> an ample reward for all the contempt or opposition we may encounter.",
+      "classic_evidence": [
+        "If we know the worth of souls, and the danger to which unbelievers are exposed, we shall deem every sinner who takes refuge in Jesus from the wrath to come, an abundant recompence for all contempt or opposition we may meet with."
+      ],
+      "reason": "Restore object of refuge."
+    },
+    {
+      "id": "R710",
+      "issue": 596,
+      "chapter": "Ezek.7",
+      "kind": "meaning",
+      "before": "Riches do not help in the day of God's anger.",
+      "after": "Riches are of no benefit in the day of wrath.",
+      "classic_evidence": [
+        "Riches profit not in the day of wrath."
+      ],
+      "reason": "Restore biblical wording."
+    },
+    {
+      "id": "R711",
+      "issue": 596,
+      "chapter": "Ezek.13",
+      "kind": "meaning",
+      "before": "But God's righteous judgment would come like a <hi type=\"bold\">storm</hi> and destroy the poorly constructed wall when <hi type=\"bold\">the Chaldeans devastated the land</hi>.",
+      "after": "But they would soon be undeceived when the <hi type=\"bold\">storm of God's just wrath</hi> beat down their work, when <hi type=\"bold\">the Chaldean army devastated the land</hi>.",
+      "classic_evidence": [
+        "but they would, ere long, be undeceived when their work was beaten down by the storm of God's just wrath; when the Chaldean army desolated the land."
+      ],
+      "reason": "Restore exposure of deception and wrath."
+    },
+    {
+      "id": "R712",
+      "issue": 596,
+      "chapter": "Ezek.18",
+      "kind": "meaning",
+      "before": "The child cannot expect to escape judgment through <hi type=\"bold\">the parent's godliness</hi>.",
+      "after": "The child cannot expect to escape divine vengeance on account of <hi type=\"bold\">the parent's godliness</hi>.",
+      "classic_evidence": [
+        "could it be expected he should escape the Divine vengeance on account of his father's piety?"
+      ],
+      "reason": "Restore explicit vengeance."
+    },
+    {
+      "id": "R713",
+      "issue": 596,
+      "chapter": "Ezek.18",
+      "kind": "meaning",
+      "before": "The believer lives <hi type=\"bold\">in righteousness</hi>, not <hi type=\"bold\">because that righteousness pays for former sins</hi>.",
+      "after": "The believer lives <hi type=\"bold\">in righteousness</hi>, not <hi type=\"bold\">for that righteousness, as though it were an atonement for sins</hi>.",
+      "classic_evidence": [
+        "In their righteousness they shall live; not for their righteousness, as if that were an atonement for their sins,"
+      ],
+      "reason": "Restore doctrinal distinction and atonement."
+    },
+    {
+      "id": "R714",
+      "issue": 596,
+      "chapter": "Ezek.19",
+      "kind": "meaning",
+      "before": "Through wickedness, the people had made themselves like <hi type=\"bold\">dry tinder waiting for the sparks of God's judgment</hi>.",
+      "after": "Through wickedness, the people had made themselves like <hi type=\"bold\">tinder to the sparks of God's wrath</hi>.",
+      "classic_evidence": [
+        "She has by wickedness made herself like tinder to the sparks of God's wrath,"
+      ],
+      "reason": "Restore metaphor and wrath."
+    },
+    {
+      "id": "R715",
+      "issue": 596,
+      "chapter": "Ezek.21",
+      "kind": "meaning",
+      "before": "Those who proclaim God's dreadful judgment on sinners should make it clear that they <hi type=\"bold\">do not delight in the day of suffering</hi>.",
+      "after": "Those who proclaim God's awful wrath against sinners should make it clear that they <hi type=\"bold\">do not desire the woeful day</hi>.",
+      "classic_evidence": [
+        "It behoves those who denounce the awful wrath of God against sinners, to show that they do not desire the woful day."
+      ],
+      "reason": "Restore wrath and pastoral distinction."
+    },
+    {
+      "id": "R716",
+      "issue": 596,
+      "chapter": "Ezek.21",
+      "kind": "meaning",
+      "before": "Even amid the most terrifying warnings of judgment, we hear a word of <hi type=\"bold\">mercy</hi>, pointing toward the One through whom mercy comes to sinful people.",
+      "after": "Even amid the most terrifying warnings of wrath, we still hear of <hi type=\"bold\">mercy</hi> and of the One through whom mercy is shown to sinful people.",
+      "classic_evidence": [
+        "And in the midst of the most tremendous warnings of wrath, we still hear of mercy, and some mention of Him through whom mercy is shown to sinful men."
+      ],
+      "reason": "Restore contrast."
+    },
+    {
+      "id": "R717",
+      "issue": 596,
+      "chapter": "Ezek.26",
+      "kind": "meaning",
+      "before": "In acquiring, protecting and spending such wealth, people may offend God, whose anger can turn a joyful city into a heap of ruins.",
+      "after": "In acquiring, keeping and spending such wealth, people provoke God, whose wrath turns joyful cities into heaps of ruins.",
+      "classic_evidence": [
+        "and in getting, keeping, and spending which, men provoke that God whose wrath turns joyous cities into ruinous heaps."
+      ],
+      "reason": "Restore assertion and wrath."
+    },
+    {
+      "id": "R718",
+      "issue": 596,
+      "chapter": "Ezek.35",
+      "kind": "meaning",
+      "before": "If they continue in it, they can expect only lasting desolation.",
+      "after": "They can only expect to be made desolate forever.",
+      "classic_evidence": [
+        "can only expect to be made desolate for ever."
+      ],
+      "reason": "Restore eternal duration."
+    },
+    {
+      "id": "R719",
+      "issue": 596,
+      "chapter": "Dan.3",
+      "kind": "meaning",
+      "before": "Henry contrasts that earthly fire with <hi type=\"bold\">the unending torment of final judgment</hi>, referring to <hi type=\"bold\">Revelation 14:10–11</hi>.",
+      "after": "Henry contrasts that earthly fire with <hi type=\"bold\">hellfire, which torments but does not kill</hi>, referring to <hi type=\"bold\">Revelation 14:10–11</hi>.",
+      "classic_evidence": [
+        "but hell-fire tortures, and yet does not kill."
+      ],
+      "reason": "Restore explicit contrast."
+    },
+    {
+      "id": "R720",
+      "issue": 596,
+      "chapter": "Dan.3",
+      "kind": "meaning",
+      "before": "If we could see into the eternal world, we would see persecuted believers safe from their enemies while the impenitent persecutors faced God's judgment.",
+      "after": "If we could see into the eternal world, we would see persecuted believers safe from the malice of their enemies, while those enemies are exposed to God's wrath and tormented in unquenchable fires.",
+      "classic_evidence": [
+        "Could we but see into the eternal world, we should behold the persecuted believer safe from the malice of his foes, while they are exposed to the wrath of God, and tormented in unquenchable fires."
+      ],
+      "reason": "Restore omitted outcome."
+    },
+    {
+      "id": "R721",
+      "issue": 596,
+      "chapter": "Dan.5",
+      "kind": "meaning",
+      "before": "Many others fear punishment without being humbled by their sins, seeking relief through false comforts instead.",
+      "after": "But many cry out for fear of wrath without being humbled for their sins, and seek relief through deceptive vanities.",
+      "classic_evidence": [
+        "but many cry out for fear of wrath, who are not humbled for their sins, and who seek relief by lying vanities."
+      ],
+      "reason": "Restore wrath and contrast."
+    },
+    {
+      "id": "R722",
+      "issue": 596,
+      "chapter": "Dan.7",
+      "kind": "meaning",
+      "before": "Mighty conquerors are instruments through which God brings judgment upon a sinful world.",
+      "after": "Mighty conquerors are only instruments of God's vengeance on a guilty world.",
+      "classic_evidence": [
+        "Mighty conquerors are but instruments of God's vengeance on a guilty world."
+      ],
+      "reason": "Restore restrictive sense and vengeance."
+    }
+  ]
+}
