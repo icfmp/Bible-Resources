@@ -1,0 +1,20 @@
+{
+  "authorization": {
+    "decision": "Owner explicitly authorized publication of the exact 1.1.0 candidate following successful integration rehearsal; merge and deployment conditional on final CI.",
+    "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785",
+    "reviewed_by": "Bible Resources project owner — 2026-12-01",
+    "source_rights": "CrossWire public-domain underlying text; owner-authorized derivative distribution; previously authorized secondary textual witness only; no CCEL PDF or presentation."
+  },
+  "editorial_path": "modules/hmcc-modern/EDITORIAL.md",
+  "evidence_path": "modules/hmcc-modern/SOURCE_VALIDATION.json",
+  "module_id": "hmcc-modern",
+  "notes_path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/HMCC-Modern-1.1.0.md",
+  "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+  "package_size_bytes": 2782689,
+  "schema_version": 1,
+  "sword_id": "HMCCModern",
+  "tag": "hmcc-modern-1.1.0",
+  "title": "Matthew Henry's Modern Concise Commentary — 1.1.0",
+  "version": "1.1.0",
+  "zip_name": "HMCCModern-1.1.0.zip"
+}

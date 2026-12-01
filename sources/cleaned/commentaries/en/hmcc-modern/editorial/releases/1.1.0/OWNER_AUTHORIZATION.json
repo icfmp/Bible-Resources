@@ -1,0 +1,7 @@
+{
+  "approval_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785",
+  "candidate_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+  "publication_condition": "Final CI and reviewed main deployment; authorization is not proof of public availability.",
+  "status": "owner_authorized_for_release"
+}
