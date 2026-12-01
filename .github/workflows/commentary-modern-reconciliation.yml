@@ -81,7 +81,9 @@ jobs:
                   for phrase in rec["classic_evidence"]:
                       assert compact(phrase) in compact("".join(classic_ch[key].itertext())),("classic evidence mismatch",rec["id"])
                   assert actual.count(old.encode())==1,("missing or nonunique anchor",rec["id"])
-                  a,b=fragment(old),fragment(new)
+                  # An introduction insertion uses the exact prefix of the existing outline.
+                  suffix="</div>" if rec["kind"]=="introduction" else ""
+                  a,b=fragment(old+suffix),fragment(new+suffix)
                   if rec["kind"]=="meaning":
                       assert signature(a)==signature(b),rec["id"]
                   elif rec["kind"]=="link":
@@ -283,4 +285,4 @@ jobs:
           r=json.loads((Path(os.environ["RUNNER_TEMP"])/"hmcc-qa-native-receipt.json").read_text())
           assert r["missing_keys"]==r["extra_keys"]==r["native_adjacent_range_links_missing"]==r["unparseable_unique_raw_bodies"]==0 and not r["failure_counts"], r
           PY
-          SWORD_PATH="$RUNNER_TEMP/hmcc-qa-sword" diatheke -b HMCCModernQA -k Luke 5:12
+          SWORD_PATH="$RUNNER_TEMP/hmcc-qa-sword" diatheke -b HMCCModernQA -k "Luke 5:12"
