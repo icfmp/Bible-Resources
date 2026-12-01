@@ -1,0 +1,120 @@
+{
+  "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46599866396",
+  "tested_commit": "a0d9e70829127df121df5fc91327b2f79cbdf108",
+  "job_id": 142478083693,
+  "status": "success",
+  "candidate": {
+    "source_sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38",
+    "classic_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+    "candidate_sha256": "60ee36fc6e1ca46a02729aaccc0f38c9f6cc839f7038d98087a16e100bb6cbd6",
+    "chapters": 1189,
+    "changed_chapters": 177,
+    "edits": 415,
+    "issues": {
+      "588": 1,
+      "589": 17,
+      "590": 21,
+      "591": 74,
+      "592": 79,
+      "593": 74,
+      "594": 47,
+      "595": 4,
+      "596": 35,
+      "597": 8,
+      "598": 2,
+      "599": 17,
+      "600": 5,
+      "602": 8,
+      "603": 1,
+      "604": 1,
+      "605": 21
+    },
+    "kinds": {
+      "meaning": 395,
+      "restoration": 4,
+      "introduction": 8,
+      "link": 8
+    },
+    "book_intros_before": 55,
+    "book_intros_after": 63,
+    "references_before": 1209,
+    "references_after": 1217,
+    "exact_reversible_anchors": true,
+    "unchanged_scopes_and_notes": true,
+    "publication": false
+  },
+  "native": {
+    "expected_verse_keys": 28792,
+    "actual_verse_keys": 28792,
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "missing_key_samples": [],
+    "extra_key_samples": [],
+    "native_intro_keys": 1255,
+    "native_top_keys": 2,
+    "native_raw_corpus_sha256": "f38f1f409db8f57186ce8456de3480c689a30ab8f72b2b3feacdfb69747d7a72",
+    "unique_raw_bodies": 5305,
+    "unparseable_unique_raw_bodies": 0,
+    "sections": 4049,
+    "intro_and_outline_blocks": 1250,
+    "expected_adjacent_range_links": 24742,
+    "native_adjacent_range_links_missing": 0,
+    "missing_alias_samples": [],
+    "checks": {
+      "section_text_pass": 4049,
+      "section_reference_pass": 4049,
+      "section_note_pass": 4049,
+      "intro_text_pass": 1250,
+      "intro_reference_pass": 1250,
+      "intro_note_pass": 1250
+    },
+    "failure_counts": {},
+    "failure_samples": [],
+    "publication": false,
+    "whitespace_insensitive_substring_and_ordered_reference_note_containment_only": true
+  },
+  "compiler": {
+    "compiled": true,
+    "module_id": "HMCCModernQA",
+    "members": [
+      {
+        "path": "mods.d/hmcc-qa.conf",
+        "bytes": 295,
+        "sha256": "e233637227ea7fd57b77f2b2c56b98bfb8c5a61bac6f4f3ab6815654e18d123c"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/nt.czs",
+        "bytes": 3456,
+        "sha256": "75ef149722a921c547793313115d66e4df42faa810a4896ac81760e8b453fde1"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/nt.czv",
+        "bytes": 82460,
+        "sha256": "f31af6e0151ad0fdf29463248a5b1195ad2a93b13d1d479ee000c4e63776d4d8"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/nt.czz",
+        "bytes": 1135689,
+        "sha256": "5a2123ba3e09004fd2881275582654e0aee68d46a89325cb518a63e9d1883e48"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/ot.czs",
+        "bytes": 11628,
+        "sha256": "785b7e22acca3fd3b4246c5f6baa511cb37c91494f90e49a23335a040b315150"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/ot.czv",
+        "bytes": 241150,
+        "sha256": "b46f0a5992f44925b8e7a667ed9e762cde04b014ec0cd3b1c803f42c7610e4b8"
+      },
+      {
+        "path": "modules/comments/zcom/hmcc-qa/ot.czz",
+        "bytes": 2867543,
+        "sha256": "6334b17e20effaa95b779e8204c500bad2b7e4e14c8529fe8884c2337a0a35bf"
+      }
+    ],
+    "publication": false
+  },
+  "brnp_findings": 0,
+  "limitations": "Targeted same-editor candidate, not independent review or publication."
+}
