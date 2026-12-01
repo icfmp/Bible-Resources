@@ -52,8 +52,38 @@ jobs:
                   assert rec["before"] and rec["after"] and rec["before"]!=rec["after"] and rec["classic_evidence"]
                   ids.add(rec["id"]);records.append(rec)
           assert records
+          annotations=[]
+          annotation_path=Path(os.environ["LEDGERS"])/"EDITORIAL_ANNOTATION_TRANSFERS.json"
+          if annotation_path.exists():
+              ledger=json.loads(annotation_path.read_text())
+              assert ledger["schema_version"]==1 and ledger["publication_approved"] is False
+              assert ledger["modern_sha256"]==sha(modern)
+              def git_blob(path):
+                  raw=Path(path).read_bytes()
+                  return hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()
+              assert git_blob(ledger["french_inventory_path"])==ledger["french_inventory_blob"]
+              inv={x["id"]:x for x in json.loads(Path(ledger["french_inventory_path"]).read_text())["records"]}
+              receipt_cache={}
+              for rec in ledger["records"]:
+                  rid=rec["id"]
+                  assert rid not in ids and rec["chapter"] in orig_ch
+                  ids.add(rid)
+                  source=inv[rid]
+                  assert source["chapter"]==rec["chapter"] and source["status"]==rec["classification"]
+                  assert rec["before"]=="<p>"+source["modern_inner_xml"]+"</p>"
+                  path=rec["french_receipt_path"]
+                  if path not in receipt_cache:
+                      assert git_blob(path)==rec["french_receipt_blob"]
+                      receipt_cache[path]={x["id"]:x for x in json.loads(Path(path).read_text())["changes"]}
+                  fr=receipt_cache[path][rid]
+                  assert fr["chapter"]==rec["chapter"] and fr["classification"]==rec["classification"]
+                  assert fr["before"]==rec["french_before"] and fr["after"]==rec["french_after"]
+                  assert fr["source_evidence"]==rec["evidence"]
+                  assert 'resp="BibleResourcesEditorialAnnotation"' in fr["after"]
+                  annotations.append(dict(rec,kind="annotation"))
+              assert {r["id"] for r in annotations}=={k for k,x in inv.items() if x["status"] in {"retained_editorial_context","mixed_authorial_and_editorial","retained_source_provenance"}}
           grouped=collections.defaultdict(list)
-          for rec in records:grouped[rec["chapter"]].append(rec)
+          for rec in records+annotations:grouped[rec["chapter"]].append(rec)
           def compact(value):return re.sub(r"\s+","",value)
           def fragment(value):
               return etree.fromstring(('<fragment xmlns="'+OSIS[1:-1]+'">'+value+'</fragment>').encode(),etree.XMLParser(resolve_entities=False,no_network=True,load_dtd=False))
@@ -78,7 +108,7 @@ jobs:
               actual=before
               for rec in edits:
                   old,new=rec["before"],rec["after"]
-                  for phrase in rec["classic_evidence"]:
+                  for phrase in rec.get("classic_evidence",[]):
                       assert compact(phrase) in compact("".join(classic_ch[key].itertext())),("classic evidence mismatch",rec["id"])
                   assert actual.count(old.encode())==1,("missing or nonunique anchor",rec["id"])
                   # An introduction insertion uses the exact prefix of the existing outline.
@@ -94,6 +124,13 @@ jobs:
                       if rec["kind"]=="introduction":
                           assert source[0].find(OSIS+"title").text=="Original chapter outline",rec["id"]
                           assert not any("Book introduction" in (n.text or "") for n in source.iter(OSIS+"title")),rec["id"]
+                  elif rec["kind"]=="annotation":
+                      assert references(a)==references(b),rec["id"]
+                      assert len(a)==len(b)==1 and a[0].tag==b[0].tag==OSIS+"p",rec["id"]
+                      assert not list(a.iter(OSIS+"note")),rec["id"]
+                      nn=list(b.iter(OSIS+"note"))
+                      assert len(nn)==1 and nn[0].get("type")=="x-editorial" and nn[0].get("resp")=="BibleResourcesEditorialAnnotation",rec["id"]
+                      assert nn[0].getparent()==b[0],rec["id"]
                   else:raise ValueError("Unknown reconciliation kind")
                   actual=actual.replace(old.encode(),new.encode(),1)
               restored=actual
@@ -119,7 +156,11 @@ jobs:
           oldrefs,newrefs=references(original),references(result)
           assert subseq(oldrefs,newrefs)
           assert len(newrefs)-len(oldrefs)==sum(r["kind"]=="link" for r in records)
-          assert [exact_content(n) for n in original.iter(OSIS+"note")]==[exact_content(n) for n in result.iter(OSIS+"note")]
+          def editorial_notes(root):
+              return [n for n in root.iter(OSIS+"note") if n.get("resp")=="BibleResourcesEditorialAnnotation"]
+          assert len(editorial_notes(result))-len(editorial_notes(original))==len(annotations)
+          assert [exact_content(n) for n in original.iter(OSIS+"note") if n.get("resp")!="BibleResourcesEditorialAnnotation"]==[exact_content(n) for n in result.iter(OSIS+"note") if n.get("resp")!="BibleResourcesEditorialAnnotation"]
+          assert subseq([exact_content(n) for n in editorial_notes(original)],[exact_content(n) for n in editorial_notes(result)])
           intros=lambda root:sum("Book introduction" in (n.text or "") for n in root.iter(OSIS+"title"))
           assert intros(result)-intros(original)==sum(r["kind"]=="introduction" for r in records)
           def intro_inventory(root):
@@ -136,7 +177,7 @@ jobs:
           original_intros=intro_inventory(original);new_intros=intro_inventory(result)
           print("HMCC_INTRO_INVENTORY",json.dumps({"before":sum(map(len,original_intros.values())),"after":sum(map(len,new_intros.values())),"atypical_before":{k:v for k,v in original_intros.items() if any("Book introduction" not in label for label in v)},"new_keys":sorted(set(new_intros)-set(original_intros))},ensure_ascii=False))
           (t/"hmcc-qa-candidate.osis.xml").write_bytes(candidate)
-          print("HMCC_RECONCILIATION",json.dumps({"source_sha256":sha(modern),"classic_sha256":sha(classic),"candidate_sha256":sha(candidate),"chapters":len(target),"changed_chapters":len(changed),"edits":len(records),"issues":dict(collections.Counter(r["issue"] for r in records)),"kinds":dict(collections.Counter(r["kind"] for r in records)),"book_intros_before":intros(original),"book_intros_after":intros(result),"references_before":len(oldrefs),"references_after":len(newrefs),"exact_reversible_anchors":True,"unchanged_scopes_and_notes":True,"publication":False}))
+          print("HMCC_RECONCILIATION",json.dumps({"source_sha256":sha(modern),"classic_sha256":sha(classic),"candidate_sha256":sha(candidate),"chapters":len(target),"changed_chapters":len(changed),"edits":len(records),"issues":dict(collections.Counter(r["issue"] for r in records)),"kinds":dict(collections.Counter(r["kind"] for r in records)),"book_intros_before":intros(original),"book_intros_after":intros(result),"references_before":len(oldrefs),"references_after":len(newrefs),"exact_reversible_anchors":True,"unchanged_scopes_and_notes":not annotations,"unchanged_scopes_and_inherited_notes":True,"editorial_annotations":len(annotations),"publication":False}))
           PY
       - name: Check official OSIS schema and existing BRNP structural gate
         run: |
