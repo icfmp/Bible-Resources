@@ -138,6 +138,168 @@ def verify_header_only_revision(directory, root, metadata, plan, proof, artifact
         raise ValueError("Historical native binary proof changed")
 
 
+
+def verify_translation_release(directory, root, metadata, conf, plan, proof, artifact):
+    """Bind a reviewed translation to its exact source, audited native corpus and payload.
+
+    No translation is approved here. The explicit owner decisions and successful
+    source/native/reader receipts are required inputs, not inferred from hashes.
+    The original English modernization retains its historical proof contract.
+    """
+    def require(condition, message):
+        if not condition:
+            raise ValueError(message)
+
+    def pin(spec, *, prefix, limit=128 * 1024 * 1024):
+        name = spec["path"]
+        rel = Path(name)
+        require(not rel.is_absolute() and ".." not in rel.parts
+                and name.startswith(prefix) and rel.as_posix() == name,
+                "Unsafe translation evidence path")
+        path = root / rel
+        require(not any((root / Path(*rel.parts[:i])).is_symlink()
+                        for i in range(1, len(rel.parts) + 1))
+                and path.is_file() and path.stat().st_size <= limit,
+                "Missing or unsafe translation evidence")
+        raw = path.read_bytes()
+        require(hashlib.sha256(raw).hexdigest() == spec["sha256"],
+                "Translation evidence SHA256 differs: " + name)
+        return raw
+
+    def run_url(value):
+        return isinstance(value, str) and re.fullmatch(
+            r"https://github\.com/[^/]+/[^/]+/actions/runs/[1-9][0-9]*", value)
+
+    def approval_url(value):
+        return isinstance(value, str) and re.fullmatch(
+            r"https://github\.com/[^/]+/[^/]+/(?:issues|pull)/[1-9][0-9]*(?:#issuecomment-[1-9][0-9]*)?", value)
+
+    ident, sid, lang = metadata["id"], metadata["sword_id"], metadata["language"]
+    require(re.fullmatch(r"[a-z][a-z0-9-]+", ident)
+            and re.fullmatch(r"[a-z]{2,3}", lang)
+            and directory.name == ident, "Unsafe translation identity")
+    require(plan["schema_version"] == 1
+            and plan["status"] == "owner_authorized_for_release"
+            and plan["module_id"] == ident and plan["sword_id"] == sid
+            and plan["version"] == metadata["version"]
+            and plan["language"] == lang
+            and metadata["category"] == "commentary"
+            and metadata["quality"]["status"] == "approved"
+            and metadata["quality"]["edition"] == "reader_optimized",
+            "Translation review or metadata identity mismatch")
+    auth = plan["authorization"]
+    require(auth["approved_by"] == "Bible Resources project owner"
+            and approval_url(auth["evidence_url"])
+            and auth["editorial_approved"] is True
+            and auth["publication_approved"] is True
+            and auth["known_limitations_accepted"] is True,
+            "Explicit translation editorial/publication authorization missing")
+    rights = metadata["rights"]
+    require(rights["redistribution_allowed"] is True
+            and rights["derivatives_allowed"] is True
+            and rights["license"] == conf.get("DistributionLicense")
+            and rights["evidence_url"] == auth["rights_evidence_url"]
+            and approval_url(auth["rights_evidence_url"]),
+            "Translation rights not cleared")
+    components = plan["rights_components"]
+    require(set(components) == {"drafting_source", "authorial_witness",
+                                "translation", "secondary_material"}
+            and all(isinstance(v, dict) and v.get("cleared") is True
+                    and isinstance(v.get("evidence_url"), str)
+                    and v["evidence_url"].startswith("https://")
+                    for v in components.values()),
+            "Component-specific translation rights incomplete")
+    require(conf.get("Version") == metadata["version"]
+            and conf.get("Lang") == lang
+            and conf.get("Versification") == metadata["versification"]
+            and conf.get("ModDrv") == "zCom"
+            and conf.get("CompressType") == "ZIP"
+            and conf.get("BlockType") in ("BOOK", "CHAPTER", "VERSE")
+            and conf.get("SourceType") == "OSIS"
+            and conf.get("Encoding") == "UTF-8"
+            and conf.get("DataPath") == "./modules/comments/zcom/" + sid.lower() + "/",
+            "Translation native configuration mismatch")
+
+    inputs = plan["sources"]
+    require(set(inputs) == {"drafting_source", "authorial_witness"},
+            "Translation source roles incomplete")
+    for spec in inputs.values():
+        require(spec["language"] != lang and isinstance(spec["edition"], str)
+                and bool(spec["edition"].strip()), "Invalid translation source identity")
+        pin(spec, prefix="sources/cleaned/commentaries/")
+    edition = "sources/cleaned/commentaries/" + lang + "/" + ident + "/"
+    source = plan["candidate"]
+    pin(source, prefix=edition)
+    native = json.loads(pin(plan["native_evidence"], prefix=edition + "editorial/",
+                            limit=2_000_000))
+    require(native["source_candidate"]["sha256"] == source["sha256"]
+            and native["osis"]["sha256"] == source["sha256"]
+            and native["schema"]["official_xsd_valid"] is True
+            and native["schema"]["error_count"] == 0
+            and native["run"]["conclusion"] == "success"
+            and run_url(native["run"]["url"]), "Candidate source/native evidence mismatch")
+    n = native["native"]
+    require(type(n["expected_verse_keys"]) is int and n["expected_verse_keys"] > 0
+            and n["actual_verse_keys"] == n["expected_verse_keys"]
+            and n["missing_keys"] == n["extra_keys"] == 0
+            and n["unparseable_unique_raw_bodies"] == 0
+            and n["native_adjacent_range_links_missing"] == 0
+            and not n["failure_counts"] and SHA.fullmatch(n["native_raw_corpus_sha256"]),
+            "Incomplete native translation corpus audit")
+    for scope, total in (("section", n["sections"]), ("intro", n["intro_and_outline_blocks"])):
+        require(type(total) is int and total >= 0
+                and (scope != "section" or total > 0)
+                and all(n["checks"][scope + "_" + kind + "_pass"] == total
+                        for kind in ("text", "reference", "note")),
+                "Incomplete native source unit comparison")
+    require(native["compiler"]["driver"] == conf["ModDrv"]
+            and native["compiler"]["versification"] == metadata["versification"]
+            and native["compiler"]["module_id"] == sid
+            and native["compiler"]["direct_source_compilation"] is True
+            and native["compiler"]["compiler_projection_changed"] is False,
+            "Translation compiler source binding differs")
+    require(proof["schema_version"] == 1
+            and proof["status"] == "validated"
+            and proof["source_kind"] == "reviewed_commentary_translation"
+            and proof["candidate_sha256"] == source["sha256"]
+            and proof["native_evidence_sha256"] == plan["native_evidence"]["sha256"]
+            and proof["native_raw_corpus_sha256"] == n["native_raw_corpus_sha256"]
+            and proof["source_inputs"] == inputs
+            and proof["editorial_review"]["chapters_reviewed"] == native["osis"]["chapter_count"]
+            and native["osis"]["chapter_count"] == native["osis"]["chapter_content_readback_matches"]
+            and proof["editorial_review"]["owner_accepted"] is True
+            and proof["editorial_review"]["evidence_url"] == auth["evidence_url"],
+            "Incomplete translation source/editorial attestation")
+    reader = proof["reader"]
+    reader_receipt = json.loads(pin(reader["receipt"], prefix=edition + "editorial/",
+                                    limit=2_000_000))
+    # A separately retained reviewed reader receipt must bind to the same corpus.
+    require(run_url(reader_receipt["run_url"])
+            and reader_receipt["conclusion"] == "success"
+            and reader_receipt["native_raw_corpus_sha256"] == n["native_raw_corpus_sha256"]
+            and reader_receipt["candidate_sha256"] == source["sha256"]
+            and type(reader_receipt["samples_passed"]) is int
+            and reader_receipt["samples_passed"] > 0
+            and reader_receipt["samples_passed"] == reader_receipt["samples_expected"],
+            "Missing actual reader receipt")
+    actual = checked_zcom_payload_files(directory / "payload", sid, conf["BlockType"])
+    data = {m["path"]: m["sha256"] for m in native["compiler"]["members"]
+            if not m["path"].startswith("mods.d/")}
+    config = "mods.d/" + sid.lower() + ".conf"
+    require(set(data) == set(actual) - {config}
+            and artifact["schema_version"] == 1
+            and artifact["candidate_sha256"] == source["sha256"]
+            and artifact["native_evidence_sha256"] == plan["native_evidence"]["sha256"]
+            and artifact["native_raw_corpus_sha256"] == n["native_raw_corpus_sha256"]
+            and set(artifact["payload_sha256"]) == set(actual),
+            "Translation binary binding incomplete")
+    for name, path in actual.items():
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        require(digest == artifact["payload_sha256"][name]
+                and (name == config or data[name] == digest),
+                "Translation payload SHA256 differs: " + name)
+
+
 def reviewed_modern_commentary_errors(directory: Path, root: Path,
                                      metadata: dict, conf: dict) -> list[str]:
     prefix = f"{directory.name}: [MODERN_COMMENTARY_PROOF_INVALID] "
@@ -163,6 +325,9 @@ def reviewed_modern_commentary_errors(directory: Path, root: Path,
         plan = load(root / "config/commentary-rebuilds" / (ident + ".json"))
         proof = load(directory / "SOURCE_VALIDATION.json")
         artifact = load(directory / "RELEASE_ARTIFACT_PROOF.json")
+        if plan.get("source_kind") == "reviewed_commentary_translation":
+            verify_translation_release(directory, root, metadata, conf, plan, proof, artifact)
+            return []
         decisions = load(root / "sources/cleaned/commentaries/en/hmcc-modern/"
                          "editorial/evidence/OWNER_EDITORIAL_DECISIONS_2026-11-19.json")
         if (plan.get("schema_version") != 1

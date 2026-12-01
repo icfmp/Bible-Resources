@@ -1,6 +1,7 @@
 """Fail-closed regression tests for the distinct modern commentary source gate."""
 from pathlib import Path
 import json
+import hashlib
 import shutil
 import sys
 import tempfile
@@ -98,6 +99,118 @@ class ModernCommentaryReleaseContract(unittest.TestCase):
             self.module, ROOT, self.metadata, modified)
         self.assertTrue(failures)
         self.assertIn("metadata", failures[0].lower())
+
+
+
+class TranslationCommentaryReleaseContract(unittest.TestCase):
+    """Synthetic evidence tests only: cannot certify a real translation."""
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        self.module = self.root / "modules/test-translation"
+        self.module.mkdir(parents=True)
+        self.sid = "TestTranslation"
+        self.issue = "https://github.com/example/project/issues/1"
+        self.run = "https://github.com/example/project/actions/runs/1"
+        self.edition = "sources/cleaned/commentaries/fr/test-translation/"
+        self.conf = {"Version":"1.0.0","Lang":"fr","Versification":"KJV","ModDrv":"zCom",
+                     "CompressType":"ZIP","BlockType":"CHAPTER","SourceType":"OSIS",
+                     "Encoding":"UTF-8","DataPath":"./modules/comments/zcom/testtranslation/",
+                     "DistributionLicense":"Permission to distribute"}
+        self.metadata = {"id":"test-translation","sword_id":self.sid,"language":"fr",
+                         "version":"1.0.0","category":"commentary","versification":"KJV",
+                         "quality":{"status":"approved","edition":"reader_optimized"},
+                         "rights":{"redistribution_allowed":True,"derivatives_allowed":True,
+                                   "license":self.conf["DistributionLicense"],"evidence_url":self.issue},
+                         "index_audit":{"mode":"reviewed_modern_commentary_rebuild",
+                                       "manifest":"config/commentary-rebuilds/test-translation.json"}}
+        def put(name, data):
+            path = self.root / name
+            path.parent.mkdir(parents=True,exist_ok=True)
+            path.write_bytes(data)
+            return {"path":name,"sha256":hashlib.sha256(data).hexdigest()}
+        self.put = put
+        self.sources = {role: dict(put("sources/cleaned/commentaries/en/"+role+".xml",
+                                            role.encode()),language="en",edition=role)
+                        for role in ("drafting_source","authorial_witness")}
+        self.candidate = put(self.edition+"test-translation.osis.xml",b"candidate")
+        from reviewed_compiled_commentary_rebuild import zcom_payload_paths
+        self.members = {}
+        for name in zcom_payload_paths(self.sid,"CHAPTER"):
+            data = name.encode()
+            spec = put("modules/test-translation/payload/"+name,data)
+            self.members[name] = spec["sha256"]
+        self.digest = "a"*64
+        self.native = {"source_candidate":{"sha256":self.candidate["sha256"]},
+                       "osis":{"sha256":self.candidate["sha256"],"chapter_count":2,"chapter_content_readback_matches":2},
+                       "schema":{"official_xsd_valid":True,"error_count":0},
+                       "run":{"conclusion":"success","url":self.run},
+                       "native":{"expected_verse_keys":2,"actual_verse_keys":2,"missing_keys":0,"extra_keys":0,
+                                 "unparseable_unique_raw_bodies":0,"native_adjacent_range_links_missing":0,
+                                 "failure_counts":{},"native_raw_corpus_sha256":self.digest,"sections":2,
+                                 "intro_and_outline_blocks":1,
+                                 "checks":{scope+"_"+kind+"_pass":total for scope,total in (("section",2),("intro",1))
+                                           for kind in ("text","reference","note")}},
+                       "compiler":{"driver":"zCom","versification":"KJV","module_id":self.sid,
+                                   "direct_source_compilation":True,"compiler_projection_changed":False,
+                                   "members":[{"path":p,"sha256":h} for p,h in self.members.items()]}}
+        native = self.write_json(self.edition+"editorial/native.json",self.native)
+        reader = self.write_json(self.edition+"editorial/reader.json",{
+            "run_url":self.run,"conclusion":"success","native_raw_corpus_sha256":self.digest,
+            "candidate_sha256":self.candidate["sha256"],"samples_passed":2,"samples_expected":2})
+        self.plan = {"schema_version":1,"source_kind":"reviewed_commentary_translation",
+                     "status":"owner_authorized_for_release","module_id":self.metadata["id"],
+                     "sword_id":self.sid,"version":"1.0.0","language":"fr","sources":self.sources,
+                     "candidate":self.candidate,"native_evidence":native,
+                     "authorization":{"approved_by":"Bible Resources project owner","evidence_url":self.issue,
+                                      "rights_evidence_url":self.issue,"editorial_approved":True,
+                                      "publication_approved":True,"known_limitations_accepted":True},
+                     "rights_components":{k:{"cleared":True,"evidence_url":self.issue} for k in
+                                          ("drafting_source","authorial_witness","translation","secondary_material")}}
+        self.proof = {"schema_version":1,"status":"validated","source_kind":self.plan["source_kind"],
+                      "candidate_sha256":self.candidate["sha256"],"native_evidence_sha256":native["sha256"],
+                      "native_raw_corpus_sha256":self.digest,"source_inputs":self.sources,
+                      "editorial_review":{"chapters_reviewed":2,"owner_accepted":True,"evidence_url":self.issue},
+                      "reader":{"receipt":reader}}
+        self.artifact = {"schema_version":1,"candidate_sha256":self.candidate["sha256"],
+                         "native_evidence_sha256":native["sha256"],"native_raw_corpus_sha256":self.digest,
+                         "payload_sha256":self.members}
+
+    def write_json(self, path, value):
+        return self.put(path,json.dumps(value).encode())
+
+    def check(self):
+        self.write_json(self.metadata["index_audit"]["manifest"],self.plan)
+        self.write_json("modules/test-translation/SOURCE_VALIDATION.json",self.proof)
+        self.write_json("modules/test-translation/RELEASE_ARTIFACT_PROOF.json",self.artifact)
+        return reviewed_modern_commentary_errors(self.module,self.root,self.metadata,self.conf)
+
+    def test_generic_complete_binding_passes(self):
+        self.assertEqual(self.check(),[])
+
+    def test_no_owner_permission_fails(self):
+        self.plan["authorization"]["publication_approved"] = False
+        self.assertIn("authorization",self.check()[0])
+
+    def test_unresolved_secondary_rights_fail(self):
+        self.plan["rights_components"]["secondary_material"]["cleared"] = False
+        self.assertIn("rights",self.check()[0])
+
+    def test_modified_source_fails(self):
+        (self.root/self.sources["authorial_witness"]["path"]).write_bytes(b"changed")
+        self.assertIn("SHA256",self.check()[0])
+
+    def test_modified_native_payload_fails(self):
+        member = next(p for p in self.members if p.endswith(".czz"))
+        (self.module/"payload"/member).write_bytes(b"changed")
+        self.assertIn("SHA256",self.check()[0])
+
+    def test_failed_reader_receipt_fails_even_with_new_digest(self):
+        self.proof["reader"]["receipt"] = self.write_json(self.edition+"editorial/reader.json",{
+            "run_url":self.run,"conclusion":"success","native_raw_corpus_sha256":self.digest,
+            "candidate_sha256":self.candidate["sha256"],"samples_passed":1,"samples_expected":2})
+        self.assertIn("reader receipt",self.check()[0])
 
 
 if __name__ == "__main__":
