@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 40
     env:
       EDITORIAL: sources/cleaned/commentaries/fr/hmcc-french/editorial
-      MODERN: sources/cleaned/commentaries/en/hmcc-modern/hmcc-modern.osis.xml
+      MODERN: sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/hmcc-modern.osis.xml
       MODERN_SHA: 784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38
     steps:
       - uses: actions/checkout@v4
