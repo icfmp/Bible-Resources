@@ -1,0 +1,142 @@
+name: Integrate owner-authorized HMCC Modern 1.1.0 on release branch
+on:
+  push:
+    branches: [feature/hmcc-modern-1.1.0-release]
+    paths: ['.github/workflows/hmcc-modern-authorized-promotion.yml']
+permissions:
+  contents: read
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      EDITION: sources/cleaned/commentaries/en/hmcc-modern
+      OWNER_APPROVAL: https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Promote the exact approved source and binary bytes
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/feature/hmcc-modern-1.1.0-release
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          PYTHONPATH=scripts python - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          root=Path.cwd()
+          edition=root/os.environ["EDITION"]
+          staging=edition/"editorial/releases/1.1.0-candidate"
+          module=root/"modules/hmcc-modern"
+          approval=os.environ["OWNER_APPROVAL"]
+          sha=lambda path:hashlib.sha256(path.read_bytes()).hexdigest()
+          def read(path):
+              return json.loads(path.read_text())
+          def save(path,obj):
+              path.write_text(json.dumps(obj,ensure_ascii=False,indent=2,sort_keys=True)+"\n")
+          plan=read(staging/"review-manifest-candidate.json")
+          proof=read(staging/"SOURCE_VALIDATION-candidate.json")
+          artifact=read(staging/"RELEASE_ARTIFACT_PROOF-candidate.json")
+          meta=read(staging/"metadata-candidate.json")
+          release=read(staging/"release-plan-candidate.json")
+          trial=read(staging/"PROMOTION_REHEARSAL.json")
+          assert trial["status"]=="success" and not trial["actual_publication_approved"]
+          assert trial["candidate_sha256"]==plan["candidate"]["sha256"]==sha(staging/"hmcc-modern.osis.xml")
+          assert trial["package_sha256"]==release["package_sha256"]==proof["package_sha256"]
+          assert not plan["authorization"]["publication_approved"]
+          assert sha(edition/"hmcc-modern.osis.xml")==plan["previous_source"]["sha256"]
+          assert sha(root/plan["previous_source"]["path"])==plan["previous_source"]["sha256"]
+          for name,digest in artifact["payload_sha256"].items():
+              assert sha(staging/"payload"/name)==digest,name
+          canonical=edition/"hmcc-modern.osis.xml"
+          shutil.copyfile(staging/"hmcc-modern.osis.xml",canonical)
+          shutil.rmtree(module/"payload")
+          shutil.copytree(staging/"payload",module/"payload")
+          plan["candidate"]["path"]=canonical.relative_to(root).as_posix()
+          plan["status"]="owner_authorized_for_release"
+          plan["authorization"]={"approved_by":"Bible Resources project owner","editorial_approved":True,
+              "publication_approved":True,"known_limitations_accepted":True,"evidence_url":approval,"rights_evidence_url":approval}
+          plan["rights_components"]={
+              "previous_edition":{"cleared":True,"evidence_url":"https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143486405"},
+              "authorial_witness":{"cleared":True,"evidence_url":"https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC"},
+              "revision":{"cleared":True,"evidence_url":approval},
+              "secondary_material":{"cleared":True,"evidence_url":"https://github.com/icfmp/Bible-Resources/pull/272",
+                  "scope":"Previously authorized historical exposition and source provenance; no new secondary presentation or CCEL PDF material."}}
+          proof.update(status="validated",editorial_approval_url=approval)
+          meta["quality"].update(status="approved",reviewed_by="Bible Resources project owner — 2026-12-01; exact reviewed revision and disclosed limitations authorized")
+          meta["rights"].update(evidence_url=approval,reviewed_by="Bible Resources project owner — 2026-12-01; prior public-domain witness and derivative distribution rights retained")
+          release["authorization"]={"reviewed_by":"Bible Resources project owner — 2026-12-01",
+              "decision":"Owner explicitly authorized publication of the exact 1.1.0 candidate following successful integration rehearsal; merge and deployment conditional on final CI.",
+              "source_rights":"CrossWire public-domain underlying text; owner-authorized derivative distribution; previously authorized secondary textual witness only; no CCEL PDF or presentation.",
+              "evidence_url":approval}
+          save(root/"config/commentary-rebuilds/hmcc-modern.json",plan)
+          save(module/"SOURCE_VALIDATION.json",proof)
+          save(module/"RELEASE_ARTIFACT_PROOF.json",artifact)
+          save(module/"metadata.json",meta)
+          manifest=read(staging/"CLEANUP_MANIFEST.json")
+          manifest.update(status="exact_owner_authorized_editorial_revision_master",publication_approved=True,
+              owner_approval=approval,previous_source=plan["previous_source"],authorial_witness=plan["authorial_witness"],
+              source_edits=761,editorial_annotations=46,changed_chapters=395)
+          save(edition/"CLEANUP_MANIFEST.json",manifest)
+          notes=(edition/"editorial/releases/HMCC-Modern-1.1.0-RC.md").read_text()
+          notes=notes.replace("— unpublished release candidate","— editorial reconciliation release",1)
+          notes=notes.replace("French historical source binding must be migrated to that identical blob before replacing the maintained master. The existing French payload and prior release proofs must not change.","French historical source bindings now resolve to that identical archived blob. The French source and binary payload are unchanged.")
+          notes=notes.replace("No release authorization or public availability is claimed. Final integration needs a reviewed source-bound same-language revision proof, complete repository CI, explicit owner publication authorization and the existing release-before-Pages route.","Owner publication authorization: "+approval+". Publication requires successful final repository CI and the existing release-before-Pages route. Public availability is independently checked by the deployment workflow.")
+          notes+="\n## Integration evidence\n\n- [Exact replay and promotion rehearsal](https://github.com/icfmp/Bible-Resources/actions/runs/46683468305), including all seven catalogue plans.\n- Prior 1.0.0 source and release proofs archived without changing their bytes.\n- No new historical conjectural reading or independent printed witness certification.\n"
+          (edition/"editorial/releases/HMCC-Modern-1.1.0.md").write_text(notes)
+          old_editorial=(module/"EDITORIAL.md").read_text()
+          (module/"EDITORIAL.md").write_text(old_editorial+"\n\n## 1.1.0 editorial reconciliation\n\n"+notes)
+          old_plan=root/"config/release-plans/hmcc-modern-1.0.0.json"
+          assert old_plan.read_bytes()==(edition/"editorial/releases/1.0.0/release-plan.json").read_bytes()
+          old_plan.unlink()
+          save(root/"config/release-plans/hmcc-modern-1.1.0.json",release)
+          snapshot=root/"catalog/v1/catalog.json"
+          catalog=read(snapshot)
+          entry=read(staging/"catalogue-entry-candidate.json")
+          assert entry["download"]["sha256"]==release["package_sha256"]
+          catalog["modules"]=[entry if x["id"]=="hmcc-modern" else x for x in catalog["modules"]]
+          save(snapshot,catalog)
+          evidence=edition/"editorial/releases/1.1.0"
+          evidence.mkdir()
+          for name in ("REVISION_GATE.json","PROMOTION_REHEARSAL.json","review-manifest-candidate.json","SOURCE_VALIDATION-candidate.json","RELEASE_ARTIFACT_PROOF-candidate.json","metadata-candidate.json","release-plan-candidate.json","catalogue-entry-candidate.json"):
+              shutil.copyfile(staging/name,evidence/name)
+          save(evidence/"OWNER_AUTHORIZATION.json",{"status":"owner_authorized_for_release","approval_url":approval,"candidate_sha256":proof["candidate_sha256"],"package_sha256":release["package_sha256"],"publication_condition":"Final CI and reviewed main deployment; authorization is not proof of public availability."})
+          PY
+          # Remove disposable staging and all branch-only write workflows.
+          git rm -r -- "$EDITION/editorial/releases/1.1.0-candidate"
+          git rm -- .github/workflows/hmcc-modern-release-staging.yml .github/workflows/commentary-editorial-revision-check.yml ".github/workflows/hmcc-modern-authorized-promotion.yml"
+          git add -A
+          python -m scripts.tool_registry --write
+          git add -f reports/tooling/TOOL_REGISTRY.json reports/tooling/TOOL_REGISTRY.md
+          python -m scripts.tool_registry --check
+      - name: Validate final canonical release before branch write
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s tests -p test_reviewed_modern_commentary_rebuild.py -v
+          python -m unittest discover -s tests -p test_repository_architecture.py -v
+          python -m unittest discover -s tests -p test_recovered_cleaned_source_integrity.py -v
+          python -m unittest discover -s tests -p test_documentation_links.py -v
+          python scripts/validate.py
+          python scripts/build.py --output "$RUNNER_TEMP/release-dist"
+          python scripts/fetch_reviewed_schema.py --directory "$RUNNER_TEMP/brnp-osis"
+          python scripts/publish_reviewed_release.py --verify-only --built "$RUNNER_TEMP/release-dist" --repository "$GITHUB_REPOSITORY" --target-sha "$GITHUB_SHA" --brnp-schema "$RUNNER_TEMP/brnp-osis/osisCore.2.1.1-cw-latest.xsd"
+      - name: Retain final reviewed integration on release branch only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/feature/hmcc-modern-1.1.0-release
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Integrate owner-authorized HMCC Modern 1.1.0 exact release"
+          gh auth setup-git --hostname github.com
+          git push origin HEAD:refs/heads/feature/hmcc-modern-1.1.0-release
+          echo "HMCC_RELEASE_INTEGRATION_COMMIT $(git rev-parse HEAD)"
