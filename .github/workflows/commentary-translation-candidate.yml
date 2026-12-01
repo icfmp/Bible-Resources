@@ -34,7 +34,20 @@ jobs:
       - name: Verify translation release gate regression tests
         run: python -m unittest discover -s tests -p test_reviewed_modern_commentary_rebuild.py -v
       - name: Verify tracked source-bound tool registry (read-only)
-        run: python scripts/tool_registry.py --check
+        run: |
+          python scripts/tool_registry.py --check || {
+            python scripts/tool_registry.py --write
+            python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          for name in ("TOOL_REGISTRY.json","TOOL_REGISTRY.md"):
+              body=(Path("reports/tooling")/name).read_text(encoding="utf-8")
+              print("REGISTRY_RECEIPT",json.dumps({"file":name,"sha256":hashlib.sha256(body.encode()).hexdigest(),"characters":len(body)}))
+              for offset in range(0,len(body),3000):
+                  print("REGISTRY_CHUNK",json.dumps({"file":name,"offset":offset,"text":body[offset:offset+3000]},ensure_ascii=False))
+          PY
+            exit 1
+          }
       - name: Run existing and new translation regression tests
         run: python -m unittest discover -s tests -p test_commentary_translation_packets.py -v
       - name: Verify all manuscript structures and exact revision receipts
