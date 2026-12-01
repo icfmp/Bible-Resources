@@ -213,8 +213,8 @@
       "kind": "split_visible_composite",
       "section": "Matt.23.1-Matt.23.12",
       "target": "Exod.13.2-Exod.10.13",
-      "label": "Ex 13:2-10; 13:11-16; De 6:4-9; 11:",
-      "tail": "",
+      "label": "Ex 13:2-10; 13",
+      "tail": ":11-16; De 6:4-9; 11:",
       "parts": [
         [
           "Exod.13.2-Exod.13.10",

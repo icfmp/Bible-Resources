@@ -74,6 +74,14 @@ jobs:
         run: |
           python scripts/fetch_reviewed_schema.py --directory "$RUNNER_TEMP/brnp-osis"
           python scripts/check_brnp.py "$RUNNER_TEMP/classic-candidate/mhcc.osis.xml" --kind commentary --schema "$RUNNER_TEMP/brnp-osis/osisCore.2.1.1-cw-latest.xsd" --report "$RUNNER_TEMP/classic-candidate/BRNP.json"
+      - name: Install native SWORD compiler and readers
+        run: |
+          sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 update -qq
+          sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 install -y libsword-dev libsword-utils diatheke
+          g++ -std=c++17 -O2 -I/usr/include/sword scripts/sword_native_commentary_index.cpp -o "$RUNNER_TEMP/mhcc-index" -lsword
+          g++ -std=c++17 -O2 -I/usr/include/sword scripts/sword_native_commentary_raw_corpus.cpp -o "$RUNNER_TEMP/mhcc-raw" -lsword
+      - name: Compare full actual native corpus and alias topology
+        run: PYTHONPATH=scripts python "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/classic-reconciliation/compare_candidate_native.py"
       - uses: actions/upload-artifact@v4
         with:
           name: mhcc-classic-candidate-source
