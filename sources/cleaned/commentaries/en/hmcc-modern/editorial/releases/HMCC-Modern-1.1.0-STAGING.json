@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "status": "exact_staged_candidate_not_merge_or_release_approved",
+  "publication_approved": false,
+  "branch": "feature/hmcc-modern-1.1.0-release",
+  "staged_commit": "2d4f95662baf569f8a3a7a93f9215d114570096d",
+  "staging_run": "https://github.com/icfmp/Bible-Resources/actions/runs/46641620501",
+  "package_run": "https://github.com/icfmp/Bible-Resources/actions/runs/46640717384",
+  "source_blob": "92077cf4611fcb6574620801bab4e383775c66ca",
+  "source_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+  "package_size_bytes": 2782689,
+  "previous_source_blob": "5a060fe516d9715e868f27e315be3981ac6eb215",
+  "staged_source": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.1.0-candidate/hmcc-modern.osis.xml",
+  "staged_payload": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.1.0-candidate/payload",
+  "previous_source_archive": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/hmcc-modern.osis.xml",
+  "active_module_unchanged": true,
+  "main_unchanged": true,
+  "next_actions": [
+    "Extend the existing reviewed_modern_commentary_rebuild proof contract generically for a same-language source reconciliation (not header-only or a new translation); preserve fail-closed previous routes and require owner authorization. Bind the real native, reader and package receipts to exact input/output hashes.",
+    "Move staged source and payload to canonical paths without changing bytes; remove temporary staging and branch-only staging workflow before merge. Archive 1.0.0 release evidence and redirect live French drafting-source pins to the identical archived blob. Do not change the French source or module payload.",
+    "After explicit owner authorization, activate only the 1.1.0 release plan, regenerate catalogue, pass full repository validation and review; publish solely through reviewed main Pages workflow. Verify actual public download."
+  ],
+  "limitations": [
+    "No packaged Flatpak or actual link-click certification.",
+    "No new printed witness evidence for 24 historical dossiers."
+  ]
+}
