@@ -8,6 +8,7 @@ on:
       - 'tests/test_commentary_translation_packets.py'
       - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/manuscripts/**'
       - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/CCMH_HEADER.xml'
+      - 'sources/cleaned/commentaries/fr/hmcc-french/hmcc-french.osis.xml'
       - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/FINAL_REVIEW.json'
       - 'sources/cleaned/commentaries/fr/hmcc-french/editorial/STRUCTURAL_REVISIONS.json'
   workflow_dispatch:
@@ -15,7 +16,6 @@ permissions:
   contents: read
 jobs:
   osis:
-    if: github.event_name != 'push' || !contains(github.event.head_commit.message, '[retain-ccmh-package]')
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
@@ -33,19 +33,8 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Verify translation release gate regression tests
         run: python -m unittest discover -s tests -p test_reviewed_modern_commentary_rebuild.py -v
-      - name: Regenerate tool inventory for release gate changes in disposable checkout
-        run: |
-          python scripts/tool_registry.py --write
-          python scripts/tool_registry.py --check
-          python - <<'PY'
-          import hashlib,json
-          from pathlib import Path
-          for name in ("TOOL_REGISTRY.json","TOOL_REGISTRY.md"):
-              body=(Path("reports/tooling")/name).read_text(encoding="utf-8")
-              print("REGISTRY_RECEIPT",json.dumps({"file":name,"sha256":hashlib.sha256(body.encode()).hexdigest(),"characters":len(body)}))
-              for offset in range(0,len(body),3000):
-                  print("REGISTRY_CHUNK",json.dumps({"file":name,"offset":offset,"text":body[offset:offset+3000]},ensure_ascii=False))
-          PY
+      - name: Verify tracked source-bound tool registry (read-only)
+        run: python scripts/tool_registry.py --check
       - name: Run existing and new translation regression tests
         run: python -m unittest discover -s tests -p test_commentary_translation_packets.py -v
       - name: Verify all manuscript structures and exact revision receipts
@@ -213,9 +202,7 @@ jobs:
           set -euo pipefail
           root="$RUNNER_TEMP/ccmh-sword"
           mkdir -p "$root/mods.d" "$root/modules/comments/zcom/ccmh"
-          master="$EDITORIAL/../hmcc-french.osis.xml"
-          if [ ! -f "$master" ]; then master="$EDITORIAL/CCMH_CANDIDATE.osis.xml"; fi
-          cmp "$RUNNER_TEMP/ccmh-candidate.osis.xml" "$master"
+          cmp "$RUNNER_TEMP/ccmh-candidate.osis.xml" "$EDITORIAL/../hmcc-french.osis.xml"
           timeout 240s osis2mod "$root/modules/comments/zcom/ccmh" "$RUNNER_TEMP/ccmh-candidate.osis.xml" -z z -b 3 > "$RUNNER_TEMP/ccmh-compiler.log" 2>&1
           cat > "$root/mods.d/ccmh.conf" <<'EOF'
           [CCMH]
@@ -662,194 +649,3 @@ jobs:
           print("CCMH_BIBLE_READER",json.dumps({"app_commit":"fcde5f9b676fac70ed9e6e61887f7ecb0ea5719a","samples":results,"source_build_real_gtk":True,"packaged_flatpak_verified":False,"actual_link_clicks_verified":False,"publication":False}))
           PY
 
-  retain_release_candidate:
-    name: Retain owner-authorized release candidate on translation branch
-    if: github.event_name == 'push' && github.ref == 'refs/heads/feature/hmcc-french-translation' && contains(github.event.head_commit.message, '[retain-ccmh-package]')
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: write
-    env:
-      EDITORIAL: sources/cleaned/commentaries/fr/hmcc-french/editorial
-      MASTER: sources/cleaned/commentaries/fr/hmcc-french/hmcc-french.osis.xml
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Install existing compiler and repository validators
-        run: |
-          python -m pip install -r requirements.txt
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends libsword-utils
-      - name: Verify explicit approval and prepare previously reviewed binary members
-        run: |
-          set -euo pipefail
-          test ! -e modules/hmcc-french
-          test ! -e "$MASTER"
-          python - <<'PY'
-          import hashlib,json,os
-          from pathlib import Path
-          e=Path(os.environ["EDITORIAL"])
-          q=json.loads((e/"RECONCILIATION_QUEUE.json").read_text())["editorial_followup_after_native_validation"]["release_preparation"]
-          n=json.loads((e/"CCMH_NATIVE_VALIDATION.json").read_text())
-          assert q["status"]=="owner_authorized_package_preparation" and q["publication_authorized"] is True
-          assert q["authorization_url"]=="https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562"
-          assert q["candidate_sha256"]==n["source_candidate"]["sha256"]==hashlib.sha256((e/"CCMH_CANDIDATE.osis.xml").read_bytes()).hexdigest()
-          assert q["native_raw_corpus_sha256"]==n["native"]["native_raw_corpus_sha256"]
-          PY
-          git mv "$EDITORIAL/CCMH_CANDIDATE.osis.xml" "$MASTER"
-          root=modules/hmcc-french/payload
-          mkdir -p "$root/mods.d" "$root/modules/comments/zcom/ccmh"
-          osis2mod "$root/modules/comments/zcom/ccmh" "$MASTER" -z z -b 3 > "$RUNNER_TEMP/ccmh-package-compiler.log" 2>&1
-          python - <<'PY'
-          import hashlib,json,os
-          from pathlib import Path
-          n=json.loads((Path(os.environ["EDITORIAL"])/"CCMH_NATIVE_VALIDATION.json").read_text())
-          root=Path("modules/hmcc-french/payload")
-          expected={m["path"]:m["sha256"] for m in n["compiler"]["members"] if not m["path"].startswith("mods.d/")}
-          actual={p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob("*") if p.is_file()}
-          assert len(expected)==6 and actual==expected, "Compiled data differ from reviewed candidate"
-          print("CCMH_FINAL_DATA_SHA256",json.dumps(actual,sort_keys=True))
-          PY
-      - name: Run existing BRNP release gate on exact master
-        run: |
-          python scripts/fetch_reviewed_schema.py --directory "$RUNNER_TEMP/reviewed-osis"
-          python scripts/check_brnp.py "$MASTER" --kind commentary --schema "$RUNNER_TEMP/reviewed-osis/osisCore.2.1.1-cw-latest.xsd" --report "$EDITORIAL/CCMH_BRNP_VALIDATION.json" || {
-            python - <<'PY'
-          import json,os
-          from pathlib import Path
-          p=Path(os.environ["EDITORIAL"])/"CCMH_BRNP_VALIDATION.json"
-          if p.exists():
-              x=json.loads(p.read_text())
-              print("CCMH_BRNP_DIAGNOSTIC",json.dumps({"findings":x.get("finding_count"),"codes":x.get("finding_codes"),"samples":x.get("findings",[])[:25]}))
-          PY
-            exit 1
-          }
-      - name: Bind authorized metadata and unchanged native data to translation evidence
-        run: |
-          PYTHONPATH=scripts python - <<'PY'
-          import hashlib,json,os
-          from pathlib import Path
-          from validate import parse_conf
-          from reviewed_modern_commentary_rebuild import reviewed_modern_commentary_errors
-          e=Path(os.environ["EDITORIAL"]);src=Path(os.environ["MASTER"]);m=Path("modules/hmcc-french")
-          p=json.loads((e/"RECONCILIATION_QUEUE.json").read_text())["editorial_followup_after_native_validation"]["release_preparation"]
-          n=json.loads((e/"CCMH_NATIVE_VALIDATION.json").read_text())
-          h=json.loads((e/"TRANSLATION_HANDOFF.json").read_text())
-          auth=p["authorization_url"];license=p["license"];sid="CCMH";version="1.0.0";ident="hmcc-french";title="Commentaire Concis de Matthew Henry"
-          def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
-          def spec(path):return {"path":path.as_posix(),"sha256":sha(path)}
-          def write(path,obj):
-              path.parent.mkdir(parents=True,exist_ok=True)
-              path.write_text(json.dumps(obj,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8")
-          sources={}
-          for role,key in (("drafting_source","translation_source"),("authorial_witness","editorial_witness")):
-              w=h[key]
-              sources[role]=dict(spec(Path(w["path"])),language="en",edition=w["edition"])
-              assert sources[role]["sha256"]==w["sha256"]
-          candidate=spec(src)
-          assert candidate["sha256"]==p["candidate_sha256"]
-          native=spec(e/"CCMH_NATIVE_VALIDATION.json");reader=spec(e/"CCMH_READER_VALIDATION.json")
-          r=json.loads((e/"CCMH_READER_VALIDATION.json").read_text())
-          assert r["samples_passed"]==r["samples_expected"]==8 and r["native_raw_corpus_sha256"]==p["native_raw_corpus_sha256"]
-          conf=m/"payload/mods.d/ccmh.conf"
-          conf.write_text("\n".join(["[CCMH]","Description="+title,"Abbreviation=CCMH","Version="+version,
-             "DataPath=./modules/comments/zcom/ccmh/","ModDrv=zCom","CompressType=ZIP","BlockType=CHAPTER",
-             "Lang=fr","Versification=KJV","SourceType=OSIS","Encoding=UTF-8","DistributionLicense="+license,
-             "About=Traduction française contemporaine par Bible Resources, d’après HMCC Modern 1.0.0 et MHCC classique 1.0.0 (CrossWire, domaine public). Deux passages historiques restaurés et attribués. Incertitudes de la source documentées.",
-             "TextSource=https://github.com/icfmp/Bible-Resources/blob/main/"+src.as_posix(),""]),encoding="utf-8")
-          metadata={"schema_version":1,"id":ident,"sword_id":sid,"canonical_edition_id":"matthew-henry-concise-modern-french-2026",
-             "title":{"fr":title,"en":"Matthew Henry's Concise Commentary (French)"},"category":"commentary","language":"fr","version":version,"versification":"KJV",
-             "origin":{"publisher":"Bible Resources; original Matthew Henry text via CrossWire","url":"https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC","source_revision":"HMCC Modern 1.0.0 and MHCC classic 1.0.0, exact pinned sources; two separately attributed historical restorations"},
-             "rights":{"license":license,"evidence_url":auth,"redistribution_allowed":True,"derivatives_allowed":True,"reviewed_by":"Bible Resources project owner — 2026-12-01; historical public-domain source statements retained"},
-             "quality":{"status":"approved","edition":"reader_optimized","reviewed_by":"Bible Resources complete two-pass editorial review; owner accepted on 2026-12-01; technical native and Bible GTK validation; independent third pass deferred","smoke_key":"Gen 1:1"},
-             "index_audit":{"mode":"reviewed_modern_commentary_rebuild","manifest":"config/commentary-rebuilds/hmcc-french.json"}}
-          plan={"schema_version":1,"source_kind":"reviewed_commentary_translation","status":"owner_authorized_for_release","module_id":ident,"sword_id":sid,"version":version,"language":"fr","sources":sources,
-                "candidate":candidate,"native_evidence":native,"authorization":{"approved_by":"Bible Resources project owner","evidence_url":auth,"rights_evidence_url":auth,"editorial_approved":True,"publication_approved":True,"known_limitations_accepted":True},
-                "rights_components":{"drafting_source":{"cleared":True,"evidence_url":"https://github.com/icfmp/Bible-Resources/pull/272"},
-                    "authorial_witness":{"cleared":True,"evidence_url":"https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC"},
-                    "translation":{"cleared":True,"evidence_url":auth},
-                    "secondary_material":{"cleared":True,"evidence_url":auth,"scope":"Historical exposition only; StudyLight PD statements and separate provenance notes; no CCEL PDF or special editorial material"}}}
-          proof={"schema_version":1,"status":"validated","source_kind":plan["source_kind"],"source_sha256":candidate["sha256"],"candidate_sha256":candidate["sha256"],
-                 "native_evidence_sha256":native["sha256"],"native_raw_corpus_sha256":p["native_raw_corpus_sha256"],"source_inputs":sources,
-                 "editorial_review":{"chapters_reviewed":n["osis"]["chapter_count"],"owner_accepted":True,"evidence_url":auth,"independent_third_pass":False},"reader":{"receipt":reader}}
-          payload={f.relative_to(m/"payload").as_posix():sha(f) for f in (m/"payload").rglob("*") if f.is_file()}
-          artifact={"schema_version":1,"candidate_sha256":candidate["sha256"],"native_evidence_sha256":native["sha256"],"native_raw_corpus_sha256":p["native_raw_corpus_sha256"],"payload_sha256":payload}
-          write(m/"metadata.json",metadata);write(Path(metadata["index_audit"]["manifest"]),plan);write(m/"SOURCE_VALIDATION.json",proof);write(m/"RELEASE_ARTIFACT_PROOF.json",artifact)
-          editorial=("# CCMH 1.0.0 — editorial and rights record\n\n"
-             "Contemporary French translation of HMCC Modern 1.0.0, checked against MHCC classic 1.0.0 (CrossWire public-domain text). All 1,189 chapters were translated and reviewed in two passes by the same editor; no independent third pass claimed. The exact candidate retains documented source uncertainties and inherited note placements. The frozen OSIS header retains its private-candidate wording as provenance; release metadata records the subsequent authorization. Two restored historical expositions, 1 Samuel 25:39–44 and Psalm 95:7–11, retain separate provenance notes; StudyLight describes both chapter texts as public domain. No CCEL PDF, typesetting or special editorial material is redistributed.\n\n"
-             "Rights: "+license+". Historical source remains public domain; no blanket relicensing. Owner approval: "+auth+".\n\n"
-             "Technical evidence: 28,792 native verse addresses, 4,049 commentary sections, 1,250 introduction/outline blocks, 1,217 references and 73 notes; all six compiled data members match the reviewed candidate. Eight real Bible GTK passage/style tests passed; Xiphos testing discontinued by owner, actual reference clicks and Flatpak not verified. One ordinary double-space normalization and structural whitespace transformations documented. Historical uncertainties remain in the edition-local reconciliation queue; no silent corrections.\n")
-          (m/"EDITORIAL.md").write_text(editorial,encoding="utf-8")
-          notes=e/"releases/CCMH-1.0.0.md";notes.parent.mkdir(parents=True,exist_ok=True)
-          notes.write_text(editorial+"\n## Distribution\n\nNative SWORD zCom, KJV versification, French language. This is the first versioned French translation, not a byte-identical upstream edition. The ordinary reviewed main publication workflow verifies the immutable release asset and catalogue separately; this preparation is not public deployment.\n",encoding="utf-8")
-          errors=reviewed_modern_commentary_errors(m,Path.cwd(),metadata,parse_conf(conf)[1]);assert not errors,errors
-          print("CCMH_RELEASE_BINDING",json.dumps({"candidate_sha256":candidate["sha256"],"payload_sha256":payload,"version":version}))
-          PY
-      - name: Build exact package with existing deterministic builder and verify release plan
-        run: |
-          set -euo pipefail
-          mv catalog/v1/catalog.json "$RUNNER_TEMP/catalog-before.json"
-          python scripts/validate.py
-          python scripts/build.py --output "$RUNNER_TEMP/ccmh-release-dist"
-          cp "$RUNNER_TEMP/ccmh-release-dist/catalog/v1/catalog.json" catalog/v1/catalog.json
-          PYTHONPATH=scripts python - <<'PY'
-          import hashlib,json,os
-          from pathlib import Path
-          from catalogue_release_coverage import coverage
-          from publish_reviewed_release import approved_release
-          t=Path(os.environ["RUNNER_TEMP"]);e=Path(os.environ["EDITORIAL"]);out=t/"ccmh-release-dist"
-          before=json.loads((t/"catalog-before.json").read_text());after=json.loads(Path("catalog/v1/catalog.json").read_text())
-          assert [m for m in after["modules"] if m["id"]!="hmcc-french"]==before["modules"], "Other catalogue editions must remain unchanged"
-          item=next(m for m in after["modules"] if m["id"]=="hmcc-french")
-          package=out/"sword/packages/CCMH.zip";digest=hashlib.sha256(package.read_bytes()).hexdigest()
-          assert digest==item["download"]["sha256"] and package.stat().st_size==item["download"]["size_bytes"]
-          assert digest=="79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8" and package.stat().st_size==3095541, "Retry must reproduce exact already validated package"
-          auth=json.loads((e/"RECONCILIATION_QUEUE.json").read_text())["editorial_followup_after_native_validation"]["release_preparation"]["authorization_url"]
-          release={"schema_version":1,"tag":"hmcc-french-1.0.0","module_id":"hmcc-french","sword_id":"CCMH","version":"1.0.0","title":"Commentaire Concis de Matthew Henry — 1.0.0","zip_name":"CCMH-1.0.0.zip","package_sha256":digest,"package_size_bytes":package.stat().st_size,
-                   "notes_path":(e/"releases/CCMH-1.0.0.md").as_posix(),"evidence_path":"modules/hmcc-french/SOURCE_VALIDATION.json","editorial_path":"modules/hmcc-french/EDITORIAL.md",
-                   "authorization":{"reviewed_by":"Bible Resources project owner — 2026-12-01","decision":"Owner authorized exact French 1.0.0 with documented source uncertainties and two-pass review; same distribution terms as modern English.","evidence_url":auth,"source_rights":"CrossWire public-domain historical text; authorized modern English derivative and French translation; two public-domain historical expositions corroborated by StudyLight."}}
-          path=Path("config/release-plans/hmcc-french-1.0.0.json")
-          path.write_text(json.dumps(release,ensure_ascii=False,indent=2,sort_keys=True)+"\n")
-          coverage(Path.cwd(),built=out);approved_release(Path.cwd(),path,out)
-          print("CCMH_RELEASE_PLAN",json.dumps(release,ensure_ascii=False,sort_keys=True))
-          PY
-          python scripts/tool_registry.py --write
-          python scripts/tool_registry.py --check
-      - name: Retain validated files only on explicitly authorized translation branch
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          test "$GITHUB_REF" = refs/heads/feature/hmcc-french-translation
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          python - <<'PY'
-          import json,os,hashlib
-          from pathlib import Path
-          e=Path(os.environ["EDITORIAL"]);source=Path(os.environ["MASTER"])
-          h=json.loads((e/"TRANSLATION_HANDOFF.json").read_text())
-          manifest={"schema_version":1,"resource_id":"hmcc-french","type":"commentary","language":"fr",
-                    "status":"exact_owner_authorized_translation_master",
-                    "approved_source_sha256":hashlib.sha256(source.read_bytes()).hexdigest(),
-                    "source_bytes":source.stat().st_size,
-                    "drafting_source":h["translation_source"],"authorial_witness":h["editorial_witness"],
-                    "historical_source_unchanged":True,"translated_chapters":1189,
-                    "editorial_receipts":["editorial/FINAL_REVIEW.json","editorial/RECONCILIATION_QUEUE.json","editorial/CCMH_NATIVE_VALIDATION.json"],
-                    "owner_approval":"https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562",
-                    "assembly":"Exact reviewed CCMH_CANDIDATE.osis.xml moved to canonical path; no source-byte change."}
-          (source.parent/"CLEANUP_MANIFEST.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n")
-          PY
-          git add modules/hmcc-french "$MASTER" "$EDITORIAL/../CLEANUP_MANIFEST.json" "$EDITORIAL/CCMH_BRNP_VALIDATION.json" "$EDITORIAL/releases/CCMH-1.0.0.md" config/commentary-rebuilds/hmcc-french.json config/release-plans/hmcc-french-1.0.0.json catalog/v1/catalog.json
-          git add -f -- reports/tooling/TOOL_REGISTRY.json reports/tooling/TOOL_REGISTRY.md
-          python -m unittest discover -s tests -p test_repository_architecture.py -v
-          python -m unittest discover -s tests -p test_documentation_links.py -v
-          git diff --cached --stat
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Retain exact validated CCMH 1.0.0 candidate and release plan"
-          gh auth setup-git --hostname github.com
-          git push origin HEAD:refs/heads/feature/hmcc-french-translation
-          echo "CCMH_PACKAGE_COMMIT $(git rev-parse HEAD)"

@@ -9,7 +9,7 @@
 | Import a Bible | [Bible checkpoints](BIBLE_7_STAGE_WORKFLOW.md) | One import issue, pinned source, seven evidenced stages |
 | Import a commentary | [Commentary pipeline](COMMENTARY_PIPELINE.md) | One import issue and edition-local editorial record |
 | Review structural corrections | [Editorial audit](EDITORIAL_AUDIT_WORKFLOW.md) | Reversible decision ledger and source/cleaned comparison |
-| Translate or modernize a commentary | [Translation procedure](COMMENTARY_TRANSLATION_FROM_CLEAN_SOURCE.md) | Separate derivative edition, explicit source/rights evidence |
+| Translate or modernize a commentary | [Translation procedure](COMMENTARY_TRANSLATION_FROM_CLEAN_SOURCE.md) | Source-pinned packets, word-budgeted complete cohorts, two-pass review, separate derivative and release evidence |
 | Publish an approved version | [Publishing](PUBLISHING.md) | Signed decision, exact module hashes and catalogue checks |
 | Add or update a catalogue entry | [Catalogue integration](CATALOGUE_INTEGRATION.md) | Versioned catalogue, verified download and metadata |
 | Investigate upstream changes | [Updates](UPDATES.md) | Read-only reports and reviewed change request |
