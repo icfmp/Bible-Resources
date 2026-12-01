@@ -530,7 +530,7 @@
       "side_effects": "unknown; inspect CLI and subprocesses before use",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 11,
+      "static_reference_count": 10,
       "static_references": [
         "scripts/normalize_osis.py",
         "scripts/publish_reviewed_release.py",
@@ -539,7 +539,6 @@
         ".github/workflows/lsg-chapter-heading-review.yml",
         ".github/workflows/lsg-reference-review.yml",
         ".github/workflows/lsg-v1-reviewed-candidate.yml",
-        ".github/workflows/mhcc-classic-reconciliation.yml",
         "docs/PRODUCTION_PIPELINE.md",
         "docs/architecture/BRNP.md",
         "tests/test_brnp.py"
@@ -926,7 +925,7 @@
       "side_effects": "unknown; inspect CLI and subprocesses before use",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 16,
+      "static_reference_count": 15,
       "static_references": [
         "scripts/tool_registry.py",
         ".github/workflows/brnp-review.yml",
@@ -935,7 +934,6 @@
         ".github/workflows/lsg-chapter-heading-review.yml",
         ".github/workflows/lsg-reference-review.yml",
         ".github/workflows/lsg-v1-reviewed-candidate.yml",
-        ".github/workflows/mhcc-classic-reconciliation.yml",
         ".github/workflows/osis-schema-review.yml",
         ".github/workflows/pages.yml",
         ".github/workflows/validate.yml",
@@ -2037,13 +2035,12 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "publication/release",
-      "static_reference_count": 9,
+      "static_reference_count": 8,
       "static_references": [
         "scripts/reviewed_modern_commentary_rebuild.py",
         "scripts/reviewed_osis_commentary_rebuild.py",
         "scripts/tool_registry.py",
         "scripts/validate.py",
-        ".github/workflows/mhcc-classic-integration-rehearsal.yml",
         "docs/workflows/PUBLISHING.md",
         "tests/test_reviewed_compiled_commentary_rebuild.py",
         "tests/test_reviewed_modern_commentary_rebuild.py",
@@ -2363,13 +2360,12 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 5,
+      "static_reference_count": 4,
       "static_references": [
         "scripts/tool_registry.py",
         ".github/workflows/commentary-intake.yml",
         ".github/workflows/commentary-native-raw-corpus.yml",
-        ".github/workflows/commentary-translation-candidate.yml",
-        ".github/workflows/mhcc-classic-reconciliation.yml"
+        ".github/workflows/commentary-translation-candidate.yml"
       ]
     },
     {
@@ -2394,12 +2390,11 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 4,
+      "static_reference_count": 3,
       "static_references": [
         "scripts/tool_registry.py",
         ".github/workflows/commentary-native-raw-corpus.yml",
-        ".github/workflows/commentary-translation-candidate.yml",
-        ".github/workflows/mhcc-classic-reconciliation.yml"
+        ".github/workflows/commentary-translation-candidate.yml"
       ]
     },
     {
@@ -2744,7 +2739,7 @@
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 25,
+      "static_reference_count": 24,
       "static_references": [
         "modules/lsg-1910/tools/stage_chapter_heading_hotfix.py",
         "modules/lsg-1910/tools/stage_empty_paragraph_hotfix.py",
@@ -2758,7 +2753,6 @@
         ".github/workflows/lsg-chapter-heading-review.yml",
         ".github/workflows/lsg-rendering-regression.yml",
         ".github/workflows/lsg-v1-reviewed-candidate.yml",
-        ".github/workflows/mhcc-classic-integration-rehearsal.yml",
         ".github/workflows/pages.yml",
         ".github/workflows/validate.yml",
         "docs/policies/COMMENTARY_POLICY.md",

@@ -14,7 +14,7 @@
   },
   "quality": {
     "edition": "faithful",
-    "reviewed_by": "Bible Resources project owner — 2026-11-24 authorized conditional publication; pinned source/whole native comparison, zero BRNP findings and nine independent Xiphos and diatheke passages verified.",
+    "reviewed_by": "Bible Resources project owner — 2026-12-01; https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7318599067",
     "smoke_key": "Gen 1:1",
     "status": "approved"
   },
@@ -40,5 +40,5 @@
     }
   ],
   "versification": "KJV",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

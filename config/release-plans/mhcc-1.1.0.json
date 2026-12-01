@@ -1,8 +1,8 @@
 {
   "authorization": {
-    "decision": "No publication authorization",
-    "evidence_url": "",
-    "reviewed_by": "PENDING",
+    "decision": "Owner authorized the exact 59 reversible MHCC classic 1.1.0 corrections and publication on 2026-12-01; retained uncertain historical readings and unverified Flatpak/manual GUI checks explicitly disclosed.",
+    "evidence_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7318599067",
+    "reviewed_by": "Bible Resources project owner",
     "source_rights": "CrossWire Public Domain; exact recorded derivative candidate; no new secondary text adopted."
   },
   "editorial_path": "modules/mhcc-crosswire/EDITORIAL.md",
