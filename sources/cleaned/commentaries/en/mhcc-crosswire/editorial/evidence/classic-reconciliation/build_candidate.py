@@ -63,7 +63,8 @@ for op in plan["operations"]:
         assert raw[s:e].count(before)==1,(op["id"],op["section"])
         start=raw.index(before,s,e);end=start+len(before)
     else:
-        matches=[n for n in refs if n["scope"]==op["section"] and n["attrs"].get("osisRef")==op["target"] and n["label"]==op["label"]]
+        matches=[n for n in refs if n["scope"]==op["section"] and n["attrs"].get("osisRef")==op["target"] and n["label"].strip()==op["label"]]
+        if len(matches)!=1: print("REFERENCE_SCOPE_DIAGNOSTIC",json.dumps([{"target":n["attrs"].get("osisRef"),"label":n["label"]} for n in refs if n["scope"]==op["section"]]),flush=True)
         assert len(matches)==1,(op["id"],len(matches),op["target"],op["label"])
         ref=matches[0];start,end=ref["start"],ref["end"]
         original=raw[start:end]
@@ -77,13 +78,16 @@ for op in plan["operations"]:
             after=original+prefix+link(op["dest"],op["token"])
         elif k=="replace_destination":
             before=original
-            after=link(op["dest"],op["label"],original)
+            after=link(op["dest"],ref["label"],original)
         elif k=="split_visible_composite":
             tail=escape(op["tail"]).encode()
             assert raw[end:end+len(tail)]==tail,(op["id"],raw[end:end+len(tail)+10])
             end+=len(tail);before=raw[start:end]
             assert "".join(label for _,label in op["parts"])==op["label"]+op["tail"]
-            after=b"".join(link(target,label,original) if target else escape(label).encode() for target,label in op["parts"])
+            left=ref["label"][:len(ref["label"])-len(ref["label"].lstrip())]
+            right=ref["label"][len(ref["label"].rstrip()):]
+            assert not (right and tail), "Whitespace before a consumed tail requires an explicit plan"
+            after=escape(left).encode()+b"".join(link(target,label,original) if target else escape(label).encode() for target,label in op["parts"])+escape(right).encode()
         else: raise ValueError(k)
     assert raw[start:end]==before and before!=after
     edits.append(dict(op,offset=start,before_xml=before.decode(),after_xml=after.decode()))
