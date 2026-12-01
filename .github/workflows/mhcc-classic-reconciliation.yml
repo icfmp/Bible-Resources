@@ -68,3 +68,14 @@ jobs:
               # identical whitespace around inline tags; report rather than guess.
               print("CLASSIC_LOCATOR",json.dumps({"id":rec["id"],"chapter":key,"markers":[{"marker":x["marker"],"exact_normalized_count":normalized.count(x["marker"])} for x in rec["classic_projected_loci"]]},ensure_ascii=False),flush=True)
           PY
+      - name: Apply exact reversible classic reference and outline corrections
+        run: PYTHONPATH=scripts python "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/classic-reconciliation/build_candidate.py"
+      - name: Validate official OSIS and BRNP candidate
+        run: |
+          python scripts/fetch_reviewed_schema.py --directory "$RUNNER_TEMP/brnp-osis"
+          python scripts/check_brnp.py "$RUNNER_TEMP/classic-candidate/mhcc.osis.xml" --kind commentary --schema "$RUNNER_TEMP/brnp-osis/osisCore.2.1.1-cw-latest.xsd" --report "$RUNNER_TEMP/classic-candidate/BRNP.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mhcc-classic-candidate-source
+          path: ${{ runner.temp }}/classic-candidate/
+          if-no-files-found: error
