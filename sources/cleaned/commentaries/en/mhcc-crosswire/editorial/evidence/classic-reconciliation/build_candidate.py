@@ -118,18 +118,23 @@ for op in edits:
         assert before and after
 # The exact byte ledger guarantees unchanged out-of-scope text. Compare each
 # section's visible stream against its own scoped operations.
-def section_texts(root):
-    return {n.get("annotateRef"):"".join(n.itertext()) for n in root.iter()
-            if isinstance(n.tag,str) and etree.QName(n).localname=="div"
-            and n.get("type")=="section" and n.get("annotateRef")}
-old_text,new_text=section_texts(a),section_texts(b)
-assert old_text.keys()==new_text.keys()
+def fragment_visible(data):
+    doc=etree.fromstring(b'<root xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">'+data+b'</root>')
+    return "".join(doc.itertext())
+_,new_sections=inventory(new)
+assert sections.keys()==new_sections.keys()
+old_text={k:fragment_visible(raw[s:e]) for k,(s,e) in sections.items()}
+new_text={k:fragment_visible(new[s:e]) for k,(s,e) in new_sections.items()}
 for op in edits:
+    before=fragment_visible(op["before_xml"].encode())
+    after=fragment_visible(op["after_xml"].encode())
     if op["kind"] in ("outline_spelling","text_erratum","visible_reference_erratum"):
-        before=op.get("before",op.get("label"));after=op.get("after",op.get("new_label"))
+        assert before==op.get("before",op.get("label")) and after==op.get("after",op.get("new_label")),(op["id"],before,after)
         scope=op["section"]
         assert old_text[scope].count(before)==1,(op["id"],scope,"visible text anchor")
         old_text[scope]=old_text[scope].replace(before,after,1)
+    else:
+        assert before==after,(op["id"],"link edit altered visible wording")
 assert old_text==new_text
 assert len(visible(b))-len(visible(a))==sum(len(op.get("after",op.get("new_label","")))-len(op.get("before",op.get("label",""))) for op in edits if op["kind"] in ("outline_spelling","text_erratum","visible_reference_erratum"))
 # Preserve every non-reference element and attribute, including ownership.
