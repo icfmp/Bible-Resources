@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "repositories": {
+    "icfmp/Bible-Resources-MHC": [
+      {
+        "module_id": "mhc-crosswire",
+        "sword_id": "MHC",
+        "baseline_version": "1.0.0",
+        "baseline_tag": "mhc-1.0.0",
+        "baseline_sha256": "f501403e520b8e35b8fc14438950561ec2e7f266b165e4b151a0606cf38dda7e",
+        "baseline_size_bytes": 16409097
+      }
+    ],
+    "icfmp/Bible-Resources-MHCC": [
+      {
+        "module_id": "mhcc-crosswire",
+        "sword_id": "MHCC",
+        "baseline_version": "1.1.0",
+        "baseline_tag": "mhcc-1.1.0",
+        "baseline_sha256": "b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5",
+        "baseline_size_bytes": 2474870
+      },
+      {
+        "module_id": "hmcc-modern",
+        "sword_id": "HMCCModern",
+        "baseline_version": "1.1.0",
+        "baseline_tag": "hmcc-modern-1.1.0",
+        "baseline_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+        "baseline_size_bytes": 2782689
+      },
+      {
+        "module_id": "hmcc-french",
+        "sword_id": "CCMH",
+        "baseline_version": "1.0.0",
+        "baseline_tag": "hmcc-french-1.0.0",
+        "baseline_sha256": "79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8",
+        "baseline_size_bytes": 3095541
+      }
+    ]
+  }
+}
