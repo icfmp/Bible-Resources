@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "status": "proposed_secondary_witness_readings_owner_review_required",
+  "source_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
+  "witness": "https://dir.sermon-online.com/english/MatthewHenry/Matthew_Henrys_Concise_Commentary_On_The_Bible.pdf",
+  "witness_status": "Bible Truth Forum digital re-typeset PDF, 1736 pages, self-declared public-domain writings on cover; same witness previously used for #291. Exact printing and independent print lineage not established. Text extraction inspected; web screenshot endpoint failed (cache miss), so no facsimile certification claimed. Page numbers below are zero-based PDF indexes.",
+  "editorial_approved": false,
+  "publication_approved": false,
+  "proposals": [
+    {
+      "id": "H001",
+      "issue": 609,
+      "dossier": "R-1Chr.16",
+      "section": "1Chr.16.7-1Chr.16.36",
+      "page_index": 506,
+      "before": "the great matter of our joy his people of old",
+      "after": "the great matter of our joy and praise. Be ye mindful of his covenant. Let God's former mercies to his people of old",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H002",
+      "issue": 609,
+      "dossier": "R-Ps.137",
+      "section": "Ps.137.5-Ps.137.9",
+      "page_index": 806,
+      "before": "If temporal advantages ever render a profession, the worst calamity has befallen him.",
+      "after": "If temporal advantages ever render a professor satisfied at a distance from the ordinances of God, or ashamed of his profession, the worst calamity has befallen him.",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H003",
+      "issue": 609,
+      "dossier": "R-1Kgs.2",
+      "section": "1Kgs.2.5-1Kgs.2.11",
+      "page_index": 431,
+      "before": "Solomon's throne, which was the murders",
+      "after": "Solomon's throne, which was the cause of God and Israel. It is evident Joab did not repent of the murders",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H004",
+      "issue": 609,
+      "dossier": "R-Josh.9",
+      "section": "Josh.9.3-Josh.9.13",
+      "page_index": 308,
+      "before": "We must not do evil that good may themselves",
+      "after": "We must not do evil that good may come. Had they owned their country, but left its idolatries, giving up themselves",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H005",
+      "issue": 609,
+      "dossier": "R-Josh.9",
+      "section": "Josh.9.3-Josh.9.13",
+      "page_index": 308,
+      "before": "they were led to say it made of skins",
+      "after": "they were led to say it again; and to say what was utterly false concerning their bread, their bottles made of skins",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H006",
+      "issue": 609,
+      "dossier": "R-Job.2",
+      "section": "Job.2.11-Job.2.13",
+      "page_index": 593,
+      "before": "we must look life.",
+      "after": "we must look upon it as a duty: if religion live in the heart, this will be a fruit in the life.",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H007",
+      "issue": 609,
+      "dossier": "R-Job.32",
+      "section": "Job.32.15-Job.32.22",
+      "page_index": 630,
+      "before": "Could we set the wrath Lord",
+      "after": "Could we set the Lord",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H008",
+      "issue": 609,
+      "dossier": "R-Job.33",
+      "section": "Job.33.29-Job.33.33",
+      "page_index": 632,
+      "before": "kept back from the we shall bless the Lord for them at least, and should bless him for them though",
+      "after": "kept back from the pit, we shall bless the Lord for them at last, and should bless him for them now, though",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H009",
+      "issue": 609,
+      "dossier": "R-Job.36",
+      "section": "Job.36.1-Job.36.4",
+      "page_index": 636,
+      "before": "those trials with which he had been pointed out to Job the true reason of those trials with which he had been visited",
+      "after": "those trials with which he had been visited",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H010",
+      "issue": 609,
+      "dossier": "R-Job.36",
+      "section": "Job.36.24-Job.36.33",
+      "page_index": 637,
+      "before": "cause the Lord to his face",
+      "after": "cause the Lord to hide his face",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H011",
+      "issue": 609,
+      "dossier": "R-Ps.4",
+      "section": "Ps.4.1-Ps.4.5",
+      "page_index": 650,
+      "before": "All confidence must be pan answer. Open not the mouth to excuse sin. All confidence only: therefore",
+      "after": "All confidence must be placed on God's free grace, who justifies the true convert, by faith only: therefore",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H012",
+      "issue": 609,
+      "dossier": "R-Ps.18",
+      "section": "Ps.18.29-Ps.18.50",
+      "page_index": 665,
+      "before": "seek release being made through Christ, shall be rejected. In David the type, we behold out of trouble through Christ. The prayer put up, without reconciliation Jesus our Redeemer",
+      "after": "seek release out of trouble through Christ. The prayer put up, without reconciliation being made through Christ, shall be rejected. In David the type, we behold Jesus our Redeemer",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H013",
+      "issue": 610,
+      "dossier": "R-John.15",
+      "section": "John.15.1-John.15.8",
+      "page_index": 1393,
+      "before": "foretold.",
+      "after": "Hatred and persecutions foretold.",
+      "scope": "Restore only the exact affected words; retain all other classic wording, punctuation and structure. Pending exact raw anchor validation and owner editorial approval."
+    },
+    {
+      "id": "H014",
+      "issue": 608,
+      "dossier": "R-Eccl.10",
+      "section": "Eccl.10.11-Eccl.10.15",
+      "page_index": 887,
+      "before_xml": "<reference osisRef=\"Isa.25.8\">Is. 25:8</reference>",
+      "after_xml": "<reference osisRef=\"Isa.35.8\" resp=\"BibleResourcesEditorialVisibleCitationLink\">Is. 35:8</reference>",
+      "scope": "Explicit visible citation erratum, separate from link-only corrections; source witness and biblical highway context agree. Pending approval."
+    }
+  ]
+}
