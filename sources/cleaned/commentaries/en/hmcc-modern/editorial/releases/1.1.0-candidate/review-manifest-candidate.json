@@ -1,0 +1,230 @@
+{
+  "authorial_witness": {
+    "edition": "MHCC classic 1.0.0",
+    "language": "en",
+    "path": "sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml",
+    "sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e"
+  },
+  "authorization": {
+    "approved_by": "Bible Resources project owner",
+    "editorial_approved": false,
+    "known_limitations_accepted": false,
+    "publication_approved": false
+  },
+  "candidate": {
+    "edition": "HMCC Modern 1.1.0",
+    "language": "en",
+    "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.1.0-candidate/hmcc-modern.osis.xml",
+    "sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489"
+  },
+  "language": "en",
+  "ledgers": [
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_001.json",
+      "sha256": "894a2982bb16264fde0d4406d4163bfbe3e8b62cab6a2a5c4c98f79ccbecd307"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_002.json",
+      "sha256": "add8bde1cd8caaa10c96778b04213265dd7e5d8b1e8cd5ef866f3d172d8de27a"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_003.json",
+      "sha256": "05648d4c3fdee756ed9f31c466043a325077c60f1a58d12d664580c0c6667617"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_004.json",
+      "sha256": "8ef327ea0d656d835028654cff0b539361d676fd9c6bc668e9375579aa1fc6f4"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_005.json",
+      "sha256": "bac4ba2e72d36292a4c63eb845a7b92043ec7ba5f021e3dc0bb8942fa6403296"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_006.json",
+      "sha256": "c6d723d8f6b3ade561649c4c9cb94d90e3ccffe6f53fafb63a515fb2515132e6"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_007.json",
+      "sha256": "bc9954d6c1af3d11cc2a4257aca32afdd9dce92828703701f436be3ea7b6a7fb"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_008.json",
+      "sha256": "1a8eb348e52db144ad38c37906909370d2d71e0a6ce11f8bc4482e5c662e8dbc"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_009.json",
+      "sha256": "4283dbb226d8491e8cd8ffc8971985d6121483a0341f56ddd61b36955d6075b9"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_010.json",
+      "sha256": "0922049ab9b8c9ad3322c1cc9e13bea66421efc529d2fdce62c2d1c9a85a4632"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_011.json",
+      "sha256": "bdf1d941b2d854e2bb39826bc0be9f09f48fafd8d6323193f5d67b255c9adde2"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_012.json",
+      "sha256": "d85b2c6032de607c6088e3df5a618f5b733b596fb96a97db650e887c53a26aac"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_013.json",
+      "sha256": "e9216ebadc7ade896d1c0ffdaab71f93d478b0f05a2e2ba522dfb99836b61059"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_014.json",
+      "sha256": "d91a1e9b64386df48af0e4a9d68d4d3e3a1f2a7e9d8e7bfef4f17852785ead84"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_015.json",
+      "sha256": "ef7064a4ad16708739afa5ba876d9a99d8cfcba4f3de6f0537c4c8f2b97b9268"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_016.json",
+      "sha256": "87711f19a51b9827b1d04811b0adf935ff293a4a7673f51a786a763cb5de25c7"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_017.json",
+      "sha256": "9dbe4abeb8e6c7219187d22238d2271419e986385eb062275f0c44d57227de68"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_018.json",
+      "sha256": "2a210c39f38c4aabe7ba126d09394e1ae02dd1f0a2826ea1530fef166e35b06f"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_019.json",
+      "sha256": "c147170c7ed4c20ad2fa858650489798ff9335a8a6980c38fe097d41ff27280b"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_020.json",
+      "sha256": "81317b75cc922e76c96387d8a19842c83a45f8101adaf3f688d1e9ada8ba47fe"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_021.json",
+      "sha256": "053df67ab8074d6ae43e0b1c2be7864045e9172fb523ceb84cd30c77106c8ed4"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_022.json",
+      "sha256": "e903f8485b29e872fc1221a7ce26edc8611406598c09c33ffbe50019d94c555a"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_023.json",
+      "sha256": "809b1d3098cf61163d5b224fdb421baa2c9f5eb4741cb78a23bf959de480850a"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_024.json",
+      "sha256": "56a1bba1540ef32582fb26b1919a05b0324d4c3ed2e1b4cf0e6137a404e5dd98"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_025.json",
+      "sha256": "afd685e6adbd05c21d5ad00a0716d24ac250acb026ca0030a75d003b392c0224"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_026.json",
+      "sha256": "c840b98439732ddbcdd2c617953a918015ffb08fb733a33f548fdfeb43ba9a35"
+    },
+    {
+      "kind": "source",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_027.json",
+      "sha256": "e36e423e3bda438163d2b0e5d87d67b2afebf6ebb8c9edc384139b01857d07ff"
+    },
+    {
+      "kind": "annotation",
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/EDITORIAL_ANNOTATION_TRANSFERS.json",
+      "sha256": "c33b2f8b1e5e487f925bfa36d1e42ad3427fec02d627cc60ba3588ca4e8c9acc"
+    }
+  ],
+  "module_id": "hmcc-modern",
+  "package_receipt": {
+    "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/HMCC-Modern-1.1.0-RC.json",
+    "sha256": "0550ba7a0421b333271e24173b6ff13e343e7db599f1db43b82648071b7ba01a"
+  },
+  "previous_release": {
+    "artifact_proof": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/RELEASE_ARTIFACT_PROOF.json",
+      "sha256": "7279740413c6842c6c885594a1f1d4c160e011a33f91fbde13cb674d13bdd636"
+    },
+    "configuration": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/module.conf",
+      "sha256": "d76a68c39cb3137b0334bebbde358b3089078a5349b269f7bce5097847d61e6d"
+    },
+    "metadata": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/metadata.json",
+      "sha256": "8fbd79094203ddc5fd0ab964501d49a22d92b90f2f2391fc9ae14764674d5108"
+    },
+    "release_plan": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/release-plan.json",
+      "sha256": "3a7d163a2f5a9014b7c2d15d01acc6dee24f26180be637e69f0876c27f19dc01"
+    },
+    "review_manifest": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/review-manifest.json",
+      "sha256": "72ab4e0516f3b0593937923251ed556bda925d173a38abd8e6008ba758885b1f"
+    },
+    "source_validation": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/SOURCE_VALIDATION.json",
+      "sha256": "bef1491084f748b6452ba429419f66c8790e2f216182fc98a090eab6e683542e"
+    }
+  },
+  "previous_source": {
+    "edition": "HMCC Modern 1.0.0",
+    "language": "en",
+    "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/hmcc-modern.osis.xml",
+    "sha256": "784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38"
+  },
+  "previous_version": "1.0.0",
+  "rights_components": {
+    "authorial_witness": {
+      "cleared": false,
+      "evidence_url": ""
+    },
+    "previous_edition": {
+      "cleared": false,
+      "evidence_url": ""
+    },
+    "revision": {
+      "cleared": false,
+      "evidence_url": ""
+    },
+    "secondary_material": {
+      "cleared": false,
+      "evidence_url": ""
+    }
+  },
+  "schema_version": 1,
+  "source_approved_osis_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "source_decisions": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/OWNER_EDITORIAL_DECISIONS_2026-11-19.json",
+  "source_kind": "reviewed_commentary_editorial_revision",
+  "status": "validated_unpublished_release_candidate",
+  "sword_id": "HMCCModern",
+  "validation": {
+    "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/VALIDATION_027.json",
+    "sha256": "98181d53e319428fcf245042bb5789fd0541e571fccef7e7525eec9f99914430"
+  },
+  "version": "1.1.0"
+}

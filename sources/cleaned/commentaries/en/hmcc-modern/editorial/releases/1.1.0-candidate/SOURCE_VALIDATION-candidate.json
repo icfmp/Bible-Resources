@@ -1,0 +1,38 @@
+{
+  "candidate_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "native_raw_corpus_sha256": "011ab875e5e6bc1b3751074dd5bf6d653233c57708628da833ba13ecd9454798",
+  "package_receipt_sha256": "0550ba7a0421b333271e24173b6ff13e343e7db599f1db43b82648071b7ba01a",
+  "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+  "package_size_bytes": 2782689,
+  "previous_release": {
+    "artifact_proof": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/RELEASE_ARTIFACT_PROOF.json",
+      "sha256": "7279740413c6842c6c885594a1f1d4c160e011a33f91fbde13cb674d13bdd636"
+    },
+    "configuration": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/module.conf",
+      "sha256": "d76a68c39cb3137b0334bebbde358b3089078a5349b269f7bce5097847d61e6d"
+    },
+    "metadata": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/metadata.json",
+      "sha256": "8fbd79094203ddc5fd0ab964501d49a22d92b90f2f2391fc9ae14764674d5108"
+    },
+    "release_plan": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/release-plan.json",
+      "sha256": "3a7d163a2f5a9014b7c2d15d01acc6dee24f26180be637e69f0876c27f19dc01"
+    },
+    "review_manifest": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/review-manifest.json",
+      "sha256": "72ab4e0516f3b0593937923251ed556bda925d173a38abd8e6008ba758885b1f"
+    },
+    "source_validation": {
+      "path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/1.0.0/SOURCE_VALIDATION.json",
+      "sha256": "bef1491084f748b6452ba429419f66c8790e2f216182fc98a090eab6e683542e"
+    }
+  },
+  "schema_version": 1,
+  "source_approved_osis_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "source_kind": "reviewed_commentary_editorial_revision",
+  "status": "validated_unpublished_candidate",
+  "validation_sha256": "98181d53e319428fcf245042bb5789fd0541e571fccef7e7525eec9f99914430"
+}

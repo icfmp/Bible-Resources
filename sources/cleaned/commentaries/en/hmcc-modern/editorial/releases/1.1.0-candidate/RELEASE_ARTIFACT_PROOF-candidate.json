@@ -1,0 +1,15 @@
+{
+  "candidate_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "native_raw_corpus_sha256": "011ab875e5e6bc1b3751074dd5bf6d653233c57708628da833ba13ecd9454798",
+  "package_receipt_sha256": "0550ba7a0421b333271e24173b6ff13e343e7db599f1db43b82648071b7ba01a",
+  "payload_sha256": {
+    "mods.d/hmccmodern.conf": "ff42d8cb260a77e49b33b885deba8739c1f9542e198178f173852d78e65ed675",
+    "modules/comments/zcom/hmccmodern/nt.czs": "54e394b67427ef600c6d7282e62d29defba4e378fa93feae5a9d0057ae42e7f2",
+    "modules/comments/zcom/hmccmodern/nt.czv": "76a57ef77c93da63657003a6873f29aa37ce27f6d891d241d31b99a15b718d43",
+    "modules/comments/zcom/hmccmodern/nt.czz": "dd48c4c0b0971aac5dcd0ddf83777cb7f083d617103d2734fe6942e8b8ef6bc9",
+    "modules/comments/zcom/hmccmodern/ot.czs": "62ffda812c2f838bc3c8509b58f0da85c5bd2c7cba7a36288b438a6c391a49d9",
+    "modules/comments/zcom/hmccmodern/ot.czv": "1e21290191d70950139ade1ba00f61cfad33574355b02d2d5b167311ce0e754f",
+    "modules/comments/zcom/hmccmodern/ot.czz": "492926856bb7a270c63fe59d1a10abe5f32ffd59d679425773315c4fc66d2c10"
+  },
+  "schema_version": 1
+}

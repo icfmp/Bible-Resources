@@ -1,0 +1,15 @@
+{
+  "actual_publication_approved": false,
+  "candidate_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+  "commit": "b589cb2d4fbe54e2434275ed2a99212a96e92709",
+  "french_package_sha256": "79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8",
+  "module_count": 7,
+  "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+  "package_size_bytes": 2782689,
+  "publication": false,
+  "run_id": "46683468305",
+  "status": "success",
+  "synthetic_authorization_only_in_disposable_checkout": true,
+  "validation": "repository validate, deterministic build, coverage, approved_release local check",
+  "verified_plan_count": 7
+}
