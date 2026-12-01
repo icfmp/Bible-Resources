@@ -17,10 +17,10 @@ The source-bound detailed registry is [TOOL_REGISTRY.json](TOOL_REGISTRY.json). 
 
 - GENERALIZE: 1
 - HISTORICAL/ARCHIVE: 0
-- KEEP_GENERIC: 63
+- KEEP_GENERIC: 64
 - MERGE: 0
 - MODULE_LOCAL: 5
-- UNDECIDED: 1
+- UNDECIDED: 0
 
 ## All tracked tools
 
@@ -44,7 +44,7 @@ The source-bound detailed registry is [TOOL_REGISTRY.json](TOOL_REGISTRY.json). 
 | [`scripts/commentary_intake.py`](../../scripts/commentary_intake.py) | KEEP_GENERIC | named test | 6 | intake |
 | [`scripts/commentary_native_inventory.py`](../../scripts/commentary_native_inventory.py) | KEEP_GENERIC | not established | 4 | source/native audit |
 | [`scripts/commentary_native_raw_inventory.py`](../../scripts/commentary_native_raw_inventory.py) | KEEP_GENERIC | named test | 3 | source/native audit |
-| [`scripts/commentary_translation_packets.py`](../../scripts/commentary_translation_packets.py) | UNDECIDED | named test | 3 | not determined |
+| [`scripts/commentary_translation_packets.py`](../../scripts/commentary_translation_packets.py) | KEEP_GENERIC | named test | 4 | not determined |
 | [`scripts/compiled_stock_commentary_proof.py`](../../scripts/compiled_stock_commentary_proof.py) | KEEP_GENERIC | named test | 3 | not determined |
 | [`scripts/convert_usfm.py`](../../scripts/convert_usfm.py) | KEEP_GENERIC | not established | 4 | not determined |
 | [`scripts/fetch_reviewed_schema.py`](../../scripts/fetch_reviewed_schema.py) | KEEP_GENERIC | not established | 15 | not determined |

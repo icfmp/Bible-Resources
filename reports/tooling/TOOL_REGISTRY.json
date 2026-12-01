@@ -775,8 +775,8 @@
       ]
     },
     {
-      "classification": "UNDECIDED",
-      "confidence": "low",
+      "classification": "KEEP_GENERIC",
+      "confidence": "medium",
       "entrypoint_hint": "CLI or __main__ present",
       "format_signals_not_certified_support": [
         "OSIS"
@@ -784,7 +784,7 @@
       "has_direct_tests_by_filename": true,
       "owner": "Bible Resources maintainers",
       "path": "scripts/commentary_translation_packets.py",
-      "proposed_action": "Review source and callers before changing lifecycle.",
+      "proposed_action": "Retain observed consumer; preserve independent source/native checks; review scope when changing the caller.",
       "purpose_first_line": "Bounded commentary translation packets, structural checks and issue sync.",
       "python_imports": [
         "__future__",
@@ -806,8 +806,9 @@
       "side_effects": "unknown; inspect CLI and subprocesses before use",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
-      "static_reference_count": 3,
+      "static_reference_count": 4,
       "static_references": [
+        "scripts/tool_registry.py",
         ".github/workflows/commentary-translation-candidate.yml",
         "docs/workflows/COMMENTARY_TRANSLATION_FROM_CLEAN_SOURCE.md",
         "tests/test_commentary_translation_packets.py"
@@ -2676,7 +2677,7 @@
         "webview"
       ],
       "release_approval": "never inferred from inventory",
-      "sha256_at_inventory": "c890584228c55046e74b44ca4a689f0ea3aa7db229c4adf496af3a1ddad0d003",
+      "sha256_at_inventory": "9e5d8432d293a8f06e3f3940b9b6fb68a12c22928ad30844c16eb3a39b56fb2f",
       "side_effects": "consult the documented core tool contract",
       "source_sha_requirement": "must be separately checked; static scan is not proof",
       "stage_hint": "not determined",
