@@ -51,13 +51,28 @@ for key in a:
     if pair not in cache:cache[pair]=compare(old[key],a[key])
     assert cache[pair],("baseline drift",key)
 hosts={op["id"]:[] for op in ledger["operations"]};changed=[]
+def key_tuple(ref):
+    book,c,v=ref.split(".")
+    return book,int(c),int(v)
+def in_scope(key,section):
+    if key[0]!="K":return False
+    start,_,end=section.partition("-");end=end or start
+    k=key_tuple(key[1]);lo=key_tuple(start);hi=key_tuple(end)
+    return k[0]==lo[0]==hi[0] and lo[1:]<=k[1:]<=hi[1:]
+def scope_hosts(op):
+    direct={k for k in a if in_scope(k,op["section"])}
+    for link in plan["added_links"]:
+        master=("K",link["master_key"]);alias=("K",link["new_key"])
+        if master in direct:direct.add(alias)
+    return direct
+scopes={op["id"]:scope_hosts(op) for op in ledger["operations"]}
 for key in a:
     body=a[key];expected=body
     for op in ledger["operations"]:
         before=op["before_xml"].encode();after=op["after_xml"].encode()
         # Exact byte anchors are required in native output. The same section
         # can intentionally be shared by multiple native keys.
-        if before in expected:
+        if key in scopes[op["id"]] and before in expected:
             assert expected.count(before)==1,(key,op["id"])
             expected=expected.replace(before,after,1)
             hosts[op["id"]].append(list(key))

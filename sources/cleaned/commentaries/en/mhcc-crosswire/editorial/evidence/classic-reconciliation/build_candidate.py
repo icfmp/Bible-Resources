@@ -122,3 +122,17 @@ xml=outdir/"mhcc.osis.xml";xml.write_bytes(new)
 receipt={"schema_version":1,"status":"unpublished_candidate","previous_source_sha256":sha(raw),"candidate_source_sha256":sha(new),"source_reversible":True,"nonreference_structure_equal":True,"only_declared_visible_text_delta":True,"operations":edits,"publication_approved":False}
 (outdir/"SOURCE_LEDGER.json").write_text(json.dumps(receipt,indent=2,ensure_ascii=False)+"\n")
 print("CLASSIC_CANDIDATE",json.dumps({k:v for k,v in receipt.items() if k!="operations"}|{"operations":len(edits)}),flush=True)
+# Historical proposals are deliberately separate from the compiled candidate.
+# Authenticate their exact source anchors without altering the maintained
+# master or silently promoting the secondary textual witness.
+history=json.loads((ev/"HISTORICAL_RESTORATION_PROPOSALS.json").read_text())
+assert history["source_sha256"]==sha(raw) and not history["editorial_approved"] and not history["publication_approved"]
+historical_checks=[]
+for op in history["proposals"]:
+    before=(op.get("before_xml") or escape(op["before"])).encode()
+    after=(op.get("after_xml") or escape(op["after"])).encode()
+    s,e=sections[op["section"]]
+    count=raw[s:e].count(before)
+    historical_checks.append({"id":op["id"],"section":op["section"],"count":count,"matched":count==1,"before_sha256":sha(before),"after_sha256":sha(after)})
+    print("HISTORICAL_ANCHOR",json.dumps(historical_checks[-1]),flush=True)
+(outdir/"HISTORICAL_ANCHORS.json").write_text(json.dumps({"source_sha256":sha(raw),"matched":sum(x["matched"] for x in historical_checks),"checks":historical_checks,"editorial_approved":False,"applied":False},indent=2)+"\n")
