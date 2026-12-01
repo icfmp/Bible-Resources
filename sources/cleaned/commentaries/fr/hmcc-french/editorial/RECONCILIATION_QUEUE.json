@@ -4,7 +4,7 @@
   "baseline": "015763d4bd1025eb40673861169ed33b793e4899",
   "purpose": "Compact navigation index of explicit residual chapter-level findings; not a new audit, not a complete occurrence-level inventory. Exact anchors must be established from the pinned witnesses before editing.",
   "source_ledger": "FINAL_REVIEW.json",
-  "next": "Retain regenerated registry after read-only job; prepare independent audit from exact candidate pin. Await owner decisions for Jer.22 and note placement, acquire printed witness and obtain French licensing/publication sign-off. No publication.",
+  "next": "Independent editorial review of pinned candidate; 24 historical dossiers and explicit editorial/rights decisions remain open. No publication.",
   "records": [
     {
       "id": "R-1Kgs.6",
@@ -2729,10 +2729,17 @@
       ]
     },
     "registry_regeneration": {
-      "status": "generated and --check passed in disposable checkout; repository retention pending completed job log",
-      "run_url": "https://github.com/icfmp/Bible-Resources/actions/runs/46541623901",
-      "tested_commit": "4aa2a6ebec44f449ddf70ebc4ff39543f328e16d",
-      "permissions": "contents read only; metadata-only generated registry transfer"
+      "status": "generated and --check passed; exact generated files committed; tracked consistency check passed",
+      "generation_run": "https://github.com/icfmp/Bible-Resources/actions/runs/46541623901",
+      "generation_commit": "4aa2a6ebec44f449ddf70ebc4ff39543f328e16d",
+      "retained_commit": "04aa764ed8174077dfdff5afa9a7a51ec412f9b6",
+      "verification_run": "https://github.com/icfmp/Bible-Resources/actions/runs/46542018475",
+      "registered_tools": 70,
+      "sha256": {
+        "TOOL_REGISTRY.json": "8c5d8f3b92537515bd1216413f9e90902d14be7ca10c4d26ca613da0bce6bd58",
+        "TOOL_REGISTRY.md": "667d05dc71db3316f247245586a0f678ebec87f3ad51e7b04104f06032150bf5"
+      },
+      "permissions": "read only; no workflow push"
     },
     "independent_audit_handoff": {
       "status": "prepared_not_executed",
